@@ -16,7 +16,7 @@ export function safeState(raw) {
   try {
     const data=JSON.parse(raw);
     if (!data || data.schemaVersion!==1 || !Array.isArray(data.words) || typeof data.episodes!=='object' || !data.episodes || Array.isArray(data.episodes)) throw Error();
-    return {schemaVersion:1,episode:/^s1e(?:0[1-9]|1[0-6])$/.test(data.episode)?data.episode:'s1e01',mode:data.mode==='practice'?'practice':'read',episodes:data.episodes,words:data.words.filter(item=>typeof item?.word==='string' && item.word.length<80 && Array.isArray(item.meanings)).slice(0,400)};
+    return {schemaVersion:1,episode:/^(?:s1e(?:0[1-9]|1[0-6])|s[2-4]e[0-9]{2,3})$/.test(data.episode)?data.episode:'s1e01',mode:data.mode==='practice'?'practice':'read',episodes:data.episodes,words:data.words.filter(item=>typeof item?.word==='string' && item.word.length<80 && Array.isArray(item.meanings)).slice(0,400)};
   } catch { return {schemaVersion:1,episode:'s1e01',mode:'read',episodes:{},words:[]}; }
 }
 export function episodeState(state,id) {

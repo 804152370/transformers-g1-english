@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#101820"><meta name="description" content="从 Transformers G1 第一季英文台词出发，逐词查义、翻译练习与按需揭晓参考译文。">
+  <meta name="theme-color" content="#101820"><meta name="description" content="从 Transformers G1 英文台词出发，逐词查义、翻译练习与按需揭晓参考译文。">
   <title>赛博坦英语档案 · G1 English Archive</title>
   <link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./readability.css"><link rel="stylesheet" href="./g1-theme.css">
 </head>
@@ -10,9 +10,9 @@
   <div class="app-frame">
     <aside class="sidebar" id="sidebar">
       <a class="brand" href="./" aria-label="赛博坦英语档案首页"><svg class="brand-emblem" viewBox="0 0 48 52" aria-hidden="true"><path fill="currentColor" d="M3 3h13l8 7 8-7h13l-3 26-8 17-10 5-10-5-8-17z"/><path fill="#101820" d="M10 12h8l6 6 6-6h8l-3 11-11 6-11-6zm7 20 7 4 7-4-2 10-5 3-5-3z"/><path fill="#dce9ed" d="m12 16 8 3-1 5-6-4zm24 0-8 3 1 5 6-4z"/></svg><span><b>CYBERTRON</b><small>ENGLISH ARCHIVE</small></span></a>
-      <div class="season-heading"><span class="tiny-label">THE ORIGINAL SERIES</span><h2>第一季档案 <span>G1</span></h2></div>
+      <div class="season-heading"><span class="tiny-label">THE ORIGINAL SERIES</span><h2>剧集档案 <span>G1</span></h2></div>
       <label class="sidebar-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="episode-search" type="search" placeholder="查找剧集" aria-label="查找剧集"></label>
-      <nav id="episode-list" aria-label="第一季剧集"><p class="loading-copy">正在载入剧集…</p></nav>
+      <nav id="episode-list" aria-label="全部剧集"><p class="loading-copy">正在载入剧集…</p></nav>
       <div class="sidebar-bottom"><div class="signal-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><span>LEARNING, NOT LISTENING.</span><p>只读台词 · 专注理解</p><button id="source-button" type="button">查看资料说明</button></div>
     </aside>
     <div class="main-frame">
@@ -23,7 +23,7 @@
         <div class="reader-grid"><section class="reader-panel" aria-label="英文台词"><div class="reader-panel-heading"><div><span class="panel-overline">TRANSMISSION LOG</span><h2 id="reader-heading">原文阅读</h2></div><button id="bookmark-filter" class="text-button" type="button" aria-pressed="false">只看收藏</button></div><div id="reader-content" aria-live="polite"><div class="loading-state"><i class="loader"></i><p>正在调取档案</p></div></div><div id="pagination" class="pagination" hidden></div></section>
           <aside class="study-aside"><section class="lexicon-panel" aria-label="单词释义"><div class="lexicon-heading"><span class="panel-overline">LEXICON</span><span class="lexicon-chip">词义终端</span></div><div id="dictionary-content"><div class="empty-lexicon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 12h17l3 5 3-5h17v38H36l-4 4-4-4H12zM32 17v37M18 23h8m-8 7h8m12-7h8m-8 7h8"/></svg><h3>让陌生词停留片刻</h3><p>释义会显示在这里，<br>不打断正在读的故事。</p></div></div></section><section class="mission-note"><span class="note-corner" aria-hidden="true"></span><span class="panel-overline">READ. THINK. TRANSFORM.</span><p>先理解，<br>再揭晓答案。</p><small>参考译文默认隐藏。<br>不考拼写，不自动判错。</small></section><p class="local-save-note" id="save-status">阅读位置保存在此浏览器</p></aside>
         </div>
-        <footer class="main-footer"><span>TRANSFORMERS G1 · SEASON ONE</span><span>非官方英语学习工具 · 参考译文非官方字幕 · <a href="./portraits/CREDITS.txt" target="_blank" rel="noopener">图像来源</a></span></footer>
+        <footer class="main-footer"><span>TRANSFORMERS G1 · ENGLISH ARCHIVE</span><span>非官方英语学习工具 · 参考译文非官方字幕 · <a href="./portraits/CREDITS.txt" target="_blank" rel="noopener">图像来源</a></span></footer>
       </main>
     </div>
   </div>
@@ -31,6 +31,6 @@
   <dialog id="word-dialog"><div class="dialog-heading"><div><span class="panel-overline">YOUR LEXICON</span><h2>我的生词本</h2></div><button class="dialog-close icon-button" type="button" aria-label="关闭生词本">×</button></div><div id="wordbook-list"></div></dialog>
   <dialog id="info-dialog"><div class="dialog-heading"><h2 id="info-title">使用说明</h2><button class="dialog-close icon-button" type="button" aria-label="关闭说明">×</button></div><div id="info-body"></div></dialog>
   <div id="toast" class="toast" role="status" hidden></div>
-  <script type="module" src="./app.js?v=20261215-episodes05-16"></script>
+  <script type="module" src="./app.js?v=20261229-17"></script>
 </body>
 </html>

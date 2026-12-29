@@ -1,0 +1,900 @@
+{
+  "id": "s2e17",
+  "number": 17,
+  "season": 2,
+  "title": "Autobot Spike",
+  "lines": 146,
+  "pages": 18,
+  "file": "data/episodes/s2e17.json",
+  "source": "17 Autobot Spike - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "17 Autobot Spike - Dialogue script.pdf",
+      "bytes": 1113186,
+      "sha256": "b9f10a658b2f062fdc637359a7d8be116a3053ba0c1cc1e3dc003dca03427b71",
+      "role": "dialogue"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "s2e17-0001",
+      "speaker": "NARRATOR",
+      "en": "Deep within the extinct volcano that is Autobot Headquarters, a strange experiment is taking place. But this experiment is not the brainchild of Autobot scientist Wheeljack...but of their human friend, Sparkplug!",
+      "page": 1
+    },
+    {
+      "id": "s2e17-0002",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We are ready for your demonstration, Sparkplug.",
+      "page": 1
+    },
+    {
+      "id": "s2e17-0003",
+      "speaker": "SPARKPLUG",
+      "en": "Right, Optimus Prime! Well, I just wanted to see what I could do with a big pile of spare Autobot parts and a whole lot of human ingenuity. ...so I built this big guy, who I call...\"Autobot X!\"",
+      "page": 1
+    },
+    {
+      "id": "s2e17-0004",
+      "speaker": "SPIKE",
+      "en": "Wow! It's like some kinda robot Frankenstein monster!",
+      "page": 1
+    },
+    {
+      "id": "s2e17-0005",
+      "speaker": "BUMBLEBEE",
+      "en": "(PUZZLED) Franken-what, Spike?",
+      "page": 2
+    },
+    {
+      "id": "s2e17-0006",
+      "speaker": "SPIKE",
+      "en": "Ah, it'd take too long to explain, Bumblebee!",
+      "page": 2
+    },
+    {
+      "id": "s2e17-0007",
+      "speaker": "SPARKPLUG",
+      "en": "Now -- let's see if my little invention works!",
+      "page": 2
+    },
+    {
+      "id": "s2e17-0008",
+      "speaker": "RATCHET",
+      "en": "Another Autobot?! Even if it works, who needs it?",
+      "page": 2
+    },
+    {
+      "id": "s2e17-0009",
+      "speaker": "SPIKE",
+      "en": "Hey, look! Dad did it! Autobot X is alive!",
+      "page": 2
+    },
+    {
+      "id": "s2e17-0010",
+      "speaker": "SPARKPLUG",
+      "en": "You see, Wheeljack? You're not the only \"mad scientist\" around here!",
+      "page": 2
+    },
+    {
+      "id": "s2e17-0011",
+      "speaker": "WHEELJACK",
+      "en": "Hmmm. Maybe I can do something to improve on your model, Sparkplug!",
+      "page": 2
+    },
+    {
+      "id": "s2e17-0012",
+      "speaker": "RATCHET",
+      "en": "You'd better do it fast, Wheeljack-- look!",
+      "page": 2
+    },
+    {
+      "id": "s2e17-0013",
+      "speaker": "SPARKPLUG",
+      "en": "(ASTONISHED) Hey! It's not supposed to do that! It's not working! I can't control him!",
+      "page": 2
+    },
+    {
+      "id": "s2e17-0014",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then we'll have to stop him!",
+      "page": 2
+    },
+    {
+      "id": "s2e17-0015",
+      "speaker": "IRONHIDE",
+      "en": "Gotcha, boss! We'll teach that walking junkpile some manners!",
+      "page": 2
+    },
+    {
+      "id": "s2e17-0016",
+      "speaker": "IRONHIDE / PROWL / TRAILBREAKER",
+      "en": "(AD LIB CRIES OF SURPRISE AND SHOCK) Yiiii! Owwwwwch!",
+      "page": 3
+    },
+    {
+      "id": "s2e17-0017",
+      "speaker": "IRONHIDE",
+      "en": "Thanks for the forcefield, Trailbreaker. Now it's OUR turn!",
+      "page": 3
+    },
+    {
+      "id": "s2e17-0018",
+      "speaker": "PROWL",
+      "en": "I'll hit him with these acid pellets until he drops!",
+      "page": 3
+    },
+    {
+      "id": "s2e17-0019",
+      "speaker": "IRONHIDE",
+      "en": "You might not have to wait that long, Prowl, buddy --",
+      "page": 3
+    },
+    {
+      "id": "s2e17-0020",
+      "speaker": "SPIKE",
+      "en": "Wow, Dad. You kind of created a metal Frankenstein's monster!",
+      "page": 3
+    },
+    {
+      "id": "s2e17-0021",
+      "speaker": "SPARKPLUG",
+      "en": "I guess Autobot X better be put in storage -- at least 'til I get him perfected.",
+      "page": 3
+    },
+    {
+      "id": "s2e17-0022",
+      "speaker": "WHEELJACK",
+      "en": "Ratchet and I will help. You know, I'd like to find a way to transfer mental impulses to Autobot X. Then if an Autobot is damaged, his mind can still function in Autobot X while his body is being repaired!",
+      "page": 3
+    },
+    {
+      "id": "s2e17-0023",
+      "speaker": "IRONHIDE",
+      "en": "Talk about your spare parts...!",
+      "page": 3
+    },
+    {
+      "id": "s2e17-0024",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Your idea may have merit, Wheeljack. There is only one reason Teletraan I sounds that alarm -- the presence of Decepticons in the vicinity of -- the new air force rocket base! Autobots, transform...and roll out!! Ironhide...Ratchet...Prowl...Windcharger...Brawn!",
+      "page": 3
+    },
+    {
+      "id": "s2e17-0025",
+      "speaker": "GENERAL",
+      "en": "...and we'll be able to see things no one has ever -- huh?!? What's that?!? Decepticons! We can't let those evil robots sabotage this launch.",
+      "page": 4
+    },
+    {
+      "id": "s2e17-0026",
+      "speaker": "MEGATRON",
+      "en": "It takes much energy to launch these rockets, General. That energy now belongs to us!",
+      "page": 4
+    },
+    {
+      "id": "s2e17-0027",
+      "speaker": "GENERAL / SOLDIERS",
+      "en": "(AD LIB SOUNDS OF CONFUSION)",
+      "page": 4
+    },
+    {
+      "id": "s2e17-0028",
+      "speaker": "MEGATRON",
+      "en": "(CONTEMPTUOUSLY) Now, before any other such petty annoyances present themselves.",
+      "page": 4
+    },
+    {
+      "id": "s2e17-0029",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Do you consider US petty, Megatron?!? Autobots...transform.",
+      "page": 4
+    },
+    {
+      "id": "s2e17-0030",
+      "speaker": "MEGATRON",
+      "en": "You know what to do -- leave nothing repairs!",
+      "page": 5
+    },
+    {
+      "id": "s2e17-0031",
+      "speaker": "IRONHIDE",
+      "en": "C'mon, guys! Let's zap 'em into scrap!",
+      "page": 5
+    },
+    {
+      "id": "s2e17-0032",
+      "speaker": "STARSCREAM",
+      "en": "Too bad you don't MOVE as fast as you TALK, Ironhide!",
+      "page": 5
+    },
+    {
+      "id": "s2e17-0033",
+      "speaker": "RATCHET",
+      "en": "(STAMMERING) T-took me...b-by... surprise!",
+      "page": 5
+    },
+    {
+      "id": "s2e17-0034",
+      "speaker": "BRAWN",
+      "en": "So you Decepti-creeps like to FLY, huh? Well, take off!",
+      "page": 5
+    },
+    {
+      "id": "s2e17-0035",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The rockets! NO!",
+      "page": 5
+    },
+    {
+      "id": "s2e17-0036",
+      "speaker": "SPIKE",
+      "en": "You sure we did the right thing in coming here, Bumblebee?",
+      "page": 5
+    },
+    {
+      "id": "s2e17-0037",
+      "speaker": "BUMBLEBEE",
+      "en": "No -- but we could hardly stay behind either.",
+      "page": 5
+    },
+    {
+      "id": "s2e17-0038",
+      "speaker": "SOUNDWAVE",
+      "en": "Energy supply inadvertently destroyed!",
+      "page": 5
+    },
+    {
+      "id": "s2e17-0039",
+      "speaker": "MEGATRON",
+      "en": "There is nothing left to take! Return to Decepticon Headquarters! And to ensure that the Autobots will not try to stop us...a diversion!",
+      "page": 5
+    },
+    {
+      "id": "s2e17-0040",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Bumblebee! Spike! Autobots -- cease fire!",
+      "page": 6
+    },
+    {
+      "id": "s2e17-0041",
+      "speaker": "IRONHIDE",
+      "en": "Hang in there, Spike! I'll get you outta there!",
+      "page": 6
+    },
+    {
+      "id": "s2e17-0042",
+      "speaker": "MEGATRON",
+      "en": "(SARCASTICALLY) Yes, attend to your diminutive friends...while we depart!",
+      "page": 6
+    },
+    {
+      "id": "s2e17-0043",
+      "speaker": "RATCHET",
+      "en": "With a little time, Bumblebee, I should be able to fix you up.",
+      "page": 6
+    },
+    {
+      "id": "s2e17-0044",
+      "speaker": "OPTIMUS PRIME",
+      "en": "But Spike will require immediate medical attention if he is to survive.",
+      "page": 6
+    },
+    {
+      "id": "s2e17-0045",
+      "speaker": "RATCHET",
+      "en": "I'll get him to the hospital -- fast!",
+      "page": 6
+    },
+    {
+      "id": "s2e17-0046",
+      "speaker": "PROWL",
+      "en": "I'LL provide an escort to get him there FASTER!",
+      "page": 6
+    },
+    {
+      "id": "s2e17-0047",
+      "speaker": "DOCTOR",
+      "en": "If only there were a way of separating Spike's mind from his body while we work..",
+      "page": 6
+    },
+    {
+      "id": "s2e17-0048",
+      "speaker": "SPARKPLUG",
+      "en": "Doctor, maybe there IS a way... It's a one-in-a-billion chance, but if it'll save my boy we've gotta take it.",
+      "page": 6
+    },
+    {
+      "id": "s2e17-0049",
+      "speaker": "BUMBLEBEE",
+      "en": "Can't you...work...faster, Ratchet?",
+      "page": 6
+    },
+    {
+      "id": "s2e17-0050",
+      "speaker": "SPARKPLUG",
+      "en": "I hope your theory works, Wheeljack...",
+      "page": 6
+    },
+    {
+      "id": "s2e17-0051",
+      "speaker": "WHEELJACK",
+      "en": "It should. With my cybernetic attachments, I'll transfer the mind of your son into the robot form of Autobot X. And the human physicians will have time to perform the operation on Spike's REAL body.",
+      "page": 7
+    },
+    {
+      "id": "s2e17-0052",
+      "speaker": "SPARKPLUG",
+      "en": "Okay, Wheeljack. DO it. Spike! My son! Spike...do you know me? It's your dad.",
+      "page": 7
+    },
+    {
+      "id": "s2e17-0053",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Dad -- I'm -- Spike? Spike?! Me?!? Nooooo.",
+      "page": 7
+    },
+    {
+      "id": "s2e17-0054",
+      "speaker": "SPARKPLUG",
+      "en": "Spike! Son! (WEAKLY) What have we done to you?",
+      "page": 7
+    },
+    {
+      "id": "s2e17-0055",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Why, why did you DO this to me? Why?",
+      "page": 7
+    },
+    {
+      "id": "s2e17-0056",
+      "speaker": "SIDESWIPE",
+      "en": "He's outta control again! Come on!",
+      "page": 7
+    },
+    {
+      "id": "s2e17-0057",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Sideswipe? Sunstreaker?!",
+      "page": 7
+    },
+    {
+      "id": "s2e17-0058",
+      "speaker": "OPTIMUS PRIME",
+      "en": "He must be stopped -- but at low power. If the body is destroyed, Spike might be lost -- forever!",
+      "page": 8
+    },
+    {
+      "id": "s2e17-0059",
+      "speaker": "SPARKPLUG",
+      "en": "Spike! Are you...?",
+      "page": 8
+    },
+    {
+      "id": "s2e17-0060",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Dad? What's...happening to...",
+      "page": 8
+    },
+    {
+      "id": "s2e17-0061",
+      "speaker": "SPARKPLUG",
+      "en": "Forgive us, son...but we did the only thing we could to save you You'll only be in that robot body until the doctors at the hospital fix up your real one.",
+      "page": 8
+    },
+    {
+      "id": "s2e17-0062",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Yeah. Guess you did what you could. But...it's hard to think... ...like something's telling me to do... bad things.",
+      "page": 8
+    },
+    {
+      "id": "s2e17-0063",
+      "speaker": "WHEELJACK",
+      "en": "(SOTTO) It must be a side effect of the mind-transfer.",
+      "page": 8
+    },
+    {
+      "id": "s2e17-0064",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Sorry about that...outburst, Dad.",
+      "page": 8
+    },
+    {
+      "id": "s2e17-0065",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Spike, Sparkplug...some of the other Autobots and I are needed back at the rocket base... We've got to help repair the damage done during our battle with the Decepticons. Meanwhile, Spike, every comfort will be provided to you here.",
+      "page": 8
+    },
+    {
+      "id": "s2e17-0066",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Thanks, Prime.",
+      "page": 9
+    },
+    {
+      "id": "s2e17-0067",
+      "speaker": "MEGATRON",
+      "en": "So the human called Spike now possesses an Autobot body -- and the state of his mind is questionable. Interesting. Perhaps I can turn this situation to my advantage -- and USE this \"Autobot Spike\" to destroy the other Autobots.",
+      "page": 9
+    },
+    {
+      "id": "s2e17-0068",
+      "speaker": "STARSCREAM",
+      "en": "You've made such boasts before, Megatron -- but the Autobots still exist.",
+      "page": 9
+    },
+    {
+      "id": "s2e17-0069",
+      "speaker": "MEGATRON",
+      "en": "Be careful what you say, ambitious one, or I'll turn Autobot Spike's power against YOU! (LAUGHS) What supreme irony -- turning a friend into a foe!",
+      "page": 9
+    },
+    {
+      "id": "s2e17-0070",
+      "speaker": "BUMBLEBEE",
+      "en": "(IMPATIENTLY) Ah, Ratchet. much longer!",
+      "page": 9
+    },
+    {
+      "id": "s2e17-0071",
+      "speaker": "RATCHET",
+      "en": "Don't blow another gasket, Bumblebee. I'm almost done. Still have to fix your radio transmitter...",
+      "page": 9
+    },
+    {
+      "id": "s2e17-0072",
+      "speaker": "WHEELJACK",
+      "en": "Enjoying the movie, Spike?",
+      "page": 10
+    },
+    {
+      "id": "s2e17-0073",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "(HALF-HEARTEDLY) Uh, yeah, Wheeljack. Thanks for patching Teletraan I into that TV station.",
+      "page": 10
+    },
+    {
+      "id": "s2e17-0074",
+      "speaker": "FRANKENSTEIN'S ASSISTANT",
+      "en": "I beg of you, Dr. Frankenstein, do not go through with this unholy experiment. This creation of yours, made from mismatching parts and an evil brain, is a Monster who will destroy us all!",
+      "page": 10
+    },
+    {
+      "id": "s2e17-0075",
+      "speaker": "DR. FRANKENSTEIN",
+      "en": "Nonsense! He will be grateful for the giant, powerful body I have given him.",
+      "page": 10
+    },
+    {
+      "id": "s2e17-0076",
+      "speaker": "MONSTER",
+      "en": "Aaaarrrrrhhhhh!!!!",
+      "page": 10
+    },
+    {
+      "id": "s2e17-0077",
+      "speaker": "FRANKENSTEIN'S ASSISTANT",
+      "en": "You see, doctor...you've created a monster! A MONSTER!!!",
+      "page": 10
+    },
+    {
+      "id": "s2e17-0078",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Nooooo! A monster! That's what you turned me into! A robot monster.",
+      "page": 10
+    },
+    {
+      "id": "s2e17-0079",
+      "speaker": "WHEELJACK",
+      "en": "Just like I thought -- Spike's mind is...",
+      "page": 10
+    },
+    {
+      "id": "s2e17-0080",
+      "speaker": "SPARKPLUG",
+      "en": "No -- don't say it!",
+      "page": 11
+    },
+    {
+      "id": "s2e17-0081",
+      "speaker": "RATCHET",
+      "en": "Sorry, I'll have to finish the job later, Bumblebee!",
+      "page": 11
+    },
+    {
+      "id": "s2e17-0082",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "No! You'll never take me!",
+      "page": 11
+    },
+    {
+      "id": "s2e17-0083",
+      "speaker": "SPARKPLUG",
+      "en": "Where will he go? What will he do?!?",
+      "page": 11
+    },
+    {
+      "id": "s2e17-0084",
+      "speaker": "WHEELJACK",
+      "en": "In his present mental state, who knows?",
+      "page": 11
+    },
+    {
+      "id": "s2e17-0085",
+      "speaker": "BUMBLEBEE",
+      "en": "Then maybe somebody better find out!",
+      "page": 11
+    },
+    {
+      "id": "s2e17-0086",
+      "speaker": "RATCHET",
+      "en": "Bumblebee, wait -- I still have to repair... your radio transmitter!",
+      "page": 11
+    },
+    {
+      "id": "s2e17-0087",
+      "speaker": "REFLECTOR",
+      "en": "Reflector to Megatron. I have him in my sights and will maintain watch until your arrival.",
+      "page": 11
+    },
+    {
+      "id": "s2e17-0088",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "(TO HIMSELF, SADLY) Should I use my new size and power to help the world... like Optimus Prime does? No! Why should I?! I'm not like Prime! I'm a monster!! A metal Frankenstein monster -- with enough power to conquer mankind!",
+      "page": 11
+    },
+    {
+      "id": "s2e17-0089",
+      "speaker": "BUMBLEBEE",
+      "en": "(SHOUT) Spike, wait -- it's me, your pal Bumblebee!",
+      "page": 11
+    },
+    {
+      "id": "s2e17-0090",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Bumblebee?",
+      "page": 12
+    },
+    {
+      "id": "s2e17-0091",
+      "speaker": "BUMBLEBEE",
+      "en": "Listen, there was a side effect to the experiment that's making it hard for you to think right!",
+      "page": 12
+    },
+    {
+      "id": "s2e17-0092",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "No! You're trying to trick me!",
+      "page": 12
+    },
+    {
+      "id": "s2e17-0093",
+      "speaker": "BUMBLEBEE",
+      "en": "Hey, what's that?!? (TO HIMSELF) As if I had to ask!",
+      "page": 12
+    },
+    {
+      "id": "s2e17-0094",
+      "speaker": "MEGATRON",
+      "en": "You did well, Reflector.",
+      "page": 12
+    },
+    {
+      "id": "s2e17-0095",
+      "speaker": "REFLECTOR",
+      "en": "Don't I always?",
+      "page": 12
+    },
+    {
+      "id": "s2e17-0096",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Huh? Good! Let 'em come! More enemies! Yeah, man! I'm getting to like this powerful robot body of mine!",
+      "page": 12
+    },
+    {
+      "id": "s2e17-0097",
+      "speaker": "STARSCREAM",
+      "en": "He wants a battle? Let's give him one!",
+      "page": 12
+    },
+    {
+      "id": "s2e17-0098",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "But if you really want a hassle...",
+      "page": 12
+    },
+    {
+      "id": "s2e17-0099",
+      "speaker": "MEGATRON",
+      "en": "Wait! There is no need for further conflict!",
+      "page": 12
+    },
+    {
+      "id": "s2e17-0100",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Megatron!",
+      "page": 13
+    },
+    {
+      "id": "s2e17-0101",
+      "speaker": "MEGATRON",
+      "en": "I must say you've improved your appearance since our last encounter, Spike.",
+      "page": 13
+    },
+    {
+      "id": "s2e17-0102",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Easy for you to say, Mega-crumb! Way I see it, I've become a monster... like you!",
+      "page": 13
+    },
+    {
+      "id": "s2e17-0103",
+      "speaker": "MEGATRON",
+      "en": "Monster? I am no monster. We Decepticons are but sentient machines, who have discovered our destiny in this vast universe. Will you join us Decepticons...and be second only to me? Together we will punish those who did this to you.",
+      "page": 13
+    },
+    {
+      "id": "s2e17-0104",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "I don't know. It's getting harder and harder...to think!",
+      "page": 13
+    },
+    {
+      "id": "s2e17-0105",
+      "speaker": "MEGATRON",
+      "en": "Then let Megatron think for you, Autobot Spike. Will you...join us?",
+      "page": 13
+    },
+    {
+      "id": "s2e17-0106",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Right, Megatron. We'll make 'em pay for what they did to me! Pay real bad!",
+      "page": 13
+    },
+    {
+      "id": "s2e17-0107",
+      "speaker": "GENERAL",
+      "en": "...five...four...three...two...one... ignition! Look at 'em go! Aren't they a gorgeous sight?",
+      "page": 14
+    },
+    {
+      "id": "s2e17-0108",
+      "speaker": "CROWD",
+      "en": "(AD LIB CHEERS, SHOUTS, YELLS, ETC)",
+      "page": 14
+    },
+    {
+      "id": "s2e17-0109",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Impressive...for primitive rocket technology.",
+      "page": 14
+    },
+    {
+      "id": "s2e17-0110",
+      "speaker": "IRONHIDE",
+      "en": "What's that?",
+      "page": 14
+    },
+    {
+      "id": "s2e17-0111",
+      "speaker": "SOLDIERS",
+      "en": "(AD LIB) Stop! Halt! Hey!",
+      "page": 14
+    },
+    {
+      "id": "s2e17-0112",
+      "speaker": "GUARD",
+      "en": "You there, halt or we'll..",
+      "page": 14
+    },
+    {
+      "id": "s2e17-0113",
+      "speaker": "BUMBLEBEE",
+      "en": "Optimus...Megatron is telling lies to Spike...and Spike's starting to believe them!",
+      "page": 14
+    },
+    {
+      "id": "s2e17-0114",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I feared something like this would happen! Bumblebee...lead the way!",
+      "page": 14
+    },
+    {
+      "id": "s2e17-0115",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "I just knew you guys'd get here sooner or later.",
+      "page": 14
+    },
+    {
+      "id": "s2e17-0116",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Spike, we have come to help you. Soon your real body will be repaired...and we can return your mind to where it belongs.",
+      "page": 14
+    },
+    {
+      "id": "s2e17-0117",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "It belongs here -- in this mismatched Frankenstein body you guys gave me! Well, I'm getting to like it in here. Man, I've got powers I haven't even discovered yet!",
+      "page": 15
+    },
+    {
+      "id": "s2e17-0118",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Listen to me, Spike -- this is not really your doing! It is an unfortunate side effect of the mind-transfer!",
+      "page": 15
+    },
+    {
+      "id": "s2e17-0119",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Meet my pal...Megatron!",
+      "page": 15
+    },
+    {
+      "id": "s2e17-0120",
+      "speaker": "BRAWN",
+      "en": "Let's take him!",
+      "page": 15
+    },
+    {
+      "id": "s2e17-0121",
+      "speaker": "PROWL",
+      "en": "Wait...what about them?!?",
+      "page": 15
+    },
+    {
+      "id": "s2e17-0122",
+      "speaker": "STARSCREAM",
+      "en": "(AUTHORITATIVELY) Attack! Take no prisoners!",
+      "page": 15
+    },
+    {
+      "id": "s2e17-0123",
+      "speaker": "IRONHIDE",
+      "en": "You said it, Starscream! No prisoners!",
+      "page": 15
+    },
+    {
+      "id": "s2e17-0124",
+      "speaker": "SIDESWIPE",
+      "en": "(RUTHLESSLY) Blast 'em 'til they're nothing but debris!",
+      "page": 15
+    },
+    {
+      "id": "s2e17-0125",
+      "speaker": "MEGATRON",
+      "en": "That's right, Autobot Spike! Keep firing!",
+      "page": 15
+    },
+    {
+      "id": "s2e17-0126",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(PLEADING) Listen to me, Spike -- you are not acting according to your own mind and will!",
+      "page": 15
+    },
+    {
+      "id": "s2e17-0127",
+      "speaker": "BUMBLEBEE",
+      "en": "He's telling you the truth, Spike! The experiment did something to your mind!",
+      "page": 16
+    },
+    {
+      "id": "s2e17-0128",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Ohhh...it's so hard to think!",
+      "page": 16
+    },
+    {
+      "id": "s2e17-0129",
+      "speaker": "MEGATRON",
+      "en": "Don't let them confuse you, Spike! Destroy them!",
+      "page": 16
+    },
+    {
+      "id": "s2e17-0130",
+      "speaker": "SPARKPLUG",
+      "en": "Spike! Spike! What're you doing? Spike!!!",
+      "page": 16
+    },
+    {
+      "id": "s2e17-0131",
+      "speaker": "BUMBLEBEE",
+      "en": "Shouldn't you fight back, Optimus?",
+      "page": 16
+    },
+    {
+      "id": "s2e17-0132",
+      "speaker": "OPTIMUS PRIME",
+      "en": "NO! If I destroy his metal body, I also destroy his mind!",
+      "page": 16
+    },
+    {
+      "id": "s2e17-0133",
+      "speaker": "SPARKPLUG",
+      "en": "Why are you attacking your friends?!? Spike...!",
+      "page": 16
+    },
+    {
+      "id": "s2e17-0134",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "(REALIZATION) Dad? Dad... !! As I said, I've got powers I haven't even discovered yet...",
+      "page": 16
+    },
+    {
+      "id": "s2e17-0135",
+      "speaker": "MEGATRON",
+      "en": "What are you waiting for, Autobot Spike? Use my power -- to destroy them!",
+      "page": 16
+    },
+    {
+      "id": "s2e17-0136",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Yes, yes! Now's my chance...to destroy them!",
+      "page": 16
+    },
+    {
+      "id": "s2e17-0137",
+      "speaker": "MEGATRON",
+      "en": "You fool...you've turned my power against my own warriors! We've been betrayed! Retreat!",
+      "page": 16
+    },
+    {
+      "id": "s2e17-0138",
+      "speaker": "SPARKPLUG",
+      "en": "You...you saved my life, son. Thanks.",
+      "page": 17
+    },
+    {
+      "id": "s2e17-0139",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Dad, it was me who put you in danger in the first place. Can you ever forgive me?",
+      "page": 17
+    },
+    {
+      "id": "s2e17-0140",
+      "speaker": "SPARKPLUG",
+      "en": "Spike...there's nothing to forgive.",
+      "page": 17
+    },
+    {
+      "id": "s2e17-0141",
+      "speaker": "DOCTOR",
+      "en": "We've given him the best possible treatment, Mr. Witwicky. The rest is up to you...and the Autobots.",
+      "page": 17
+    },
+    {
+      "id": "s2e17-0142",
+      "speaker": "AUTOBOT SPIKE",
+      "en": "Guess this is the last time I'll get to see myself from the outside. (LAUGHS NERVOUSLY) Hope you fixed this gadget good, Ratchet. Okay, Wheeljack...zap me back home!",
+      "page": 17
+    },
+    {
+      "id": "s2e17-0143",
+      "speaker": "WHEELJACK",
+      "en": "It's overloading! It can't take much more!",
+      "page": 17
+    },
+    {
+      "id": "s2e17-0144",
+      "speaker": "SPIKE",
+      "en": "Oh wow! I'm...I'm back! Back where I belong!",
+      "page": 17
+    },
+    {
+      "id": "s2e17-0145",
+      "speaker": "RATCHET",
+      "en": "Y'know, Wheeljack, I could probably repair that mess...but I think it best that I don't.",
+      "page": 17
+    },
+    {
+      "id": "s2e17-0146",
+      "speaker": "HOUND",
+      "en": "(SOTTO, TO HIMSELF) Hmmm, I wonder. I wonder what it'd be like for a robot mind to be transferred to...a human body.",
+      "page": 18
+    }
+  ],
+  "extraction": "OCR, grouped by speaker; script cues 1-193",
+  "contentReview": {
+    "status": "script-reference"
+  }
+}

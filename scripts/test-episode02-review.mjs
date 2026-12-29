@@ -36,7 +36,7 @@ const catalog=read('dist/data/catalog.json'),oldCatalog=read('review/episode-02-
 assert.equal(catalog.episodes.find(item=>item.id==='s1e02').lines,192);
 for(const id of ['s1e03','s1e04','s1e05'])assert.equal(catalog.episodes.find(item=>item.id===id).lines,read(`dist/data/episodes/${id}.json`).dialogue.length);
 for(const id of ['s1e06','s1e07','s1e08','s1e09','s1e10','s1e11','s1e12','s1e13','s1e14','s1e15','s1e16'])assert.equal(catalog.episodes.find(item=>item.id===id).lines,read(`dist/data/episodes/${id}.json`).dialogue.length);
-assert.deepEqual(catalog.episodes.filter(item=>!['s1e02','s1e03','s1e04','s1e05','s1e06','s1e07','s1e08','s1e09','s1e10','s1e11','s1e12','s1e13','s1e14','s1e15','s1e16'].includes(item.id)),oldCatalog.episodes.filter(item=>!['s1e02','s1e03','s1e04','s1e05','s1e06','s1e07','s1e08','s1e09','s1e10','s1e11','s1e12','s1e13','s1e14','s1e15','s1e16'].includes(item.id)));
+assert.deepEqual(catalog.episodes.slice(0,16).filter(item=>!['s1e02','s1e03','s1e04','s1e05','s1e06','s1e07','s1e08','s1e09','s1e10','s1e11','s1e12','s1e13','s1e14','s1e15','s1e16'].includes(item.id)),oldCatalog.episodes.filter(item=>!['s1e02','s1e03','s1e04','s1e05','s1e06','s1e07','s1e08','s1e09','s1e10','s1e11','s1e12','s1e13','s1e14','s1e15','s1e16'].includes(item.id)));
 const from='s1e02-0111',to='s1e02-0192';
 const fixture={schemaVersion:1,episode:'s1e02',mode:'practice',episodes:{s1e02:{cursor:from,read:[from,'s1e02-0180'],bookmarks:[from],notes:{[from]:'旧的整段译文','s1e02-0180':'另一个草稿'}}},words:[{word:'neutral',meanings:['空挡']}]};
 const state=safeState(JSON.stringify(fixture)),previous=episodeState(state,'s1e02'),updated=migrateEpisodeProgress(previous,episode);
@@ -59,5 +59,12 @@ for(const [epId,fromId,toId] of [['s1e13','s1e13-0057','s1e13-0167'],['s1e16','s
 const manifest=read('review/fixtures/deployed-20261208T072444Z.json');
 const allowed=['app.js','core.js','index.html','data/catalog.json',...Array.from({length:15},(_,i)=>`data/episodes/s1e${String(i+2).padStart(2,'0')}.json`),...Array.from({length:15},(_,i)=>`data/translations/s1e${String(i+2).padStart(2,'0')}.json`)];
 const changed=manifest.files.filter(item=>createHash('sha256').update(fs.readFileSync('dist/'+item.path)).digest('hex')!==item.sha256).map(item=>item.path);
-assert.deepEqual(changed.sort(),allowed.sort());
-console.log('PASS: Episode 2 PDF turns and its one-time progress migration remain intact; Episode 1 remains unchanged; later episodes may receive their own audited data updates');
+const contentChanges=changed.filter(name=>!/^data\/dictionary\/[a-z]\.json$/.test(name));
+assert.deepEqual(contentChanges.sort(),allowed.sort());
+const baseline=read('review/fixtures/dictionary-v1.json');
+for(const [letter,{words,hash}] of Object.entries(baseline)){
+ const current=read('dist/data/dictionary/'+letter+'.json');
+ const original=Object.fromEntries(words.map(word=>[word,current[word]]));
+ assert.equal(createHash('sha256').update(JSON.stringify(original)).digest('hex'),hash,letter);
+}
+console.log('PASS: original vocabulary, episode 2 and progress migrations');

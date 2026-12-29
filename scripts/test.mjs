@@ -41,13 +41,18 @@ for(const [key,source] of Object.entries(portraitSources)){
  assert.equal(createHash('sha256').update(bytes).digest('hex'),source.sha256,key);
  const [x,y,size]=source.crop;assert(x>=0&&y>=0&&size>=50&&x+size<=source.width&&y+size<=source.height);
 }
-const catalog=JSON.parse(fs.readFileSync('dist/data/catalog.json','utf8'));assert.equal(catalog.episodes.length,16);
+const catalog=JSON.parse(fs.readFileSync('dist/data/catalog.json','utf8'));assert(catalog.episodes.length>=17);
+for(const [i,item] of catalog.episodes.entries()){
+ assert.equal(item.number,i+1);
+ assert.equal(item.id,'s'+(i<16?1:item.season)+'e'+String(i+1).padStart(2,'0'));
+ assert.equal(safeState(JSON.stringify({schemaVersion:1,episode:item.id,episodes:{},words:[]})).episode,item.id);
+}
 let count=0;const allTokens=new Set();
 for(const item of catalog.episodes){
  const episode=JSON.parse(fs.readFileSync(`dist/${item.file}`,'utf8'));
  const reference=JSON.parse(fs.readFileSync(`dist/data/translations/${item.id}.json`,'utf8'));
  assert.equal(episode.id,item.id);assert.equal(episode.dialogue.length,item.lines);assert(item.lines>=35);
- assert.equal(reference.episode,item.id);assert.equal(reference.kind,'reviewed-reference');
+ assert.equal(reference.episode,item.id);assert.equal(reference.kind,item.number<=16?'reviewed-reference':'script-reference');
  assert.deepEqual(Object.keys(reference.lines).sort(),episode.dialogue.map(line=>line.id).sort());
  assert.equal(new Set(episode.dialogue.map(line=>line.id)).size,item.lines);
  for(const line of episode.dialogue){assert(line.en.trim());assert(line.speaker.trim().length>1);assert(!/^ACT\s/.test(line.speaker),'Do not import act headings as speakers');assert(line.page>=1&&line.page<=item.pages);assert(reference.lines[line.id]?.trim());assert(!/⟦\d{6}⟧/.test(reference.lines[line.id]));assert.equal(tokenize(line.en).map(part=>part.text).join(''),line.en);for(const part of tokenize(line.en))if(part.word)allTokens.add(normalizeWord(part.text));}
@@ -66,5 +71,5 @@ const html=fs.readFileSync('dist/index.html','utf8'),app=fs.readFileSync('dist/a
 assert(!html.includes('<audio'));assert(!app.includes('speechSynthesis'));assert(!app.includes('translate.googleapis.com'),'No live third-party translation requests');assert(app.includes('reference=null'),'Translations must not be pre-revealed');
 assert(!html.includes('Many millions of years ago'),'No script text injected into the static shell without runtime state');
 assert(fs.existsSync('dist/data/dictionary/LICENSE.txt'));
-console.log(`PASS: 16 episodes / ${count} dialogue turns; all aligned translations; ${covered}/${allTokens.size} dictionary forms; original punctuation; local state recovery; search/bookmark pagination; no audio or live translation API`);
+console.log(`PASS: ${catalog.episodes.length} episodes / ${count} dialogue turns; all aligned translations; ${covered}/${allTokens.size} dictionary forms; original punctuation; local state recovery; search/bookmark pagination; no audio or live translation API`);
 console.log(`PASS: ${Object.keys(portraitSources).length} reviewed character captures; named robots covered; speaker aliases and fallback groups; unchanged storage schema`);

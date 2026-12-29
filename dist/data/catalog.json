@@ -1,6 +1,5 @@
 {
   "schemaVersion": 1,
-  "season": 1,
   "episodes": [
     {
       "id": "s1e01",
@@ -129,6 +128,15 @@
       "lines": 147,
       "pages": 24,
       "file": "data/episodes/s1e16.json"
+    },
+    {
+      "id": "s2e17",
+      "number": 17,
+      "season": 2,
+      "title": "Autobot Spike",
+      "lines": 146,
+      "pages": 18,
+      "file": "data/episodes/s2e17.json"
     }
   ]
 }
