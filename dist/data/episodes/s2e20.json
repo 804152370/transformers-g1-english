@@ -1,0 +1,966 @@
+{
+  "id": "s2e20",
+  "number": 20,
+  "season": 2,
+  "title": "Attack of the Autobots",
+  "lines": 157,
+  "pages": 20,
+  "file": "data/episodes/s2e20.json",
+  "source": "20 Attack of the Autobots - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "20 Attack of the Autobots - Dialogue script.pdf",
+      "bytes": 1054853,
+      "sha256": "f984cd210f15aac44e8ee4e942df04650cbb0e595533dc6b54a952028640d24e",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference"
+  },
+  "dialogue": [
+    {
+      "id": "s2e20-0001",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Teletraan I...report!",
+      "page": 1
+    },
+    {
+      "id": "s2e20-0002",
+      "speaker": "TELETRAAN I",
+      "en": "Decepticons approaching from Southwest Quadrant.",
+      "page": 1
+    },
+    {
+      "id": "s2e20-0003",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots, Transform! Roll out!",
+      "page": 1
+    },
+    {
+      "id": "s2e20-0004",
+      "speaker": "SOUNDWAVE",
+      "en": "Rumble...Laserbeak! Distract the Autobots!",
+      "page": 1
+    },
+    {
+      "id": "s2e20-0005",
+      "speaker": "PROWL",
+      "en": "I'll be ready for you next time, birdbrain!",
+      "page": 1
+    },
+    {
+      "id": "s2e20-0006",
+      "speaker": "OPTIMUS PRIME",
+      "en": "My warning diode is pulsating! Decepticon jets! Look out, Ratchet!",
+      "page": 1
+    },
+    {
+      "id": "s2e20-0007",
+      "speaker": "RATCHET",
+      "en": "Thanks, Prime. Now, what about Rumble!",
+      "page": 1
+    },
+    {
+      "id": "s2e20-0008",
+      "speaker": "RUMBLE",
+      "en": "Bye-bye, baby!",
+      "page": 1
+    },
+    {
+      "id": "s2e20-0009",
+      "speaker": "MEGATRON",
+      "en": "This is the moment I've been waiting for-- Now, Starscream! Excellent! My invisibility spray will provide the perfect cover for this operation. The Autobots can't defend themselves from Decepticons who aren't there! Ah...the Autobots' recharging chambers! Give me the personality destabilizer! There now! Let's get out of here before the invisibility spray wears off! Tomorrow, when those Autobots recharge their energizers, they'll experience a transformation they won't expect.",
+      "page": 2
+    },
+    {
+      "id": "s2e20-0010",
+      "speaker": "RUMBLE",
+      "en": "They've been falling a long time. Why didn't I hear them hit bottom?",
+      "page": 2
+    },
+    {
+      "id": "s2e20-0011",
+      "speaker": "RATCHET",
+      "en": "Because we'd rather hit you--turkeytron!",
+      "page": 2
+    },
+    {
+      "id": "s2e20-0012",
+      "speaker": "MEGATRON",
+      "en": "Decepticons! Abandon attack! Mission accomplished!",
+      "page": 2
+    },
+    {
+      "id": "s2e20-0013",
+      "speaker": "BRAWN",
+      "en": "Hey! Come back! You didn't finish your nickel-plated knuckle sandwich!",
+      "page": 3
+    },
+    {
+      "id": "s2e20-0014",
+      "speaker": "RATCHET",
+      "en": "A hit-and-run raid? That's not Megatron's style.",
+      "page": 3
+    },
+    {
+      "id": "s2e20-0015",
+      "speaker": "PROWL",
+      "en": "Perhaps we responded so quickly he had no time to achieve his objective.",
+      "page": 3
+    },
+    {
+      "id": "s2e20-0016",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Perhaps...But Megatron always has some method to his madness, and whatever it was this time, you can be sure it won't do us any good!",
+      "page": 3
+    },
+    {
+      "id": "s2e20-0017",
+      "speaker": "RATCHET",
+      "en": "Ah, nothing like a good energizer recharge to give the old bolts some volts!",
+      "page": 3
+    },
+    {
+      "id": "s2e20-0018",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Everybody to the recharging chambers! We've got a big day ahead!",
+      "page": 3
+    },
+    {
+      "id": "s2e20-0019",
+      "speaker": "TELETRAAN I",
+      "en": "Alert! Alert! Rocket launch in preparation at Harding Space Center. New solar-power generating satellite aboard designed to provide unlimited energy to the world.",
+      "page": 3
+    },
+    {
+      "id": "s2e20-0020",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots...the Decepticons will stop at nothing to capture that satellite! We've got to get to the launch site and protect, guard...defend...",
+      "page": 4
+    },
+    {
+      "id": "s2e20-0021",
+      "speaker": "BRAWN",
+      "en": "I...I feel...very...strange!",
+      "page": 4
+    },
+    {
+      "id": "s2e20-0022",
+      "speaker": "TELETRAAN I",
+      "en": "Warning! Evil presence now infiltrating Autobot headquarters!",
+      "page": 4
+    },
+    {
+      "id": "s2e20-0023",
+      "speaker": "MEGATRON",
+      "en": "Very good, Teletraan I!! The personality destabilizer I placed inside your recharging chamber has converted your Autobot friends from sentimental fools to my kind of mechanisms!",
+      "page": 4
+    },
+    {
+      "id": "s2e20-0024",
+      "speaker": "TELETRAAN I",
+      "en": "Autobots are noble! Your plan can never succeed!",
+      "page": 4
+    },
+    {
+      "id": "s2e20-0025",
+      "speaker": "MEGATRON",
+      "en": "Oh, it can't, aye? Autobots! Obey my first command: Silence that annoying computer!",
+      "page": 4
+    },
+    {
+      "id": "s2e20-0026",
+      "speaker": "TELETRAAN I",
+      "en": "Optimus Prime! No! Don't do...",
+      "page": 4
+    },
+    {
+      "id": "s2e20-0027",
+      "speaker": "MEGATRON",
+      "en": "Excellent! You're going to cause more havoc than this miserable planet's ever seen! Here are my orders.",
+      "page": 4
+    },
+    {
+      "id": "s2e20-0028",
+      "speaker": "JAZZ",
+      "en": "Man, Spike, I can't wait to try out what Sparkplug did to my sound system! I just know it's going to be wild, woolly, and wailin'!",
+      "page": 5
+    },
+    {
+      "id": "s2e20-0029",
+      "speaker": "BUMBLEBEE",
+      "en": "Jazz!",
+      "page": 5
+    },
+    {
+      "id": "s2e20-0030",
+      "speaker": "JAZZ",
+      "en": "Hey, look out!",
+      "page": 5
+    },
+    {
+      "id": "s2e20-0031",
+      "speaker": "BUMBLEBEE",
+      "en": "Hey, watch it, Jazz!",
+      "page": 5
+    },
+    {
+      "id": "s2e20-0032",
+      "speaker": "JAZZ",
+      "en": "Very sorry, Bumblebee, but look around. This is a perfect spot to test my new speakers, man!",
+      "page": 5
+    },
+    {
+      "id": "s2e20-0033",
+      "speaker": "SPARKPLUG",
+      "en": "Yeah...a perfect place for those monsters all right! No neighbors to complain!",
+      "page": 5
+    },
+    {
+      "id": "s2e20-0034",
+      "speaker": "BUMBLEBEE",
+      "en": "Well, I forgot my earmuffs so I'm going to headquarters! Have fun, guys!",
+      "page": 5
+    },
+    {
+      "id": "s2e20-0035",
+      "speaker": "SPIKE",
+      "en": "Later, Bumblebee!",
+      "page": 5
+    },
+    {
+      "id": "s2e20-0036",
+      "speaker": "SPARKPLUG",
+      "en": "Can't you play something soft?!",
+      "page": 5
+    },
+    {
+      "id": "s2e20-0037",
+      "speaker": "BUMBLEBEE",
+      "en": "Hey, guys! Where is everybody?! Optimus Prime? Ratchet? Anybody?",
+      "page": 6
+    },
+    {
+      "id": "s2e20-0038",
+      "speaker": "BLUESTREAK",
+      "en": "Ah, Bumblebee, you look tired. Perhaps you'd like to ...recharge?",
+      "page": 6
+    },
+    {
+      "id": "s2e20-0039",
+      "speaker": "BUMBLEBEE",
+      "en": "Hey, what's happened to Teletraan One?",
+      "page": 6
+    },
+    {
+      "id": "s2e20-0040",
+      "speaker": "BLUESTREAK",
+      "en": "Never mind that. You must recharge immediately!",
+      "page": 6
+    },
+    {
+      "id": "s2e20-0041",
+      "speaker": "BUMBLEBEE",
+      "en": "No...wait!",
+      "page": 6
+    },
+    {
+      "id": "s2e20-0042",
+      "speaker": "SPARKPLUG",
+      "en": "I can't take much more!",
+      "page": 6
+    },
+    {
+      "id": "s2e20-0043",
+      "speaker": "SPIKE",
+      "en": "Me neither! And I like it!",
+      "page": 6
+    },
+    {
+      "id": "s2e20-0044",
+      "speaker": "JAZZ",
+      "en": "Like, wow! Rock 'n Roll with real rocks!",
+      "page": 6
+    },
+    {
+      "id": "s2e20-0045",
+      "speaker": "SPARKPLUG",
+      "en": "It's called an avalanche!",
+      "page": 6
+    },
+    {
+      "id": "s2e20-0046",
+      "speaker": "JAZZ",
+      "en": "Maybe I better wind down my woofers!",
+      "page": 6
+    },
+    {
+      "id": "s2e20-0047",
+      "speaker": "BUMBLEBEE",
+      "en": "Leggo, Bluestreak! What's got into you?!!",
+      "page": 6
+    },
+    {
+      "id": "s2e20-0048",
+      "speaker": "JAZZ",
+      "en": "Hey, Bluestreak! What's happenin', man? Hey, careful with that thing! Somebody could get messed up!",
+      "page": 6
+    },
+    {
+      "id": "s2e20-0049",
+      "speaker": "BLUESTREAK",
+      "en": "That's just what I had in mind.",
+      "page": 7
+    },
+    {
+      "id": "s2e20-0050",
+      "speaker": "SPIKE",
+      "en": "What's with Bluestreak? He's trying to blast Jazz!",
+      "page": 7
+    },
+    {
+      "id": "s2e20-0051",
+      "speaker": "JAZZ",
+      "en": "Hey, man, I don't want to hurt you but you're getting me steamed!",
+      "page": 7
+    },
+    {
+      "id": "s2e20-0052",
+      "speaker": "SPARKPLUG",
+      "en": "Looks like ya conked his reset relay! Yeh, he'll be out for awhile.",
+      "page": 7
+    },
+    {
+      "id": "s2e20-0053",
+      "speaker": "SPIKE",
+      "en": "Bumblebee! What's going on around here?",
+      "page": 7
+    },
+    {
+      "id": "s2e20-0054",
+      "speaker": "BUMBLEBEE",
+      "en": "That's just what I was gonna ask you!",
+      "page": 7
+    },
+    {
+      "id": "s2e20-0055",
+      "speaker": "SPARKPLUG",
+      "en": "Well, we should have some answers in a minute.",
+      "page": 7
+    },
+    {
+      "id": "s2e20-0056",
+      "speaker": "TELETRAAN I",
+      "en": "Autobot behavior...altered by personality destabilizer...put into recharging...chambers...by Megatron!",
+      "page": 7
+    },
+    {
+      "id": "s2e20-0057",
+      "speaker": "BUMBLEBEE",
+      "en": "Megatron?! He turned Bluestreak from good to evil!",
+      "page": 8
+    },
+    {
+      "id": "s2e20-0058",
+      "speaker": "SPARKPLUG",
+      "en": "Look, how many of the other Autobots were \"recharged\" with that personality doo-hickey?",
+      "page": 8
+    },
+    {
+      "id": "s2e20-0059",
+      "speaker": "TELETRAAN I",
+      "en": "All of them!",
+      "page": 8
+    },
+    {
+      "id": "s2e20-0060",
+      "speaker": "SENTRY",
+      "en": "Halt!! Look out! There's nobody drivin' those vehicles!",
+      "page": 8
+    },
+    {
+      "id": "s2e20-0061",
+      "speaker": "SPIKE",
+      "en": "If we don't find a way to counter the effect of that Personality Destabilizer and fast...",
+      "page": 8
+    },
+    {
+      "id": "s2e20-0062",
+      "speaker": "TELETRAAN I",
+      "en": "Attention! Optimus Prime is leading an attack on the Air Force base!",
+      "page": 8
+    },
+    {
+      "id": "s2e20-0063",
+      "speaker": "BUMBLEBEE",
+      "en": "Not Optimus Prime! We've got to get to them!!",
+      "page": 8
+    },
+    {
+      "id": "s2e20-0064",
+      "speaker": "JAZZ",
+      "en": "Hey, we can't fight Prime and an army of our friends!",
+      "page": 8
+    },
+    {
+      "id": "s2e20-0065",
+      "speaker": "SPIKE",
+      "en": "Jazz, we can't sit back and watch either! I'm with Bumblebee!",
+      "page": 9
+    },
+    {
+      "id": "s2e20-0066",
+      "speaker": "BUMBLEBEE",
+      "en": "Then let's burn some rubber!",
+      "page": 9
+    },
+    {
+      "id": "s2e20-0067",
+      "speaker": "SPIKE",
+      "en": "Hold on! I'm comin'!",
+      "page": 9
+    },
+    {
+      "id": "s2e20-0068",
+      "speaker": "SPARKPLUG",
+      "en": "Spike! Come back!",
+      "page": 9
+    },
+    {
+      "id": "s2e20-0069",
+      "speaker": "RATCHET",
+      "en": "We have Megatron's orders! The plans for the solar satellite must be seized!",
+      "page": 9
+    },
+    {
+      "id": "s2e20-0070",
+      "speaker": "DR HARDING",
+      "en": "Yes...and you'd like me to join you in the command bunker? You're launching my solar power generating satellite. Wonderful. I'm on my way!",
+      "page": 9
+    },
+    {
+      "id": "s2e20-0071",
+      "speaker": "INTERCOM VOICE",
+      "en": "Dr. Harding...Dr. Harding...A party of enemy Autobots is attacking this building!",
+      "page": 9
+    },
+    {
+      "id": "s2e20-0072",
+      "speaker": "DR HARDING",
+      "en": "Enemy Autobots? What could they be after here?! The plans for my solar satellite!",
+      "page": 9
+    },
+    {
+      "id": "s2e20-0073",
+      "speaker": "RATCHET",
+      "en": "Dr. Harding has escaped with the plans! After her!",
+      "page": 9
+    },
+    {
+      "id": "s2e20-0074",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Destroy, destroy, destroy! Let none stand against us!",
+      "page": 10
+    },
+    {
+      "id": "s2e20-0075",
+      "speaker": "SENTRY",
+      "en": "Here comes another one!",
+      "page": 10
+    },
+    {
+      "id": "s2e20-0076",
+      "speaker": "SPIKE",
+      "en": "Wait! Hold your fire! We're here to help! Those Autobots are acting under Decepticon control!",
+      "page": 10
+    },
+    {
+      "id": "s2e20-0077",
+      "speaker": "BUMBLEBEE",
+      "en": "Optimus! That can't really be you!! Optimus Prime, stop! Don't you recognize me? Prime! It's Bumblebee! I'm one of your-- I don't believe this is happening! Prime!",
+      "page": 10
+    },
+    {
+      "id": "s2e20-0078",
+      "speaker": "CHIEF TECH",
+      "en": "Our air and our ground support have been destroyed! We're going to have to abort the launch!",
+      "page": 10
+    },
+    {
+      "id": "s2e20-0079",
+      "speaker": "MEGATRON",
+      "en": "I wouldn't, if I were you! This operation is now under my control! Reprogram the main computer! Nothing can stop the launch now! I shall soon have power enough to dominate the universe!! Those bungling Autobots failed to get the Solar Satellite plans! But no matter. In two earth hours, we'll be aboard that rocket on our way to Cybertron. And the secret of perpetual energy will be ours alone!!",
+      "page": 10
+    },
+    {
+      "id": "s2e20-0080",
+      "speaker": "SPARKPLUG",
+      "en": "With this attitude exchanger, we can drain the personality destabilizing energy away from an Autobot at the same time we recharge him with purifying ions!",
+      "page": 11
+    },
+    {
+      "id": "s2e20-0081",
+      "speaker": "JAZZ",
+      "en": "Oh, kind of like a goodness transfusion!",
+      "page": 11
+    },
+    {
+      "id": "s2e20-0082",
+      "speaker": "SPARKPLUG",
+      "en": "You've got the idea, Jazz. Now all we have to do is test it on somebody.",
+      "page": 11
+    },
+    {
+      "id": "s2e20-0083",
+      "speaker": "JAZZ",
+      "en": "I, uh...think we got our first unexpected volunteer.",
+      "page": 11
+    },
+    {
+      "id": "s2e20-0084",
+      "speaker": "SPARKPLUG",
+      "en": "You distract him, and I'll give it a try! First drain evil, second recharge good!",
+      "page": 11
+    },
+    {
+      "id": "s2e20-0085",
+      "speaker": "JAZZ",
+      "en": "Let's hope it don't finish up with \"Third bury Jazz\"! Yo, Bluestreak! Over here, man! Bluestreak! You look like you again!",
+      "page": 12
+    },
+    {
+      "id": "s2e20-0086",
+      "speaker": "BLUESTREAK",
+      "en": "Jazz! The last thing I remember, Megatron ordered us to wreck military jets and clear the skies. And, he sent Ratchet and Hound to Dr. Harding's lab for some kind of plans.",
+      "page": 12
+    },
+    {
+      "id": "s2e20-0087",
+      "speaker": "JAZZ",
+      "en": "Jets and planes?",
+      "page": 12
+    },
+    {
+      "id": "s2e20-0088",
+      "speaker": "SPARKPLUG",
+      "en": "We'll worry about that later. We've got to make more attitude exchangers and save the rest of the Autobots!",
+      "page": 12
+    },
+    {
+      "id": "s2e20-0089",
+      "speaker": "JAZZ",
+      "en": "Hold on, Hound!",
+      "page": 12
+    },
+    {
+      "id": "s2e20-0090",
+      "speaker": "DR HARDING",
+      "en": "Great! Another one!",
+      "page": 12
+    },
+    {
+      "id": "s2e20-0091",
+      "speaker": "JAZZ",
+      "en": "Hound, you're okay now! Where's Ratchet?",
+      "page": 12
+    },
+    {
+      "id": "s2e20-0092",
+      "speaker": "RATCHET",
+      "en": "The plans! Give me those plans!",
+      "page": 12
+    },
+    {
+      "id": "s2e20-0093",
+      "speaker": "DR HARDING",
+      "en": "N-no!!",
+      "page": 12
+    },
+    {
+      "id": "s2e20-0094",
+      "speaker": "BUMBLEBEE",
+      "en": "I can't stand any more of this.",
+      "page": 13
+    },
+    {
+      "id": "s2e20-0095",
+      "speaker": "SPIKE",
+      "en": "Don't, Bumblebee!",
+      "page": 13
+    },
+    {
+      "id": "s2e20-0096",
+      "speaker": "BUMBLEBEE",
+      "en": "Listen to me, Prime! If you're gonna destroy these aircraft, you'll have to destroy me with 'em!",
+      "page": 13
+    },
+    {
+      "id": "s2e20-0097",
+      "speaker": "OPTIMUS PRIME",
+      "en": "As you wish, Autobot! Prepare for termination!",
+      "page": 13
+    },
+    {
+      "id": "s2e20-0098",
+      "speaker": "PILOT #1",
+      "en": "It's Skyfire!",
+      "page": 13
+    },
+    {
+      "id": "s2e20-0099",
+      "speaker": "PILOT #2",
+      "en": "Bail out!",
+      "page": 13
+    },
+    {
+      "id": "s2e20-0100",
+      "speaker": "JAZZ",
+      "en": "Did you see that?",
+      "page": 13
+    },
+    {
+      "id": "s2e20-0101",
+      "speaker": "BLUESTREAK",
+      "en": "It's Skyfire! He's carrying out Megatron's orders, too!",
+      "page": 13
+    },
+    {
+      "id": "s2e20-0102",
+      "speaker": "RATCHET",
+      "en": "With his speed, we might be able to stop the Decepticons before the rocket launches!",
+      "page": 13
+    },
+    {
+      "id": "s2e20-0103",
+      "speaker": "SPARKPLUG",
+      "en": "But how will we ever get an Attitude Exchanger up to him? He's over a mile high!",
+      "page": 14
+    },
+    {
+      "id": "s2e20-0104",
+      "speaker": "HOUND",
+      "en": "Those thingamabobs are magnetic, aren't they?",
+      "page": 14
+    },
+    {
+      "id": "s2e20-0105",
+      "speaker": "SPARKPLUG",
+      "en": "Sure.",
+      "page": 14
+    },
+    {
+      "id": "s2e20-0106",
+      "speaker": "HOUND",
+      "en": "Well, if I fire one from my particle beam gun, and my aim isn't too crummy.",
+      "page": 14
+    },
+    {
+      "id": "s2e20-0107",
+      "speaker": "SPARKPLUG",
+      "en": "Stop talkin' and start shootin'.",
+      "page": 14
+    },
+    {
+      "id": "s2e20-0108",
+      "speaker": "HOUND",
+      "en": "Somebody get Skyfire's attention!",
+      "page": 14
+    },
+    {
+      "id": "s2e20-0109",
+      "speaker": "BLUESTREAK",
+      "en": "Attention getters comin' up!",
+      "page": 14
+    },
+    {
+      "id": "s2e20-0110",
+      "speaker": "HOUND",
+      "en": "He's in range! Got to make this shot count!",
+      "page": 14
+    },
+    {
+      "id": "s2e20-0111",
+      "speaker": "SKYFIRE",
+      "en": "Thanks, I needed that!",
+      "page": 14
+    },
+    {
+      "id": "s2e20-0112",
+      "speaker": "JAZZ",
+      "en": "And we need a lift!",
+      "page": 14
+    },
+    {
+      "id": "s2e20-0113",
+      "speaker": "SKYFIRE",
+      "en": "Then, all aboard! And hang on tight!",
+      "page": 14
+    },
+    {
+      "id": "s2e20-0114",
+      "speaker": "BUMBLEBEE",
+      "en": "You won't do it, Optimus Prime! I know you won't hurt me!",
+      "page": 15
+    },
+    {
+      "id": "s2e20-0115",
+      "speaker": "SPIKE",
+      "en": "Prime, no!",
+      "page": 15
+    },
+    {
+      "id": "s2e20-0116",
+      "speaker": "HOUND",
+      "en": "Smile, guys. This won't hurt a bit!",
+      "page": 15
+    },
+    {
+      "id": "s2e20-0117",
+      "speaker": "SPIKE",
+      "en": "What's Prime doing?",
+      "page": 15
+    },
+    {
+      "id": "s2e20-0118",
+      "speaker": "RATCHET",
+      "en": "He's splitting into his three components!",
+      "page": 15
+    },
+    {
+      "id": "s2e20-0119",
+      "speaker": "SPARKPLUG",
+      "en": "Oh, no...",
+      "page": 15
+    },
+    {
+      "id": "s2e20-0120",
+      "speaker": "RATCHET",
+      "en": "Nail it, Hound! Before it nails us!",
+      "page": 15
+    },
+    {
+      "id": "s2e20-0121",
+      "speaker": "SPARKPLUG",
+      "en": "Look out!",
+      "page": 15
+    },
+    {
+      "id": "s2e20-0122",
+      "speaker": "RATCHET",
+      "en": "That attitude exchanger's restored only two of his components! It's our last one! If you miss, Prime's a lost cause!",
+      "page": 15
+    },
+    {
+      "id": "s2e20-0123",
+      "speaker": "BUMBLEBEE",
+      "en": "I'll stop him!",
+      "page": 15
+    },
+    {
+      "id": "s2e20-0124",
+      "speaker": "RATCHET",
+      "en": "Bumblebee! Come back!",
+      "page": 15
+    },
+    {
+      "id": "s2e20-0125",
+      "speaker": "BUMBLEBEE",
+      "en": "Optimus Prime! I know you're not evil! I believe in you! You've got to fight it! Don't give in!",
+      "page": 16
+    },
+    {
+      "id": "s2e20-0126",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Help me, Bumblebee! Quickly! You did it, little friend! You saved me!",
+      "page": 16
+    },
+    {
+      "id": "s2e20-0127",
+      "speaker": "JAZZ",
+      "en": "And that's Megatron's plan!",
+      "page": 16
+    },
+    {
+      "id": "s2e20-0128",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then unless we can stop the rocket launch, he'll take Dr. Harding's solar satellite to Cybertron!",
+      "page": 16
+    },
+    {
+      "id": "s2e20-0129",
+      "speaker": "DR HARDING",
+      "en": "And Prime, the world needs the energy my satellite will deliver! It must go into orbit!",
+      "page": 16
+    },
+    {
+      "id": "s2e20-0130",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then our task is clear!",
+      "page": 16
+    },
+    {
+      "id": "s2e20-0131",
+      "speaker": "JAZZ",
+      "en": "We better get to that launch pad before it's too late!",
+      "page": 16
+    },
+    {
+      "id": "s2e20-0132",
+      "speaker": "CHIEF TECH",
+      "en": "T-minus 30 seconds -- and nothing we can do will stop it!",
+      "page": 16
+    },
+    {
+      "id": "s2e20-0133",
+      "speaker": "MEGATRON",
+      "en": "Follow me! This is our one-way ticket to Cybertron and mastery of the galaxy!",
+      "page": 17
+    },
+    {
+      "id": "s2e20-0134",
+      "speaker": "OPTIMUS PRIME",
+      "en": "If you can disconnect the satellite, I can take it into orbit!",
+      "page": 17
+    },
+    {
+      "id": "s2e20-0135",
+      "speaker": "RATCHET",
+      "en": "Let's go!",
+      "page": 17
+    },
+    {
+      "id": "s2e20-0136",
+      "speaker": "MEGATRON",
+      "en": "No!",
+      "page": 17
+    },
+    {
+      "id": "s2e20-0137",
+      "speaker": "SPARKPLUG",
+      "en": "We've got to disable that rocket so they can't use it to escape to Cybertron!",
+      "page": 17
+    },
+    {
+      "id": "s2e20-0138",
+      "speaker": "BUMBLEBEE",
+      "en": "But how can we do that without hurting Optimus Prime and Ratchet?",
+      "page": 17
+    },
+    {
+      "id": "s2e20-0139",
+      "speaker": "JAZZ",
+      "en": "As long as we're still in the outer atmosphere, I just might be able to swing it! Open up, Skyfire! I'm going outside!",
+      "page": 17
+    },
+    {
+      "id": "s2e20-0140",
+      "speaker": "SKYFIRE",
+      "en": "Watch it! The first step's a doozy!",
+      "page": 17
+    },
+    {
+      "id": "s2e20-0141",
+      "speaker": "JAZZ",
+      "en": "At the speed we're breezin', I better hang low!",
+      "page": 17
+    },
+    {
+      "id": "s2e20-0142",
+      "speaker": "RATCHET",
+      "en": "Keep those goons offa' me! I'm almost done!",
+      "page": 18
+    },
+    {
+      "id": "s2e20-0143",
+      "speaker": "JAZZ",
+      "en": "Okay, Decepti-crumbs! Time to get down!",
+      "page": 18
+    },
+    {
+      "id": "s2e20-0144",
+      "speaker": "OPTIMUS PRIME",
+      "en": "A musical sonic boom! Good ole Jazz!",
+      "page": 18
+    },
+    {
+      "id": "s2e20-0145",
+      "speaker": "MEGATRON",
+      "en": "The fuel tanks! Abandon rocket!",
+      "page": 18
+    },
+    {
+      "id": "s2e20-0146",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Jump!",
+      "page": 18
+    },
+    {
+      "id": "s2e20-0147",
+      "speaker": "JAZZ",
+      "en": "Well, ain't you a sight for sore eyes!",
+      "page": 18
+    },
+    {
+      "id": "s2e20-0148",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Thanks, Jazz. Skyfire, take us up! Way up!",
+      "page": 18
+    },
+    {
+      "id": "s2e20-0149",
+      "speaker": "RATCHET",
+      "en": "And this is the little baby that caused all the trouble in the first place!",
+      "page": 18
+    },
+    {
+      "id": "s2e20-0150",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Well, there won't be any more trouble, thanks to you. And especially to you, Bumblebee!",
+      "page": 18
+    },
+    {
+      "id": "s2e20-0151",
+      "speaker": "RATCHET",
+      "en": "Especially to him? I was the one who saved the satellite and came up with the idea of firing those attitude exchangers!",
+      "page": 18
+    },
+    {
+      "id": "s2e20-0152",
+      "speaker": "SPARKPLUG",
+      "en": "Oh yeah? Well, who helped you make 'em in the first place?",
+      "page": 19
+    },
+    {
+      "id": "s2e20-0153",
+      "speaker": "RATCHET",
+      "en": "Why, you wouldn't know a microchip from a potato chip! Hey look, I'm the brains of this outfit when it comes to repairs!",
+      "page": 19
+    },
+    {
+      "id": "s2e20-0154",
+      "speaker": "SPARKPLUG",
+      "en": "And if I can't fix it, it can't be fixed!",
+      "page": 19
+    },
+    {
+      "id": "s2e20-0155",
+      "speaker": "JAZZ",
+      "en": "Hold on! Hold on! There's a little matter of the forty-seven Air Force jets you guys demolished when you were working for Megatron!",
+      "page": 19
+    },
+    {
+      "id": "s2e20-0156",
+      "speaker": "OPTIMUS PRIME",
+      "en": "So, I hope you're both wizards when it comes to fixing broken aircraft!",
+      "page": 19
+    },
+    {
+      "id": "s2e20-0157",
+      "speaker": "SPIKE",
+      "en": "Yeah, Dad! That's all any of us will be doing for the next few weeks! Lift that wrench, tote that retrocharger!",
+      "page": 19
+    }
+  ]
+}

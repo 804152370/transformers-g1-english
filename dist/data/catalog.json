@@ -155,6 +155,15 @@
       "lines": 175,
       "pages": 22,
       "file": "data/episodes/s2e19.json"
+    },
+    {
+      "id": "s2e20",
+      "number": 20,
+      "season": 2,
+      "title": "Attack of the Autobots",
+      "lines": 157,
+      "pages": 20,
+      "file": "data/episodes/s2e20.json"
     }
   ]
 }
