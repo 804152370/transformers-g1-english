@@ -1,0 +1,1074 @@
+{
+  "id": "s2e19",
+  "number": 19,
+  "season": 2,
+  "title": "City of Steel",
+  "lines": 175,
+  "pages": 22,
+  "file": "data/episodes/s2e19.json",
+  "source": "19 City of Steel - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "19 City of Steel - Dialogue script.pdf",
+      "bytes": 1150719,
+      "sha256": "0e32f2f2238ded9aba2ca5cdd239228d976351ffef32ae5b6822adecf9b90da9",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference"
+  },
+  "dialogue": [
+    {
+      "id": "s2e19-0001",
+      "speaker": "HOOK",
+      "en": "I finished the hard part, Scavenger. You should be able to take it from here!",
+      "page": 1
+    },
+    {
+      "id": "s2e19-0002",
+      "speaker": "SCRAPPER",
+      "en": "Wrong, as usual, Hook. Drawing the plans for our new headquarters was the hard part -- plans which the rest of you botched up!",
+      "page": 1
+    },
+    {
+      "id": "s2e19-0003",
+      "speaker": "MEGATRON",
+      "en": "Silence! I want you working...not nagging each other like hyper-driven Chatteroids!",
+      "page": 1
+    },
+    {
+      "id": "s2e19-0004",
+      "speaker": "SOUNDWAVE",
+      "en": "Laserbeak reports no Autobots in vicinity.",
+      "page": 1
+    },
+    {
+      "id": "s2e19-0005",
+      "speaker": "MEGATRON",
+      "en": "Excellent, Soundwave! Carry on, Scavenger!",
+      "page": 1
+    },
+    {
+      "id": "s2e19-0006",
+      "speaker": "BONECRUSHER",
+      "en": "Remove the debris, Long Haul!",
+      "page": 2
+    },
+    {
+      "id": "s2e19-0007",
+      "speaker": "LONG HAUL",
+      "en": "Remove, remove--- Always remove, I didn't join this outfit to be a dump truck!",
+      "page": 2
+    },
+    {
+      "id": "s2e19-0008",
+      "speaker": "MEGATRON",
+      "en": "Mixmaster, finish the job!",
+      "page": 2
+    },
+    {
+      "id": "s2e19-0009",
+      "speaker": "MIXMASTER",
+      "en": "Right, right, right, Mega-Mega-Megatron!",
+      "page": 2
+    },
+    {
+      "id": "s2e19-0010",
+      "speaker": "SCAVENGER",
+      "en": "Whoa! Time for Scavenger to scram!",
+      "page": 2
+    },
+    {
+      "id": "s2e19-0011",
+      "speaker": "STARSCREAM",
+      "en": "Well done, Constructicons! An admirable job!",
+      "page": 2
+    },
+    {
+      "id": "s2e19-0012",
+      "speaker": "MEGATRON",
+      "en": "Scrapper, lower away! Soon all of New York will be mine!",
+      "page": 2
+    },
+    {
+      "id": "s2e19-0013",
+      "speaker": "PEDESTRIAN",
+      "en": "The Empire State Building is sinking!",
+      "page": 2
+    },
+    {
+      "id": "s2e19-0014",
+      "speaker": "WATCHMAN",
+      "en": "I gotta get outta here!",
+      "page": 2
+    },
+    {
+      "id": "s2e19-0015",
+      "speaker": "ANCHORWOMAN",
+      "en": "Meanwhile, officials are baffled as to the cause of the disappearance of the world famous Empire State Building.",
+      "page": 3
+    },
+    {
+      "id": "s2e19-0016",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Megatron's work...if we don't get to New York City fast, there won't be a city left to get to! Autobots, transform!",
+      "page": 3
+    },
+    {
+      "id": "s2e19-0017",
+      "speaker": "SPIKE",
+      "en": "Hey, Bumblebee, wait for me!",
+      "page": 3
+    },
+    {
+      "id": "s2e19-0018",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Sparkplug, tell Wheeljack and the others to meet us in Central Park.",
+      "page": 3
+    },
+    {
+      "id": "s2e19-0019",
+      "speaker": "WHEELJACK",
+      "en": "There she is, guys! Miss Liberty!",
+      "page": 3
+    },
+    {
+      "id": "s2e19-0020",
+      "speaker": "HOUND",
+      "en": "Hang on, Big Apple, here we come!",
+      "page": 3
+    },
+    {
+      "id": "s2e19-0021",
+      "speaker": "MIRAGE",
+      "en": "And here comes the welcoming committee!",
+      "page": 3
+    },
+    {
+      "id": "s2e19-0022",
+      "speaker": "STARSCREAM",
+      "en": "Blast those Autobots out of the water!",
+      "page": 3
+    },
+    {
+      "id": "s2e19-0023",
+      "speaker": "HOUND",
+      "en": "Transform, while I hold 'em off!",
+      "page": 3
+    },
+    {
+      "id": "s2e19-0024",
+      "speaker": "MIRAGE",
+      "en": "They can't hit what they can't see!",
+      "page": 4
+    },
+    {
+      "id": "s2e19-0025",
+      "speaker": "SUNSTREAKER",
+      "en": "Don't go away!",
+      "page": 4
+    },
+    {
+      "id": "s2e19-0026",
+      "speaker": "SIDESWIPE",
+      "en": "We'll be back in a flash!",
+      "page": 4
+    },
+    {
+      "id": "s2e19-0027",
+      "speaker": "WHEELJACK",
+      "en": "Here's the flash we were talkin' about!",
+      "page": 4
+    },
+    {
+      "id": "s2e19-0028",
+      "speaker": "THUNDERCRACKER",
+      "en": "Hey! Watch the paint job, will ya?",
+      "page": 4
+    },
+    {
+      "id": "s2e19-0029",
+      "speaker": "STARSCREAM",
+      "en": "Six o'clock low! Autobot in trouble! It's Mirage. I'll end his misery!",
+      "page": 4
+    },
+    {
+      "id": "s2e19-0030",
+      "speaker": "HOUND",
+      "en": "Now...what kind of a robot would want to hurt a friendly old hologram like me?",
+      "page": 4
+    },
+    {
+      "id": "s2e19-0031",
+      "speaker": "MIRAGE",
+      "en": "A sitting duckatron - 'cause while he's blasting your hologram, I'll blast him!",
+      "page": 4
+    },
+    {
+      "id": "s2e19-0032",
+      "speaker": "STARSCREAM",
+      "en": "Yiiiiiii! I won't forget this outrage!",
+      "page": 4
+    },
+    {
+      "id": "s2e19-0033",
+      "speaker": "WHEELJACK",
+      "en": "Good, remember this, too!",
+      "page": 4
+    },
+    {
+      "id": "s2e19-0034",
+      "speaker": "SKYWARP",
+      "en": "Let's get outta here!",
+      "page": 5
+    },
+    {
+      "id": "s2e19-0035",
+      "speaker": "STARSCREAM",
+      "en": "Wait! Don't forget me!",
+      "page": 5
+    },
+    {
+      "id": "s2e19-0036",
+      "speaker": "WHEELJACK",
+      "en": "All right, guys! Prime and the others are waiting for us in Central Park!",
+      "page": 5
+    },
+    {
+      "id": "s2e19-0037",
+      "speaker": "SIDESWIPE",
+      "en": "It's that nosey goodnikon Laserbeak! He'll blab our plans to Megatron!",
+      "page": 5
+    },
+    {
+      "id": "s2e19-0038",
+      "speaker": "MIRAGE",
+      "en": "Too late to change them now! We'll just have to hope we're too fast for 'em!",
+      "page": 5
+    },
+    {
+      "id": "s2e19-0039",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Increase speed! Our Central Park rendezvous coming up!",
+      "page": 5
+    },
+    {
+      "id": "s2e19-0040",
+      "speaker": "MEGATRON",
+      "en": "So, Prime and the rest are heading for Central Park, are they? Scavenger, Long Haul... your special talents are required. For a welcome the Autobots will find terminal!",
+      "page": 5
+    },
+    {
+      "id": "s2e19-0041",
+      "speaker": "RUMBLE",
+      "en": "Don't you tourists know you shouldn't be hanging out Central Park!",
+      "page": 6
+    },
+    {
+      "id": "s2e19-0042",
+      "speaker": "SOUNDWAVE",
+      "en": "can be hazardous to your health!",
+      "page": 6
+    },
+    {
+      "id": "s2e19-0043",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots! Transform!",
+      "page": 6
+    },
+    {
+      "id": "s2e19-0044",
+      "speaker": "IRONHIDE",
+      "en": "Let's stomp these runts right now!",
+      "page": 6
+    },
+    {
+      "id": "s2e19-0045",
+      "speaker": "RUMBLE",
+      "en": "You and who else, Ironbrains?",
+      "page": 6
+    },
+    {
+      "id": "s2e19-0046",
+      "speaker": "IRONHIDE",
+      "en": "Whooaaa!!",
+      "page": 6
+    },
+    {
+      "id": "s2e19-0047",
+      "speaker": "MEGATRON",
+      "en": "We're under Central Park now. Scavenger, what's your reading?",
+      "page": 6
+    },
+    {
+      "id": "s2e19-0048",
+      "speaker": "SCAVENGER",
+      "en": "This way! There! Optimus Prime is directly overhead!",
+      "page": 6
+    },
+    {
+      "id": "s2e19-0049",
+      "speaker": "MEGATRON",
+      "en": "Then dig, you fool! Dig!",
+      "page": 6
+    },
+    {
+      "id": "s2e19-0050",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Whoooaaa!",
+      "page": 6
+    },
+    {
+      "id": "s2e19-0051",
+      "speaker": "MEGATRON",
+      "en": "Now! I've severed your motor relays, Prime. Welcome to the wonderful world of suspended animation! And if you Autobots ever want to see your beloved leader again, You'll leave immediately! From now on, Optimus Prime and this city...belong to me!",
+      "page": 7
+    },
+    {
+      "id": "s2e19-0052",
+      "speaker": "SOUNDWAVE",
+      "en": "Scrapper is ready, Mighty Megatron.",
+      "page": 7
+    },
+    {
+      "id": "s2e19-0053",
+      "speaker": "MEGATRON",
+      "en": "Excellent, Scrapper! Activate the lift! I want you all to see my new headquarters! The reborn Decepticon City of... New Cybertron! And, if you interfere one minicon... I'll melt Optimus Prime down for paper clips!",
+      "page": 7
+    },
+    {
+      "id": "s2e19-0054",
+      "speaker": "IRONHIDE",
+      "en": "Look, the city's been evacuated by humans and Autobots.",
+      "page": 7
+    },
+    {
+      "id": "s2e19-0055",
+      "speaker": "WHEELJACK",
+      "en": "If only we'd been able to join the others in time!",
+      "page": 7
+    },
+    {
+      "id": "s2e19-0056",
+      "speaker": "SPIKE",
+      "en": "Don't worry, Wheeljack, we'll get the Decepticons out of New York somehow!",
+      "page": 8
+    },
+    {
+      "id": "s2e19-0057",
+      "speaker": "HOUND",
+      "en": "Not while Megatron's got Optimus Prime! If we attack, Prime's had it!",
+      "page": 8
+    },
+    {
+      "id": "s2e19-0058",
+      "speaker": "SPIKE",
+      "en": "Maybe not! Bumblebee, take a left! I've got an idea!",
+      "page": 8
+    },
+    {
+      "id": "s2e19-0059",
+      "speaker": "MEGATRON",
+      "en": "Your pitiful attempt to stop my conquest of New York City has failed, Prime! And soon, the rest of North America will fall to me as well! But, even immobilized...you worry me! Hook! Disassemble him at once!",
+      "page": 8
+    },
+    {
+      "id": "s2e19-0060",
+      "speaker": "HOOK",
+      "en": "With finesse and pleasure! Done!",
+      "page": 8
+    },
+    {
+      "id": "s2e19-0061",
+      "speaker": "LONG HAUL",
+      "en": "Well, it's about time! This guy's heavy!",
+      "page": 8
+    },
+    {
+      "id": "s2e19-0062",
+      "speaker": "MEGATRON",
+      "en": "Excellent work, Hook! You're an artist! Don't you agree, Optimus?",
+      "page": 8
+    },
+    {
+      "id": "s2e19-0063",
+      "speaker": "OPTIMUS PRIME",
+      "en": "As long as power flows through any of my circuits, Megatron, I'll fight you!",
+      "page": 9
+    },
+    {
+      "id": "s2e19-0064",
+      "speaker": "MEGATRON",
+      "en": "Constructicons! Dispose of his parts any way you choose! But the head is mine!",
+      "page": 9
+    },
+    {
+      "id": "s2e19-0065",
+      "speaker": "SPIKE",
+      "en": "Okay, I see it! Let's go!",
+      "page": 9
+    },
+    {
+      "id": "s2e19-0066",
+      "speaker": "BUMBLEBEE",
+      "en": "Hey, Spike, for someone who can't breathe under water, you did just fine!",
+      "page": 9
+    },
+    {
+      "id": "s2e19-0067",
+      "speaker": "RATCHET",
+      "en": "So far, so good... But if Megatron spots us, Prime's done for!",
+      "page": 9
+    },
+    {
+      "id": "s2e19-0068",
+      "speaker": "MIRAGE",
+      "en": "Then he'd better not find us! I'll scout on ahead! Follow me!",
+      "page": 9
+    },
+    {
+      "id": "s2e19-0069",
+      "speaker": "HOUND",
+      "en": "Lucky my sensors can track 'ol mister invisible, or he'd be a tough act to follow!",
+      "page": 9
+    },
+    {
+      "id": "s2e19-0070",
+      "speaker": "SCRAPPER",
+      "en": "I think we've used Optimus Prime's remnants most creatively! And I've just figured out where this part can do the most...ah er...ah...",
+      "page": 9
+    },
+    {
+      "id": "s2e19-0071",
+      "speaker": "HOOK",
+      "en": "Damage?!",
+      "page": 10
+    },
+    {
+      "id": "s2e19-0072",
+      "speaker": "SCRAPPER",
+      "en": "Just the word I was searching for, Hook! It's time we joined the others up top! Constructicons... Transform! There is much work to be done!",
+      "page": 10
+    },
+    {
+      "id": "s2e19-0073",
+      "speaker": "RATCHET",
+      "en": "I feel like I'm in some messy swamp, not under the biggest city in North America!",
+      "page": 10
+    },
+    {
+      "id": "s2e19-0074",
+      "speaker": "HOUND",
+      "en": "Wait! My sensors indicate Optimus isn't in front of us anymore!...He's behind us!",
+      "page": 10
+    },
+    {
+      "id": "s2e19-0075",
+      "speaker": "MIRAGE",
+      "en": "It looks good ahead... but it looks miserable back there! Get outta there! I'll cover you!",
+      "page": 10
+    },
+    {
+      "id": "s2e19-0076",
+      "speaker": "HOUND",
+      "en": "This way! It's the only chance we've got against that robot reptile! I can feel it in my micro-computers! But I can't figure out why my sensors keep saying Prime's behind us instead of in front!",
+      "page": 10
+    },
+    {
+      "id": "s2e19-0077",
+      "speaker": "BUMBLEBEE",
+      "en": "We'll have to fight him here!",
+      "page": 11
+    },
+    {
+      "id": "s2e19-0078",
+      "speaker": "HOUND",
+      "en": "We can't! The noise will alert the Decepticons! But I've got a plan!!",
+      "page": 11
+    },
+    {
+      "id": "s2e19-0079",
+      "speaker": "RATCHET",
+      "en": "Everything seems to work! Go for it!",
+      "page": 11
+    },
+    {
+      "id": "s2e19-0080",
+      "speaker": "SPIKE",
+      "en": "Come on! Come on! Catch us if you can, you stupid alligaticon!",
+      "page": 11
+    },
+    {
+      "id": "s2e19-0081",
+      "speaker": "MIRAGE",
+      "en": "Oooh! That guy's got a cast iron jaw... An' I'm talkin' literally!!",
+      "page": 11
+    },
+    {
+      "id": "s2e19-0082",
+      "speaker": "SPIKE",
+      "en": "C'mon Bumblebee!... Let's move it! Yiiikes!",
+      "page": 11
+    },
+    {
+      "id": "s2e19-0083",
+      "speaker": "BUMBLEBEE",
+      "en": "Ratchet! Now!",
+      "page": 11
+    },
+    {
+      "id": "s2e19-0084",
+      "speaker": "HOUND",
+      "en": "Train now leaving for Madison Avenue.. Park Avenue... Lexington Avenue,...and... the River!!!",
+      "page": 11
+    },
+    {
+      "id": "s2e19-0085",
+      "speaker": "SPIKE",
+      "en": "Now let's find Prime!",
+      "page": 11
+    },
+    {
+      "id": "s2e19-0086",
+      "speaker": "MEGATRON",
+      "en": "Faster, you Constructicons, faster! I yearn to see my city completed!",
+      "page": 12
+    },
+    {
+      "id": "s2e19-0087",
+      "speaker": "SCRAPPER",
+      "en": "Look, Megatron! If the Autobots ever drive down this street, they'll be riding down their own grave!",
+      "page": 12
+    },
+    {
+      "id": "s2e19-0088",
+      "speaker": "SKYWARP",
+      "en": "See what you can do with this, Mixmaster!",
+      "page": 12
+    },
+    {
+      "id": "s2e19-0089",
+      "speaker": "MIXMASTER",
+      "en": "Only my best, Skywarp! Only my best, best!",
+      "page": 12
+    },
+    {
+      "id": "s2e19-0090",
+      "speaker": "LONG HAUL",
+      "en": "That's it, Hook! Closer! Closer! Now!",
+      "page": 12
+    },
+    {
+      "id": "s2e19-0091",
+      "speaker": "STARSCREAM",
+      "en": "It sickens me to say it, Reflector, but this one time, I have to hand it to Megatron! The place is finally startin' to feel like home!!",
+      "page": 12
+    },
+    {
+      "id": "s2e19-0092",
+      "speaker": "HOUND",
+      "en": "My sensors indicate that Prime is now within ten mechano-meters! Optimus! What have they done to you!?",
+      "page": 12
+    },
+    {
+      "id": "s2e19-0093",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Thanks, Ratchet! Hook disassembled me! But he wasn't very neat! I sense the presence of my legs.. They're nearby!",
+      "page": 13
+    },
+    {
+      "id": "s2e19-0094",
+      "speaker": "SPIKE",
+      "en": "Do you think you could activate them from here?!!",
+      "page": 13
+    },
+    {
+      "id": "s2e19-0095",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'll...I'll try!!",
+      "page": 13
+    },
+    {
+      "id": "s2e19-0096",
+      "speaker": "HOUND",
+      "en": "There they are!!! Wait a minute! That's why sensors picked up Prime behind me! It was because a part of him was!",
+      "page": 13
+    },
+    {
+      "id": "s2e19-0097",
+      "speaker": "SPIKE / BUMBLEBEE",
+      "en": "The Alligaticon!!",
+      "page": 13
+    },
+    {
+      "id": "s2e19-0098",
+      "speaker": "MIRAGE",
+      "en": "Got 'im!",
+      "page": 13
+    },
+    {
+      "id": "s2e19-0099",
+      "speaker": "RATCHET",
+      "en": "Well, be sure you don't let go! Oooofff!",
+      "page": 13
+    },
+    {
+      "id": "s2e19-0100",
+      "speaker": "MIRAGE",
+      "en": "Sorry... He's slippery!",
+      "page": 13
+    },
+    {
+      "id": "s2e19-0101",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Maybe I can help! That is if I'm really a part of that jigsaw puzzle of a Reptilicon!",
+      "page": 13
+    },
+    {
+      "id": "s2e19-0102",
+      "speaker": "HOUND",
+      "en": "Prime, you did it! We've got him now!!",
+      "page": 14
+    },
+    {
+      "id": "s2e19-0103",
+      "speaker": "HOUND / MIRAGE / RATCHET",
+      "en": "This alligator is big and heavy!",
+      "page": 14
+    },
+    {
+      "id": "s2e19-0104",
+      "speaker": "MIRAGE",
+      "en": "Or should I say we've got you?",
+      "page": 14
+    },
+    {
+      "id": "s2e19-0105",
+      "speaker": "OPTIMUS PRIME",
+      "en": "From the looks of it, I'd say a little of both!",
+      "page": 14
+    },
+    {
+      "id": "s2e19-0106",
+      "speaker": "RATCHET",
+      "en": "Well, Optimus, how do you feel?",
+      "page": 14
+    },
+    {
+      "id": "s2e19-0107",
+      "speaker": "OPTIMUS PRIME",
+      "en": "As good as new almost! Thanks for helping me pull myself together! Now if my sensors are accurate, my right arm is somewhere above ground! Mirage, radio the others! Megatron's in for a very large shock!",
+      "page": 14
+    },
+    {
+      "id": "s2e19-0108",
+      "speaker": "WHEELJACK",
+      "en": "This sure isn't little old New York anymore! Megatron's turned it into one big fortress!",
+      "page": 14
+    },
+    {
+      "id": "s2e19-0109",
+      "speaker": "BLUESTREAK",
+      "en": "Wheeljack, look!! I think we just found... Prime's missing arm!!",
+      "page": 14
+    },
+    {
+      "id": "s2e19-0110",
+      "speaker": "MEGATRON",
+      "en": "So, they've managed to put Prime back together have they!! Well they won't have long... to celebrate...Soundwave... FIRE!",
+      "page": 15
+    },
+    {
+      "id": "s2e19-0111",
+      "speaker": "MEGATRON",
+      "en": "And continue firing until Optimus Prime and the Autobots...are totally destroyed!!!",
+      "page": 15
+    },
+    {
+      "id": "s2e19-0112",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Quickly! Everyone! Scatter... and transform!!",
+      "page": 15
+    },
+    {
+      "id": "s2e19-0113",
+      "speaker": "MEGATRON",
+      "en": "There's no place to run, Prime! Nothing can save you now!",
+      "page": 15
+    },
+    {
+      "id": "s2e19-0114",
+      "speaker": "BLUESTREAK",
+      "en": "Put the pedal to the metal, Hound!",
+      "page": 15
+    },
+    {
+      "id": "s2e19-0115",
+      "speaker": "SCRAPPER",
+      "en": "You're not the only one with a knack for holograms, Hound! But don't worry! You're just in time to take the \"A\" Train...",
+      "page": 16
+    },
+    {
+      "id": "s2e19-0116",
+      "speaker": "RUMBLE",
+      "en": "Before it takes you!!",
+      "page": 16
+    },
+    {
+      "id": "s2e19-0117",
+      "speaker": "BLUESTREAK",
+      "en": "Whew! That train blew just in time! One more volt and I'd have been too pooped to zap!",
+      "page": 16
+    },
+    {
+      "id": "s2e19-0118",
+      "speaker": "BUMBLEBEE",
+      "en": "Looks okay so far!",
+      "page": 16
+    },
+    {
+      "id": "s2e19-0119",
+      "speaker": "SPIKE",
+      "en": "Not anymore! More Constructicon handiwork coming up!",
+      "page": 16
+    },
+    {
+      "id": "s2e19-0120",
+      "speaker": "MEGATRON",
+      "en": "Right you are, human! Soundwave! Send our battle taxis into action! Destroy the intruders!",
+      "page": 16
+    },
+    {
+      "id": "s2e19-0121",
+      "speaker": "SPIKE",
+      "en": "Let's get outta here!",
+      "page": 16
+    },
+    {
+      "id": "s2e19-0122",
+      "speaker": "SUNSTREAKER",
+      "en": "Look out! More Decepti-cabs ahead!!",
+      "page": 16
+    },
+    {
+      "id": "s2e19-0123",
+      "speaker": "SIDESWIPE",
+      "en": "No problem, bro! Just follow my lead!",
+      "page": 16
+    },
+    {
+      "id": "s2e19-0124",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I may not have a weapon... but I can still transform and roll!",
+      "page": 16
+    },
+    {
+      "id": "s2e19-0125",
+      "speaker": "MIXMASTER",
+      "en": "Here they come.... Auto-Auto-Autobots!",
+      "page": 17
+    },
+    {
+      "id": "s2e19-0126",
+      "speaker": "HOOK",
+      "en": "Let 'em have it!!",
+      "page": 17
+    },
+    {
+      "id": "s2e19-0127",
+      "speaker": "SUNSTREAKER",
+      "en": "Things are lookin' bad!",
+      "page": 17
+    },
+    {
+      "id": "s2e19-0128",
+      "speaker": "SIDESWIPE",
+      "en": "But they're startin' to sound good!",
+      "page": 17
+    },
+    {
+      "id": "s2e19-0129",
+      "speaker": "SUNSTREAKER",
+      "en": "Ride 'em down, Prime! Yeee-ah-hooo!",
+      "page": 17
+    },
+    {
+      "id": "s2e19-0130",
+      "speaker": "SIDESWIPE",
+      "en": "Even with one arm, Prime is Primo!!!",
+      "page": 17
+    },
+    {
+      "id": "s2e19-0131",
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's the way to cool it, Ironhide! Now it's time to lend myself a hand...and an arm as well!!",
+      "page": 17
+    },
+    {
+      "id": "s2e19-0132",
+      "speaker": "IRONHIDE",
+      "en": "Well you're not goin' alone, Prime. Let's do it!!",
+      "page": 17
+    },
+    {
+      "id": "s2e19-0133",
+      "speaker": "SPIKE",
+      "en": "Where're Prime and the other guys?!",
+      "page": 17
+    },
+    {
+      "id": "s2e19-0134",
+      "speaker": "BUMBLEBEE",
+      "en": "There! Look! They're going after Optimus's arm!",
+      "page": 17
+    },
+    {
+      "id": "s2e19-0135",
+      "speaker": "SPIKE",
+      "en": "They might need help! Come on!!",
+      "page": 18
+    },
+    {
+      "id": "s2e19-0136",
+      "speaker": "SOUNDWAVE",
+      "en": "The Autobots are out of cannon range!",
+      "page": 18
+    },
+    {
+      "id": "s2e19-0137",
+      "speaker": "MEGATRON",
+      "en": "But not out of my range!! Come in, Starscream! Thundercracker! Skywarp! I want an airstrike! Proceed immediately!",
+      "page": 18
+    },
+    {
+      "id": "s2e19-0138",
+      "speaker": "SPIKE",
+      "en": "Let's go!",
+      "page": 18
+    },
+    {
+      "id": "s2e19-0139",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Uh oh! Air attack!",
+      "page": 18
+    },
+    {
+      "id": "s2e19-0140",
+      "speaker": "RATCHET",
+      "en": "They can't miss!",
+      "page": 18
+    },
+    {
+      "id": "s2e19-0141",
+      "speaker": "IRONHIDE",
+      "en": "Neither can we!!",
+      "page": 18
+    },
+    {
+      "id": "s2e19-0142",
+      "speaker": "THUNDERCRACKER",
+      "en": "Starscream, we're damaged!",
+      "page": 18
+    },
+    {
+      "id": "s2e19-0143",
+      "speaker": "SKYWARP",
+      "en": "We gotta land!",
+      "page": 18
+    },
+    {
+      "id": "s2e19-0144",
+      "speaker": "STARSCREAM",
+      "en": "Cowardly weaklings! I' crush them like tin foil!",
+      "page": 18
+    },
+    {
+      "id": "s2e19-0145",
+      "speaker": "SIDESWIPE",
+      "en": "Wanna bet?! Say uncle or I'll shove your nose in your afterburner!",
+      "page": 18
+    },
+    {
+      "id": "s2e19-0146",
+      "speaker": "STARSCREAM",
+      "en": "Uncle.....!!",
+      "page": 19
+    },
+    {
+      "id": "s2e19-0147",
+      "speaker": "SIDESWIPE",
+      "en": "Gee! I didn't know Decepticons had uncles!",
+      "page": 19
+    },
+    {
+      "id": "s2e19-0148",
+      "speaker": "SOUNDWAVE",
+      "en": "The Autobots are getting closer, Megatron!",
+      "page": 19
+    },
+    {
+      "id": "s2e19-0149",
+      "speaker": "MEGATRON",
+      "en": "Scrapper! Unleash the Ultimate Weapon!",
+      "page": 19
+    },
+    {
+      "id": "s2e19-0150",
+      "speaker": "SCRAPPER",
+      "en": "Constructicons, transform...Phase One! Now, unite!!",
+      "page": 19
+    },
+    {
+      "id": "s2e19-0151",
+      "speaker": "WHEELJACK",
+      "en": "The Constructicons have linked themselves up into Devastator!!! I gotta do something fast!!",
+      "page": 19
+    },
+    {
+      "id": "s2e19-0152",
+      "speaker": "DEVASTATOR",
+      "en": "Devastator says - Surrender or perish! Devastator wants vengeance!! Devastator wants... Optimus Prime!!",
+      "page": 19
+    },
+    {
+      "id": "s2e19-0153",
+      "speaker": "SPIKE",
+      "en": "Now, Bumblebee!!",
+      "page": 19
+    },
+    {
+      "id": "s2e19-0154",
+      "speaker": "SOUNDWAVE",
+      "en": "Intruders! Intruders!",
+      "page": 19
+    },
+    {
+      "id": "s2e19-0155",
+      "speaker": "MEGATRON",
+      "en": "They are doomed!",
+      "page": 20
+    },
+    {
+      "id": "s2e19-0156",
+      "speaker": "SPIKE",
+      "en": "You'll never catch us, mega-klutz!",
+      "page": 20
+    },
+    {
+      "id": "s2e19-0157",
+      "speaker": "MEGATRON",
+      "en": "Mega-klutz! You dare to insult me in my own command post?!!!!",
+      "page": 20
+    },
+    {
+      "id": "s2e19-0158",
+      "speaker": "SOUNDWAVE",
+      "en": "The console is now inoperative!! I can no longer maintain weapon control!",
+      "page": 20
+    },
+    {
+      "id": "s2e19-0159",
+      "speaker": "MEGATRON",
+      "en": "No matter!! Send Buzzsaw and Laserbeak to take care of the Earth pests! Devastator will destroy Prime and I shall be master of all!!",
+      "page": 20
+    },
+    {
+      "id": "s2e19-0160",
+      "speaker": "IRONHIDE / RATCHET",
+      "en": "Yiiiii!",
+      "page": 20
+    },
+    {
+      "id": "s2e19-0161",
+      "speaker": "DEVASTATOR",
+      "en": "Devastator says, your end is near!!",
+      "page": 20
+    },
+    {
+      "id": "s2e19-0162",
+      "speaker": "WHEELJACK",
+      "en": "I saw this once when I linked my data-bank to an earth television transmission...! I think it was called \"King Kong\"! ...And Devastator reminds me of that big baboon!!",
+      "page": 21
+    },
+    {
+      "id": "s2e19-0163",
+      "speaker": "HOUND",
+      "en": "Don't let it get to you, Wheeljack! Maybe Devastator saw the same picture!",
+      "page": 21
+    },
+    {
+      "id": "s2e19-0164",
+      "speaker": "MEGATRON",
+      "en": "Now, Devastator!! Destroy him! Destroy!",
+      "page": 21
+    },
+    {
+      "id": "s2e19-0165",
+      "speaker": "RATCHET",
+      "en": "Nice shootin', Sport!",
+      "page": 21
+    },
+    {
+      "id": "s2e19-0166",
+      "speaker": "SPIKE",
+      "en": "Prime! We wrecked Soundwave's control over your arm!!",
+      "page": 21
+    },
+    {
+      "id": "s2e19-0167",
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's the news I've been waiting for!",
+      "page": 21
+    },
+    {
+      "id": "s2e19-0168",
+      "speaker": "DEVASTATOR",
+      "en": "It will take more than your puny arm to stop Devastator!!",
+      "page": 21
+    },
+    {
+      "id": "s2e19-0169",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Right! Which is why it's lucky the hand at the end of the arm... is holding a gun!",
+      "page": 22
+    },
+    {
+      "id": "s2e19-0170",
+      "speaker": "BUMBLEBEE",
+      "en": "Prime!!",
+      "page": 22
+    },
+    {
+      "id": "s2e19-0171",
+      "speaker": "IRONHIDE",
+      "en": "I've got him.. Haul me up!",
+      "page": 22
+    },
+    {
+      "id": "s2e19-0172",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Nice catch, Ironhide!",
+      "page": 22
+    },
+    {
+      "id": "s2e19-0173",
+      "speaker": "MEGATRON",
+      "en": "The Autobots may have destroyed our city of \"New Cybertron,\" but I have not been defeated! I shall return, do you hear me!? I shall return!!!",
+      "page": 22
+    },
+    {
+      "id": "s2e19-0174",
+      "speaker": "RATCHET",
+      "en": "Well, Optimus?",
+      "page": 22
+    },
+    {
+      "id": "s2e19-0175",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Just as it always was... Like the rest of New York City! Autobots, transform...and roll out!",
+      "page": 22
+    }
+  ]
+}

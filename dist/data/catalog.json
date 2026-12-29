@@ -146,6 +146,15 @@
       "lines": 155,
       "pages": 10,
       "file": "data/episodes/s2e18.json"
+    },
+    {
+      "id": "s2e19",
+      "number": 19,
+      "season": 2,
+      "title": "City of Steel",
+      "lines": 175,
+      "pages": 22,
+      "file": "data/episodes/s2e19.json"
     }
   ]
 }
