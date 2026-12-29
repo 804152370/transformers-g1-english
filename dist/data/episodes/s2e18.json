@@ -1,0 +1,954 @@
+{
+  "id": "s2e18",
+  "number": 18,
+  "season": 2,
+  "title": "Changing Gears",
+  "lines": 155,
+  "pages": 10,
+  "file": "data/episodes/s2e18.json",
+  "source": "18 Changing Gears - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "18 Changing Gears - Dialogue script.pdf",
+      "bytes": 1405255,
+      "sha256": "8ccf837b7a61a42e87cd5551c194e96376d8780a3afdc65d7e6f8b4ee2425d43",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference"
+  },
+  "dialogue": [
+    {
+      "id": "s2e18-0001",
+      "speaker": "MINER #1",
+      "en": "Ha, ha ha! It's Gold! We finally struck gold!",
+      "page": 1
+    },
+    {
+      "id": "s2e18-0002",
+      "speaker": "MINERS",
+      "en": "All that diggin'. Look out!",
+      "page": 1
+    },
+    {
+      "id": "s2e18-0003",
+      "speaker": "MINER #1",
+      "en": "Run, run for it! Take cover, boys!",
+      "page": 1
+    },
+    {
+      "id": "s2e18-0004",
+      "speaker": "SOUNDWAVE",
+      "en": "Laserbeak... Transform!",
+      "page": 1
+    },
+    {
+      "id": "s2e18-0005",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage... Transform! The humans must not escape!",
+      "page": 1
+    },
+    {
+      "id": "s2e18-0006",
+      "speaker": "SOUNDWAVE",
+      "en": "Laserbeak! Ravage! Return!",
+      "page": 1
+    },
+    {
+      "id": "s2e18-0007",
+      "speaker": "MEGATRON",
+      "en": "Starscream! Report!",
+      "page": 1
+    },
+    {
+      "id": "s2e18-0008",
+      "speaker": "STARSCREAM",
+      "en": "Hail, Megatron! We've captured all but one of the humans and I shall destroy him!",
+      "page": 1
+    },
+    {
+      "id": "s2e18-0009",
+      "speaker": "MINER",
+      "en": "Someone help us... please!",
+      "page": 1
+    },
+    {
+      "id": "s2e18-0010",
+      "speaker": "MEGATRON",
+      "en": "No!! He must be permitted to call for help... it is my plan!",
+      "page": 1
+    },
+    {
+      "id": "s2e18-0011",
+      "speaker": "MINER #1",
+      "en": "Somebody, anybody, please... Decepticons Attacking...",
+      "page": 1
+    },
+    {
+      "id": "s2e18-0012",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Alert! Alert! Autobots! Assemble at once!",
+      "page": 1
+    },
+    {
+      "id": "s2e18-0013",
+      "speaker": "GEARS",
+      "en": "Ah, wouldn't you know it. Every time I get set to lube my cable relays, somethin' happens.",
+      "page": 1
+    },
+    {
+      "id": "s2e18-0014",
+      "speaker": "IRONHIDE",
+      "en": "Action first Gears -- Maintenance later.",
+      "page": 1
+    },
+    {
+      "id": "s2e18-0015",
+      "speaker": "GEARS",
+      "en": "That's easy for you to say -- your pulleys don't squeak!",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0016",
+      "speaker": "BUMBLEBEE",
+      "en": "Your squeaking's not the problem -- it's your squawking.",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0017",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The Decepticons are attacking a mining camp and we're going to stop them! Autobots... Transform!",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0018",
+      "speaker": "STARSCREAM",
+      "en": "All secure, mighty Megatron. Do I have your permission to terminate these puny creatures?",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0019",
+      "speaker": "MEGATRON",
+      "en": "The humans are of no concern to me...",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0020",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots -- attack!",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0021",
+      "speaker": "MEGATRON",
+      "en": "So... the Autobots have finally arrived!",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0022",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots, regroup! Give up, Megatron! You've lost!",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0023",
+      "speaker": "MEGATRON",
+      "en": "On the contrary... I've just begun to triumph!",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0024",
+      "speaker": "MINERS",
+      "en": "Let's get out of here! This way! No, over here! We're caught in the middle!",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0025",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots, don't fire, we can't endanger these men.",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0026",
+      "speaker": "MEGATRON",
+      "en": "Your pathetic concern for humans demonstrates that you're weak, Optimus Prime. That is why I shall destroy you.",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0027",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Look sharp, Autobots.",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0028",
+      "speaker": "IRONHIDE",
+      "en": "Megatron energized those boulders!",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0029",
+      "speaker": "AUTOBOTS",
+      "en": "Get away!! Look out! Arrggh!",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0030",
+      "speaker": "MEGATRON",
+      "en": "Yes, Skywarp, take him -- he's going to be most valuable! Now Decepticons! Bring me the Autobot, Gears! Prepare to withdraw!",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0031",
+      "speaker": "STARSCREAM",
+      "en": "Just as soon as I melt Gears into a pool of base metal.",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0032",
+      "speaker": "MEGATRON",
+      "en": "Fool! That Autobot is the key to my plan -- a plan which will bring us final victory!",
+      "page": 2
+    },
+    {
+      "id": "s2e18-0033",
+      "speaker": "OPTIMUS PRIME",
+      "en": "They've got Gears!",
+      "page": 3
+    },
+    {
+      "id": "s2e18-0034",
+      "speaker": "MEGATRON",
+      "en": "Behold my creation, the Solar Needle! And you, Autobot, you will help me pierce the fiery heart of the sun and harness its power!",
+      "page": 3
+    },
+    {
+      "id": "s2e18-0035",
+      "speaker": "GEARS",
+      "en": "Aw, go ding your diodes and get defunct, Megatron, I'm not helping you do zilch!",
+      "page": 3
+    },
+    {
+      "id": "s2e18-0036",
+      "speaker": "MEGATRON",
+      "en": "Starscream! Perhaps your null ray will make our guest more cooperative! A secret sensor scan of all the Autobots revealed that you alone have the special circuit I need.",
+      "page": 3
+    },
+    {
+      "id": "s2e18-0037",
+      "speaker": "GEARS",
+      "en": "What happened? I suddenly feel SO... good natured!",
+      "page": 3
+    },
+    {
+      "id": "s2e18-0038",
+      "speaker": "MEGATRON",
+      "en": "Oh, obviously this circuit modulated your personality! But that can wait. Now watch and marvel as I harness the mighty power of the sun!",
+      "page": 3
+    },
+    {
+      "id": "s2e18-0039",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Our first priority is to locate and rescue Gears!",
+      "page": 3
+    },
+    {
+      "id": "s2e18-0040",
+      "speaker": "IRONHIDE",
+      "en": "What's happening?",
+      "page": 3
+    },
+    {
+      "id": "s2e18-0041",
+      "speaker": "BUMBLEBEE",
+      "en": "Solar flares!",
+      "page": 3
+    },
+    {
+      "id": "s2e18-0042",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Secure the base! Megatron is behind this! I'd bet my titanium torsion bars on it!",
+      "page": 3
+    },
+    {
+      "id": "s2e18-0043",
+      "speaker": "MEGATRON",
+      "en": "The ultimate power of the universe is mine! Mine! Mine! Nothing can stand against me!",
+      "page": 3
+    },
+    {
+      "id": "s2e18-0044",
+      "speaker": "STARSCREAM",
+      "en": "Fill the energon cubes, Autobot slave!",
+      "page": 3
+    },
+    {
+      "id": "s2e18-0045",
+      "speaker": "GEARS",
+      "en": "Sure thing, Starscream... Always happy to oblige... But I'm not sure why.",
+      "page": 3
+    },
+    {
+      "id": "s2e18-0046",
+      "speaker": "MEGATRON",
+      "en": "It won't take long for Optimus Prime to find me, and when he does I'll have a shocking surprise ready for him.",
+      "page": 3
+    },
+    {
+      "id": "s2e18-0047",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Teletraan One has confirmed my fears. Someone has tapped into the heart of the Sun, creating a dangerous instability, Unless this process can be stopped the sun will explode in slightly less than two earth hours!",
+      "page": 4
+    },
+    {
+      "id": "s2e18-0048",
+      "speaker": "IRONHIDE",
+      "en": "It's got to be that Decepti-bum, Megatron!",
+      "page": 4
+    },
+    {
+      "id": "s2e18-0049",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Yes, Megatron, I've triangled his location to the geographic center of Africa.",
+      "page": 4
+    },
+    {
+      "id": "s2e18-0050",
+      "speaker": "BUMBLEBEE",
+      "en": "And Gears is there with them!",
+      "page": 4
+    },
+    {
+      "id": "s2e18-0051",
+      "speaker": "IRONHIDE",
+      "en": "Then, what are we waiting for? Let's go!",
+      "page": 4
+    },
+    {
+      "id": "s2e18-0052",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots, transform! Move out!",
+      "page": 4
+    },
+    {
+      "id": "s2e18-0053",
+      "speaker": "STARSCREAM",
+      "en": "What's happening, Megatron? The Earth seems unstable.",
+      "page": 4
+    },
+    {
+      "id": "s2e18-0054",
+      "speaker": "MEGATRON",
+      "en": "Don't worry about things that don't concern you, Starscream. The Autobots are coming -- that is all that matters now!",
+      "page": 4
+    },
+    {
+      "id": "s2e18-0055",
+      "speaker": "JAZZ",
+      "en": "Man, look at that patch of weeds! Unless we get a real bad hedge-clipper, we're going no place.",
+      "page": 4
+    },
+    {
+      "id": "s2e18-0056",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Jazz! Sunstreaker! Laser us a road!",
+      "page": 4
+    },
+    {
+      "id": "s2e18-0057",
+      "speaker": "JAZZ",
+      "en": "Instant Freeway, comin' up!",
+      "page": 4
+    },
+    {
+      "id": "s2e18-0058",
+      "speaker": "GEARS",
+      "en": "He, he he... I should be very angry at you, Megatron -- you are an evil son of a retro-rat... but for some reason, I just can't get too upset.",
+      "page": 4
+    },
+    {
+      "id": "s2e18-0059",
+      "speaker": "STARSCREAM",
+      "en": "Why you little rust bucket, prepare for oblivion!",
+      "page": 4
+    },
+    {
+      "id": "s2e18-0060",
+      "speaker": "MEGATRON",
+      "en": "No!!",
+      "page": 4
+    },
+    {
+      "id": "s2e18-0061",
+      "speaker": "STARSCREAM",
+      "en": "Arrgghh!!!",
+      "page": 4
+    },
+    {
+      "id": "s2e18-0062",
+      "speaker": "MEGATRON",
+      "en": "Fool! You almost destroyed the Solar Needle! One more mistake like that... and I'll permanently deactivate your bio-circuits!",
+      "page": 5
+    },
+    {
+      "id": "s2e18-0063",
+      "speaker": "STARSCREAM",
+      "en": "Quickly, Autobot slave! Fill those energon cubes.",
+      "page": 5
+    },
+    {
+      "id": "s2e18-0064",
+      "speaker": "GEARS",
+      "en": "Hey, hey, hey... no problem, Starscream, I love being a slave Or do I?",
+      "page": 5
+    },
+    {
+      "id": "s2e18-0065",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We've reached our destination!",
+      "page": 5
+    },
+    {
+      "id": "s2e18-0066",
+      "speaker": "RATCHET",
+      "en": "Well, then let's stop gabbing and start blasting!",
+      "page": 5
+    },
+    {
+      "id": "s2e18-0067",
+      "speaker": "BUMBLEBEE",
+      "en": "No, we can't, Gears could get hurt!",
+      "page": 5
+    },
+    {
+      "id": "s2e18-0068",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Bumblebee, if we're to save the sun we've got to take that risk, Autobots... fire!",
+      "page": 5
+    },
+    {
+      "id": "s2e18-0069",
+      "speaker": "IRONHIDE",
+      "en": "It's a reflective energy shield!",
+      "page": 5
+    },
+    {
+      "id": "s2e18-0070",
+      "speaker": "MEGATRON",
+      "en": "It seems the Autobots enjoyed my force-field surprise!",
+      "page": 5
+    },
+    {
+      "id": "s2e18-0071",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We've got to get past Megatron's energy shield before the sun explodes!",
+      "page": 5
+    },
+    {
+      "id": "s2e18-0072",
+      "speaker": "BUMBLEBEE",
+      "en": "But how, Prime? We can't get around 'em and we can't get over 'em.",
+      "page": 5
+    },
+    {
+      "id": "s2e18-0073",
+      "speaker": "OPTIMUS PRIME",
+      "en": "There's one possibility, but it's extremely hazardous... Megatron's force field dome has one weak spot -- the hole through which the sun's energy enters. If we could block that opening...",
+      "page": 5
+    },
+    {
+      "id": "s2e18-0074",
+      "speaker": "RATCHET",
+      "en": "Prime! No one could survive up there, not even you!",
+      "page": 5
+    },
+    {
+      "id": "s2e18-0075",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's the only way to stop Megatron! Stand back!",
+      "page": 5
+    },
+    {
+      "id": "s2e18-0076",
+      "speaker": "IRONHIDE",
+      "en": "No, Prime! I'm more expendable than you! I'll do it.",
+      "page": 5
+    },
+    {
+      "id": "s2e18-0077",
+      "speaker": "CLIFFJUMPER",
+      "en": "Forget it you two! This is my solo...",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0078",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Cliffjumper! No!!",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0079",
+      "speaker": "MEGATRON",
+      "en": "My protective force field is shattered! Decepticons to your stations! Prepare for attack!",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0080",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots... forward!",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0081",
+      "speaker": "AUTOBOTS",
+      "en": "Yeah! Let's go! Come on! What're we waitin' fer?!!",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0082",
+      "speaker": "CLIFFJUMPER",
+      "en": "Uhhh, uhh... Where am I? How'd I get here? What am I doing here?",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0083",
+      "speaker": "RATCHET",
+      "en": "Look, it's Cliffjumper. He made it!",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0084",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Move out! Autobots! Careful! Those energy beams could be lethal!",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0085",
+      "speaker": "SKYWARP",
+      "en": "Oh no you don't... your circuit stays right here.",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0086",
+      "speaker": "BUMBLEBEE",
+      "en": "Gears! Hold on tight, I'm on my way!",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0087",
+      "speaker": "STARSCREAM",
+      "en": "I should have destroyed you when I had the chance! But Megatron can't save you now!",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0088",
+      "speaker": "GEARS",
+      "en": "I really hate to disappoint you, Starscream, but you better look behind you!",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0089",
+      "speaker": "STARSCREAM",
+      "en": "Do you seriously expect me to fall for such a stupid trick.",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0090",
+      "speaker": "SOUNDWAVE",
+      "en": "Laserbeak! Transform! Attack! Ravage! Transform! Attack!",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0091",
+      "speaker": "BUMBLEBEE",
+      "en": "You junkyard reject, outta my way!",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0092",
+      "speaker": "GEARS",
+      "en": "Hey! Thanks for the assist, little buddy! Hey! Isn't this a fun fight?",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0093",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Megatron! You've got to stop this madness! Your Solar Needle is causing the sun to self-destruct.",
+      "page": 6
+    },
+    {
+      "id": "s2e18-0094",
+      "speaker": "MEGATRON",
+      "en": "You expect me to believe you! At last, Prime! This is your finish!",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0095",
+      "speaker": "GEARS",
+      "en": "Prime!!! The energy grid!",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0096",
+      "speaker": "STARSCREAM",
+      "en": "Ahh! Look out!",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0097",
+      "speaker": "MEGATRON",
+      "en": "You'll pay for that, Autobot!",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0098",
+      "speaker": "GEARS",
+      "en": "Ahhhh!",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0099",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Gears!",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0100",
+      "speaker": "MEGATRON",
+      "en": "Hold it, Prime! This encounter is over, Autobots! Throw down your weapons! Do it -- or Optimus Prime will be nothing but a shadow in your memory banks...",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0101",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Don't listen to him! Destroy the Solar Needle!",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0102",
+      "speaker": "MEGATRON",
+      "en": "You've lost, Prime. The universe is mine!",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0103",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Megatron, there won't be any universe, Your Solar Needle is going to make the sun explode in a matter of astro seconds.",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0104",
+      "speaker": "MEGATRON",
+      "en": "I have no time for your fairy tales... Gears!",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0105",
+      "speaker": "GEARS",
+      "en": "How can I help you, Megatron, you rotten hunk of scrap?",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0106",
+      "speaker": "MEGATRON",
+      "en": "I want you to repair the Solar Needle!",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0107",
+      "speaker": "GEARS",
+      "en": "Happy to be of service! I wish I wasn't but I am.",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0108",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Gears! Stop! That's an order!",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0109",
+      "speaker": "MEGATRON",
+      "en": "Gears, I asked you for a favor, you won't disappoint me, will you?",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0110",
+      "speaker": "GEARS",
+      "en": "Well, no... I wouldn't want you to feel bad...",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0111",
+      "speaker": "IRONHIDE",
+      "en": "What did you do to Gears, you monster? You turned him 'nice!'!",
+      "page": 7
+    },
+    {
+      "id": "s2e18-0112",
+      "speaker": "MEGATRON",
+      "en": "A simple case of displaced circuitry. I employed his personality circuit for my purpose, and he has become my slave.",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0113",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Megatron! Time is running out!",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0114",
+      "speaker": "MEGATRON",
+      "en": "Yes! Prime, it is, for you! Decepticons! Prepare to terminate Optimus Prime...",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0115",
+      "speaker": "STARSCREAM",
+      "en": "At last!",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0116",
+      "speaker": "IRONHIDE",
+      "en": "Prime! There must be something you can do!",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0117",
+      "speaker": "OPTIMUS PRIME",
+      "en": "There is... Megatron! Would you give a condemned mechanism one last request!",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0118",
+      "speaker": "MEGATRON",
+      "en": "Yes, but be quick about it!",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0119",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Gears? I wonder if you would do me a favor now?",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0120",
+      "speaker": "GEARS",
+      "en": "I thought you'd never ask!",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0121",
+      "speaker": "MEGATRON",
+      "en": "Gears -- No! No!",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0122",
+      "speaker": "BUMBLEBEE",
+      "en": "Hey, Gears is part of the Autobot team again!",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0123",
+      "speaker": "IRONHIDE",
+      "en": "Now that makes it a whole new ballgame!",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0124",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Megatron is mine! Autobots, go get 'em!",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0125",
+      "speaker": "MEGATRON",
+      "en": "Decepticons Battle Stations! Do you hear me?",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0126",
+      "speaker": "THUNDERCRACKER",
+      "en": "Ooophh!",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0127",
+      "speaker": "STARSCREAM",
+      "en": "This time I shall show you no mercy!",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0128",
+      "speaker": "GEARS",
+      "en": "Right! This time the only thing you're going to show me is... your caboose.",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0129",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage! Laserbeak! Return!",
+      "page": 8
+    },
+    {
+      "id": "s2e18-0130",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Your troops have deserted you, Megatron! Turn off the solar needle!",
+      "page": 9
+    },
+    {
+      "id": "s2e18-0131",
+      "speaker": "MEGATRON",
+      "en": "Never! I'll destroy the Universe first!",
+      "page": 9
+    },
+    {
+      "id": "s2e18-0132",
+      "speaker": "IRONHIDE",
+      "en": "Don't let them get away!",
+      "page": 9
+    },
+    {
+      "id": "s2e18-0133",
+      "speaker": "OPTIMUS PRIME",
+      "en": "There's no time. The sun will explode in less than a minute! Ratchet! Wheeljack! On the double! To restore the Sun's equilibrium you've got to bypass the Solar Needle's memory.",
+      "page": 9
+    },
+    {
+      "id": "s2e18-0134",
+      "speaker": "RATCHET",
+      "en": "Right... all we need to do is disconnect that wire.",
+      "page": 9
+    },
+    {
+      "id": "s2e18-0135",
+      "speaker": "WHEELJACK",
+      "en": "You mean that wire!",
+      "page": 9
+    },
+    {
+      "id": "s2e18-0136",
+      "speaker": "RATCHET",
+      "en": "Aw, you got a blow-out in your binary circuit! It's that one.",
+      "page": 9
+    },
+    {
+      "id": "s2e18-0137",
+      "speaker": "RATCHET/WHEELJACK",
+      "en": "Whoaahh!",
+      "page": 9
+    },
+    {
+      "id": "s2e18-0138",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Keep your fingers crossed.",
+      "page": 9
+    },
+    {
+      "id": "s2e18-0139",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's all over! The sun has been stabilized. All that's left is to destroy Megatron's Solar Needle forever.",
+      "page": 9
+    },
+    {
+      "id": "s2e18-0140",
+      "speaker": "GEARS",
+      "en": "Excuse me, please... I don't want to be pushy, but aren't you forgetting something?",
+      "page": 9
+    },
+    {
+      "id": "s2e18-0141",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Your special circuit card, Gears. Here you are.",
+      "page": 9
+    },
+    {
+      "id": "s2e18-0142",
+      "speaker": "TRAILBREAKER",
+      "en": "Uh... just a minute! We took a vote, and, well, we decided we [like] Gears the way he is now!",
+      "page": 9
+    },
+    {
+      "id": "s2e18-0143",
+      "speaker": "BUMBLEBEE",
+      "en": "Yeah... a real photovoltaic pussycat!",
+      "page": 9
+    },
+    {
+      "id": "s2e18-0144",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I see. Well, as long as you all agree.",
+      "page": 9
+    },
+    {
+      "id": "s2e18-0145",
+      "speaker": "GEARS",
+      "en": "Hey, if you guys don't give me my circuit back I'm gonna start kickin' transistor.",
+      "page": 10
+    },
+    {
+      "id": "s2e18-0146",
+      "speaker": "OPTIMUS PRIME",
+      "en": "All right, Gears, don't get your capacitors in an uproar! There!",
+      "page": 10
+    },
+    {
+      "id": "s2e18-0147",
+      "speaker": "GEARS",
+      "en": "So when do we roll out of here? This jungle humidity is giving me a cramp in my chronometer.",
+      "page": 10
+    },
+    {
+      "id": "s2e18-0148",
+      "speaker": "BUMBLEBEE",
+      "en": "He-he-hey. Now that's our Gears!",
+      "page": 10
+    },
+    {
+      "id": "s2e18-0149",
+      "speaker": "GEARS",
+      "en": "And my pulleys are squeakin' again!",
+      "page": 10
+    },
+    {
+      "id": "s2e18-0150",
+      "speaker": "OPTIMUS PRIME",
+      "en": "All right! Let's blast that Solar Needle and roll out.",
+      "page": 10
+    },
+    {
+      "id": "s2e18-0151",
+      "speaker": "GEARS",
+      "en": "I suppose you want me to do that!",
+      "page": 10
+    },
+    {
+      "id": "s2e18-0152",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Be my guest! We're waiting Gears.",
+      "page": 10
+    },
+    {
+      "id": "s2e18-0153",
+      "speaker": "GEARS",
+      "en": "Okay, but this probably won't work!",
+      "page": 10
+    },
+    {
+      "id": "s2e18-0154",
+      "speaker": "BUMBLEBEE",
+      "en": "Well, Gears, I guess you got a bang out of that, huh?",
+      "page": 10
+    },
+    {
+      "id": "s2e18-0155",
+      "speaker": "GEARS",
+      "en": "Very hilarious, you know what a blast like that does to your sequential cam shaft? I'm talking vibration... and then there's a tremor in my gyroscope too that's making me dizzy, and besides that. Hey! Can't ya even wait for me? Hey, Guys!",
+      "page": 10
+    }
+  ]
+}
