@@ -1,0 +1,45 @@
+/* G1 command-deck framing. Decoration stays outside the English reading surface. */
+:root{--autobot:#c9473e;--decepticon:#7953aa;--energon:#69d2e3;--steel:#b5c4cf;--gold:#e8b55e}
+body{background-color:#edf1f4;background-image:linear-gradient(#29465c05 1px,transparent 1px),linear-gradient(90deg,#29465c05 1px,transparent 1px);background-size:32px 32px}
+.sidebar{background-image:linear-gradient(135deg,#1c354444,transparent 45%),repeating-linear-gradient(0deg,transparent 0 31px,#68869c0a 32px);border-right:2px solid #354450}
+.brand{position:relative;padding-bottom:29px}.brand::after{content:'';position:absolute;bottom:14px;left:9px;right:9px;height:3px;background:linear-gradient(90deg,var(--autobot) 0 35%,#5d6c77 35% 65%,var(--decepticon) 65%)}
+.brand-emblem{filter:drop-shadow(0 0 8px #ec5d4333)}
+.topbar{background:linear-gradient(180deg,#fff,#edf1f4);border-bottom:3px solid #becbd3;box-shadow:0 3px 0 #fff8}
+.topbar-left::after{content:'G1';font:700 14px var(--mono);color:#6c5351;border:1px solid #bdc8ce;border-bottom:2px solid var(--autobot);padding:4px 6px;border-radius:2px}
+main{padding-top:28px}
+.episode-header{padding:25px 29px 26px;background:linear-gradient(113deg,#182733 0%,#263849 60%,#243244 100%);border:1px solid #465a6c;border-radius:3px 15px 3px 15px;margin-bottom:24px;color:#fff;box-shadow:inset 0 1px 0 #9eb5c330,0 6px 15px #1530440c;isolation:isolate}
+.episode-header::before{content:'';position:absolute;inset:0;background-image:linear-gradient(#8eb8cf09 1px,transparent 1px),linear-gradient(90deg,#8eb8cf09 1px,transparent 1px);background-size:24px 24px;z-index:-1}
+.episode-header::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,var(--autobot) 0 34%,#8799a3 34% 66%,var(--decepticon) 66%);z-index:-1}
+.g1-masthead{display:flex;align-items:center;gap:12px;margin-bottom:21px;position:relative;z-index:1}
+.g1-wordmark{font:800 clamp(25px,3vw,38px)/1 var(--display);letter-spacing:.045em;color:#ecf3f8;text-shadow:0 2px 0 #8797a5,0 4px 0 #091923;transform:skew(-6deg);display:inline-block}
+.g1-edition{font:600 12px/1.25 var(--mono);letter-spacing:.08em;color:#e8b55e;border:1px solid #947340;background:#171f29;padding:5px 7px;transform:skew(-6deg)}
+.g1-edition small{font-size:10px;display:block;color:#b9a17c}
+.episode-kicker{color:#acc0ce;letter-spacing:.08em}.archive-tag{color:#aec2cf;border-color:#667c8d;background:#12212b66}
+.episode-header h1{font-size:clamp(32px,3.1vw,44px);padding-right:100px;margin:14px 0 11px;max-width:900px}
+.episode-meta{color:#bdcbd6}.episode-meta button{color:#f7c392}.episode-progress{background:#415463;width:195px}.episode-progress i{background:linear-gradient(90deg,#e4574b,#f1a26d)}
+.header-art{display:none}
+.faction-rails{position:absolute;right:25px;top:41px;display:flex;align-items:center;gap:9px;pointer-events:none;opacity:.85}
+.faction-rails>span{display:flex;align-items:center;justify-content:center;width:63px;height:72px;background:#12202b;border:1px solid #596d7c;clip-path:polygon(0 0,80% 0,100% 20%,100% 100%,20% 100%,0 80%)}
+.faction-rails>span:first-child{color:#ee7665}.faction-rails>span:last-child{color:#ad8bdd}.faction-rails .faction-emblem{width:40px;height:45px}
+.faction-rails b{font:500 12px var(--mono);color:#6c8397}
+.faction-emblem{width:28px;height:28px;fill:currentColor;flex:none}.faction-emblem .cutout{fill:var(--emblem-bg,#14242f)}
+.reader-panel{border-color:#bdcbd5;border-radius:3px 12px 3px 12px;box-shadow:0 6px 20px #142d4008}
+.reader-panel-heading{background:#21333f;color:#f4f7fa;border-bottom:3px solid #bc5147;position:relative;padding-top:18px;padding-bottom:18px}
+.reader-panel-heading .panel-overline{color:#a4c7d7;font-size:12px}.reader-panel-heading h2{font-size:18px}
+.reader-panel-heading .text-button{color:#c5d4df;border:1px solid #5c7382;border-radius:3px}.reader-panel-heading .text-button[aria-pressed=true]{color:#ffe1c5;background:#764b3f;border-color:#c08973}
+.line-row{border-left:3px solid transparent}.line-row:has(.speaker-tag.decepticon){border-left-color:#7953aa40}.line-row:has(.speaker-tag.autobot){border-left-color:#ca4c3f40}.line-row.selected{box-shadow:none;border-left-color:#3787aa;background:#f7fafc}
+.speaker-tag{gap:9px;font-size:13px;letter-spacing:.025em}.speaker-tag::before{display:none}.speaker-identity{display:inline-flex;align-items:center;gap:11px;min-width:0}.speaker-identity>[lang=en]{min-width:0;overflow-wrap:anywhere}.speaker-tag .line-number{margin-left:4px;color:#8596a3}
+.character-avatar{width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 40px;border-radius:5px;border:1px solid #aebbc7;border-bottom:3px solid currentColor;background:#1c2b38;overflow:hidden;color:var(--autobot);box-shadow:inset 0 0 0 2px #ffffff12;--emblem-bg:#1c2b38;contain:paint}
+.character-avatar{position:relative}.character-avatar img{display:block;position:absolute;max-width:none;object-fit:fill}.character-avatar.decepticon{color:var(--decepticon)}.character-avatar.human{color:#4384a2}.character-avatar.computer{color:#db9d41}.character-avatar.narrator{color:#8ba5b7}.character-avatar .faction-emblem{width:25px;height:25px}
+.line-top{margin-bottom:9px;min-height:40px;flex-wrap:nowrap}.speaker-tag{min-width:0}.line-actions{flex:none}.line-actions button{height:34px;min-width:34px}.line-actions button:hover{background:#e4edf3}
+.line-body{font-size:21px;line-height:1.9}.lexicon-panel{border-radius:3px 12px 3px 12px;border-color:#b6c8d4}.lexicon-heading{background:#243a49;color:#d4e3ec;border-bottom:3px solid #6babc3}.lexicon-heading .panel-overline,.lexicon-chip{color:#b1cbd9}
+.mission-note{background:#1e3240;color:#b2c9d8;border:1px solid #506c7e;border-radius:3px 12px 3px 12px;padding:21px}.mission-note .panel-overline{color:#98c9dc;font-size:11px}.mission-note p{color:#edf3f8;font-size:24px}.mission-note small{color:#b3c6d4}.note-corner{border-color:#64849855}.note-corner::after{border-color:#64849855}
+.mission-factions{display:flex;gap:16px;padding-bottom:15px;margin-bottom:17px;border-bottom:1px solid #527081}.mission-factions span{display:flex;gap:7px;align-items:center;font:500 11px var(--mono)}.mission-factions span:first-child{color:#f28a78}.mission-factions span:last-child{color:#b699df}.mission-factions .faction-emblem{width:23px;height:25px;--emblem-bg:#1e3240}
+.episode-link.active{background:#293b48;clip-path:polygon(0 0,94% 0,100% 16%,100% 100%,0 100%)}
+.mode-tabs{border-radius:3px;background:#dce4ea;border-color:#bccbd5}.mode-tabs button{border-radius:2px}.mode-tabs button.active{border-bottom:2px solid var(--autobot);padding-bottom:7px}
+.practice-card .speaker-tag{font-size:14px}.main-footer{border-top:2px solid #becbd5;color:#6c8292}.main-footer>span:first-child{color:#547184}
+@media(min-width:1600px){main{padding-top:32px}.line-body{font-size:23px}}
+@media(max-width:1200px){.faction-rails{right:20px;top:38px}.faction-rails>span{width:49px;height:59px}.faction-rails .faction-emblem{width:32px;height:37px}.episode-header h1{padding-right:55px}.mission-factions{flex-wrap:wrap;gap:9px}.mission-factions span{font-size:10px}}
+@media(max-width:980px){.episode-header h1{padding-right:65px}.lexicon-panel.has-word{border-top:3px solid #6ba9c3}.lexicon-heading{padding:11px 17px}}
+@media(max-width:700px){main{padding-top:18px}.topbar-left::after{display:none}.episode-header{padding:20px 18px 22px;margin-bottom:20px;border-radius:3px 12px 3px 12px}.g1-masthead{margin-bottom:19px;gap:9px}.g1-wordmark{font-size:29px}.g1-edition{font-size:11px;padding:4px 5px}.g1-edition small{font-size:9px}.faction-rails{top:auto;bottom:20px;right:14px;gap:6px;opacity:.75}.faction-rails>span{width:24px;height:29px;border:0;background:transparent}.faction-rails .faction-emblem{width:23px;height:26px}.faction-rails b{display:none}.episode-header h1{font-size:34px;padding-right:0;line-height:1.12;margin-top:12px}.episode-meta{font-size:12px;display:flex;flex-wrap:wrap;gap:7px}.episode-meta button{font-size:12px}.episode-progress{width:155px}.episode-kicker{font-size:10px}.reader-panel-heading{padding:16px 15px}.reader-panel-heading .panel-overline{font-size:11px}.line-row{padding:19px 14px 22px}.speaker-tag,.practice-card .speaker-tag{font-size:12px;gap:6px}.speaker-identity{gap:8px}.character-avatar{width:34px;height:34px;flex-basis:34px;border-bottom-width:2px}.character-avatar .faction-emblem{width:23px;height:23px}.speaker-tag .line-number{font-size:11px;margin-left:0}.line-top{min-height:34px;gap:5px}.line-actions button{min-width:30px;height:34px}.line-actions svg{width:15px;height:15px}.line-body{font-size:20px}.practice-card{padding:20px 14px}.practice-card .line-top{margin-bottom:14px}.lexicon-heading{padding:10px 16px}.main-footer{font-size:12px}.main-footer>span:first-child{font-size:11px}}
+@media(max-width:370px){.line-top{flex-wrap:wrap}.g1-wordmark{font-size:25px}.line-actions{margin-left:auto}.speaker-tag{max-width:100%}}

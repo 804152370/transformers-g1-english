@@ -1,0 +1,1005 @@
+{
+  "id": "s1e16",
+  "number": 16,
+  "title": "Heavy Metal War",
+  "lines": 129,
+  "pages": 24,
+  "file": "data/episodes/s1e16.json",
+  "source": "16 Heavy Metal War (The Heavy Metal War) - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "16 Heavy Metal War (The Heavy Metal War) - Dialogue script.pdf",
+      "bytes": 1107988,
+      "sha256": "e906dfc8528cc724202719fee3e9e900ed2ee799b1d779e947633720cdf23fc7",
+      "role": "dialogue"
+    },
+    {
+      "filename": "16 Heavy Metal War (The Heavy Metal War) - Full Script.pdf",
+      "bytes": 19756808,
+      "sha256": "e2dba3f54879f2574270fbd8500ebba36cdcd5c8d36ea2f9c6c4a4036f5320bc",
+      "role": "full-script-reference"
+    }
+  ],
+  "extraction": "tesseract-english",
+  "dialogue": [
+    {
+      "id": "s1e16-0001",
+      "speaker": "FOREMAN",
+      "en": "So far, we're right on schedule. (VO) Pretty soon these energy- discs will start tapping power from the Earth's magnetic field and we'll have all the heat electricity we need. Hey, I didn't send for more equipment...! (astounded, worried) Did ya' hear me?!! I said..! Why there's nobody driving!!",
+      "page": 2
+    },
+    {
+      "id": "s1e16-0002",
+      "speaker": "SCRAPPER",
+      "en": "(VO) Right! No one drives stupid human! We are the Constructicons! We drive ourselves",
+      "page": 2
+    },
+    {
+      "id": "s1e16-0003",
+      "speaker": "FOREMAN",
+      "en": "(shout) They're stealing the energy disc! Stop 'em! (enraged) They got the power- converter, too Help! Police!!",
+      "page": 2
+    },
+    {
+      "id": "s1e16-0004",
+      "speaker": "SCRAPPER",
+      "en": "We have what we came for Contructicons --TRANSFORM! ! ! {loud, booming voice) Foolish man of flesh! If you interfere with us -- you will be terminated! We return to our master -- Megatron!",
+      "page": 3
+    },
+    {
+      "id": "s1e16-0005",
+      "speaker": "MEGATRON",
+      "en": "My Contructicons have returned to temporary base right on schedule. They were worth the time we spent building them in these caverns.",
+      "page": 3
+    },
+    {
+      "id": "s1e16-0006",
+      "speaker": "STARSCREAM",
+      "en": "That remains to be seen, oh mighty Megatron!",
+      "page": 3
+    },
+    {
+      "id": "s1e16-0007",
+      "speaker": "MEGATRON",
+      "en": "Scrapper -- Report!",
+      "page": 3,
+      "sourceSpeaker": "MEGARTON"
+    },
+    {
+      "id": "s1e16-0008",
+      "speaker": "SCRAPPER",
+      "en": "All present or accounted for, noble leader! Scavenger! Mixmaster..Long Haul..Bonecrusher! Hook! and myself!",
+      "page": 3
+    },
+    {
+      "id": "s1e16-0009",
+      "speaker": "MEGATRON",
+      "en": "(VO) You have the energy-disc components? Excellent, Scrapper Unload and attach them to your new invention at once!",
+      "page": 4
+    },
+    {
+      "id": "s1e16-0010",
+      "speaker": "SCRAPPER",
+      "en": "(respectfully) I am honored to serve, Megatron. (with authority) Interlock' the components and synchronize pulse linkage.",
+      "page": 4
+    },
+    {
+      "id": "s1e16-0011",
+      "speaker": "MEGATRON",
+      "en": "Soon, Starscream, soon, invention will give me the power to defeat the Autobots once and for all.",
+      "page": 4
+    },
+    {
+      "id": "s1e16-0012",
+      "speaker": "STARSCREAM",
+      "en": "(sarcastically) Forgive me, but I believe your boast sounds vaguely familiar.",
+      "page": 4
+    },
+    {
+      "id": "s1e16-0013",
+      "speaker": "MEGATRON",
+      "en": "We failed before through no fault of mine! But this time, I shall not be denied. This device will enable me to strike at the Autobots through Optimus Prime's only weakness...! His overdeveloped sense of honor! (evil laugh)",
+      "page": 4
+    },
+    {
+      "id": "s1e16-0014",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) You've got us curious, Wheeljack. What's your big surprise? And what does it have to do with -- the Dinobots?",
+      "page": 5
+    },
+    {
+      "id": "s1e16-0015",
+      "speaker": "WHEELJACK",
+      "en": "Well, Optimus Prime, fellow Autobots, human friends Spike, Sparkplug and Chip",
+      "page": 5
+    },
+    {
+      "id": "s1e16-0016",
+      "speaker": "IRONHIDE",
+      "en": "Oh, get on with it Wheeljack! You take longer to say something than a mechano-mouth with the glitch!",
+      "page": 5
+    },
+    {
+      "id": "s1e16-0017",
+      "speaker": "WHEELJACK",
+      "en": "Uh, yes! As you know, the Dinobots have always been unpredicatable... kind of clumsy sometimes. But, I've been reprogramming them! so just watch!",
+      "page": 5
+    },
+    {
+      "id": "s1e16-0018",
+      "speaker": "SLAG",
+      "en": "(FIRE BREATH)",
+      "page": 5
+    },
+    {
+      "id": "s1e16-0019",
+      "speaker": "GRIMLOCK",
+      "en": "(SNIF SNIF SNIF! CHOMP! CONSUME! )",
+      "page": 5
+    },
+    {
+      "id": "s1e16-0020",
+      "speaker": "IRONHIDE",
+      "en": "Big deal. So now we got us a Dinobot baseball team that eats the ball!",
+      "page": 5,
+      "sourceSpeaker": "TRONHIDE"
+    },
+    {
+      "id": "s1e16-0021",
+      "speaker": "SPARKPLUG",
+      "en": "Can you make out how many, Spike?",
+      "page": 6
+    },
+    {
+      "id": "s1e16-0022",
+      "speaker": "SPIKE",
+      "en": "Looks like just one, Dad-- One's one too many when it's Megatron!",
+      "page": 6
+    },
+    {
+      "id": "s1e16-0023",
+      "speaker": "BUMBLEBEE",
+      "en": "You heard Optimus Let's go!",
+      "page": 6
+    },
+    {
+      "id": "s1e16-0024",
+      "speaker": "WHEELJACK",
+      "en": "Let's see how he likes my new Shock-blast-cannon! That's a shock all right...!",
+      "page": 6
+    },
+    {
+      "id": "s1e16-0025",
+      "speaker": "IRONHIDE",
+      "en": "Too much lip, Wheeljack -- not enough action!",
+      "page": 6
+    },
+    {
+      "id": "s1e16-0026",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Since when have you decided to make yourself a target without fighting back, Magatron?",
+      "page": 6
+    },
+    {
+      "id": "s1e16-0027",
+      "speaker": "MEGATRON",
+      "en": "I have come to talk -- not fight Optimus Prime!",
+      "page": 6
+    },
+    {
+      "id": "s1e16-0028",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots -- hold your fire!",
+      "page": 6
+    },
+    {
+      "id": "s1e16-0029",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Very well. Speak, Megatron...",
+      "page": 6
+    },
+    {
+      "id": "s1e16-0030",
+      "speaker": "MEGATRON",
+      "en": "I come about a matter of Cyberton Optimus Prime. Our war has gone on for millions of years.. Decepticons fighting Autobots... with no end or victory in sight.",
+      "page": 7
+    },
+    {
+      "id": "s1e16-0031",
+      "speaker": "OPTIMUS PRIME",
+      "en": "A sad but unavoidable truth so long as you seek to dominate the Universe.",
+      "page": 7
+    },
+    {
+      "id": "s1e16-0032",
+      "speaker": "MEGATRON",
+      "en": "(vO) But Cybertron Law may provide a solution to our seeming dilemna. I refer to the age old code of combat in which opposing leaders-- you and I, Optimus Prime -- my do battle. The loser must exile himself and his army to deep space for eternity -- The winner may where her choses. Do you have the courage for that?",
+      "page": 7
+    },
+    {
+      "id": "s1e16-0033",
+      "speaker": "CLIFFJUMPER",
+      "en": "I don't trust him, Optimus",
+      "page": 7
+    },
+    {
+      "id": "s1e16-0034",
+      "speaker": "WHEELJACK",
+      "en": "But it would end the war",
+      "page": 8
+    },
+    {
+      "id": "s1e16-0035",
+      "speaker": "IRONHIDE",
+      "en": "And you can take him, Optimus. You're the best.",
+      "page": 8
+    },
+    {
+      "id": "s1e16-0036",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Also, it is the law of our native planet. Very well. I accept the challenge.",
+      "page": 8
+    },
+    {
+      "id": "s1e16-0037",
+      "speaker": "MEGATRON",
+      "en": "Somehow I felt you would Optimus Prime...You have such a strong sense of honor! Your invention is completed, Scraper. And we are ready. (VO) Then proceed the strength-transfer",
+      "page": 8
+    },
+    {
+      "id": "s1e16-0038",
+      "speaker": "SCRAPPER",
+      "en": "(eager to please) As you order, Master Magatron. Now Decepticons. of you must contribute a power chip rectifier to the exchange furnace...",
+      "page": 8
+    },
+    {
+      "id": "s1e16-0039",
+      "speaker": "STARSCREAM",
+      "en": "But, I need my power chip rectifier Besides, the Cybertron code of combat requires each warrior to fight as he is -- without additional reinforcement! (slyly, mocking) You wouldn't want to cheat, would you, Megatron?",
+      "page": 9
+    },
+    {
+      "id": "s1e16-0040",
+      "speaker": "MEGATRON",
+      "en": "(thundering) I will win by any means and at any cost -- even if it means terminating you Starscream!",
+      "page": 9
+    },
+    {
+      "id": "s1e16-0041",
+      "speaker": "STARSCREAM",
+      "en": "I was only raising a legal point",
+      "page": 9
+    },
+    {
+      "id": "s1e16-0042",
+      "speaker": "MEGATRON",
+      "en": "I'm not concerned with technical- ities -- only victory interests me!",
+      "page": 9
+    },
+    {
+      "id": "s1e16-0043",
+      "speaker": "SCRAPPER",
+      "en": "The critical temperature has been achieved, Megatron.",
+      "page": 9
+    },
+    {
+      "id": "s1e16-0044",
+      "speaker": "MEGATRON",
+      "en": "(hooking himself to the device via cables, etc.) Then let the strength-transfer begin! (maniacally) Yes, more! More! Give me all your power! All!! (triumphantly) The strength transfer is a success! I now possess all your powers in addition to my own! Optimus Prime and the Autobots are finished! (laughs) I now have the strength of all my Decepticons --",
+      "page": 10
+    },
+    {
+      "id": "s1e16-0045",
+      "speaker": "STARSCREAM",
+      "en": "The Autobots' computer, Teletraan I. If it detects your deception, it will alert Optimus Prime. It",
+      "page": 10
+    },
+    {
+      "id": "s1e16-0046",
+      "speaker": "MEGATRON",
+      "en": "(cutting Starscream off) It won't!!! (confidently) Scrapper -- you and the others have your orders...Constructicons -- TRANSFORM! While all the Autobots are assembled to watch my combat with Optimus Prime. My Constructicons will tunnel their way beneath those headquarters Then enter the control room -- and destroy Teletraan I Optimus Prime won't know what hit (laughter) continues to echo through the caverns",
+      "page": 11
+    },
+    {
+      "id": "s1e16-0047",
+      "speaker": "SPIKE",
+      "en": "(VO) (worried) I'm still not crazy about this combat deal, Optimus...We all know how tricky Megatron can be. I mean, they don't call those creeps Decepticons nothing!",
+      "page": 11
+    },
+    {
+      "id": "s1e16-0048",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The code specifies a fair battle, Spike. Under those rules, I'm confidant I can beat Megatron.",
+      "page": 12
+    },
+    {
+      "id": "s1e16-0049",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Besides, if he does not abide by the rules, Teletraan I will tell us the time for the battle approaches. Autobots... TRANSFORM!! ROLL OUT!!",
+      "page": 12
+    },
+    {
+      "id": "s1e16-0050",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Autobots, -- TRANSFORM!",
+      "page": 12
+    },
+    {
+      "id": "s1e16-0051",
+      "speaker": "IRONHIDE",
+      "en": "Okay, we're here. Where's the opposition?",
+      "page": 12
+    },
+    {
+      "id": "s1e16-0052",
+      "speaker": "CHIP CHASE",
+      "en": "(amused) That answers your question? Ironhide?!",
+      "page": 12,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e16-0053",
+      "speaker": "MEGATRON",
+      "en": "Hail, Optimus Prime -- And welcome to defeat!",
+      "page": 12
+    },
+    {
+      "id": "s1e16-0054",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Defeat, Megatron? But our battle has not yet begun!",
+      "page": 12
+    },
+    {
+      "id": "s1e16-0055",
+      "speaker": "MEGATRON",
+      "en": "As soon as our respective armies their places, we shall correct oversight!",
+      "page": 13
+    },
+    {
+      "id": "s1e16-0056",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Remember the Law, Megatron ~- this battle is between you and me-- alone and unaided!",
+      "page": 13
+    },
+    {
+      "id": "s1e16-0057",
+      "speaker": "CHIP CHASE",
+      "en": "Doesn't this remind you of the gladiatorial combats in Ancient Rome?",
+      "page": 13,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e16-0058",
+      "speaker": "IRONHIDE",
+      "en": "Maybe it would if I knew what you were talkin' about!",
+      "page": 13
+    },
+    {
+      "id": "s1e16-0059",
+      "speaker": "SPIKE",
+      "en": "It's Earth history - Ironhide skip it!",
+      "page": 13
+    },
+    {
+      "id": "s1e16-0060",
+      "speaker": "OPTIMUS PRIME",
+      "en": "One to one combat, Megatron!",
+      "page": 13
+    },
+    {
+      "id": "s1e16-0061",
+      "speaker": "MEGATRON",
+      "en": "With the vanquished and his army exiled to deep space forever!",
+      "page": 13
+    },
+    {
+      "id": "s1e16-0062",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Never knew he was that strong!",
+      "page": 13
+    },
+    {
+      "id": "s1e16-0063",
+      "speaker": "MEGATRON",
+      "en": "You were good, Optimus Prime but not good enough to fight Megatron! And so, the battle ends! (VO) (truimphant) It is over! Optimus Prime has been defeated All Autobots must exile themselves to deepest space!",
+      "page": 14
+    },
+    {
+      "id": "s1e16-0064",
+      "speaker": "SPIKE",
+      "en": "No, I can't believe it",
+      "page": 14
+    },
+    {
+      "id": "s1e16-0065",
+      "speaker": "CHIP CHASE",
+      "en": "Optimus Prime -- Beaten by Megatron!",
+      "page": 14,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e16-0066",
+      "speaker": "RATCHET",
+      "en": "(to Wheeljack) Prime's gonna need repairs, Wheeljack!",
+      "page": 14
+    },
+    {
+      "id": "s1e16-0067",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) (moans weakly)",
+      "page": 14
+    },
+    {
+      "id": "s1e16-0068",
+      "speaker": "SPIKE",
+      "en": "He's still functional -- but barely!",
+      "page": 14
+    },
+    {
+      "id": "s1e16-0069",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(weakly) My fault...underestimated. -Megatron. Never suspected...he had so many powers...I was not prepared.",
+      "page": 14
+    },
+    {
+      "id": "s1e16-0070",
+      "speaker": "SCAVENGER",
+      "en": "(VO) Gravedigger -- I'm picking up computer signals from above! We're directly under Teletraan I!",
+      "page": 15
+    },
+    {
+      "id": "s1e16-0071",
+      "speaker": "AUTOBOTS",
+      "en": "(ad-libbed shouts of encouragement: \"Optimus Prime!\" \"Get Up, Optimus!\" \"You can beat him, Optimus! etc.)",
+      "page": 15
+    },
+    {
+      "id": "s1e16-0072",
+      "speaker": "IRONHIDE",
+      "en": "(VO) Way to go, Prime! You're not down yet!! Prime's thoughts! Just like Soundwave!",
+      "page": 15,
+      "sourceSpeaker": "IROHNIDE"
+    },
+    {
+      "id": "s1e16-0073",
+      "speaker": "MEGATRON",
+      "en": "(laughing) You cannot blast what you cannot see! Nor, what you cannot hear! (laughs)",
+      "page": 15
+    },
+    {
+      "id": "s1e16-0074",
+      "speaker": "STARSCREAM",
+      "en": "Reflector and Thundercracker must be proud. Or rather their power chip rectifiers must be!",
+      "page": 15
+    },
+    {
+      "id": "s1e16-0075",
+      "speaker": "STARSCREAM",
+      "en": "(sotto) My power chip give him the use of my cluster bombs..!",
+      "page": 16
+    },
+    {
+      "id": "s1e16-0076",
+      "speaker": "SPIKE",
+      "en": "Awwright, Optimus Zap 'im good!",
+      "page": 16
+    },
+    {
+      "id": "s1e16-0077",
+      "speaker": "CHIP CHASE",
+      "en": "Give it to 'em!",
+      "page": 16,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e16-0078",
+      "speaker": "SPARKPLUG",
+      "en": "Go, Optimus!!",
+      "page": 16
+    },
+    {
+      "id": "s1e16-0079",
+      "speaker": "STARSCREAM",
+      "en": "...And the use of my null-ray too!",
+      "page": 16
+    },
+    {
+      "id": "s1e16-0080",
+      "speaker": "SKYWARP",
+      "en": "You should see me do that when I've got my power chip!",
+      "page": 16
+    },
+    {
+      "id": "s1e16-0081",
+      "speaker": "SPIKE",
+      "en": "(VO) Optimus, behind you!",
+      "page": 16
+    },
+    {
+      "id": "s1e16-0082",
+      "speaker": "SCRAPPER",
+      "en": "(VO) Careful, Scrounge! This volcano isn't inactive!",
+      "page": 16
+    },
+    {
+      "id": "s1e16-0083",
+      "speaker": "IRONHIDE",
+      "en": "(angry We'll, I'm prepared...to knock these Decepti-bums all the way back to Cybertron!",
+      "page": 17,
+      "sourceSpeaker": "ITRONHIDE"
+    },
+    {
+      "id": "s1e16-0084",
+      "speaker": "AUTOBOTS",
+      "en": "(ad-libs of agreement: \"Yeah! \"Let's fight!, \"Let's blast those Decepticons!\", \"C'mon, let's go 'em!\", etc.)",
+      "page": 17
+    },
+    {
+      "id": "s1e16-0085",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) No! Megatron has beaten me according to Cyberton Law. To violate that law...would destroy our honor. We will comply...and leave this Earth...forever.",
+      "page": 17
+    },
+    {
+      "id": "s1e16-0086",
+      "speaker": "AUTOBOTS",
+      "en": "(Dissappointed Wallah)",
+      "page": 17
+    },
+    {
+      "id": "s1e16-0087",
+      "speaker": "IRONHIDE",
+      "en": "As you command, Optimus!",
+      "page": 17
+    },
+    {
+      "id": "s1e16-0088",
+      "speaker": "RATCHET",
+      "en": "We'll need Teletraan- I to diagnose all his damage.",
+      "page": 17
+    },
+    {
+      "id": "s1e16-0089",
+      "speaker": "WHEELJACK",
+      "en": "Optimus -- can you transform?",
+      "page": 17
+    },
+    {
+      "id": "s1e16-0090",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'll...try!!",
+      "page": 17
+    },
+    {
+      "id": "s1e16-0091",
+      "speaker": "SNARL",
+      "en": "Not see again either, because we Dino-mite them to pieces!",
+      "page": 18
+    },
+    {
+      "id": "s1e16-0092",
+      "speaker": "SLAG",
+      "en": "(complaining) Dinobots! No fooling around!",
+      "page": 18
+    },
+    {
+      "id": "s1e16-0093",
+      "speaker": "GRIMLOCK",
+      "en": "(to the others) Right Dinobots-- TRANSFORM!",
+      "page": 18
+    },
+    {
+      "id": "s1e16-0094",
+      "speaker": "HOOK",
+      "en": "It's bad news, Scrapper! They've brought out the heavy artillery!",
+      "page": 18
+    },
+    {
+      "id": "s1e16-0095",
+      "speaker": "SCRAPPER",
+      "en": "Then it's time we did the same-- heavier! Constructicons. -TRANSFORM!...phase one! Now TRANSFORM...phase two!!!",
+      "page": 18
+    },
+    {
+      "id": "s1e16-0096",
+      "speaker": "DEVASTATOR",
+      "en": "(booming voice comprised of the voices of all six individual Constructicons speaking together) Prepare to meet your doom! Nothing can withstand the might of... Devastator!",
+      "page": 19
+    },
+    {
+      "id": "s1e16-0097",
+      "speaker": "SPIKE",
+      "en": "Hey--check that out! What is it?",
+      "page": 19
+    },
+    {
+      "id": "s1e16-0098",
+      "speaker": "GRIMLOCK",
+      "en": "(roars angrily)",
+      "page": 19
+    },
+    {
+      "id": "s1e16-0099",
+      "speaker": "IRONHIDE",
+      "en": "(vO) We gotta help.",
+      "page": 19,
+      "sourceSpeaker": "ITRONHIDE"
+    },
+    {
+      "id": "s1e16-0100",
+      "speaker": "OPTIMUS PRIME",
+      "en": "No, Ironhide! Remember the Law!!",
+      "page": 19
+    },
+    {
+      "id": "s1e16-0101",
+      "speaker": "SWOOP",
+      "en": "(shriek)",
+      "page": 19
+    },
+    {
+      "id": "s1e16-0102",
+      "speaker": "IRONHIDE",
+      "en": "Uh, sorry about that.",
+      "page": 19
+    },
+    {
+      "id": "s1e16-0103",
+      "speaker": "RATCHET",
+      "en": "There! Optimus is a good as the day he rolled off the mechanico line. Better even.",
+      "page": 19
+    },
+    {
+      "id": "s1e16-0104",
+      "speaker": "WHEELJACK",
+      "en": "I still don't understand where Megatron got enough strength to whip him!",
+      "page": 20
+    },
+    {
+      "id": "s1e16-0105",
+      "speaker": "CHIP CHASE",
+      "en": "I do! I just had Teletraan-I do an energy-scan on Optimus' damaged parts, and -- see for yourselves!",
+      "page": 20,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e16-0106",
+      "speaker": "WHEELJACK",
+      "en": "(VO) Of course! Somehow Megatron used the powers of all the other Decepticons!",
+      "page": 20
+    },
+    {
+      "id": "s1e16-0107",
+      "speaker": "IRONHIDE",
+      "en": "Then Megatron cheated! And we ignore the agreement with him! Right, Optimus--?",
+      "page": 20
+    },
+    {
+      "id": "s1e16-0108",
+      "speaker": "OPTIMUS PRIME",
+      "en": "That is Affirmative! Autobots! The time has come to fight back!!",
+      "page": 20,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e16-0109",
+      "speaker": "HUMANS",
+      "en": "(ad-libbed cheers, shouts, battle hoots, etc.)",
+      "page": 20
+    },
+    {
+      "id": "s1e16-0110",
+      "speaker": "HUFFER",
+      "en": "Maybe I can help Optimus save some of his strength on the way back. (VO) Let me take that load, Optimus!",
+      "page": 21
+    },
+    {
+      "id": "s1e16-0111",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) You are a true friend, Huffer. Autobots...roll out! Prehaps for the last time.",
+      "page": 21,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e16-0112",
+      "speaker": "MEGATRON",
+      "en": "We will accompany them back to their headquarters -- to make certain \"noble\" Optimus Prime keeps his word.",
+      "page": 21
+    },
+    {
+      "id": "s1e16-0113",
+      "speaker": "SCAVENGER",
+      "en": "(VO) Now! The Autobot computer Teletraan I, is just beyond this cavern ceiling!",
+      "page": 21
+    },
+    {
+      "id": "s1e16-0114",
+      "speaker": "SCRAPPER",
+      "en": "(VO) We'll have to blast through! Mixmaster! We need acid!",
+      "page": 21
+    },
+    {
+      "id": "s1e16-0115",
+      "speaker": "MIXMASTER",
+      "en": "(VO) Okay, let's mix up some H2SO4 with..., or was that HCL with...? Oh, I know! I'll combine of each of the stronger acids...",
+      "page": 22
+    },
+    {
+      "id": "s1e16-0116",
+      "speaker": "GRIMLOCK",
+      "en": "Teletraan-I calls. Dinobots respond.",
+      "page": 22
+    },
+    {
+      "id": "s1e16-0117",
+      "speaker": "SCRAPPER",
+      "en": "There's Teletraan-I! For Megatron, destroy it!",
+      "page": 22
+    },
+    {
+      "id": "s1e16-0118",
+      "speaker": "GRIMLOCK",
+      "en": "(VO) No destroy Teletraan-I! Dinobots destroy you!",
+      "page": 22
+    },
+    {
+      "id": "s1e16-0119",
+      "speaker": "SLUDGE",
+      "en": "Sludge not see these Decepticons before!",
+      "page": 22
+    },
+    {
+      "id": "s1e16-0120",
+      "speaker": "DEVASTATOR",
+      "en": "(all six voices as one) Nothing defeats...the Devastator! Nothing!!",
+      "page": 23
+    },
+    {
+      "id": "s1e16-0121",
+      "speaker": "GIANT AUTOBOT",
+      "en": "(VO) (booming, mocking, echoing voice) Nothing, little one?! (laughs) What would you say about me?! (laughs)",
+      "page": 23
+    },
+    {
+      "id": "s1e16-0122",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Now, before he realizes what is happening.",
+      "page": 23
+    },
+    {
+      "id": "s1e16-0123",
+      "speaker": "MEGATRON",
+      "en": "(angry) The giant Autobot was a holographic illusion! It wasn't real!!",
+      "page": 23
+    },
+    {
+      "id": "s1e16-0124",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) No! -- But we are!",
+      "page": 23,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e16-0125",
+      "speaker": "IRONHIDE",
+      "en": "Nail 'em, guys! Turn 'em to scrap!",
+      "page": 23
+    },
+    {
+      "id": "s1e16-0126",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) No, Megatron -- you will not have to fight all Autobot powers at once--just me! It is ended..",
+      "page": 23,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e16-0129",
+      "speaker": "SPIKE",
+      "en": "It is really over, Optimus? I mean, have we seen the end of this war -- forever?",
+      "page": 23
+    },
+    {
+      "id": "s1e16-0127",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Who can say, Spike? In this vast universe -- is anything truly.. \"forever\"?",
+      "page": 24,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e16-0128",
+      "speaker": "MEGATRON",
+      "en": "(VO) We shall rise again!!",
+      "page": 24
+    }
+  ],
+  "contentReview": {
+    "progressMigrations": [
+      {
+        "tag": "s1e16-dialogue-splits-v1",
+        "mappings": [
+          {
+            "from": "s1e16-0126",
+            "to": "s1e16-0129",
+            "copy": true
+          }
+        ]
+      }
+    ],
+    "date": "2026-12-10",
+    "version": 1,
+    "status": "reviewed-reference",
+    "scope": "完整逐页对照 PDF 第 1–24 页；核查每条对白的英文、角色标签、先后顺序及中文译文。PDF 原稿中可见的拼写/语法错误保留并记录，不以音轨为依据改写。",
+    "reviewedPages": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
+    "corrections": [
+      {
+        "id": "s1e16-0004",
+        "before": {
+          "speaker": "SCRAPPER",
+          "en": "We have what we came for Contructicons --TRANSFORM! ! ! {loud, booming voice) Foolish man of flesh! If you interfere with us -- you will be terminated! We return to our master -- Megatron!"
+        },
+        "after": {
+          "speaker": "SCRAPPER",
+          "en": "We have what we came for Contructicons --TRANSFORM! ! ! {loud, booming voice) Foolish man of flesh! If you interfere with us -- you will be terminated! We return to our master -- Megatron!"
+        },
+        "pdfPage": 3,
+        "reason": "翻译修正：“Constructicons”按角色名译为“建筑金刚”；“terminated”是消灭，不是解雇。原 PDF 的 Contructicons 错拼保留。"
+      },
+      {
+        "id": "s1e16-0005",
+        "before": {
+          "speaker": "MEGATRON",
+          "en": "My Contructicons have returned to temporary base right on schedule. They were worth the time we spent building them in these caverns."
+        },
+        "after": {
+          "speaker": "MEGATRON",
+          "en": "My Contructicons have returned to temporary base right on schedule. They were worth the time we spent building them in these caverns."
+        },
+        "pdfPage": 3,
+        "reason": "按角色名修正 Constructicons 的机器翻译。"
+      },
+      {
+        "id": "s1e16-0049",
+        "before": {
+          "speaker": "OPTIMUS PRIME",
+          "en": "Besides, if he does not abide by the rules, Teletraan IL. will tell us the time for the battle approaches. Autobots... TRANSFORM!! ROLL OUT! !"
+        },
+        "after": {
+          "speaker": "OPTIMUS PRIME",
+          "en": "Besides, if he does not abide by the rules, Teletraan I will tell us the time for the battle approaches. Autobots... TRANSFORM!! ROLL OUT!!"
+        },
+        "pdfPage": 12,
+        "reason": "PDF 第 12 页写的是 Teletraan I，不是 IL；纠正 OCR 将大写 I 识别成 IL。"
+      },
+      {
+        "id": "s1e16-0086",
+        "before": {
+          "speaker": "AUTOBOTS",
+          "en": "(Dissappointed Wallah)"
+        },
+        "after": {
+          "speaker": "AUTOBOTS",
+          "en": "(Dissappointed Wallah)"
+        },
+        "pdfPage": 17,
+        "reason": "PDF 第 17 页原稿的舞台提示拼写本身有误；保留原英文以符合对照稿，中文表达其 intended meaning。"
+      },
+      {
+        "id": "s1e16-0115",
+        "before": {
+          "speaker": "MIXMASTER",
+          "en": "(VO) Okay, let's mix up some H2S04 with..., or was that HCL with...? Oh, I know! I'11 combine of each of the stronger acids..."
+        },
+        "after": {
+          "speaker": "MIXMASTER",
+          "en": "(VO) Okay, let's mix up some H2SO4 with..., or was that HCL with...? Oh, I know! I'll combine of each of the stronger acids..."
+        },
+        "pdfPage": 22,
+        "reason": "PDF 第 22 页化学式为 H2SO4；网站把字母 O 识别成数字 0，并把 I'll 识别成 I'11。原稿本身缺少 combine 的宾语，按要求保留。"
+      },
+      {
+        "id": "s1e16-0126",
+        "before": {
+          "speaker": "OPTIMUS PRIME",
+          "en": "(VO) No, Megatron -- you will not have to fight all Autobot powers at once--just me! It is ended.. Se SPIKE It is really over, Optimus? I mean, have we seen the end of this war -- forever?"
+        },
+        "after": {
+          "speaker": "OPTIMUS PRIME",
+          "en": "(VO) No, Megatron -- you will not have to fight all Autobot powers at once--just me! It is ended.."
+        },
+        "pdfPage": 23,
+        "reason": "PDF 第 23 页的 Optimus 台词在 “It is ended..” 结束；后面的 Spike 问句是下一条独立对白。"
+      },
+      {
+        "id": "s1e16-0129",
+        "after": {
+          "speaker": "SPIKE",
+          "en": "It is really over, Optimus? I mean, have we seen the end of this war -- forever?"
+        },
+        "pdfPage": 23,
+        "reason": "从 Optimus 的合并台词中拆出 PDF 中单独标注的 Spike 问句。"
+      }
+    ],
+    "sourceIssues": [
+      {
+        "id": "s1e16-0004",
+        "pdfPage": 3,
+        "note": "原 PDF 将 Constructicons 拼作 Contructicons，按原稿保留；中译采用正确角色名称“建筑金刚”。"
+      },
+      {
+        "id": "s1e16-0005",
+        "pdfPage": 3,
+        "note": "原 PDF 同样将 Constructicons 拼作 Contructicons；按源稿保留。"
+      },
+      {
+        "id": "s1e16-0017",
+        "pdfPage": 5,
+        "note": "原 PDF 将 unpredictable 拼作 unpredicatable；按源稿保留。"
+      },
+      {
+        "id": "s1e16-0026",
+        "pdfPage": 6,
+        "note": "原 PDF 将 Megatron 拼作 Magatron；保留源稿拼写，中文按角色名翻译。"
+      },
+      {
+        "id": "s1e16-0032",
+        "pdfPage": 7,
+        "note": "原 PDF 的措辞 “my do battle” 与 “where her choses” 存在源稿错误；尚不擅自改写。"
+      },
+      {
+        "id": "s1e16-0037",
+        "pdfPage": 8,
+        "note": "原 PDF 写作“Scraper”及“Somehow I felt you would Optimus Prime”；分别疑为 Scrapper 的拼写错误和漏词，英文保留源稿。"
+      },
+      {
+        "id": "s1e16-0038",
+        "pdfPage": 8,
+        "note": "原 PDF 将 Megatron 拼作 Magatron，且句子写作“of you must contribute”；保留源稿拼写和措辞，中文按上下文翻译。"
+      },
+      {
+        "id": "s1e16-0044",
+        "pdfPage": 10,
+        "note": "按 PDF 图像更正 OCR 伪影：去掉 himself 前的多余连字符、將 strength~transfer 校正为 strength-transfer、將 All1!! 校正为 All!!。"
+      },
+      {
+        "id": "s1e16-0030",
+        "pdfPage": 7,
+        "note": "PDF 原文写作 Cyberton；按上下文中文译为塞伯坦，保留源稿拼写。"
+      },
+      {
+        "id": "s1e16-0055",
+        "pdfPage": 13,
+        "note": "PDF 原句缺少谓语（“As soon as our respective armies their places”）；英文照录，中文按语义翻译。"
+      },
+      {
+        "id": "s1e16-0063",
+        "pdfPage": 14,
+        "note": "PDF 舞台提示将 triumphant 拼作 truimphant；保留原文，并在中文中补足断句。"
+      },
+      {
+        "id": "s1e16-0083",
+        "pdfPage": 17,
+        "note": "PDF 原文舞台提示/开头连写为“(angry We'll,”；中文按语境表达 Well, I'm prepared，英文源稿保留。"
+      },
+      {
+        "id": "s1e16-0085",
+        "pdfPage": 17,
+        "note": "PDF 原文写作 Cyberton Law；保留源稿拼写，中文统一译为塞伯坦法律。"
+      },
+      {
+        "id": "s1e16-0103",
+        "pdfPage": 19,
+        "note": "PDF 原句为“a good as the day”；疑为源稿语法错误，保留英文并按语义翻译。"
+      },
+      {
+        "id": "s1e16-0111",
+        "pdfPage": 21,
+        "note": "PDF 将 Perhaps 拼作 Prehaps；保留源稿拼写，译文按语义处理。"
+      },
+      {
+        "id": "s1e16-0115",
+        "pdfPage": 22,
+        "note": "PDF 原句“combine of each...”语法不完整；保留英文，译文按角色想表达的混合强酸处理。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1715 @@
+{
+  "id": "s1e04",
+  "number": 4,
+  "title": "Transport to Oblivion",
+  "lines": 217,
+  "pages": 27,
+  "file": "data/episodes/s1e04.json",
+  "source": "04 Transport to Oblivion - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "04 Transport to Oblivion - Dialogue script.pdf",
+      "bytes": 1106196,
+      "sha256": "dacd150198904da323f437bfdb0f56f4dd99055a990db30bf10bdccd667f8a4a",
+      "role": "dialogue"
+    },
+    {
+      "filename": "04 Transport to Oblivion - Full Script.pdf",
+      "bytes": 19865634,
+      "sha256": "eb24d3cf7534f9b3b245e64937cde3b07bebe640230727a8759948469422c469",
+      "role": "full-script-reference"
+    }
+  ],
+  "extraction": "tesseract-english",
+  "dialogue": [
+    {
+      "id": "s1e04-0001",
+      "speaker": "NARRATOR",
+      "en": "Four million years ago, creatures from planet Cybertron crash-landed on earth...mechanical creatures of great technical sophistication. Autobot",
+      "page": 2
+    },
+    {
+      "id": "s1e04-0002",
+      "speaker": "CLIFFJUMPER",
+      "en": "Look out!...Decepticon!",
+      "page": 2
+    },
+    {
+      "id": "s1e04-0003",
+      "speaker": "IRONHIDE",
+      "en": "Cliffjumper!",
+      "page": 2
+    },
+    {
+      "id": "s1e04-0004",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Cease fire!!",
+      "page": 2
+    },
+    {
+      "id": "s1e04-0005",
+      "speaker": "IRONHIDE",
+      "en": "And move it!!",
+      "page": 2
+    },
+    {
+      "id": "s1e04-0006",
+      "speaker": "CLIFFJUMPER",
+      "en": "Sorry, guys, but it kinda looked like a Decepticon!",
+      "page": 2
+    },
+    {
+      "id": "s1e04-0007",
+      "speaker": "IRONHIDE",
+      "en": "Decepticons! Ha, we sent those oversized tin cans to the bottom of the sea months ago.",
+      "page": 2
+    },
+    {
+      "id": "s1e04-0008",
+      "speaker": "IRONHIDE",
+      "en": "(CONT-VO) Yep! The Decepticon are gone for good, right, Optimus?",
+      "page": 3
+    },
+    {
+      "id": "s1e04-0009",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I wish I could believe that, Ironhide",
+      "page": 3
+    },
+    {
+      "id": "s1e04-0010",
+      "speaker": "MEGATRON",
+      "en": "(VO) The Autobots think they have defeated us. -and yet we survive!",
+      "page": 3
+    },
+    {
+      "id": "s1e04-0011",
+      "speaker": "SHOCKWAVE",
+      "en": "(VO) ...losing power...must try to communicate with Megatron...it is our only hope... (VO, over transmitter) Megatron! Planet Cybertron to Megatron! Are you there, Megatron?",
+      "page": 3
+    },
+    {
+      "id": "s1e04-0012",
+      "speaker": "MEGATRON",
+      "en": "(to himself) It can't be! – Shockwave, Guardian of Cybertron! Megatron! Leader of the Decepticons, and future ruler of the universe! Report status.",
+      "page": 3
+    },
+    {
+      "id": "s1e04-0013",
+      "speaker": "SHOCKWAVE",
+      "en": "Our supply of Energon cubes is dangerously low. (VO) (CONT) But our new intergalactic transport system is almost complete.",
+      "page": 4
+    },
+    {
+      "id": "s1e04-0014",
+      "speaker": "MEGATRON",
+      "en": "Excellent",
+      "page": 4
+    },
+    {
+      "id": "s1e04-0015",
+      "speaker": "MEGATRON",
+      "en": "We'll suck this earth planet -- dry!",
+      "page": 4
+    },
+    {
+      "id": "s1e04-0016",
+      "speaker": "WORKER #1",
+      "en": "Hey Ed, turn your tape player down, will ya?",
+      "page": 4
+    },
+    {
+      "id": "s1e04-0017",
+      "speaker": "WORKER #2",
+      "en": "That's not...huh?! What is...?",
+      "page": 4
+    },
+    {
+      "id": "s1e04-0018",
+      "speaker": "SOUNDWAVE",
+      "en": "Laserbeak! Prepare for flight. Operation: Destruction!",
+      "page": 4
+    },
+    {
+      "id": "s1e04-0019",
+      "speaker": "LASERBEAK",
+      "en": "Screech! Screech!",
+      "page": 4,
+      "sourceSpeaker": "LASERBREAK"
+    },
+    {
+      "id": "s1e04-0020",
+      "speaker": "WORKERS",
+      "en": "Frantic Ad Lib cries!!",
+      "page": 4
+    },
+    {
+      "id": "s1e04-0021",
+      "speaker": "SOUNDWAVE",
+      "en": "Generators under Decepticon control!",
+      "page": 5
+    },
+    {
+      "id": "s1e04-0022",
+      "speaker": "MEGATRON",
+      "en": "(VO) Well done, Begin production of energon cubes!",
+      "page": 5
+    },
+    {
+      "id": "s1e04-0023",
+      "speaker": "SPIKE",
+      "en": "Wow! You picked up a great beat on your super car stereo, Jazz!",
+      "page": 5
+    },
+    {
+      "id": "s1e04-0024",
+      "speaker": "JAZZ",
+      "en": "(VO) You dig it, huh, Spike? Well, lemme rev up the decibels for you?",
+      "page": 5,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e04-0025",
+      "speaker": "SPIKE",
+      "en": "Yeah...get down.",
+      "page": 5
+    },
+    {
+      "id": "s1e04-0026",
+      "speaker": "JAZZ",
+      "en": "(VO) Look out!!",
+      "page": 5,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e04-0027",
+      "speaker": "SPIKE",
+      "en": "(VO) Oh, no! A traffic jam! Everybody's leaving the buildings!",
+      "page": 5
+    },
+    {
+      "id": "s1e04-0028",
+      "speaker": "JAZZ",
+      "en": "Blackout city! We'd better check in with Autobot head- quarters!",
+      "page": 5,
+      "sourceSpeaker": "JAZ2ZZ"
+    },
+    {
+      "id": "s1e04-0029",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The entire city is losing power! (Cont) (to himself) What could be causing this! Teletraan, survey the local power stations",
+      "page": 5,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0030",
+      "speaker": "TELETRAAN",
+      "en": "Command acknowledged.",
+      "page": 6
+    },
+    {
+      "id": "s1e04-0031",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ah...there is the problem – the solar power station. Megatron lives! Autobots, assemble at once! Ironhide, Ratchet, Prowl, Cliffjumper, Gears. Half of our force is out on patrol.",
+      "page": 6,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0032",
+      "speaker": "BUMBLEBEE",
+      "en": "Bumblebee reporting for duty!",
+      "page": 6
+    },
+    {
+      "id": "s1e04-0033",
+      "speaker": "GEARS",
+      "en": "You're late again...!",
+      "page": 6
+    },
+    {
+      "id": "s1e04-0034",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots...transform! Head out for the power station!",
+      "page": 6
+    },
+    {
+      "id": "s1e04-0035",
+      "speaker": "MEGATRON",
+      "en": "Soon I will have a shipment large enough to send to Cybertron.",
+      "page": 6
+    },
+    {
+      "id": "s1e04-0036",
+      "speaker": "SKYWARP",
+      "en": "(VO) Autobots!",
+      "page": 6
+    },
+    {
+      "id": "s1e04-0037",
+      "speaker": "STARSCREAM",
+      "en": "Run for cover!",
+      "page": 7
+    },
+    {
+      "id": "s1e04-0038",
+      "speaker": "MEGATRON",
+      "en": "Stand your ground, Decepticons!",
+      "page": 7
+    },
+    {
+      "id": "s1e04-0039",
+      "speaker": "CLIFFJUMPER",
+      "en": "(VO) Don't worry, Megatron... -I'll get them after I've taken care of",
+      "page": 7
+    },
+    {
+      "id": "s1e04-0040",
+      "speaker": "MEGATRON",
+      "en": "(VO) (disdainfully Who will take care of",
+      "page": 7
+    },
+    {
+      "id": "s1e04-0041",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Iwill, Megatron!",
+      "page": 7,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0042",
+      "speaker": "MEGATRON",
+      "en": "A pleasure to see you again, Prime",
+      "page": 7
+    },
+    {
+      "id": "s1e04-0043",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Oooof!",
+      "page": 7,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0044",
+      "speaker": "MEGATRON",
+      "en": "Good move, Optimus, but-- (Grunt) But...nothing...!",
+      "page": 7
+    },
+    {
+      "id": "s1e04-0045",
+      "speaker": "MEGATRON",
+      "en": "(cry of pain) My turn now.",
+      "page": 7
+    },
+    {
+      "id": "s1e04-0046",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(gasps and grunts)",
+      "page": 8,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0047",
+      "speaker": "MEGATRON",
+      "en": "Thanks for the power boost, PRIME!",
+      "page": 8
+    },
+    {
+      "id": "s1e04-0048",
+      "speaker": "SKYWARP",
+      "en": "Hurry it up! Those Autobots --.will be.",
+      "page": 8,
+      "sourceSpeaker": "SKY WRAP"
+    },
+    {
+      "id": "s1e04-0049",
+      "speaker": "RATCHET",
+      "en": "A concussion blast! Back...move back!",
+      "page": 8
+    },
+    {
+      "id": "s1e04-0050",
+      "speaker": "SKYWARP",
+      "en": "(VO) Starscream -- behind you!!",
+      "page": 8,
+      "sourceSpeaker": "SKYWRAP"
+    },
+    {
+      "id": "s1e04-0051",
+      "speaker": "CLIFFJUMPER",
+      "en": "Too late, Starscream!",
+      "page": 8
+    },
+    {
+      "id": "s1e04-0052",
+      "speaker": "STARSCREAM",
+      "en": "It's never too late, Autobot",
+      "page": 8
+    },
+    {
+      "id": "s1e04-0053",
+      "speaker": "BUMBLEBEE",
+      "en": "I'll get you!",
+      "page": 8
+    },
+    {
+      "id": "s1e04-0054",
+      "speaker": "MEGATRON",
+      "en": "Ha! Ha! Soundwave, Prime is the target. Soundwave, fire!",
+      "page": 8
+    },
+    {
+      "id": "s1e04-0055",
+      "speaker": "IRONHIDE",
+      "en": "Optimus! of pain) (gasp!)",
+      "page": 9
+    },
+    {
+      "id": "s1e04-0056",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ratchet!...Prowl!",
+      "page": 9,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0057",
+      "speaker": "MEGATRON",
+      "en": "We have what we came for. Let's go!",
+      "page": 9
+    },
+    {
+      "id": "s1e04-0058",
+      "speaker": "MEGATRON",
+      "en": "Until next time, Prime!",
+      "page": 9
+    },
+    {
+      "id": "s1e04-0059",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Take Ironhide -- he's hurt.",
+      "page": 9,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0060",
+      "speaker": "GEARS",
+      "en": "But Megatron's getting away!",
+      "page": 9
+    },
+    {
+      "id": "s1e04-0061",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ironhide's been hit bad! We've got to get him back to headquarters-fast!",
+      "page": 9,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0062",
+      "speaker": "RATCHET",
+      "en": "(VO) This terminal will have to be totally R and R.",
+      "page": 9
+    },
+    {
+      "id": "s1e04-0063",
+      "speaker": "SPARKPLUG",
+      "en": "R and R?",
+      "page": 10
+    },
+    {
+      "id": "s1e04-0064",
+      "speaker": "RATCHET",
+      "en": "Removed and rebuilt.",
+      "page": 10
+    },
+    {
+      "id": "s1e04-0065",
+      "speaker": "SPARKPLUG",
+      "en": "Hmm...that rear-end assembly looks like it could use some old fashioned blow- torch work to secure it.",
+      "page": 10
+    },
+    {
+      "id": "s1e04-0066",
+      "speaker": "RATCHET",
+      "en": "Yep. It sure does.",
+      "page": 10
+    },
+    {
+      "id": "s1e04-0067",
+      "speaker": "IRONHIDE",
+      "en": "That's what you think, Ratchet. Just keep your clamps off my...",
+      "page": 10
+    },
+    {
+      "id": "s1e04-0068",
+      "speaker": "RATCHET",
+      "en": "(VO) No more back talk! Or I'll short mouth circuit",
+      "page": 10
+    },
+    {
+      "id": "s1e04-0069",
+      "speaker": "IRONHIDE",
+      "en": "Why, you.",
+      "page": 10
+    },
+    {
+      "id": "s1e04-0070",
+      "speaker": "RATCHET",
+      "en": "Okay, Ironhide's gonna pull through nicely!",
+      "page": 10
+    },
+    {
+      "id": "s1e04-0071",
+      "speaker": "JAZZ",
+      "en": "(VO) So Megatron got away with those energon cubes?",
+      "page": 11,
+      "sourceSpeaker": "JAZ2ZZ"
+    },
+    {
+      "id": "s1e04-0072",
+      "speaker": "PROWL",
+      "en": "Yeah, but he still has to find a way to get 'em back to Cybertron.",
+      "page": 11
+    },
+    {
+      "id": "s1e04-0073",
+      "speaker": "SPIKE",
+      "en": "And the Decepticons don't have a ship anymore, right?",
+      "page": 11
+    },
+    {
+      "id": "s1e04-0074",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) I don't know But I suspect they have a plan ..-Bumblebee, I want you to spy on the Decepticons.",
+      "page": 11,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0075",
+      "speaker": "SPIKE",
+      "en": "Hey, I want to go along. Can I, Bumblebee?",
+      "page": 11
+    },
+    {
+      "id": "s1e04-0076",
+      "speaker": "BUMBLEBEE",
+      "en": "Sure, just leave the driving to",
+      "page": 11
+    },
+    {
+      "id": "s1e04-0077",
+      "speaker": "SHOCKWAVE",
+      "en": "(VO) Sending coordinates.",
+      "page": 11
+    },
+    {
+      "id": "s1e04-0078",
+      "speaker": "MEGATRON",
+      "en": "Coordinates received.",
+      "page": 11
+    },
+    {
+      "id": "s1e04-0079",
+      "speaker": "SHOCKWAVE",
+      "en": "vO Our new intergalactic transport system will establish a space bridge between Earth and Cybertron.",
+      "page": 12
+    },
+    {
+      "id": "s1e04-0080",
+      "speaker": "MEGATRON",
+      "en": "Excellent!",
+      "page": 12
+    },
+    {
+      "id": "s1e04-0081",
+      "speaker": "SHOCKWAVE",
+      "en": "(VO) But the space bridge will be operable for a maximum of 11 minutes.",
+      "page": 12
+    },
+    {
+      "id": "s1e04-0082",
+      "speaker": "MEGATRON",
+      "en": "We will be ready",
+      "page": 12
+    },
+    {
+      "id": "s1e04-0083",
+      "speaker": "BUMBLEBEE",
+      "en": "(VO) We're getting nowhere fast. How are we gonna spy on the Decepticons if we can't find them?",
+      "page": 12
+    },
+    {
+      "id": "s1e04-0084",
+      "speaker": "SPIKE",
+      "en": "Let's drive down into the river bed – at least we'll be shaded from the sun.",
+      "page": 12
+    },
+    {
+      "id": "s1e04-0085",
+      "speaker": "BUMBLEBEE",
+      "en": "(VO) You got it! Decepticons!",
+      "page": 12
+    },
+    {
+      "id": "s1e04-0086",
+      "speaker": "SPIKE",
+      "en": "Let's see what they're doing.",
+      "page": 12
+    },
+    {
+      "id": "s1e04-0087",
+      "speaker": "MEGATRON",
+      "en": "Prepare for the test run, Shockwave. The space bridge will open in five seconds.",
+      "page": 13
+    },
+    {
+      "id": "s1e04-0088",
+      "speaker": "STARSCREAM",
+      "en": "Five.",
+      "page": 13
+    },
+    {
+      "id": "s1e04-0089",
+      "speaker": "SPIKE",
+      "en": "Bridge",
+      "page": 13
+    },
+    {
+      "id": "s1e04-0090",
+      "speaker": "BUMBLEBEE",
+      "en": "To Cybertron!",
+      "page": 13
+    },
+    {
+      "id": "s1e04-0091",
+      "speaker": "STARSCREAM",
+      "en": "Four, three, two, one!",
+      "page": 13
+    },
+    {
+      "id": "s1e04-0092",
+      "speaker": "MEGATRON",
+      "en": "Release the test vehicle!",
+      "page": 13
+    },
+    {
+      "id": "s1e04-0093",
+      "speaker": "SPIKE",
+      "en": "Wow!",
+      "page": 13
+    },
+    {
+      "id": "s1e04-0094",
+      "speaker": "MEGATRON",
+      "en": "Shockwave, report!",
+      "page": 13
+    },
+    {
+      "id": "s1e04-0095",
+      "speaker": "SHOCKWAVE",
+      "en": "Test aborted -- no sign of vehicle!",
+      "page": 13,
+      "sourceSpeaker": "SKOCKWAVE"
+    },
+    {
+      "id": "s1e04-0096",
+      "speaker": "STARSCREAM",
+      "en": "Your space bridge is worthless.",
+      "page": 13
+    },
+    {
+      "id": "s1e04-0097",
+      "speaker": "STARSCREAM",
+      "en": "I will find a way to transport the cubes.",
+      "page": 13
+    },
+    {
+      "id": "s1e04-0098",
+      "speaker": "MEGATRON",
+      "en": "You will do nothing. The vehicle just needs a little guidance over the space bridge.",
+      "page": 13
+    },
+    {
+      "id": "s1e04-0099",
+      "speaker": "BUMBLEBEE",
+      "en": "We better get back to Headquarters.",
+      "page": 14
+    },
+    {
+      "id": "s1e04-0100",
+      "speaker": "SPIKE",
+      "en": "Right.",
+      "page": 14
+    },
+    {
+      "id": "s1e04-0101",
+      "speaker": "MEGATRON",
+      "en": "I need a volunteer to guide the vehicle over the bridge to Cybertron! (VO) Very well – I shall select a volunteer.",
+      "page": 14
+    },
+    {
+      "id": "s1e04-0102",
+      "speaker": "SPIKE",
+      "en": "Dig out, Bumblebee!",
+      "page": 14
+    },
+    {
+      "id": "s1e04-0103",
+      "speaker": "BUMBLEBEE",
+      "en": "WHOOAA!",
+      "page": 14
+    },
+    {
+      "id": "s1e04-0104",
+      "speaker": "STARSCREAM",
+      "en": "Spies! Destroy them!",
+      "page": 14
+    },
+    {
+      "id": "s1e04-0105",
+      "speaker": "MEGATRON",
+      "en": "Do not harm them!",
+      "page": 14
+    },
+    {
+      "id": "s1e04-0106",
+      "speaker": "STARSCREAM",
+      "en": "What?",
+      "page": 14
+    },
+    {
+      "id": "s1e04-0107",
+      "speaker": "MEGATRON",
+      "en": "They have just volunteered for the next trip over the space bridge!",
+      "page": 14
+    },
+    {
+      "id": "s1e04-0108",
+      "speaker": "MEGATRON",
+      "en": "Load the prisoners. You should be proud.",
+      "page": 15
+    },
+    {
+      "id": "s1e04-0109",
+      "speaker": "STARSCREAM",
+      "en": "You will go down in Cybertronian history!",
+      "page": 15
+    },
+    {
+      "id": "s1e04-0110",
+      "speaker": "MEGATRON",
+      "en": "Whether or not you successfully make it over the space bridge! Megatron to Cybertron. Come in, Shockwave.",
+      "page": 15
+    },
+    {
+      "id": "s1e04-0111",
+      "speaker": "BUMBLEBEE",
+      "en": "How are we gonna get out of this?",
+      "page": 15
+    },
+    {
+      "id": "s1e04-0112",
+      "speaker": "SPIKE",
+      "en": "By the skin of our teeth...",
+      "page": 15
+    },
+    {
+      "id": "s1e04-0113",
+      "speaker": "BUMBLEBEE",
+      "en": "I didn't know human teeth had skin.",
+      "page": 15
+    },
+    {
+      "id": "s1e04-0114",
+      "speaker": "MEGATRON",
+      "en": "Activating test run number two.",
+      "page": 15
+    },
+    {
+      "id": "s1e04-0115",
+      "speaker": "BUMBLEBEE",
+      "en": "Sorry Spike...it looks like we've run out of time.",
+      "page": 15
+    },
+    {
+      "id": "s1e04-0116",
+      "speaker": "SPIKE",
+      "en": "So has Megatron...look!",
+      "page": 15
+    },
+    {
+      "id": "s1e04-0117",
+      "speaker": "SHOCKWAVE",
+      "en": "Test run number two aborted!",
+      "page": 15
+    },
+    {
+      "id": "s1e04-0118",
+      "speaker": "MEGATRON",
+      "en": "When can the bridge reopen?",
+      "page": 16
+    },
+    {
+      "id": "s1e04-0119",
+      "speaker": "SHOCKWAVE",
+      "en": "Three thousand astro-seconds",
+      "page": 16
+    },
+    {
+      "id": "s1e04-0120",
+      "speaker": "MEGATRON",
+      "en": "Three thousand? This is intolerable!",
+      "page": 16
+    },
+    {
+      "id": "s1e04-0121",
+      "speaker": "SPIKE",
+      "en": "I wish our luck would change!",
+      "page": 16
+    },
+    {
+      "id": "s1e04-0122",
+      "speaker": "BUMBLEBEE",
+      "en": "Change? That's...",
+      "page": 16
+    },
+    {
+      "id": "s1e04-0123",
+      "speaker": "SPIKE",
+      "en": "We're free!!",
+      "page": 16
+    },
+    {
+      "id": "s1e04-0124",
+      "speaker": "STARSCREAM",
+      "en": "They're escaping!",
+      "page": 16
+    },
+    {
+      "id": "s1e04-0125",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage! Eject. Operation capture.",
+      "page": 16
+    },
+    {
+      "id": "s1e04-0126",
+      "speaker": "SPIKE",
+      "en": "Go, Bumblebee! Roll out!",
+      "page": 16
+    },
+    {
+      "id": "s1e04-0127",
+      "speaker": "SPIKE",
+      "en": "Go!",
+      "page": 16
+    },
+    {
+      "id": "s1e04-0128",
+      "speaker": "BUMBLEBEE",
+      "en": "Too close for comfort! I hope Spike's okay. I shouldn't have left him alone.",
+      "page": 16
+    },
+    {
+      "id": "s1e04-0129",
+      "speaker": "BUMBLEBEE",
+      "en": "Maybe there's another way outta here... Gotta hurry! Looks big enough. Uh-oh!",
+      "page": 17
+    },
+    {
+      "id": "s1e04-0130",
+      "speaker": "STARSCREAM",
+      "en": "My null ray will stop your squirming for a while.",
+      "page": 17
+    },
+    {
+      "id": "s1e04-0131",
+      "speaker": "MEGATRON",
+      "en": "Good work, Starscream",
+      "page": 17
+    },
+    {
+      "id": "s1e04-0132",
+      "speaker": "SKYWARP",
+      "en": "Megatron!",
+      "page": 17
+    },
+    {
+      "id": "s1e04-0133",
+      "speaker": "STARSCREAM",
+      "en": "What are you doing here? I told you I could deal with this Autobot myself.",
+      "page": 17
+    },
+    {
+      "id": "s1e04-0134",
+      "speaker": "MEGATRON",
+      "en": "You are not to be trusted, Starscream. Now get out of my way. I've altered his memory chips...he'll lead the Autobots to their doom!",
+      "page": 17
+    },
+    {
+      "id": "s1e04-0135",
+      "speaker": "SPARKPLUG",
+      "en": "Somethin's happened to Spike and Bumblebee. We've gotta get...",
+      "page": 18
+    },
+    {
+      "id": "s1e04-0136",
+      "speaker": "CLIFFJUMPER",
+      "en": "Bumblebee! Where's Spike?",
+      "page": 18
+    },
+    {
+      "id": "s1e04-0137",
+      "speaker": "BUMBLEBEE",
+      "en": "Spike was captured by the Decepticons. They're gonna send him to Cybertron over some kind of space bridge!",
+      "page": 18
+    },
+    {
+      "id": "s1e04-0138",
+      "speaker": "OPTIMUS PRIME",
+      "en": "A space bridge?",
+      "page": 18
+    },
+    {
+      "id": "s1e04-0139",
+      "speaker": "SPARKPLUG",
+      "en": "(furious) Wait a minute...Nobody's sending my kid anywhere!",
+      "page": 18
+    },
+    {
+      "id": "s1e04-0140",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Do not fear, Sparkplug. We shall rescue your son What is the location of this bridge?",
+      "page": 18
+    },
+    {
+      "id": "s1e04-0141",
+      "speaker": "BUMBLEBEE",
+      "en": "The bridge...",
+      "page": 18
+    },
+    {
+      "id": "s1e04-0142",
+      "speaker": "BUMBLEBEE",
+      "en": "The bridge is located in a cave, ninety- six point four miles from the highway",
+      "page": 18
+    },
+    {
+      "id": "s1e04-0143",
+      "speaker": "SPARKPLUG",
+      "en": "And Spike? Is he there, too?",
+      "page": 19
+    },
+    {
+      "id": "s1e04-0144",
+      "speaker": "BUMBLEBEE",
+      "en": "Yes. Spike is in the cave, too.",
+      "page": 19
+    },
+    {
+      "id": "s1e04-0145",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then there's no time to waste! We must go to the cave and destroy this space bridge immediately!",
+      "page": 19
+    },
+    {
+      "id": "s1e04-0146",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Roll out!!",
+      "page": 19,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0147",
+      "speaker": "LASERBEAK",
+      "en": "(triumphant shriek)",
+      "page": 19,
+      "sourceSpeaker": "LASERBREAK"
+    },
+    {
+      "id": "s1e04-0148",
+      "speaker": "SOUNDWAVE",
+      "en": "Laserbeak...report!",
+      "page": 19
+    },
+    {
+      "id": "s1e04-0150",
+      "speaker": "MEGATRON",
+      "en": "And we'll have a surprise waiting for them when they arrive.",
+      "page": 19
+    },
+    {
+      "id": "s1e04-0151",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(softly) Strange...no guards! Bumblebee, are you certain this is the cave?",
+      "page": 19,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0152",
+      "speaker": "BUMBLEBEE",
+      "en": "Yeah, the space bridge is inside.",
+      "page": 20
+    },
+    {
+      "id": "s1e04-0153",
+      "speaker": "IRONHIDE",
+      "en": "Bumblebee's never wrong, Prime.",
+      "page": 20
+    },
+    {
+      "id": "s1e04-0154",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Very well...Autobots, transform! And move in!",
+      "page": 20,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0155",
+      "speaker": "JAZZ",
+      "en": "Is this some kind of joke?",
+      "page": 20,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e04-0156",
+      "speaker": "RATCHET",
+      "en": "No space bridge...no nothing!",
+      "page": 20
+    },
+    {
+      "id": "s1e04-0157",
+      "speaker": "BUMBLEBEE",
+      "en": "I don't understand it.",
+      "page": 20
+    },
+    {
+      "id": "s1e04-0158",
+      "speaker": "GEARS",
+      "en": "I think your memory chips could use a few volts to shake 'em up!",
+      "page": 20
+    },
+    {
+      "id": "s1e04-0159",
+      "speaker": "SPARKPLUG",
+      "en": "Spike! Are you...?",
+      "page": 20
+    },
+    {
+      "id": "s1e04-0160",
+      "speaker": "IRONHIDE",
+      "en": "(Disgustedly) So, we were expected here after all.",
+      "page": 20
+    },
+    {
+      "id": "s1e04-0161",
+      "speaker": "MEGATRON",
+      "en": "And I insist that you stay... Forever!!",
+      "page": 20
+    },
+    {
+      "id": "s1e04-0162",
+      "speaker": "STARSCREAM",
+      "en": "Say your prayers, Autobot!!",
+      "page": 21
+    },
+    {
+      "id": "s1e04-0163",
+      "speaker": "JAZZ",
+      "en": "Stand back Bumblebee, it's my turn at bat! Yer out",
+      "page": 21,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e04-0164",
+      "speaker": "SOUNDWAVE",
+      "en": "Laserbeak...eject!",
+      "page": 21
+    },
+    {
+      "id": "s1e04-0165",
+      "speaker": "LASERBEAK",
+      "en": "Screech!",
+      "page": 21,
+      "sourceSpeaker": "LASERBREAK"
+    },
+    {
+      "id": "s1e04-0166",
+      "speaker": "RATCHET",
+      "en": "This'll ground you for good, Laserbeak!",
+      "page": 21
+    },
+    {
+      "id": "s1e04-0167",
+      "speaker": "LASERBEAK",
+      "en": "Screech! Screech!",
+      "page": 21,
+      "sourceSpeaker": "LASERBREAK"
+    },
+    {
+      "id": "s1e04-0168",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage",
+      "page": 21
+    },
+    {
+      "id": "s1e04-0169",
+      "speaker": "IRONHIDE",
+      "en": "Oh no you don't...not this time!",
+      "page": 21
+    },
+    {
+      "id": "s1e04-0170",
+      "speaker": "OPTIMUS PRIME",
+      "en": "This time I'll blast more than shoulder. Ironhide...lookout!",
+      "page": 21,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0171",
+      "speaker": "IRONHIDE",
+      "en": "Thanks for helping me, Optimus!",
+      "page": 21,
+      "sourceSpeaker": "ITRONHIDE"
+    },
+    {
+      "id": "s1e04-0172",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Don't mention it!",
+      "page": 21,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0173",
+      "speaker": "MEGATRON",
+      "en": "Now to finish you both!",
+      "page": 22
+    },
+    {
+      "id": "s1e04-0174",
+      "speaker": "PROWL",
+      "en": "Not so fast, Megatron.",
+      "page": 22
+    },
+    {
+      "id": "s1e04-0175",
+      "speaker": "OPTIMUS PRIME",
+      "en": "My foot...it's caught!",
+      "page": 22,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0176",
+      "speaker": "MEGATRON",
+      "en": "Yes, making it easier to cut you down to size! Prime! Where are you?",
+      "page": 22
+    },
+    {
+      "id": "s1e04-0177",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Right behind you Megatron! Surrender...you've lost this round!!",
+      "page": 22,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0178",
+      "speaker": "MEGATRON",
+      "en": "Never!",
+      "page": 22
+    },
+    {
+      "id": "s1e04-0179",
+      "speaker": "SPARKPLUG",
+      "en": "Optimus, look out! He's...",
+      "page": 22
+    },
+    {
+      "id": "s1e04-0180",
+      "speaker": "SHOCKWAVE",
+      "en": "Megatron, respond!",
+      "page": 22
+    },
+    {
+      "id": "s1e04-0181",
+      "speaker": "MEGATRON",
+      "en": "Not now, Shockwave...not now!",
+      "page": 22
+    },
+    {
+      "id": "s1e04-0182",
+      "speaker": "SHOCKWAVE",
+      "en": "Megatron...the space bridge is about to open... Repeat...the space bridge is about to open!",
+      "page": 22
+    },
+    {
+      "id": "s1e04-0183",
+      "speaker": "MEGATRON",
+      "en": "Excellent. We'll be there! Starscream, blast us out of here!!",
+      "page": 23
+    },
+    {
+      "id": "s1e04-0184",
+      "speaker": "STARSCREAM",
+      "en": "Starscream retreat? Never ! . MEGATRON Decepticons! Follow me! Takeoff for the rever",
+      "page": 23
+    },
+    {
+      "id": "s1e04-0185",
+      "speaker": "STARSCREAM",
+      "en": "The Autobots will follow us and learn the location of our space bridge.",
+      "page": 23
+    },
+    {
+      "id": "s1e04-0186",
+      "speaker": "MEGATRON",
+      "en": "No Autobot will leave the cave -- alive!l! That's the end of Prime and the Autobots!",
+      "page": 23
+    },
+    {
+      "id": "s1e04-0187",
+      "speaker": "RATCHET",
+      "en": "(soothingly Hey, Bumblebee-- looks Like you could use a little repair. This might get a bit hot. Prime, a bank of Bumblebee's memory chips has been altered.",
+      "page": 23
+    },
+    {
+      "id": "s1e04-0188",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Bumblebee...The space bridge...Where did you see it?",
+      "page": 23,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0189",
+      "speaker": "BUMBLEBEE",
+      "en": "(toneless) The cave...I mean -- I remember now! The river bed in the desert!",
+      "page": 24
+    },
+    {
+      "id": "s1e04-0190",
+      "speaker": "SHOCKWAVE",
+      "en": "Repeat...the space bridge will be operable for a maximum of four minutes.",
+      "page": 24
+    },
+    {
+      "id": "s1e04-0191",
+      "speaker": "MEGATRON",
+      "en": "Three thousand astro-seconds will suffice.",
+      "page": 24
+    },
+    {
+      "id": "s1e04-0192",
+      "speaker": "RAVAGE",
+      "en": "(Low growling)",
+      "page": 24
+    },
+    {
+      "id": "s1e04-0193",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage...stand aside!",
+      "page": 24
+    },
+    {
+      "id": "s1e04-0194",
+      "speaker": "SPIKE",
+      "en": "Well, I guess I served my time and I'm free to go, huh?",
+      "page": 24
+    },
+    {
+      "id": "s1e04-0195",
+      "speaker": "SOUNDWAVE",
+      "en": "(Flatly) Free to go...to Cybertron!",
+      "page": 24
+    },
+    {
+      "id": "s1e04-0196",
+      "speaker": "MEGATRON",
+      "en": "You will be riding on a beam of light. Concentrate on the beam or you will fly off into the cold, dark void and cease to exist!",
+      "page": 24
+    },
+    {
+      "id": "s1e04-0197",
+      "speaker": "SPIKE",
+      "en": "Optimus Prime and the Autobots will rescue me!",
+      "page": 24
+    },
+    {
+      "id": "s1e04-0198",
+      "speaker": "MEGATRON",
+      "en": "The Autobots? (Evil chuckle) We left them buried in a heap of rubble! Ready to send Energon cubes, Shockwave!",
+      "page": 25
+    },
+    {
+      "id": "s1e04-0199",
+      "speaker": "SHOCKWAVE",
+      "en": "Ready to receive, Megatron!",
+      "page": 25
+    },
+    {
+      "id": "s1e04-0200",
+      "speaker": "MEGATRON",
+      "en": "Commence transport!",
+      "page": 25
+    },
+    {
+      "id": "s1e04-0201",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots...transform!",
+      "page": 25,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0202",
+      "speaker": "MEGATRON",
+      "en": "Autobots?! Take cover before they attack!",
+      "page": 25
+    },
+    {
+      "id": "s1e04-0203",
+      "speaker": "CLIFFJUMPER",
+      "en": "Ironhide! The Energon cubes!",
+      "page": 25
+    },
+    {
+      "id": "s1e04-0204",
+      "speaker": "IRONHIDE",
+      "en": "Don't worry...I'll blow 'em to bits and send them to Cybertron as dust!",
+      "page": 25
+    },
+    {
+      "id": "s1e04-0205",
+      "speaker": "SPARKPLUG",
+      "en": "Stop!! Spike's in that thing!",
+      "page": 25
+    },
+    {
+      "id": "s1e04-0206",
+      "speaker": "BUMBLEBEE",
+      "en": "I got him into this mess – I'll get him out!",
+      "page": 25
+    },
+    {
+      "id": "s1e04-0218",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'll assist you, Bumblebee.",
+      "page": 25,
+      "sourceSpeaker": "OPTIMUS"
+    },
+    {
+      "id": "s1e04-0207",
+      "speaker": "BUMBLEBEE",
+      "en": "Hurry, Spike – jump! Gotcha! Now hold on!",
+      "page": 26
+    },
+    {
+      "id": "s1e04-0208",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Prepare to fire!",
+      "page": 26,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0209",
+      "speaker": "MEGATRON",
+      "en": "I must get those cubes over the bridge before it closes!",
+      "page": 26
+    },
+    {
+      "id": "s1e04-0210",
+      "speaker": "STARSCREAM",
+      "en": "Return to base. Megatron is dead.",
+      "page": 26
+    },
+    {
+      "id": "s1e04-0211",
+      "speaker": "STARSCREAM",
+      "en": "I'm the leader now!!! Follow me!",
+      "page": 26
+    },
+    {
+      "id": "s1e04-0212",
+      "speaker": "AUTOBOTS",
+      "en": "(Ad-lib cheers)",
+      "page": 26
+    },
+    {
+      "id": "s1e04-0213",
+      "speaker": "SPIKE",
+      "en": "Thanks Bumblebee.",
+      "page": 26
+    },
+    {
+      "id": "s1e04-0214",
+      "speaker": "BUMBLEBEE",
+      "en": "(honks horn) This is the happiest day of my life! Megatron fell into his own space bridge! He's lost forever!",
+      "page": 26
+    },
+    {
+      "id": "s1e04-0215",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I wish I could believe that.",
+      "page": 27,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e04-0216",
+      "speaker": "SHOCKWAVE",
+      "en": "Megatron! What happened?",
+      "page": 27
+    },
+    {
+      "id": "s1e04-0217",
+      "speaker": "MEGATRON",
+      "en": "The Autobots robbed me of my victory, But they have not seen the last of Megatron!!! I shall be avenged!",
+      "page": 27
+    }
+  ],
+  "contentReview": {
+    "date": "2026-12-10",
+    "version": 1,
+    "scope": "Episode 4; dialogue PDF pages compared with the web transcript; translation and terminology corrections recorded. No animation-audio comparison.",
+    "englishCorrections": [
+      {
+        "id": "s1e04-0006",
+        "field": "en",
+        "before": "Sorry, guys, but it kinda looked Like a Decepticon!",
+        "after": "Sorry, guys, but it kinda looked like a Decepticon!"
+      },
+      {
+        "id": "s1e04-0007",
+        "field": "en",
+        "before": "Decepticon! Ha, we sent those oversized tin cans to the bottom of the sea months ago",
+        "after": "Decepticons! Ha, we sent those oversized tin cans to the bottom of the sea months ago."
+      },
+      {
+        "id": "s1e04-0012",
+        "field": "en",
+        "before": "{to himself) It can't be! --Shockwave, Guardian of Cybertron! Megatron! Leader of the Decepticons! and future ruler of the universe! Report status.",
+        "after": "(to himself) It can't be! – Shockwave, Guardian of Cybertron! Megatron! Leader of the Decepticons, and future ruler of the universe! Report status."
+      },
+      {
+        "id": "s1e04-0013",
+        "field": "en",
+        "before": "Our supply of energon cubes is dangerously low (VO) (CONT) But our new intergalatic transport system is almost complete.",
+        "after": "Our supply of Energon cubes is dangerously low. (VO) (CONT) But our new intergalactic transport system is almost complete."
+      },
+      {
+        "id": "s1e04-0018",
+        "field": "en",
+        "before": "Laserbreak!...prepare for flight. Operation Destruction!",
+        "after": "Laserbeak! Prepare for flight. Operation: Destruction!"
+      },
+      {
+        "id": "s1e04-0027",
+        "field": "en",
+        "before": "(VO) Oh, no! A traffic jami! Everybody's leaving the buildings!",
+        "after": "(VO) Oh, no! A traffic jam! Everybody's leaving the buildings!"
+      },
+      {
+        "id": "s1e04-0030",
+        "field": "en",
+        "before": "Order acknowledged.",
+        "after": "Command acknowledged."
+      },
+      {
+        "id": "s1e04-0045",
+        "field": "en",
+        "before": "(ery of pain) My turn now.",
+        "after": "(cry of pain) My turn now."
+      },
+      {
+        "id": "s1e04-0054",
+        "field": "en",
+        "before": "Ha! Ha! Soundwave, Prime is target, Soundwave Fire! $",
+        "after": "Ha! Ha! Soundwave, Prime is the target. Soundwave, fire!"
+      },
+      {
+        "id": "s1e04-0062",
+        "field": "en",
+        "before": "(vO) This terminal will have to be totally R and R.",
+        "after": "(VO) This terminal will have to be totally R and R."
+      },
+      {
+        "id": "s1e04-0064",
+        "field": "en",
+        "before": "Removed and rebuilt.",
+        "after": "Removed and rebuilt."
+      },
+      {
+        "id": "s1e04-0070",
+        "field": "en",
+        "before": "OQl1' Ironhide's gonna pull through nicely!",
+        "after": "Okay, Ironhide's gonna pull through nicely!"
+      },
+      {
+        "id": "s1e04-0084",
+        "field": "en",
+        "before": "Let's drive down into he river bed -- at least we'll be shaded from the sun.",
+        "after": "Let's drive down into the river bed – at least we'll be shaded from the sun."
+      },
+      {
+        "id": "s1e04-0101",
+        "field": "en",
+        "before": "I need a volunteer... to guide the vehicle over the bridge to Cybertorn! (VO) Very Well - I shall select a volunteer",
+        "after": "I need a volunteer to guide the vehicle over the bridge to Cybertron! (VO) Very well – I shall select a volunteer."
+      },
+      {
+        "id": "s1e04-0112",
+        "field": "en",
+        "before": "By the skin of our teeth...",
+        "after": "By the skin of our teeth..."
+      },
+      {
+        "id": "s1e04-0130",
+        "field": "en",
+        "before": "My null ray will stop your squirming a while",
+        "after": "My null ray will stop your squirming for a while."
+      },
+      {
+        "id": "s1e04-0134",
+        "field": "en",
+        "before": "You are not to be trusted, Starscream. Now get out of my way. I've altered his memory chips...he lead the Autobots to thier doom!",
+        "after": "You are not to be trusted, Starscream. Now get out of my way. I've altered his memory chips...he'll lead the Autobots to their doom!"
+      },
+      {
+        "id": "s1e04-0147",
+        "field": "en",
+        "before": "(TRIUMPHANT SHREIK) (CONDOR SHREIK!)",
+        "after": "(triumphant shriek)"
+      },
+      {
+        "id": "s1e04-0148",
+        "field": "en",
+        "before": "Laserbreak...report!",
+        "after": "Laserbeak...report!"
+      },
+      {
+        "id": "s1e04-0154",
+        "field": "en",
+        "before": "Very well...Autobots, Transform! And move int!",
+        "after": "Very well...Autobots, transform! And move in!"
+      },
+      {
+        "id": "s1e04-0166",
+        "field": "en",
+        "before": "This'1ll ground you for good Laserbreak!",
+        "after": "This'll ground you for good, Laserbeak!"
+      },
+      {
+        "id": "s1e04-0172",
+        "field": "en",
+        "before": "Don't mention it! ol",
+        "after": "Don't mention it!"
+      },
+      {
+        "id": "s1e04-0176",
+        "field": "en",
+        "before": "yes, making it easire to cut you down to size! Prime! Where are you?",
+        "after": "Yes, making it easier to cut you down to size! Prime! Where are you?"
+      },
+      {
+        "id": "s1e04-0191",
+        "field": "en",
+        "before": "Four minutes will surface.",
+        "after": "Three thousand astro-seconds will suffice."
+      },
+      {
+        "id": "s1e04-0204",
+        "field": "en",
+        "before": "Don't worry...I'll blow 'em up to Cybertron - as dust!",
+        "after": "Don't worry...I'll blow 'em to bits and send them to Cybertron as dust!"
+      },
+      {
+        "id": "s1e04-0206",
+        "field": "en",
+        "before": "I got him into this mess - I'll get him out! I'll assist you, Bumblebee.",
+        "after": "I got him into this mess – I'll get him out!"
+      },
+      {
+        "id": "s1e04-0209",
+        "field": "en",
+        "before": "I must get those cubes ove the bridge before it closes!",
+        "after": "I must get those cubes over the bridge before it closes!"
+      },
+      {
+        "id": "s1e04-0214",
+        "field": "en",
+        "before": "(Honks horn) This is the happiest day of my life Megatron fell into his own space bridge! He's lost forever!",
+        "after": "(honks horn) This is the happiest day of my life! Megatron fell into his own space bridge! He's lost forever!"
+      },
+      {
+        "id": "s1e04-0002",
+        "field": "en",
+        "before": "Lookout!...Decepticon!",
+        "after": "Look out!...Decepticon!"
+      },
+      {
+        "id": "s1e04-0011",
+        "field": "en",
+        "before": "(VO) ...losing power. «..must try to communicate with Megatron «It's our only hope... (VO) (over transmitter) Megatron! Planet Cybertron to Megatron! Are you there...Megatron?",
+        "after": "(VO) ...losing power...must try to communicate with Megatron...it is our only hope... (VO, over transmitter) Megatron! Planet Cybertron to Megatron! Are you there, Megatron?"
+      },
+      {
+        "id": "s1e04-0017",
+        "field": "en",
+        "before": "That's not...huh!! ..-What is",
+        "after": "That's not...huh?! What is...?"
+      },
+      {
+        "id": "s1e04-0023",
+        "field": "en",
+        "before": "Wow! You picked up a great beat on your super car stereo, Jazzz!",
+        "after": "Wow! You picked up a great beat on your super car stereo, Jazz!"
+      },
+      {
+        "id": "s1e04-0031",
+        "field": "en",
+        "before": "Ah...There's the problem -- the solar power station. Megatron lives!! Autobots, assemble on the double Ironhide, Ratchet, Prowl, Cliffjumper, Gears. half of our force is out on patrol",
+        "after": "Ah...there is the problem – the solar power station. Megatron lives! Autobots, assemble at once! Ironhide, Ratchet, Prowl, Cliffjumper, Gears. Half of our force is out on patrol."
+      },
+      {
+        "id": "s1e04-0034",
+        "field": "en",
+        "before": "Autobots...transform!! out for the power station!",
+        "after": "Autobots...transform! Head out for the power station!"
+      },
+      {
+        "id": "s1e04-0049",
+        "field": "en",
+        "before": "A concussion blast Back...move back! !",
+        "after": "A concussion blast! Back...move back!"
+      },
+      {
+        "id": "s1e04-0075",
+        "field": "en",
+        "before": "Hey, I want to go along. CanlI, Bumblebee?",
+        "after": "Hey, I want to go along. Can I, Bumblebee?"
+      },
+      {
+        "id": "s1e04-0086",
+        "field": "en",
+        "before": "Let's see what they're doing. {2",
+        "after": "Let's see what they're doing."
+      },
+      {
+        "id": "s1e04-0087",
+        "field": "en",
+        "before": "Prepare for the test run, Shockwave The space bridge will open in five seconds.",
+        "after": "Prepare for the test run, Shockwave. The space bridge will open in five seconds."
+      },
+      {
+        "id": "s1e04-0091",
+        "field": "en",
+        "before": "Four, three, two one",
+        "after": "Four, three, two, one!"
+      },
+      {
+        "id": "s1e04-0092",
+        "field": "en",
+        "before": "Release test vehicle!",
+        "after": "Release the test vehicle!"
+      },
+      {
+        "id": "s1e04-0094",
+        "field": "en",
+        "before": "Shockwave! Report",
+        "after": "Shockwave, report!"
+      },
+      {
+        "id": "s1e04-0108",
+        "field": "en",
+        "before": "Load the prisoners You should be proud.",
+        "after": "Load the prisoners. You should be proud."
+      },
+      {
+        "id": "s1e04-0109",
+        "field": "en",
+        "before": "You will go down in Cybertron history!",
+        "after": "You will go down in Cybertronian history!"
+      },
+      {
+        "id": "s1e04-0110",
+        "field": "en",
+        "before": "Whether or not you successfully make it over the space bridge! Megatron to Cybertron. Come in Shockwave.",
+        "after": "Whether or not you successfully make it over the space bridge! Megatron to Cybertron. Come in, Shockwave."
+      },
+      {
+        "id": "s1e04-0122",
+        "field": "en",
+        "before": "Change? That's",
+        "after": "Change? That's..."
+      },
+      {
+        "id": "s1e04-0126",
+        "field": "en",
+        "before": "Don't worry about me, Bumblebee... Wheel out!!",
+        "after": "Go, Bumblebee! Roll out!"
+      },
+      {
+        "id": "s1e04-0128",
+        "field": "en",
+        "before": "Too close for comfort. I hope Spike's Okay. I shouldn't have left him alone. \\6",
+        "after": "Too close for comfort! I hope Spike's okay. I shouldn't have left him alone."
+      },
+      {
+        "id": "s1e04-0139",
+        "field": "en",
+        "before": "(FURIOUS) Wait a minute...Nobody's sending my kid anywhere",
+        "after": "(furious) Wait a minute...Nobody's sending my kid anywhere!"
+      },
+      {
+        "id": "s1e04-0151",
+        "field": "en",
+        "before": "Sotto) Strange...no guards! Bumblebee, are you certain this is the cave?",
+        "after": "(softly) Strange...no guards! Bumblebee, are you certain this is the cave?"
+      },
+      {
+        "id": "s1e04-0159",
+        "field": "en",
+        "before": "Spike! Are you?",
+        "after": "Spike! Are you...?"
+      },
+      {
+        "id": "s1e04-0164",
+        "field": "en",
+        "before": "Laserbreak...eject!",
+        "after": "Laserbeak...eject!"
+      },
+      {
+        "id": "s1e04-0175",
+        "field": "en",
+        "before": "My foot...it's caught! !",
+        "after": "My foot...it's caught!"
+      },
+      {
+        "id": "s1e04-0180",
+        "field": "en",
+        "before": "Megatron, response requested! !",
+        "after": "Megatron, respond!"
+      },
+      {
+        "id": "s1e04-0207",
+        "field": "en",
+        "before": "Hurry, Spike ~ jump!! Gotcha! Now hold on!",
+        "after": "Hurry, Spike – jump! Gotcha! Now hold on!"
+      }
+    ],
+    "progressMigrations": [
+      {
+        "tag": "s1e04-split-0206-v1",
+        "mappings": [
+          {
+            "from": "s1e04-0206",
+            "to": "s1e04-0218",
+            "copy": true
+          }
+        ]
+      },
+      {
+        "tag": "s1e04-remove-duplicate-0149-v1",
+        "mappings": [
+          {
+            "from": "s1e04-0149",
+            "to": "s1e04-0145"
+          }
+        ]
+      }
+    ]
+  }
+}

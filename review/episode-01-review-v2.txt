@@ -1,0 +1,604 @@
+第一集第二轮复核清单（2026-12-08）
+仅核对第一集，没有修改网页或上线。保留上一轮报告，当前以 v2 为准。
+范围：对白稿 9 页全部重新目视检查；181 段英文、中文逐段重读；完整剧本仅抽查第一集相关场景。
+
+一、结果
+1. 独立重新提取对白稿，181 段与网页英文逐段、按序比较；仅正规化引号、省略号和空白后，没有正文差异。未发现整段漏句、重复或乱序。
+2. 角色名截短 1 处：s1e01-0011，DECEPT.LEADER 被网页存成 DECEPTICON；LEADER 在 PDF 标签换行处丢失。
+3. 线上英文、译文分别 HTTP 200，内容与本机被核对文件完全一致。
+4. 原稿错拼依然存在：allright / its / firein’ / heavey / Grap / Juffer / conin。应区分来源错误与网页录入错误。
+5. 中文仍有真实错译和术语问题，不能判定为“没有错误”。
+6. 当前清单 95 段，其中新增 30 段；包含词义或句意需修正 55，名称或译法需统一 19，结合语境优化（非逐字硬错） 17，术语或原稿仍待确认 4。这些数字不是独立硬错总数。
+
+二、相较上一轮新增的重要证据和自我修正
+1. Dive! 不是潜水：完整剧本物理第 47 页明确是空中霸天虎向平台俯冲。
+2. 结尾 Huffer / comin’ 已获完整剧本物理第 54 页（印刷页 52）支持；“尤弗/我是科宁”不可保留。
+3. Hauler 是拖车角色；第 37-39 页显示拉起受伤的探长，“他”有依据，不是凭空把 em 改为单数。
+4. Mind if I cut in? 的动作双关获第 4 页旋转撞角突破路障说明支持。
+5. 上轮 select few 译成“被选中的人”容易暗示具体选拔，改为“少数出类拔萃者”。
+6. 上轮 Let’s get down there 的建议漏了“咱们”，已在清单中补回。
+7. megamile 无可靠换算，不能仅凭印象把“一兆英里”算成确定硬错；保留科幻单位。
+
+三、来源和版本边界
+对白主依据：01 More Than Meets The Eye, part 1 (Mini-Series – DAY 1) - Dialogue script.pdf
+上下文辅助：01 More Than Meets The Eye, part 1 (Mini-Series – DAY 1) - Full Script.pdf
+完整剧本与对白转录稿不是相同版本，不据此擅增台词或替换角色标签。THUNDER 等源标签可通过显示别名统一，但必须保留原稿。
+YELL、Squawk 和 ADLIB FIGHTING 应分别作为喊叫、鸟叫或表演说明处理，不视为漏掉的正常口述台词。
+未逐帧对照成片音轨，不能保证原稿本身绝对无错，也不把建议称为官方字幕。
+
+四、逐段清单（候选译文，不直接写入网站；方括号为复核注释，不是应展示给学习者的正式译文）
+
+s1e01-0001 / 对白 PDF 第 2 页 / 词义或句意需修正 / 本轮新增
+英文：Many millions of years ago..on the planet Cybertron...life existed! But not life as we know it today. Intelligent robots that could think and feel inhabited the cities. They were called Autobots and Decepticons. But the brutal Decepticons were driven by a single goal: Total domination. They set out to destroy the peace loving Autobots. And a war between the forces of good and evil raged across Cybertron...devastating all in its path, draining the planet's once rich sources of energy. The Autobots – on the verge of extinction, battled valiantly to survive.
+现有：数百万年前..在塞伯坦星球上...生命存在！但不是我们今天所知道的生活。能够思考和感知的智能机器人居住在城市中。他们被称为汽车人和霸天虎。但残酷的霸天虎只有一个目标：全面统治。他们着手消灭热爱和平的汽车人。一场正义与邪恶力量之间的战争在塞伯坦肆虐……摧毁了沿途的一切，耗尽了这个星球曾经丰富的能源。汽车人——濒临灭绝，为了生存而英勇战斗。
+建议：但那并不是我们今天所熟悉的生命形式。〔其余旁白沿原意整理，Cybertron 的中文译名全篇统一。〕
+说明：But not life as we know it today 中 life 是生命/生命形式，不是“生活”；只给出需替换的片段，不把这段建议误当整段旁白。
+
+s1e01-0002 / 对白 PDF 第 2 页 / 词义或句意需修正 / 本轮新增
+英文：There's not enough energy in these conductors to last a Quartex!
+现有：这些导体中没有足够的能量来维持 Quartex！
+建议：这些导体里的能量，连一个 Quartex 都撑不到！
+说明：a Quartex 是维持时长，不是被供养的对象；“来维持 Quartex”易误解。保留原稿科幻单位，不臆造具体时长。
+
+s1e01-0004 / 对白 PDF 第 2 页 / 词义或句意需修正 / 上轮条目复查
+英文：And when these run out?
+现有：这些什么时候用完呢？
+建议：这些用完之后怎么办？
+说明：And when these run out? 是追问后续怎么办，不是在问何时用完。
+
+s1e01-0005 / 对白 PDF 第 2 页 / 词义或句意需修正 / 本轮新增
+英文：Can't worry about that now – hey, let's get back to Iacon.
+现有：现在不用担心这个了 – 嘿，让我们回到 Iacon。
+建议：现在顾不上那个了。嘿，咱们先回铁堡（Iacon）吧。
+说明：Can’t worry about that now 表示眼下顾不上/无法操心，不是“不用担心这个了”；Iacon 译名同步统一。
+
+s1e01-0006 / 对白 PDF 第 2 页 / 词义或句意需修正 / 上轮条目复查
+英文：Load up!
+现有：加载！
+建议：装上来！
+说明：Load up 在搬运能量导体的场景中是装载，不是软件“加载”。
+
+s1e01-0008 / 对白 PDF 第 2 页 / 名称或译法需统一 / 上轮条目复查
+英文：We're nearing the bridge to Iacon. One megamile to go!
+现有：我们正在接近通往艾肯的桥梁。还剩一兆英里！
+建议：快到通往铁堡（Iacon）的桥了。还差一个 megamile！
+说明：Iacon 前后译成 Iacon、艾肯、伊肯，应统一。megamile 保留科幻距离用语；没有充分依据把“一兆英里”认定为唯一错误译法，也不擅自给出换算。
+
+s1e01-0012 / 对白 PDF 第 2 页 / 名称或译法需统一 / 上轮条目复查
+英文：Prime told me there'd be days like this!
+现有：Prime 告诉我会有这样的日子！
+建议：擎天柱说过，我们会遇到这种日子的！
+说明：Prime 是角色称呼，不应保留为未处理的普通英语词。
+
+s1e01-0014 / 对白 PDF 第 2 页 / 词义或句意需修正 / 上轮条目复查
+英文：I do now!
+现有：我现在就知道了！
+建议：我现在信了！
+说明：I do now 接前文 believe him，意为现在相信，不是“知道”。
+
+s1e01-0015 / 对白 PDF 第 2 页 / 名称或译法需统一 / 本轮新增
+英文：We've got to get these energy conductors back to Iacon.
+现有：我们必须把这些能量导体带回艾肯。
+建议：我们必须把这些能量导体运回铁堡（Iacon）。
+说明：与第 5、8、25 段的同一地名统一；艾肯不作为独立地点。
+
+s1e01-0017 / 对白 PDF 第 2 页 / 结合语境优化（非逐字硬错） / 上轮条目复查
+英文：Mind if I cut in?
+现有：介意我插话吗？
+建议：借个道，行吗？
+说明：Full Script 物理第 4 页完整画面显示千斤顶以旋转撞角突破路障；cut in 在这里带有插入/切入的动作双关，不是插话。中文是语境建议，不冒充官方字幕。
+
+s1e01-0018 / 对白 PDF 第 2 页 / 词义或句意需修正 / 上轮条目复查
+英文：After them!
+现有：追随他们！
+建议：追上他们！
+说明：After them! 是追击命令，不是“追随他们”。
+
+s1e01-0021 / 对白 PDF 第 3 页 / 结合语境优化（非逐字硬错） / 本轮新增
+英文：Yeah...I think it's my rear axle.
+现有：是的...我想这是我的后轴。
+建议：嗯……我想是后轴出了问题。
+说明：承接 You all right? 的受伤回答；原译“我想这是我的后轴”没有体现所指是后轴受损。
+
+s1e01-0025 / 对白 PDF 第 3 页 / 术语或原稿仍待确认 / 本轮新增
+英文：Laserbeak. Prepare for flight. Destination Iacon. Operation assimilation. Laserbeak. Autobot alert. Disclosure averted. Continue observation.
+现有：激光喙。准备飞行。目的地伊肯。操作同化。激光喙。汽车人警报。避免了披露。继续观察。
+建议：激光鸟，准备起飞。目的地：Iacon。执行“同化”行动。激光鸟，汽车人警报。未暴露。继续观察。〔中间任务口令待成片语境复核。〕
+说明：至少应统一 Laserbeak/Iacon；Operation 在任务指令中不是“操作”，Disclosure averted 是避免暴露而非“避免了披露”。assimilation 和 Autobot alert 的具体任务含义不能仅凭这份对白确定，故整段保留待核标记。
+
+s1e01-0026 / 对白 PDF 第 3 页 / 词义或句意需修正 / 上轮条目复查
+英文：Any luck, Jazz?
+现有：好运吗，爵士？
+建议：有收获吗，爵士？
+说明：Any luck? 询问任务进展，不是“好运吗”。
+
+s1e01-0027 / 对白 PDF 第 3 页 / 词义或句意需修正 / 上轮条目复查
+英文：Negative, North side of Cybertron's blacker than the inside of a drive shaft!
+现有：消极，塞伯坦北侧比传动轴内部还黑！
+建议：没有。赛博坦北部黑得跟传动轴里面一样！
+说明：Negative 是否定回答，不是形容情绪“消极”。
+
+s1e01-0030 / 对白 PDF 第 3 页 / 结合语境优化（非逐字硬错） / 上轮条目复查
+英文：As soon as you're ready to launch.
+现有：一旦您准备好启动。
+建议：你们准备好，就立即出发。
+说明：launch 在此是飞船出发，不是抽象“启动”产品。
+
+s1e01-0032 / 对白 PDF 第 3 页 / 词义或句意需修正 / 上轮条目复查
+英文：Autobots are set to launch, Megatron!
+现有：汽车人即将推出，威震天！
+建议：汽车人准备起飞了，威震天！
+说明：set to launch 在飞船场景中不是“即将推出”。
+
+s1e01-0033 / 对白 PDF 第 3 页 / 名称或译法需统一 / 上轮条目复查
+英文：As are we. Shockwave! –
+现有：我们也是。冲击波！ –
+建议：我们也准备好了。震荡波！
+说明：Shockwave 是角色名；应与本站角色词典统一，不译成普通物理名词“冲击波”。
+
+s1e01-0034 / 对白 PDF 第 3 页 / 词义或句意需修正 / 本轮新增
+英文：What is your command Megatron?
+现有：你的命令是什么？威震天？
+建议：威震天，有何命令？
+说明：Megatron 为呼语，原译拆成“你的命令是什么？威震天？”使角色名变成另一个问题。
+
+s1e01-0035 / 对白 PDF 第 3 页 / 名称或译法需统一 / 上轮条目复查
+英文：You are to stay behind. I entrust Cybertron to you, Shockwave!
+现有：你要留下来。我把塞伯坦托付给你了，冲击波！
+建议：你留下来。我把赛博坦交给你了，震荡波！
+说明：同一角色名称应统一。
+
+s1e01-0036 / 对白 PDF 第 3 页 / 词义或句意需修正 / 上轮条目复查
+英文：Fear not Megatron. Cybertron shall remain as you leave it.
+现有：不要害怕威震天。当你离开时，塞伯坦将继续存在。
+建议：放心吧，威震天。赛博坦会保持你离开时的样子。
+说明：as you leave it 指保全赛博坦现状，不是“当你离开时继续存在”。
+
+s1e01-0039 / 对白 PDF 第 3 页 / 词义或句意需修正 / 上轮条目复查
+英文：Starscream, only a select few ever lead.
+现有：红蜘蛛，只有少数人曾领导过。
+建议：红蜘蛛，只有少数出类拔萃者才能当领袖。
+说明：select few 是少数精英/出众者；撤回上轮可能让人误解为具体选举或选拔的“被选中的人”。原译“曾领导过”也误解了 ever lead。
+
+s1e01-0041 / 对白 PDF 第 3 页 / 词义或句意需修正 / 上轮条目复查
+英文：Never...NEVER!
+现有：从来没有......从来没有！
+建议：绝不……绝不！
+说明：对将来当领袖的说法作强烈否定，不是回顾过去“从来没有”。
+
+s1e01-0042 / 对白 PDF 第 3 页 / 词义或句意需修正 / 本轮新增
+英文：Prepare to blast off! All systems go.
+现有：准备起飞！所有系统都运行。
+建议：准备起飞！所有系统准备就绪。
+说明：All systems go 表示已就绪/可启动，不只是“所有系统都运行”。
+
+s1e01-0044 / 对白 PDF 第 3 页 / 结合语境优化（非逐字硬错） / 上轮条目复查
+英文：Contact.
+现有：联系方式。
+建议：接通！
+说明：接在 Ignition 后的飞船启动应答，不是名词“联系方式”。“接通”是保守语境译法，不确定具体是电路、点火接点还是启动口令。
+
+s1e01-0052 / 对白 PDF 第 4 页 / 结合语境优化（非逐字硬错） / 本轮新增
+英文：Hang on, everybody!
+现有：大家坚持住！
+建议：大家抓稳了！
+说明：面对小行星相撞和飞船震动时 Hang on 是抓牢/稳住；原译“坚持住”并非任何场景都错，此处改为更具体的动作提示。
+
+s1e01-0054 / 对白 PDF 第 4 页 / 词义或句意需修正 / 本轮新增
+英文：We're...we're losing our power.
+现有：我们……我们正在失去力量。
+建议：我们……我们的动力正在减弱。
+说明：飞船动力系统场景中的 power 不是一般体力“力量”。
+
+s1e01-0055 / 对白 PDF 第 4 页 / 词义或句意需修正 / 上轮条目复查
+英文：Jazz! Ironhide! Man the laser gun!
+现有：爵士乐！铁皮！来人拿激光枪吧！
+建议：爵士！铁皮！去操作激光炮！
+说明：Jazz 是角色名；man the gun 是操作武器，不是“来人拿枪”。
+
+s1e01-0057 / 对白 PDF 第 4 页 / 词义或句意需修正 / 上轮条目复查
+英文：Fire!
+现有：着火了！
+建议：开火！
+说明：武器射击命令，不是“着火了”。
+
+s1e01-0059 / 对白 PDF 第 4 页 / 结合语境优化（非逐字硬错） / 上轮条目复查
+英文：Viewtrex report! We are being followed!
+现有：查看trex报告！我们被跟踪了！
+建议：Viewtrex 报告！我们被跟踪了！
+说明：Viewtrex 是原稿装置/系统用语，不应拆成“查看 trex”。正式本地化名未核定，保留原文。
+
+s1e01-0062 / 对白 PDF 第 4 页 / 词义或句意需修正 / 上轮条目复查
+英文：Stay with them!
+现有：和他们呆在一起！
+建议：紧跟着他们！
+说明：飞行追踪场景中的 stay with them 指跟紧，不是待在一起。
+
+s1e01-0063 / 对白 PDF 第 4 页 / 词义或句意需修正 / 上轮条目复查
+英文：Let's just blow 'em away – they've seen us!
+现有：让我们把他们吹走吧——他们已经看到我们了！
+建议：干脆把他们轰掉吧——他们已经发现我们了！
+说明：blow them away 在武器语境中指摧毁，不是吹走。
+
+s1e01-0064 / 对白 PDF 第 4 页 / 结合语境优化（非逐字硬错） / 本轮新增
+英文：No. I want to know what they're after. Prepare to tractor beam!
+现有：不，我想知道他们在追求什么。准备牵引光束！
+建议：不，我要弄清他们在找什么。准备使用牵引光束！
+说明：what they’re after 承接寻找能源任务；原译“追求什么”过于抽象。tractor beam 在此是牵引手段，不是单独名词列表。
+
+s1e01-0065 / 对白 PDF 第 4 页 / 词义或句意需修正 / 上轮条目复查
+英文：They've made a magnetic junction! I can't shake them!
+现有：他们制作了一个磁结！我无法动摇他们！
+建议：他们用磁力连上了我们！我甩不掉他们！
+说明：shake them 指摆脱追踪/连接，不是“动摇他们”。
+
+s1e01-0067 / 对白 PDF 第 4 页 / 词义或句意需修正 / 本轮新增
+英文：Nothing! Power's used up.
+现有：没什么！电量用完了。
+建议：没反应！能量耗尽了。
+说明：承接 Fire the laser 的执行结果，Nothing! 表示激光炮没有反应，不是“没什么”。
+
+s1e01-0068 / 对白 PDF 第 4 页 / 结合语境优化（非逐字硬错） / 上轮条目复查
+英文：Release the boarding chute.
+现有：释放登机槽。
+建议：放下登舰通道。
+说明：boarding chute 是登舰设施，不是“登机槽”。
+
+s1e01-0073 / 对白 PDF 第 5 页 / 词义或句意需修正 / 上轮条目复查
+英文：G forces they're dragging us down!
+现有：他们正在拖垮我们！
+建议：G 力正把我们往下拖！
+说明：原译完全丢失 G forces 的受力含义。
+
+s1e01-0081 / 对白 PDF 第 5 页 / 结合语境优化（非逐字硬错） / 本轮新增
+英文：Save your energy. The Autobots have taken their last flight.
+现有：节省您的精力。汽车人已经完成了最后一次飞行。
+建议：省点能量吧。汽车人的最后一次飞行已经结束了。
+说明：机器人说 energy 可兼有“省省力气”意味；此处更贴合能量及威震天认为对手已毁灭的语气。原译不是独立硬错。
+
+s1e01-0082 / 对白 PDF 第 5 页 / 词义或句意需修正 / 上轮条目复查
+英文：Thanks for the ride, Prime. Too bad you can't go the rest of the way.
+现有：感谢您搭乘，Prime。可惜你不能走剩下的路了。
+建议：谢了，擎天柱，让我搭了趟便车。可惜你不能继续同行了。
+说明：Prime 应处理为角色名；Thanks for the ride 的动作关系被原译弄反。
+
+s1e01-0085 / 对白 PDF 第 5 页 / 词义或句意需修正 / 本轮新增
+英文：We'll set up here. Those rocks will serve as our base of operations. Soundwave, prepare plans for a new space cruiser. Starscream convert the area for construction.
+现有：我们就在这里安家。这些岩石将作为我们的行动基地。声波，准备新太空巡洋舰的计划。红蜘蛛将这片区域改造成建设用地。
+建议：我们就在这里扎营。这些岩石将作为我们的行动基地。声波，拟定一艘新太空巡洋舰的设计方案。红蜘蛛，把这片地方清理成施工场地。
+说明：Soundwave / Starscream 后为直接命令，不是“红蜘蛛将……”的第三人称陈述；plans 在造船语境中是方案/设计。
+
+s1e01-0091 / 对白 PDF 第 5 页 / 词义或句意需修正 / 上轮条目复查
+英文：Rumble, activate pile drivers. Operation Destruction!
+现有：隆隆声，启动打桩机。毁灭行动！
+建议：轰隆隆，启动打桩机。执行破坏行动！
+说明：Rumble 是角色名，不是声音“隆隆声”。
+
+s1e01-0094 / 对白 PDF 第 5 页 / 名称或译法需统一 / 上轮条目复查
+英文：But the Decepticons must know this too. So we find them and stop them. Hound!
+现有：但霸天虎也一定知道这一点。所以我们找到他们并阻止他们。猎犬！
+建议：但霸天虎肯定也知道。所以我们要找到他们，阻止他们。探长！
+说明：Hound 是角色名，不是“猎犬”。
+
+s1e01-0095 / 对白 PDF 第 5 页 / 名称或译法需统一 / 上轮条目复查
+英文：Right here, Prime.
+现有：就在这里，Prime。
+建议：我在这儿，擎天柱。
+说明：Prime 是角色名。
+
+s1e01-0097 / 对白 PDF 第 6 页 / 词义或句意需修正 / 上轮条目复查
+英文：Just turn me loose Prime. I'll sniff 'em out.
+现有：放开我的 Prime 吧。我会把它们嗅出来。
+建议：放我出去吧，擎天柱。我会把他们找出来。
+说明：Just turn me loose 是放我出去执行任务，不是“放开我的 Prime”。
+
+s1e01-0098 / 对白 PDF 第 6 页 / 词义或句意需修正 / 上轮条目复查
+英文：I'm goin' too. I wanna boot some Decepticon right in his turbocharger!
+现有：我也要去。我想在他的涡轮增压器中启动霸天虎！
+建议：我也去！我要狠狠踹某个霸天虎的涡轮增压器！
+说明：boot 在此为踢/踹，不是启动。
+
+s1e01-0099 / 对白 PDF 第 6 页 / 词义或句意需修正 / 上轮条目复查
+英文：Easy Cliffjumper. Just find them. We'll deal with them later. Good luck!
+现有：轻松的悬崖跳水。只要找到他们就可以了。我们稍后再处理他们。祝你好运！
+建议：冷静点，飞过山。先找到他们，我们以后再对付他们。祝你们好运！
+说明：Easy 是劝冷静；Cliffjumper 是角色名，不是“悬崖跳水”。
+
+s1e01-0101 / 对白 PDF 第 6 页 / 词义或句意需修正 / 本轮新增
+英文：Look Starscream, Megatron is strong and merciless. He can't be beaten...and you'll never be our leader.
+现有：看红蜘蛛，威震天强大又无情。他是无法被击败的……而你永远不会成为我们的领袖。
+建议：听着，红蜘蛛，威震天强大而冷酷。没人能打败他……你永远成不了我们的领袖。
+说明：Look 作为引起注意的话语标记是“听着/你看”，不是“看红蜘蛛”的观看指令。
+
+s1e01-0103 / 对白 PDF 第 6 页 / 词义或句意需修正 / 本轮新增
+英文：Yeh? Well, not Megatron.
+现有：是吗？好吧，不是威震天。
+建议：是吗？可威震天没有弱点。
+说明：not Megatron 承接 Everyone has a weakness，是省略“威震天没有弱点”，不是身份否定“不是威震天”。
+
+s1e01-0104 / 对白 PDF 第 6 页 / 结合语境优化（非逐字硬错） / 上轮条目复查
+英文：We shall see. Now shake things up a little. I'm impressed!
+现有：我们拭目以待。现在稍微改变一下。我印象深刻！
+建议：等着瞧吧。现在把这里震一震。真让我佩服！
+说明：Rumble 用打桩机震动地面，shake things up 不是抽象“改变一下”。
+
+s1e01-0105 / 对白 PDF 第 6 页 / 词义或句意需修正 / 上轮条目复查
+英文：Sure is a lot different than Cybertron out here.
+现有：当然与这里的塞伯坦有很大不同。
+建议：这里和赛博坦可真不一样。
+说明：原译把 here 错接成“这里的赛博坦”。
+
+s1e01-0106 / 对白 PDF 第 6 页 / 名称或译法需统一 / 上轮条目复查
+英文：Don't fall in love with it, Hound. We won't be stayin' that long!
+现有：别爱上它，猎犬。我们不会呆那么久！
+建议：可别爱上这里，探长。我们不会待很久的！
+说明：Hound 是角色名。
+
+s1e01-0107 / 对白 PDF 第 6 页 / 名称或译法需统一 / 上轮条目复查
+英文：You smell something, Cliffjumper?
+现有：你闻到什么味道了吗，Cliffjumper？
+建议：你闻到什么了吗，飞过山？
+说明：统一角色称呼。
+
+s1e01-0109 / 对白 PDF 第 6 页 / 词义或句意需修正 / 上轮条目复查
+英文：I do. I think we just found the Decepticons. Follow me.
+现有：我愿意。我想我们刚刚找到了霸天虎。跟我来。
+建议：我闻到了。我想我们找到霸天虎了。跟我来。
+说明：I do 回答是否闻到气味，不是“我愿意”。
+
+s1e01-0111 / 对白 PDF 第 6 页 / 结合语境优化（非逐字硬错） / 上轮条目复查
+英文：Let's get down there and bend some metal.
+现有：让我们去那里弯曲一些金属。
+建议：咱们下去，把他们的铁皮揍弯！
+说明：承接机器人交战的挑衅；补回上轮建议漏掉的 Let’s（咱们/我们），不是普通金属加工。
+
+s1e01-0112 / 对白 PDF 第 6 页 / 词义或句意需修正 / 上轮条目复查
+英文：Ease off your throttle, Cliff Jumper. Remember what Prime said. Just find 'em.
+现有：松开油门，Cliff Jumper。记住总理说过的话。只要找到他们。
+建议：收收油门，飞过山。记住擎天柱说的：只找到他们就行。
+说明：Prime 不是“总理”；Cliff Jumper 在此仍指飞过山。
+
+s1e01-0116 / 对白 PDF 第 6 页 / 术语或原稿仍待确认 / 本轮新增
+英文：We can concentrate the energy into Energon tubes and store them in the new space cruiser.
+现有：我们可以将能量集中到Energon管中并储存在新的太空巡洋舰中。
+建议：我们可以把能量集中到 Energon 管里，再把它们存进新太空巡洋舰。〔Energon 的统一中文名称另定。〕
+说明：Energon 尚未本地化，宜统一术语；对白源确实是 tubes，不应因后文 cubes 就把英文擅改成 cubes。保留 Energon 原文，不擅造器具中文名。
+
+s1e01-0118 / 对白 PDF 第 6 页 / 名称或译法需统一 / 上轮条目复查
+英文：These things are heavy, Thundercracker. Why do we have to carry 'em?
+现有：这些东西很重，雷霆。为什么我们必须携带它们？
+建议：这些东西很重，惊天雷。为什么非得我们来搬？
+说明：Thundercracker 是角色名，不是“雷霆”。
+
+s1e01-0119 / 对白 PDF 第 7 页 / 名称或译法需统一 / 上轮条目复查
+英文：Cliffjumper! What are you doing?
+现有：悬崖跳水者！你在干什么？
+建议：飞过山！你在干什么？
+说明：角色名被误译成“悬崖跳水者”。
+
+s1e01-0120 / 对白 PDF 第 7 页 / 词义或句意需修正 / 上轮条目复查
+英文：I've got Megatron dead center in my view finder.
+现有：我的取景器中出现了威震天的正中心。
+建议：我的瞄准镜已经正对着威震天了。
+说明：dead center 表示正中瞄准，不是取景器中“出现了正中心”。
+
+s1e01-0126 / 对白 PDF 第 7 页 / 名称或译法需统一 / 上轮条目复查
+英文：Soundwave, send Laserbeak to investigate.
+现有：声波，派激光喙去调查。
+建议：声波，派激光鸟去调查。
+说明：Laserbeak 是角色名，应与本站词典统一。
+
+s1e01-0127 / 对白 PDF 第 7 页 / 名称或译法需统一 / 上轮条目复查
+英文：Laserbeak, prepare for flight. Course heading northeast.
+现有：激光喙，准备飞行。航线向东北方向行驶。
+建议：激光鸟，准备起飞。航向东北。
+说明：专名统一；飞行 course heading 不是车辆“行驶”。
+
+s1e01-0128 / 对白 PDF 第 7 页 / 词义或句意需修正 / 上轮条目复查
+英文：Now you've done it!
+现有：现在你已经完成了！
+建议：这下你闯祸了！
+说明：Now you’ve done it! 是责备惯用语，不是“现在你已经完成了”。
+
+s1e01-0129 / 对白 PDF 第 7 页 / 词义或句意需修正 / 上轮条目复查
+英文：Let's burn rubber! What is that thing up there?
+现有：让我们燃烧橡胶吧！上面那个东西是什么？
+建议：快开溜！上面那是什么东西？
+说明：burn rubber 是快速驾车离开的表达，不宜机械译为“燃烧橡胶”。
+
+s1e01-0130 / 对白 PDF 第 7 页 / 词义或句意需修正 / 上轮条目复查
+英文：I don't know..but we can't seem to shake it.
+现有：我不知道..但我们似乎无法动摇它。
+建议：不知道，可我们好像甩不掉它。
+说明：shake it 指摆脱追击，不是“动摇它”。
+
+s1e01-0131 / 对白 PDF 第 7 页 / 词义或句意需修正 / 上轮条目复查
+英文：Let's split up. It can't follow both of us.
+现有：我们分手吧。它不能跟随我们两个。
+建议：我们分头走。它没法同时追我们两个。
+说明：split up 指分开行动，不是恋爱“分手”。
+
+s1e01-0132 / 对白 PDF 第 7 页 / 词义或句意需修正 / 上轮条目复查
+英文：Right! At least one of us will get back to Prime. Accelerator down! Eat my dust, birdbrain!
+现有：对了！我们中至少有一个人会回到 Prime。加速器关闭！吃掉我的灰尘吧，鸟脑！
+建议：对！至少有一个能回到擎天柱那里。油门踩到底！跟在我后面吃灰吧，鸟脑袋！
+说明：accelerator down 是踩下油门，不是“加速器关闭”；Prime 为角色名。
+
+s1e01-0133 / 对白 PDF 第 7 页 / 结合语境优化（非逐字硬错） / 本轮新增
+英文：You couldn't hit an Autobot with a Moonbeam! Try this it's a gas!
+现有：你无法用月光击中汽车人！试试这个，这是气体！
+建议：你连拿月光都打不中汽车人！尝尝这个——够你受的！〔gas 的气体/有趣双关待画面确认。〕
+说明：整句为嘲讽，原译“这是气体”丢掉语气。原稿可见 Moonbeam 与 gas，但不能无画面就指定武器型号或气体成分；建议中文不是唯一标准译法。
+
+s1e01-0134 / 对白 PDF 第 7 页 / 词义或句意需修正 / 上轮条目复查
+英文：You don't give up, do you? Help!
+现有：你不会放弃，是吗？帮助！
+建议：你还真不肯放弃，是吧？救命！
+说明：Help! 是呼救，不是名词“帮助”。
+
+s1e01-0136 / 对白 PDF 第 7 页 / 词义或句意需修正 / 上轮条目复查
+英文：Where'd they get you?
+现有：他们从哪里找到你的？
+建议：他们打中你哪儿了？
+说明：战后检查伤势的问法，不是“他们从哪里找到你”。
+
+s1e01-0137 / 对白 PDF 第 7 页 / 结合语境优化（非逐字硬错） / 本轮新增
+英文：I...I think it's my...my drive train.
+现有：我...我认为这是我...我的传动系统。
+建议：我……我想是我的……传动系统受损了。
+说明：承接哪里受伤，it’s my drive train 不是在介绍“这是我的传动系统”。
+
+s1e01-0139 / 对白 PDF 第 7 页 / 结合语境优化（非逐字硬错） / 本轮新增
+英文：I, I don't think so.
+现有：我、我不这么认为。
+建议：我……我想不行。
+说明：回答 Can you transform?，so 代指能否变形，原译“我不这么认为”生硬但不能一概判为语义错误。
+
+s1e01-0140 / 对白 PDF 第 7 页 / 结合语境优化（非逐字硬错） / 上轮条目复查
+英文：Yeah, right! Hauler! Pull em up!
+现有：对对对！搬运工！把他们拉起来！
+建议：是啊，没错！Hauler，把他拉上来！
+说明：Full Script 物理第 37-39 页清楚写出 Hauler 是拖车角色，牵引的是受伤的 Hound，台词为 Pull ’im up。支持“他”而非“他们”；对白稿 em 的拼写仍应保留来源记录。Hauler 的正式中文译名不擅定。
+
+s1e01-0142 / 对白 PDF 第 7 页 / 词义或句意需修正 / 上轮条目复查
+英文：Neither can Megatron. I thought he'd blow a fuse when he found out. Hey. What's that?
+现有：威震天也不能。我以为他知道后会大发雷霆。嘿。那是什么？
+建议：威震天也不敢相信。我还以为他听说后会气炸呢。嘿，那是什么？
+说明：Neither can Megatron 承接 can’t believe，不是“威震天也不能”。
+
+s1e01-0144 / 对白 PDF 第 7 页 / 名称或译法需统一 / 上轮条目复查
+英文：O.K. Reflector; Let's see what you can see! Thundercracker to Soundwave...Thundercracker to Soundwave...
+现有：好的反射器；让我们看看你能看到什么！雷霆到声波...雷霆到声波...
+建议：好，照相机，看看你能看见什么！惊天雷呼叫声波……惊天雷呼叫声波……
+说明：Reflector / Thundercracker 都是角色名；to Soundwave 为无线电呼叫。
+
+s1e01-0145 / 对白 PDF 第 8 页 / 词义或句意需修正 / 上轮条目复查
+英文：Proceed Thundercracker.
+现有：继续惊雷。
+建议：请讲，惊天雷。
+说明：Proceed 在无线电通话中是请继续报告；不是“继续惊雷”。
+
+s1e01-0146 / 对白 PDF 第 8 页 / 词义或句意需修正 / 本轮新增
+英文：Alien vehicle approaching! Possible Autobot!
+现有：外星车辆逼近！可能的汽车人！
+建议：有外来车辆接近！可能是汽车人！
+说明：Possible Autobot 为判断车辆可能属于汽车人，不是“可能的汽车人”这种名词堆叠。
+
+s1e01-0147 / 对白 PDF 第 8 页 / 词义或句意需修正 / 上轮条目复查
+英文：Release Ravage!
+现有：释放蹂躏！
+建议：放出机器狗！
+说明：Ravage 是角色名，不是抽象动词“蹂躏”。
+
+s1e01-0153 / 对白 PDF 第 8 页 / 名称或译法需统一 / 本轮新增
+英文：And, that's all we heard, Prime. They're gonna put the energy in some kind of cube, then haul it back to Cybertron.
+现有：而且，这就是我们所听到的，Prime。他们会将能量放入某种立方体中，然后将其运回塞伯坦。
+建议：擎天柱，我们听到的就这些。他们打算把能量装进某种立方体里，再运回赛博坦。
+说明：Prime 在此还是擎天柱；Cybertron 与全篇保持同一中文名，不应部分段落保留 Prime。
+
+s1e01-0154 / 对白 PDF 第 8 页 / 名称或译法需统一 / 上轮条目复查
+英文：Jazz – organize a battle unit. We're going after them.
+现有：Jazz – 组织一支战斗部队。我们要去追他们。
+建议：爵士，组织一支战斗小队。我们去追他们。
+说明：Jazz 为角色名，需统一翻译。
+
+s1e01-0155 / 对白 PDF 第 8 页 / 名称或译法需统一 / 上轮条目复查
+英文：Prowl. Trailbreaker. Wheeljack. Ironhide, Mirage, Sunstreaker, Sideswipe! Autobots – start your engines! Ready, Prime.
+现有：徘徊。开拓者。千斤顶。铁皮、幻影、飞燕、侧击！汽车人——启动你的引擎！准备好了，总理。
+建议：警车、开路先锋、千斤顶、铁皮、幻影、飞毛腿、横炮！汽车人，启动引擎！准备好了，擎天柱。
+说明：多个人名误译：Prowl→徘徊、Sunstreaker→飞燕、Sideswipe→侧击、Prime→总理。
+
+s1e01-0156 / 对白 PDF 第 8 页 / 词义或句意需修正 / 上轮条目复查
+英文：Let's roll.
+现有：让我们滚吧。
+建议：出发！
+说明：Let’s roll 是出发命令，不是“让我们滚吧”。
+
+s1e01-0157 / 对白 PDF 第 8 页 / 名称或译法需统一 / 本轮新增
+英文：Megatron...Laserbeak has returned. He has found a source of energy.
+现有：威震天...激光喙回来了。他找到了能量的来源。
+建议：威震天……激光鸟回来了。他找到了一个能源来源。
+说明：同一 Laserbeak 角色应与第 25、126、127 段统一，不能有时当作普通“激光喙”。
+
+s1e01-0159 / 对白 PDF 第 8 页 / 词义或句意需修正 / 上轮条目复查
+英文：Gimme a hand, Spike. We gotta raise this bit. Flush it out.
+现有：帮我一下，斯派克。我们必须提高这一点。将其冲洗掉。
+建议：帮我一把，斯派克。得把钻头提起来，再冲洗一下。
+说明：钻井场景中 bit 指钻头，不是“这一点”。
+
+s1e01-0160 / 对白 PDF 第 8 页 / 术语或原稿仍待确认 / 本轮新增
+英文：Right Dad, I'll get the bailer.
+现有：对了爸爸，我去拿水桶。
+建议：好的，爸爸。我去拿 bailer。〔钻井用器具，具体中文术语待核，不定为普通水桶。〕
+说明：Full Script 物理第 46 页明确海上钻井、提升钻头场景，不能仅凭常见义就确定是普通“水桶”；当前不强行给专业器具定名。
+
+s1e01-0161 / 对白 PDF 第 8 页 / 词义或句意需修正 / 本轮新增
+英文：Dive! Dive!
+现有：潜水！潜水！
+建议：俯冲！俯冲！
+说明：Full Script 物理第 47 页写明空中的霸天虎向钻井平台 DIVE；因此不是潜水。
+
+s1e01-0164 / 对白 PDF 第 8 页 / 结合语境优化（非逐字硬错） / 本轮新增
+英文：Everybody, come on!
+现有：大家加油！
+建议：大家快走！
+说明：受袭时呼喊 Come on，不宜无差别译成比赛式“加油”；具体动作以成片为准。
+
+s1e01-0165 / 对白 PDF 第 8 页 / 结合语境优化（非逐字硬错） / 本轮新增
+英文：Come on!
+现有：加油！
+建议：快走！
+说明：承接袭击场景的催促，属于语境优化，不把所有 Come on 一律改成同一句。
+
+s1e01-0166 / 对白 PDF 第 8 页 / 词义或句意需修正 / 上轮条目复查
+英文：Stop! Leggo my Dad!
+现有：停下来！乐高我的爸爸！
+建议：住手！放开我爸爸！
+说明：Leggo 是 let go 的口语形式，不是“乐高”。
+
+s1e01-0167 / 对白 PDF 第 8 页 / 词义或句意需修正 / 上轮条目复查
+英文：Spike!
+现有：秒杀！
+建议：斯派克！
+说明：Spike 是人名，不是“秒杀”。
+
+s1e01-0168 / 对白 PDF 第 8 页 / 术语或原稿仍待确认 / 本轮新增
+英文：Starscream, activate the null ray. Now! Soundwave, prepare the Energon cubes.
+现有：红蜘蛛，激活无效射线。现在！声波，准备能量块。
+建议：红蜘蛛，启动 null ray，快！声波，准备能量块。〔武器中文名待统一。〕
+说明：null ray 为武器专名，“无效射线”容易误解为没有效力的射线；无已核定译名时保留原文，不凭印象制造官方名称。
+
+s1e01-0170 / 对白 PDF 第 9 页 / 词义或句意需修正 / 上轮条目复查
+英文：You fool Starscream! This is but a small fraction of the energy we need. We must suck this planet Earth dry!
+现有：你骗红蜘蛛！这只是我们所需能源的一小部分。我们必须把地球吸干！
+建议：红蜘蛛，你这个蠢货！这些只是我们所需能量的一小部分。我们必须把地球的资源榨干！
+说明：You fool, Starscream! 是斥责，不是“你骗红蜘蛛”。
+
+s1e01-0172 / 对白 PDF 第 9 页 / 词义或句意需修正 / 本轮新增
+英文：Decepticons, transform! Transform! Don't interfere Prime.
+现有：霸天虎，变身！转换！不要干扰Prime。
+建议：霸天虎，变形！变形！擎天柱，别插手！
+说明：连续两个 transform 是同一命令，不能一次变身一次普通“转换”；Prime 仍为角色名。
+
+s1e01-0173 / 对白 PDF 第 9 页 / 词义或句意需修正 / 上轮条目复查
+英文：Give it up Megatron.
+现有：放弃威震天吧。
+建议：投降吧，威震天。
+说明：Give it up 为放弃抵抗的命令，不是“放弃威震天”。
+
+s1e01-0175 / 对白 PDF 第 9 页 / 名称或译法需统一 / 本轮新增
+英文：So long Prime. Have a nice swim. Here's something to keep you warm. (laughs)
+现有：再见 Prime。祝你游得愉快。这里有一些可以让你保持温暖的东西。 （笑）
+建议：再见，擎天柱。好好游个泳吧。送你点东西暖暖身子。（笑）
+说明：Prime 译名补齐；原稿“保暖”是威震天制造火灾时的讽刺，可加语气提示，不能误当善意帮助。
+
+s1e01-0180 / 对白 PDF 第 9 页 / 词义或句意需修正 / 上轮条目复查
+英文：Hold on, Juffer! I'm conin!
+现有：坚持住，尤弗！我是科宁！
+建议：撑住，Huffer！我来了！
+说明：对白稿误写 Juffer / conin；Full Script 物理第 54 页、印刷页 52 可见 Brawn: Hold on, Huffer - I’m comin’!，且场景明确是 Brawn 游向被困的 Huffer。现译“我是科宁”语义错误。Huffer 中文名待全站名称表统一，不再造“尤弗”。
+
+五、后续修正原则
+先修确定的错义和角色标签，再统一人名与术语；不确定词保留原文或注释，不能将猜测包装成定稿。
+实际修正时保留 s1e01-0001 至 s1e01-0181 的稳定 ID，避免影响本地收藏和学习记录。
+本报告并非上线回执：网页数据和服务器在本轮均未修改。

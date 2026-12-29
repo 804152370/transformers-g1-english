@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "season": 1,
+  "episodes": [
+    {
+      "id": "s1e01",
+      "number": 1,
+      "title": "More Than Meets The Eye, part 1",
+      "lines": 181,
+      "pages": 9,
+      "file": "data/episodes/s1e01.json"
+    },
+    {
+      "id": "s1e02",
+      "number": 2,
+      "title": "More Than Meets The Eye, part 2",
+      "lines": 191,
+      "pages": 10,
+      "file": "data/episodes/s1e02.json"
+    },
+    {
+      "id": "s1e03",
+      "number": 3,
+      "title": "More Than Meets The Eye, part 3",
+      "lines": 214,
+      "pages": 11,
+      "file": "data/episodes/s1e03.json"
+    },
+    {
+      "id": "s1e04",
+      "number": 4,
+      "title": "Transport to Oblivion",
+      "lines": 217,
+      "pages": 27,
+      "file": "data/episodes/s1e04.json"
+    },
+    {
+      "id": "s1e05",
+      "number": 5,
+      "title": "Roll For It",
+      "lines": 210,
+      "pages": 26,
+      "file": "data/episodes/s1e05.json"
+    },
+    {
+      "id": "s1e06",
+      "number": 6,
+      "title": "Divide and Conquer",
+      "lines": 169,
+      "pages": 15,
+      "file": "data/episodes/s1e06.json"
+    },
+    {
+      "id": "s1e07",
+      "number": 7,
+      "title": "Fire in the Sky",
+      "lines": 172,
+      "pages": 24,
+      "file": "data/episodes/s1e07.json"
+    },
+    {
+      "id": "s1e08",
+      "number": 8,
+      "title": "S.O.S. Dinobots",
+      "lines": 103,
+      "pages": 17,
+      "file": "data/episodes/s1e08.json"
+    },
+    {
+      "id": "s1e09",
+      "number": 9,
+      "title": "Fire on the Mountain",
+      "lines": 167,
+      "pages": 21,
+      "file": "data/episodes/s1e09.json"
+    },
+    {
+      "id": "s1e10",
+      "number": 10,
+      "title": "War of the Dinobots",
+      "lines": 134,
+      "pages": 20,
+      "file": "data/episodes/s1e10.json"
+    },
+    {
+      "id": "s1e11",
+      "number": 11,
+      "title": "The Ultimate Doom, part 1 (Brainwash)",
+      "lines": 187,
+      "pages": 25,
+      "file": "data/episodes/s1e11.json"
+    },
+    {
+      "id": "s1e12",
+      "number": 12,
+      "title": "The Ultimate Doom, part 2 (Search)",
+      "lines": 183,
+      "pages": 25,
+      "file": "data/episodes/s1e12.json"
+    },
+    {
+      "id": "s1e13",
+      "number": 13,
+      "title": "The Ultimate Doom, part 3 (Revival)",
+      "lines": 166,
+      "pages": 15,
+      "file": "data/episodes/s1e13.json"
+    },
+    {
+      "id": "s1e14",
+      "number": 14,
+      "title": "Countdown to Extinction",
+      "lines": 142,
+      "pages": 25,
+      "file": "data/episodes/s1e14.json"
+    },
+    {
+      "id": "s1e15",
+      "number": 15,
+      "title": "A Plague of Insecticons",
+      "lines": 191,
+      "pages": 28,
+      "file": "data/episodes/s1e15.json"
+    },
+    {
+      "id": "s1e16",
+      "number": 16,
+      "title": "Heavy Metal War",
+      "lines": 128,
+      "pages": 24,
+      "file": "data/episodes/s1e16.json"
+    }
+  ]
+}

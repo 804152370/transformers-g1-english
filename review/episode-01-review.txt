@@ -1,0 +1,404 @@
+第一集 PDF 与网页核对结果（2026-12-08）
+范围：第一集对白 PDF 全部 9 页（1 页封面 + 8 页正文），网页 181 段。其他集未继续核对或修改。
+状态：仅核对和拟定建议；没有修改网页台词、译文、账号数据或服务器。
+线上英文及译文文件已读取，SHA256 与本机被核对版本一致。
+
+结论
+1. 未发现整段口述台词漏掉或顺序颠倒；第 6-7 页跨页接续正确。
+2. 第 11 段角色标签被截短：原稿为 DECEPT. LEADER，网页为 DECEPTICON。
+3. YELL 与 Squawk 为喊叫/鸟叫表演信息，应区别于正常口述台词，而非简单当作一句英语练习。
+4. 原稿本身有 allright、its、firein’、heavey、Grap、Juffer、conin 等问题；不能把原稿全部照搬后称为规范英语。
+5. 中文参考译文记录了 65 处优先修正项，包含词义、场景理解、人物名称和代词接续。
+6. 没有对照成片音轨，因此不声称等同官方字幕或绝对零错。
+
+中文参考译文问题清单（段号按当前网页内部顺序）
+
+s1e01-0004 / PDF 第 2 页
+And when these run out?
+现有：这些什么时候用完呢？
+建议：这些用完之后怎么办？
+原因：And when these run out? 是追问后续怎么办，不是在问何时用完。
+
+s1e01-0006 / PDF 第 2 页
+Load up!
+现有：加载！
+建议：装上来！
+原因：Load up 在搬运能量导体的场景中是装载，不是软件“加载”。
+
+s1e01-0008 / PDF 第 2 页
+We're nearing the bridge to Iacon. One megamile to go!
+现有：我们正在接近通往艾肯的桥梁。还剩一兆英里！
+建议：我们快到通往铁堡的桥了，还差一个 megamile。
+原因：Iacon 译名应统一；megamile 为剧中距离用语，不宜无说明译成“一兆英里”。
+
+s1e01-0012 / PDF 第 2 页
+Prime told me there'd be days like this!
+现有：Prime 告诉我会有这样的日子！
+建议：擎天柱说过，我们会遇到这种日子的！
+原因：Prime 是角色称呼，不应保留为未处理的普通英语词。
+
+s1e01-0014 / PDF 第 2 页
+I do now!
+现有：我现在就知道了！
+建议：我现在信了！
+原因：I do now 接前文 believe him，意为现在相信，不是“知道”。
+
+s1e01-0017 / PDF 第 2 页
+Mind if I cut in?
+现有：介意我插话吗？
+建议：借个道，行吗？
+原因：驾车避让场景中的 cut in 不是“插话”；应按动作语境翻译。
+
+s1e01-0018 / PDF 第 2 页
+After them!
+现有：追随他们！
+建议：追上他们！
+原因：After them! 是追击命令，不是“追随他们”。
+
+s1e01-0026 / PDF 第 3 页
+Any luck, Jazz?
+现有：好运吗，爵士？
+建议：有收获吗，爵士？
+原因：Any luck? 询问任务进展，不是“好运吗”。
+
+s1e01-0027 / PDF 第 3 页
+Negative, North side of Cybertron's blacker than the inside of a drive shaft!
+现有：消极，塞伯坦北侧比传动轴内部还黑！
+建议：没有。赛博坦北部黑得跟传动轴里面一样！
+原因：Negative 是否定回答，不是形容情绪“消极”。
+
+s1e01-0030 / PDF 第 3 页
+As soon as you're ready to launch.
+现有：一旦您准备好启动。
+建议：你们准备好，就立即出发。
+原因：launch 在此是飞船出发，不是抽象“启动”产品。
+
+s1e01-0032 / PDF 第 3 页
+Autobots are set to launch, Megatron!
+现有：汽车人即将推出，威震天！
+建议：汽车人准备起飞了，威震天！
+原因：set to launch 在飞船场景中不是“即将推出”。
+
+s1e01-0033 / PDF 第 3 页
+As are we. Shockwave! –
+现有：我们也是。冲击波！ –
+建议：我们也准备好了。震荡波！
+原因：Shockwave 是角色名；应与本站角色词典统一，不译成普通物理名词“冲击波”。
+
+s1e01-0035 / PDF 第 3 页
+You are to stay behind. I entrust Cybertron to you, Shockwave!
+现有：你要留下来。我把塞伯坦托付给你了，冲击波！
+建议：你留下来。我把赛博坦交给你了，震荡波！
+原因：同一角色名称应统一。
+
+s1e01-0036 / PDF 第 3 页
+Fear not Megatron. Cybertron shall remain as you leave it.
+现有：不要害怕威震天。当你离开时，塞伯坦将继续存在。
+建议：放心吧，威震天。赛博坦会保持你离开时的样子。
+原因：as you leave it 指保全赛博坦现状，不是“当你离开时继续存在”。
+
+s1e01-0039 / PDF 第 3 页
+Starscream, only a select few ever lead.
+现有：红蜘蛛，只有少数人曾领导过。
+建议：红蜘蛛，只有少数被选中的人才能成为领袖。
+原因：only a select few 指少数被选中的人，原译丢失限定意义。
+
+s1e01-0041 / PDF 第 3 页
+Never...NEVER!
+现有：从来没有......从来没有！
+建议：绝不……绝不！
+原因：对将来当领袖的说法作强烈否定，不是回顾过去“从来没有”。
+
+s1e01-0044 / PDF 第 3 页
+Contact.
+现有：联系方式。
+建议：接通！
+原因：飞船启动场景中的 Contact 不是通讯录“联系方式”。
+
+s1e01-0055 / PDF 第 4 页
+Jazz! Ironhide! Man the laser gun!
+现有：爵士乐！铁皮！来人拿激光枪吧！
+建议：爵士！铁皮！去操作激光炮！
+原因：Jazz 是角色名；man the gun 是操作武器，不是“来人拿枪”。
+
+s1e01-0057 / PDF 第 4 页
+Fire!
+现有：着火了！
+建议：开火！
+原因：武器射击命令，不是“着火了”。
+
+s1e01-0059 / PDF 第 4 页
+Viewtrex report! We are being followed!
+现有：查看trex报告！我们被跟踪了！
+建议：Viewtrex 报告！我们被跟踪了！
+原因：Viewtrex 应保留为原稿专名，不得拆成“查看 trex”。
+
+s1e01-0062 / PDF 第 4 页
+Stay with them!
+现有：和他们呆在一起！
+建议：紧跟着他们！
+原因：飞行追踪场景中的 stay with them 指跟紧，不是待在一起。
+
+s1e01-0063 / PDF 第 4 页
+Let's just blow 'em away – they've seen us!
+现有：让我们把他们吹走吧——他们已经看到我们了！
+建议：干脆把他们轰掉吧——他们已经发现我们了！
+原因：blow them away 在武器语境中指摧毁，不是吹走。
+
+s1e01-0065 / PDF 第 4 页
+They've made a magnetic junction! I can't shake them!
+现有：他们制作了一个磁结！我无法动摇他们！
+建议：他们用磁力连上了我们！我甩不掉他们！
+原因：shake them 指摆脱追踪/连接，不是“动摇他们”。
+
+s1e01-0068 / PDF 第 4 页
+Release the boarding chute.
+现有：释放登机槽。
+建议：放下登舰通道。
+原因：boarding chute 是登舰设施，不是“登机槽”。
+
+s1e01-0073 / PDF 第 5 页
+G forces they're dragging us down!
+现有：他们正在拖垮我们！
+建议：G 力正把我们往下拖！
+原因：原译完全丢失 G forces 的受力含义。
+
+s1e01-0082 / PDF 第 5 页
+Thanks for the ride, Prime. Too bad you can't go the rest of the way.
+现有：感谢您搭乘，Prime。可惜你不能走剩下的路了。
+建议：谢了，擎天柱，让我搭了趟便车。可惜你不能继续同行了。
+原因：Prime 应处理为角色名；Thanks for the ride 的动作关系被原译弄反。
+
+s1e01-0091 / PDF 第 5 页
+Rumble, activate pile drivers. Operation Destruction!
+现有：隆隆声，启动打桩机。毁灭行动！
+建议：轰隆隆，启动打桩机。执行破坏行动！
+原因：Rumble 是角色名，不是声音“隆隆声”。
+
+s1e01-0094 / PDF 第 5 页
+But the Decepticons must know this too. So we find them and stop them. Hound!
+现有：但霸天虎也一定知道这一点。所以我们找到他们并阻止他们。猎犬！
+建议：但霸天虎肯定也知道。所以我们要找到他们，阻止他们。探长！
+原因：Hound 是角色名，不是“猎犬”。
+
+s1e01-0095 / PDF 第 5 页
+Right here, Prime.
+现有：就在这里，Prime。
+建议：我在这儿，擎天柱。
+原因：Prime 是角色名。
+
+s1e01-0097 / PDF 第 6 页
+Just turn me loose Prime. I'll sniff 'em out.
+现有：放开我的 Prime 吧。我会把它们嗅出来。
+建议：放我出去吧，擎天柱。我会把他们找出来。
+原因：Just turn me loose 是放我出去执行任务，不是“放开我的 Prime”。
+
+s1e01-0098 / PDF 第 6 页
+I'm goin' too. I wanna boot some Decepticon right in his turbocharger!
+现有：我也要去。我想在他的涡轮增压器中启动霸天虎！
+建议：我也去！我要狠狠踹某个霸天虎的涡轮增压器！
+原因：boot 在此为踢/踹，不是启动。
+
+s1e01-0099 / PDF 第 6 页
+Easy Cliffjumper. Just find them. We'll deal with them later. Good luck!
+现有：轻松的悬崖跳水。只要找到他们就可以了。我们稍后再处理他们。祝你好运！
+建议：冷静点，飞过山。先找到他们，我们以后再对付他们。祝你们好运！
+原因：Easy 是劝冷静；Cliffjumper 是角色名，不是“悬崖跳水”。
+
+s1e01-0104 / PDF 第 6 页
+We shall see. Now shake things up a little. I'm impressed!
+现有：我们拭目以待。现在稍微改变一下。我印象深刻！
+建议：等着瞧吧。现在把这里震一震。真让我佩服！
+原因：Rumble 用打桩机震动地面，shake things up 不是抽象“改变一下”。
+
+s1e01-0105 / PDF 第 6 页
+Sure is a lot different than Cybertron out here.
+现有：当然与这里的塞伯坦有很大不同。
+建议：这里和赛博坦可真不一样。
+原因：原译把 here 错接成“这里的赛博坦”。
+
+s1e01-0106 / PDF 第 6 页
+Don't fall in love with it, Hound. We won't be stayin' that long!
+现有：别爱上它，猎犬。我们不会呆那么久！
+建议：可别爱上这里，探长。我们不会待很久的！
+原因：Hound 是角色名。
+
+s1e01-0107 / PDF 第 6 页
+You smell something, Cliffjumper?
+现有：你闻到什么味道了吗，Cliffjumper？
+建议：你闻到什么了吗，飞过山？
+原因：统一角色称呼。
+
+s1e01-0109 / PDF 第 6 页
+I do. I think we just found the Decepticons. Follow me.
+现有：我愿意。我想我们刚刚找到了霸天虎。跟我来。
+建议：我闻到了。我想我们找到霸天虎了。跟我来。
+原因：I do 回答是否闻到气味，不是“我愿意”。
+
+s1e01-0111 / PDF 第 6 页
+Let's get down there and bend some metal.
+现有：让我们去那里弯曲一些金属。
+建议：下去，把他们的铁皮揍弯！
+原因：bend some metal 在机器人交战语境中是挑衅，不是普通金属加工。
+
+s1e01-0112 / PDF 第 6 页
+Ease off your throttle, Cliff Jumper. Remember what Prime said. Just find 'em.
+现有：松开油门，Cliff Jumper。记住总理说过的话。只要找到他们。
+建议：收收油门，飞过山。记住擎天柱说的：只找到他们就行。
+原因：Prime 不是“总理”；Cliff Jumper 在此仍指飞过山。
+
+s1e01-0118 / PDF 第 6 页
+These things are heavy, Thundercracker. Why do we have to carry 'em?
+现有：这些东西很重，雷霆。为什么我们必须携带它们？
+建议：这些东西很重，惊天雷。为什么非得我们来搬？
+原因：Thundercracker 是角色名，不是“雷霆”。
+
+s1e01-0119 / PDF 第 7 页
+Cliffjumper! What are you doing?
+现有：悬崖跳水者！你在干什么？
+建议：飞过山！你在干什么？
+原因：角色名被误译成“悬崖跳水者”。
+
+s1e01-0120 / PDF 第 7 页
+I've got Megatron dead center in my view finder.
+现有：我的取景器中出现了威震天的正中心。
+建议：我的瞄准镜已经正对着威震天了。
+原因：dead center 表示正中瞄准，不是取景器中“出现了正中心”。
+
+s1e01-0126 / PDF 第 7 页
+Soundwave, send Laserbeak to investigate.
+现有：声波，派激光喙去调查。
+建议：声波，派激光鸟去调查。
+原因：Laserbeak 是角色名，应与本站词典统一。
+
+s1e01-0127 / PDF 第 7 页
+Laserbeak, prepare for flight. Course heading northeast.
+现有：激光喙，准备飞行。航线向东北方向行驶。
+建议：激光鸟，准备起飞。航向东北。
+原因：专名统一；飞行 course heading 不是车辆“行驶”。
+
+s1e01-0128 / PDF 第 7 页
+Now you've done it!
+现有：现在你已经完成了！
+建议：这下你闯祸了！
+原因：Now you’ve done it! 是责备惯用语，不是“现在你已经完成了”。
+
+s1e01-0129 / PDF 第 7 页
+Let's burn rubber! What is that thing up there?
+现有：让我们燃烧橡胶吧！上面那个东西是什么？
+建议：快开溜！上面那是什么东西？
+原因：burn rubber 是快速驾车离开的表达，不宜机械译为“燃烧橡胶”。
+
+s1e01-0130 / PDF 第 7 页
+I don't know..but we can't seem to shake it.
+现有：我不知道..但我们似乎无法动摇它。
+建议：不知道，可我们好像甩不掉它。
+原因：shake it 指摆脱追击，不是“动摇它”。
+
+s1e01-0131 / PDF 第 7 页
+Let's split up. It can't follow both of us.
+现有：我们分手吧。它不能跟随我们两个。
+建议：我们分头走。它没法同时追我们两个。
+原因：split up 指分开行动，不是恋爱“分手”。
+
+s1e01-0132 / PDF 第 7 页
+Right! At least one of us will get back to Prime. Accelerator down! Eat my dust, birdbrain!
+现有：对了！我们中至少有一个人会回到 Prime。加速器关闭！吃掉我的灰尘吧，鸟脑！
+建议：对！至少有一个能回到擎天柱那里。油门踩到底！跟在我后面吃灰吧，鸟脑袋！
+原因：accelerator down 是踩下油门，不是“加速器关闭”；Prime 为角色名。
+
+s1e01-0134 / PDF 第 7 页
+You don't give up, do you? Help!
+现有：你不会放弃，是吗？帮助！
+建议：你还真不肯放弃，是吧？救命！
+原因：Help! 是呼救，不是名词“帮助”。
+
+s1e01-0136 / PDF 第 7 页
+Where'd they get you?
+现有：他们从哪里找到你的？
+建议：他们打中你哪儿了？
+原因：战后检查伤势的问法，不是“他们从哪里找到你”。
+
+s1e01-0140 / PDF 第 7 页
+Yeah, right! Hauler! Pull em up!
+现有：对对对！搬运工！把他们拉起来！
+建议：是啊，好吧！Hauler！把他拉上来！
+原因：Hauler 在此为被呼叫的角色，不是泛指“搬运工”；译名应另核，不擅造正式中文名。
+
+s1e01-0142 / PDF 第 7 页
+Neither can Megatron. I thought he'd blow a fuse when he found out. Hey. What's that?
+现有：威震天也不能。我以为他知道后会大发雷霆。嘿。那是什么？
+建议：威震天也不敢相信。我还以为他听说后会气炸呢。嘿，那是什么？
+原因：Neither can Megatron 承接 can’t believe，不是“威震天也不能”。
+
+s1e01-0144 / PDF 第 7 页
+O.K. Reflector; Let's see what you can see! Thundercracker to Soundwave...Thundercracker to Soundwave...
+现有：好的反射器；让我们看看你能看到什么！雷霆到声波...雷霆到声波...
+建议：好，照相机，看看你能看见什么！惊天雷呼叫声波……惊天雷呼叫声波……
+原因：Reflector / Thundercracker 都是角色名；to Soundwave 为无线电呼叫。
+
+s1e01-0145 / PDF 第 8 页
+Proceed Thundercracker.
+现有：继续惊雷。
+建议：请讲，惊天雷。
+原因：Proceed 在无线电通话中是请继续报告；不是“继续惊雷”。
+
+s1e01-0147 / PDF 第 8 页
+Release Ravage!
+现有：释放蹂躏！
+建议：放出机器狗！
+原因：Ravage 是角色名，不是抽象动词“蹂躏”。
+
+s1e01-0154 / PDF 第 8 页
+Jazz – organize a battle unit. We're going after them.
+现有：Jazz – 组织一支战斗部队。我们要去追他们。
+建议：爵士，组织一支战斗小队。我们去追他们。
+原因：Jazz 为角色名，需统一翻译。
+
+s1e01-0155 / PDF 第 8 页
+Prowl. Trailbreaker. Wheeljack. Ironhide, Mirage, Sunstreaker, Sideswipe! Autobots – start your engines! Ready, Prime.
+现有：徘徊。开拓者。千斤顶。铁皮、幻影、飞燕、侧击！汽车人——启动你的引擎！准备好了，总理。
+建议：警车、开路先锋、千斤顶、铁皮、幻影、飞毛腿、横炮！汽车人，启动引擎！准备好了，擎天柱。
+原因：多个人名误译：Prowl→徘徊、Sunstreaker→飞燕、Sideswipe→侧击、Prime→总理。
+
+s1e01-0156 / PDF 第 8 页
+Let's roll.
+现有：让我们滚吧。
+建议：出发！
+原因：Let’s roll 是出发命令，不是“让我们滚吧”。
+
+s1e01-0159 / PDF 第 8 页
+Gimme a hand, Spike. We gotta raise this bit. Flush it out.
+现有：帮我一下，斯派克。我们必须提高这一点。将其冲洗掉。
+建议：帮我一把，斯派克。得把钻头提起来，再冲洗一下。
+原因：钻井场景中 bit 指钻头，不是“这一点”。
+
+s1e01-0166 / PDF 第 8 页
+Stop! Leggo my Dad!
+现有：停下来！乐高我的爸爸！
+建议：住手！放开我爸爸！
+原因：Leggo 是 let go 的口语形式，不是“乐高”。
+
+s1e01-0167 / PDF 第 8 页
+Spike!
+现有：秒杀！
+建议：斯派克！
+原因：Spike 是人名，不是“秒杀”。
+
+s1e01-0170 / PDF 第 9 页
+You fool Starscream! This is but a small fraction of the energy we need. We must suck this planet Earth dry!
+现有：你骗红蜘蛛！这只是我们所需能源的一小部分。我们必须把地球吸干！
+建议：红蜘蛛，你这个蠢货！这些只是我们所需能量的一小部分。我们必须把地球的资源榨干！
+原因：You fool, Starscream! 是斥责，不是“你骗红蜘蛛”。
+
+s1e01-0173 / PDF 第 9 页
+Give it up Megatron.
+现有：放弃威震天吧。
+建议：投降吧，威震天。
+原因：Give it up 为放弃抵抗的命令，不是“放弃威震天”。
+
+s1e01-0180 / PDF 第 9 页
+Hold on, Juffer! I'm conin!
+现有：坚持住，尤弗！我是科宁！
+建议：先核对原稿错拼后再定译文；不可保留“坚持住，尤弗！我是科宁！”。
+原因：Juffer / conin 均为原稿疑似错拼；中文把它们当姓名音译，导致整句意义错误。

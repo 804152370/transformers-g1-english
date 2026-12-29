@@ -1,0 +1,2640 @@
+{
+  "reviewedAt": "2026-12-08",
+  "version": 2,
+  "scope": "Episode 1 only. Audit report, not changes or deployment. All 181 English/Chinese pairs reread.",
+  "sources": [
+    {
+      "filename": "01 More Than Meets The Eye, part 1 (Mini-Series – DAY 1) - Dialogue script.pdf",
+      "sha256": "ecdc198c4ad9976c52300234ac217705d1deb2cac1b12d4249a28901766747ef",
+      "pages": 9
+    },
+    {
+      "filename": "01 More Than Meets The Eye, part 1 (Mini-Series – DAY 1) - Full Script.pdf",
+      "sha256": "be8e108de96db914c109373af65b7ed370616e233d12d76232df3fe7357a8519",
+      "role": "context corroboration only; not replacement dialogue master",
+      "relevantPhysicalPagesVisuallyChecked": [
+        4,
+        37,
+        38,
+        39,
+        46,
+        47,
+        54
+      ]
+    }
+  ],
+  "visualCoverage": [
+    {
+      "pdfPage": 1,
+      "inspectedAgain": true,
+      "image": "work/pdf-review/01/page-1.png"
+    },
+    {
+      "pdfPage": 2,
+      "inspectedAgain": true,
+      "image": "work/pdf-review/01/page-2.png"
+    },
+    {
+      "pdfPage": 3,
+      "inspectedAgain": true,
+      "image": "work/pdf-review/01/page-3.png"
+    },
+    {
+      "pdfPage": 4,
+      "inspectedAgain": true,
+      "image": "work/pdf-review/01/page-4.png"
+    },
+    {
+      "pdfPage": 5,
+      "inspectedAgain": true,
+      "image": "work/pdf-review/01/page-5.png"
+    },
+    {
+      "pdfPage": 6,
+      "inspectedAgain": true,
+      "image": "work/pdf-review/01/page-6.png"
+    },
+    {
+      "pdfPage": 7,
+      "inspectedAgain": true,
+      "image": "work/pdf-review/01/page-7.png"
+    },
+    {
+      "pdfPage": 8,
+      "inspectedAgain": true,
+      "image": "work/pdf-review/01/page-8.png"
+    },
+    {
+      "pdfPage": 9,
+      "inspectedAgain": true,
+      "image": "work/pdf-review/01/page-9.png"
+    }
+  ],
+  "independentEvidence": {
+    "method": "Fresh pypdf extraction; line-start speaker parser independent of the site importer; manually handles wrapped DECEPT. LEADER and non-spoken ADLIB FIGHTING; quote/ellipsis/whitespace normalization only.",
+    "sourceSha256": "ecdc198c4ad9976c52300234ac217705d1deb2cac1b12d4249a28901766747ef",
+    "sourceTurnCount": 181,
+    "webTurnCount": 181,
+    "englishDifferences": [],
+    "speakerDifferences": [
+      {
+        "index": 11,
+        "source": "DECEPT.LEADER",
+        "web": "DECEPTICON",
+        "sourceSpeakerOnWeb": "DECEPT."
+      },
+      {
+        "index": 26,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 28,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 30,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 43,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 47,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 50,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 52,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 55,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 57,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 60,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 66,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 70,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 71,
+        "source": "MEAGTRON",
+        "web": "MEGATRON",
+        "sourceSpeakerOnWeb": "MEAGTRON"
+      },
+      {
+        "index": 72,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 74,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 75,
+        "source": "TELETRON I",
+        "web": "TELETRAAN I",
+        "sourceSpeakerOnWeb": "TELETRON I"
+      },
+      {
+        "index": 83,
+        "source": "TELETRAN I",
+        "web": "TELETRAAN I",
+        "sourceSpeakerOnWeb": "TELETRAN I"
+      },
+      {
+        "index": 84,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 93,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 94,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 96,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 98,
+        "source": "C. JUMPER",
+        "web": "CLIFFJUMPER",
+        "sourceSpeakerOnWeb": "C. JUMPER"
+      },
+      {
+        "index": 99,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 106,
+        "source": "C. JUMPER",
+        "web": "CLIFFJUMPER",
+        "sourceSpeakerOnWeb": "C. JUMPER"
+      },
+      {
+        "index": 108,
+        "source": "C. JUMPER",
+        "web": "CLIFFJUMPER",
+        "sourceSpeakerOnWeb": "C. JUMPER"
+      },
+      {
+        "index": 111,
+        "source": "C. JUMPER",
+        "web": "CLIFFJUMPER",
+        "sourceSpeakerOnWeb": "C. JUMPER"
+      },
+      {
+        "index": 113,
+        "source": "C. JUMPER",
+        "web": "CLIFFJUMPER",
+        "sourceSpeakerOnWeb": "C. JUMPER"
+      },
+      {
+        "index": 154,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 156,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 173,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      },
+      {
+        "index": 179,
+        "source": "PRIME",
+        "web": "OPTIMUS PRIME",
+        "sourceSpeakerOnWeb": "PRIME"
+      }
+    ],
+    "pageStartCounts": {
+      "1": 0,
+      "2": 20,
+      "3": 24,
+      "4": 28,
+      "5": 23,
+      "6": 23,
+      "7": 26,
+      "8": 24,
+      "9": 13
+    },
+    "uniqueOrderedIds": true,
+    "publicChecks": [
+      {
+        "url": "https://api.cassetteeeeee.top/g1-english/data/episodes/s1e01.json",
+        "status": 200,
+        "sha256": "7bed5a152894cd02118b5538619e00342146dc158df0098a81a90568c384817a",
+        "matchesLocal": true
+      },
+      {
+        "url": "https://api.cassetteeeeee.top/g1-english/data/translations/s1e01.json",
+        "status": 200,
+        "sha256": "3c79f3f929633bd5028eb43dd037ddd091f6632d8d8596c0acd0696d95606491",
+        "matchesLocal": true
+      }
+    ]
+  },
+  "baseline": {
+    "url": "https://api.cassetteeeeee.top/g1-english/",
+    "episodeSha256": "7bed5a152894cd02118b5538619e00342146dc158df0098a81a90568c384817a",
+    "translationSha256": "3c79f3f929633bd5028eb43dd037ddd091f6632d8d8596c0acd0696d95606491",
+    "publicMatchesLocal": true
+  },
+  "conclusion": {
+    "sourceAndWebTurns": 181,
+    "normalizedEnglishDifferences": 0,
+    "wholeTurnOmissionsOrReorderingFound": 0,
+    "speakerLabelTruncations": 1,
+    "allTranslationIdsPresent": true,
+    "translationReviewEntries": 95,
+    "newEntries": 30,
+    "categoryCounts": {
+      "meaning": 55,
+      "naming": 19,
+      "context": 17,
+      "pending": 4
+    },
+    "countWarning": "Review entries are not a count of proven hard translation errors: includes naming, style/context, and pending terms."
+  },
+  "webFindings": [
+    {
+      "id": "s1e01-0011",
+      "pdfPage": 2,
+      "type": "speaker-label-truncated",
+      "current": "DECEPTICON",
+      "source": "DECEPT. LEADER (label wraps across two physical lines)",
+      "suggested": "DECEPT.LEADER",
+      "reason": "The source explicitly includes LEADER; it is not an unnamed generic Decepticon label."
+    },
+    {
+      "id": "s1e01-0152",
+      "pdfPage": 8,
+      "type": "performance-direction-in-learning-content",
+      "source": "WORKMAN #2: YELL",
+      "currentZh": "大喊",
+      "suggested": "Display as a non-verbal/performance direction such as [YELL], not a spoken English sentence.",
+      "reason": "Source-faithful text, but YELL specifies vocal action rather than a character speaking the word yell."
+    },
+    {
+      "id": "s1e01-0135",
+      "pdfPage": 7,
+      "type": "non-verbal-vocalization",
+      "source": "LASERBEAK: Squawk.",
+      "suggested": "Distinguish a bird vocalization from normal spoken English; do not treat this as missing dialogue."
+    }
+  ],
+  "sourceIssues": [
+    {
+      "id": "s1e01-0020",
+      "pdfPage": 2,
+      "original": "You allright?",
+      "suggested": "You all right?",
+      "kind": "source-spelling",
+      "confidence": "high"
+    },
+    {
+      "id": "s1e01-0037",
+      "pdfPage": 3,
+      "original": "Now its merely a matter of time",
+      "suggested": "Now it’s merely a matter of time",
+      "kind": "source-grammar",
+      "confidence": "high"
+    },
+    {
+      "id": "s1e01-0077",
+      "pdfPage": 5,
+      "original": "we are on planet far from Cybertron",
+      "suggested": "we are on a planet far from Cybertron",
+      "kind": "source-article-omission",
+      "confidence": "grammar suggestion, not an OCR correction"
+    },
+    {
+      "id": "s1e01-0121",
+      "pdfPage": 7,
+      "original": "firein’",
+      "suggested": "firin’ / firing",
+      "kind": "source-spelling",
+      "confidence": "high; preserve intended colloquial register if correcting"
+    },
+    {
+      "id": "s1e01-0179",
+      "pdfPage": 9,
+      "original": "Too heavey! Grap on to me.",
+      "suggested": "Too heavy! Grab on to me.",
+      "kind": "source-spelling",
+      "confidence": "high"
+    },
+    {
+      "id": "s1e01-0180",
+      "pdfPage": 9,
+      "original": "Hold on, Juffer! I’m conin!",
+      "suggested": "Hold on, Huffer! I’m comin’!",
+      "kind": "source-name-and-spelling",
+      "confidence": "high with Full Script physical p54 / printed p52 corroboration; not a performed-audio verification"
+    }
+  ],
+  "correctionsToPreviousReview": [
+    "Juffer/conin now has direct local Full Script corroboration for Huffer/comin’.",
+    "s1e01-0039 select few should not imply an election; narrowed to a select/elite minority.",
+    "s1e01-0111 proposal now preserves Let’s; previous proposed wording lost the inclusive subject.",
+    "s1e01-0140 singular referent corroborated by towing Hound in Full Script pp37-39, not guessed from em.",
+    "s1e01-0017 action/cutting pun corroborated by spinning battering ram in Full Script p4.",
+    "megamile was not proven mistranslated merely because no conversion was given; no arbitrary numerical conversion.",
+    "The earlier 65 entries included normalization/style suggestions, not 65 equally certain semantic errors.",
+    "Do not merge draft Full Script speech, omissions, or speaker differences into dialogue transcription without verifying the performed episode."
+  ],
+  "translationFindings": [
+    {
+      "id": "s1e01-0001",
+      "pdfPage": 2,
+      "en": "Many millions of years ago..on the planet Cybertron...life existed! But not life as we know it today. Intelligent robots that could think and feel inhabited the cities. They were called Autobots and Decepticons. But the brutal Decepticons were driven by a single goal: Total domination. They set out to destroy the peace loving Autobots. And a war between the forces of good and evil raged across Cybertron...devastating all in its path, draining the planet's once rich sources of energy. The Autobots – on the verge of extinction, battled valiantly to survive.",
+      "currentZh": "数百万年前..在塞伯坦星球上...生命存在！但不是我们今天所知道的生活。能够思考和感知的智能机器人居住在城市中。他们被称为汽车人和霸天虎。但残酷的霸天虎只有一个目标：全面统治。他们着手消灭热爱和平的汽车人。一场正义与邪恶力量之间的战争在塞伯坦肆虐……摧毁了沿途的一切，耗尽了这个星球曾经丰富的能源。汽车人——濒临灭绝，为了生存而英勇战斗。",
+      "proposedZh": "但那并不是我们今天所熟悉的生命形式。〔其余旁白沿原意整理，Cybertron 的中文译名全篇统一。〕",
+      "reason": "But not life as we know it today 中 life 是生命/生命形式，不是“生活”；只给出需替换的片段，不把这段建议误当整段旁白。",
+      "category": "meaning",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0002",
+      "pdfPage": 2,
+      "en": "There's not enough energy in these conductors to last a Quartex!",
+      "currentZh": "这些导体中没有足够的能量来维持 Quartex！",
+      "proposedZh": "这些导体里的能量，连一个 Quartex 都撑不到！",
+      "reason": "a Quartex 是维持时长，不是被供养的对象；“来维持 Quartex”易误解。保留原稿科幻单位，不臆造具体时长。",
+      "category": "meaning",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0004",
+      "pdfPage": 2,
+      "en": "And when these run out?",
+      "currentZh": "这些什么时候用完呢？",
+      "proposedZh": "这些用完之后怎么办？",
+      "reason": "And when these run out? 是追问后续怎么办，不是在问何时用完。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0005",
+      "pdfPage": 2,
+      "en": "Can't worry about that now – hey, let's get back to Iacon.",
+      "currentZh": "现在不用担心这个了 – 嘿，让我们回到 Iacon。",
+      "proposedZh": "现在顾不上那个了。嘿，咱们先回铁堡（Iacon）吧。",
+      "reason": "Can’t worry about that now 表示眼下顾不上/无法操心，不是“不用担心这个了”；Iacon 译名同步统一。",
+      "category": "meaning",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0006",
+      "pdfPage": 2,
+      "en": "Load up!",
+      "currentZh": "加载！",
+      "proposedZh": "装上来！",
+      "reason": "Load up 在搬运能量导体的场景中是装载，不是软件“加载”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0008",
+      "pdfPage": 2,
+      "en": "We're nearing the bridge to Iacon. One megamile to go!",
+      "currentZh": "我们正在接近通往艾肯的桥梁。还剩一兆英里！",
+      "proposedZh": "快到通往铁堡（Iacon）的桥了。还差一个 megamile！",
+      "reason": "Iacon 前后译成 Iacon、艾肯、伊肯，应统一。megamile 保留科幻距离用语；没有充分依据把“一兆英里”认定为唯一错误译法，也不擅自给出换算。",
+      "category": "naming",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0012",
+      "pdfPage": 2,
+      "en": "Prime told me there'd be days like this!",
+      "currentZh": "Prime 告诉我会有这样的日子！",
+      "proposedZh": "擎天柱说过，我们会遇到这种日子的！",
+      "reason": "Prime 是角色称呼，不应保留为未处理的普通英语词。",
+      "category": "naming",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0014",
+      "pdfPage": 2,
+      "en": "I do now!",
+      "currentZh": "我现在就知道了！",
+      "proposedZh": "我现在信了！",
+      "reason": "I do now 接前文 believe him，意为现在相信，不是“知道”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0015",
+      "pdfPage": 2,
+      "en": "We've got to get these energy conductors back to Iacon.",
+      "currentZh": "我们必须把这些能量导体带回艾肯。",
+      "proposedZh": "我们必须把这些能量导体运回铁堡（Iacon）。",
+      "reason": "与第 5、8、25 段的同一地名统一；艾肯不作为独立地点。",
+      "category": "naming",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0017",
+      "pdfPage": 2,
+      "en": "Mind if I cut in?",
+      "currentZh": "介意我插话吗？",
+      "proposedZh": "借个道，行吗？",
+      "reason": "Full Script 物理第 4 页完整画面显示千斤顶以旋转撞角突破路障；cut in 在这里带有插入/切入的动作双关，不是插话。中文是语境建议，不冒充官方字幕。",
+      "category": "context",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0018",
+      "pdfPage": 2,
+      "en": "After them!",
+      "currentZh": "追随他们！",
+      "proposedZh": "追上他们！",
+      "reason": "After them! 是追击命令，不是“追随他们”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0021",
+      "pdfPage": 3,
+      "en": "Yeah...I think it's my rear axle.",
+      "currentZh": "是的...我想这是我的后轴。",
+      "proposedZh": "嗯……我想是后轴出了问题。",
+      "reason": "承接 You all right? 的受伤回答；原译“我想这是我的后轴”没有体现所指是后轴受损。",
+      "category": "context",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0025",
+      "pdfPage": 3,
+      "en": "Laserbeak. Prepare for flight. Destination Iacon. Operation assimilation. Laserbeak. Autobot alert. Disclosure averted. Continue observation.",
+      "currentZh": "激光喙。准备飞行。目的地伊肯。操作同化。激光喙。汽车人警报。避免了披露。继续观察。",
+      "proposedZh": "激光鸟，准备起飞。目的地：Iacon。执行“同化”行动。激光鸟，汽车人警报。未暴露。继续观察。〔中间任务口令待成片语境复核。〕",
+      "reason": "至少应统一 Laserbeak/Iacon；Operation 在任务指令中不是“操作”，Disclosure averted 是避免暴露而非“避免了披露”。assimilation 和 Autobot alert 的具体任务含义不能仅凭这份对白确定，故整段保留待核标记。",
+      "category": "pending",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0026",
+      "pdfPage": 3,
+      "en": "Any luck, Jazz?",
+      "currentZh": "好运吗，爵士？",
+      "proposedZh": "有收获吗，爵士？",
+      "reason": "Any luck? 询问任务进展，不是“好运吗”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0027",
+      "pdfPage": 3,
+      "en": "Negative, North side of Cybertron's blacker than the inside of a drive shaft!",
+      "currentZh": "消极，塞伯坦北侧比传动轴内部还黑！",
+      "proposedZh": "没有。赛博坦北部黑得跟传动轴里面一样！",
+      "reason": "Negative 是否定回答，不是形容情绪“消极”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0030",
+      "pdfPage": 3,
+      "en": "As soon as you're ready to launch.",
+      "currentZh": "一旦您准备好启动。",
+      "proposedZh": "你们准备好，就立即出发。",
+      "reason": "launch 在此是飞船出发，不是抽象“启动”产品。",
+      "category": "context",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0032",
+      "pdfPage": 3,
+      "en": "Autobots are set to launch, Megatron!",
+      "currentZh": "汽车人即将推出，威震天！",
+      "proposedZh": "汽车人准备起飞了，威震天！",
+      "reason": "set to launch 在飞船场景中不是“即将推出”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0033",
+      "pdfPage": 3,
+      "en": "As are we. Shockwave! –",
+      "currentZh": "我们也是。冲击波！ –",
+      "proposedZh": "我们也准备好了。震荡波！",
+      "reason": "Shockwave 是角色名；应与本站角色词典统一，不译成普通物理名词“冲击波”。",
+      "category": "naming",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0034",
+      "pdfPage": 3,
+      "en": "What is your command Megatron?",
+      "currentZh": "你的命令是什么？威震天？",
+      "proposedZh": "威震天，有何命令？",
+      "reason": "Megatron 为呼语，原译拆成“你的命令是什么？威震天？”使角色名变成另一个问题。",
+      "category": "meaning",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0035",
+      "pdfPage": 3,
+      "en": "You are to stay behind. I entrust Cybertron to you, Shockwave!",
+      "currentZh": "你要留下来。我把塞伯坦托付给你了，冲击波！",
+      "proposedZh": "你留下来。我把赛博坦交给你了，震荡波！",
+      "reason": "同一角色名称应统一。",
+      "category": "naming",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0036",
+      "pdfPage": 3,
+      "en": "Fear not Megatron. Cybertron shall remain as you leave it.",
+      "currentZh": "不要害怕威震天。当你离开时，塞伯坦将继续存在。",
+      "proposedZh": "放心吧，威震天。赛博坦会保持你离开时的样子。",
+      "reason": "as you leave it 指保全赛博坦现状，不是“当你离开时继续存在”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0039",
+      "pdfPage": 3,
+      "en": "Starscream, only a select few ever lead.",
+      "currentZh": "红蜘蛛，只有少数人曾领导过。",
+      "proposedZh": "红蜘蛛，只有少数出类拔萃者才能当领袖。",
+      "reason": "select few 是少数精英/出众者；撤回上轮可能让人误解为具体选举或选拔的“被选中的人”。原译“曾领导过”也误解了 ever lead。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0041",
+      "pdfPage": 3,
+      "en": "Never...NEVER!",
+      "currentZh": "从来没有......从来没有！",
+      "proposedZh": "绝不……绝不！",
+      "reason": "对将来当领袖的说法作强烈否定，不是回顾过去“从来没有”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0042",
+      "pdfPage": 3,
+      "en": "Prepare to blast off! All systems go.",
+      "currentZh": "准备起飞！所有系统都运行。",
+      "proposedZh": "准备起飞！所有系统准备就绪。",
+      "reason": "All systems go 表示已就绪/可启动，不只是“所有系统都运行”。",
+      "category": "meaning",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0044",
+      "pdfPage": 3,
+      "en": "Contact.",
+      "currentZh": "联系方式。",
+      "proposedZh": "接通！",
+      "reason": "接在 Ignition 后的飞船启动应答，不是名词“联系方式”。“接通”是保守语境译法，不确定具体是电路、点火接点还是启动口令。",
+      "category": "context",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0052",
+      "pdfPage": 4,
+      "en": "Hang on, everybody!",
+      "currentZh": "大家坚持住！",
+      "proposedZh": "大家抓稳了！",
+      "reason": "面对小行星相撞和飞船震动时 Hang on 是抓牢/稳住；原译“坚持住”并非任何场景都错，此处改为更具体的动作提示。",
+      "category": "context",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0054",
+      "pdfPage": 4,
+      "en": "We're...we're losing our power.",
+      "currentZh": "我们……我们正在失去力量。",
+      "proposedZh": "我们……我们的动力正在减弱。",
+      "reason": "飞船动力系统场景中的 power 不是一般体力“力量”。",
+      "category": "meaning",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0055",
+      "pdfPage": 4,
+      "en": "Jazz! Ironhide! Man the laser gun!",
+      "currentZh": "爵士乐！铁皮！来人拿激光枪吧！",
+      "proposedZh": "爵士！铁皮！去操作激光炮！",
+      "reason": "Jazz 是角色名；man the gun 是操作武器，不是“来人拿枪”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0057",
+      "pdfPage": 4,
+      "en": "Fire!",
+      "currentZh": "着火了！",
+      "proposedZh": "开火！",
+      "reason": "武器射击命令，不是“着火了”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0059",
+      "pdfPage": 4,
+      "en": "Viewtrex report! We are being followed!",
+      "currentZh": "查看trex报告！我们被跟踪了！",
+      "proposedZh": "Viewtrex 报告！我们被跟踪了！",
+      "reason": "Viewtrex 是原稿装置/系统用语，不应拆成“查看 trex”。正式本地化名未核定，保留原文。",
+      "category": "context",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0062",
+      "pdfPage": 4,
+      "en": "Stay with them!",
+      "currentZh": "和他们呆在一起！",
+      "proposedZh": "紧跟着他们！",
+      "reason": "飞行追踪场景中的 stay with them 指跟紧，不是待在一起。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0063",
+      "pdfPage": 4,
+      "en": "Let's just blow 'em away – they've seen us!",
+      "currentZh": "让我们把他们吹走吧——他们已经看到我们了！",
+      "proposedZh": "干脆把他们轰掉吧——他们已经发现我们了！",
+      "reason": "blow them away 在武器语境中指摧毁，不是吹走。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0064",
+      "pdfPage": 4,
+      "en": "No. I want to know what they're after. Prepare to tractor beam!",
+      "currentZh": "不，我想知道他们在追求什么。准备牵引光束！",
+      "proposedZh": "不，我要弄清他们在找什么。准备使用牵引光束！",
+      "reason": "what they’re after 承接寻找能源任务；原译“追求什么”过于抽象。tractor beam 在此是牵引手段，不是单独名词列表。",
+      "category": "context",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0065",
+      "pdfPage": 4,
+      "en": "They've made a magnetic junction! I can't shake them!",
+      "currentZh": "他们制作了一个磁结！我无法动摇他们！",
+      "proposedZh": "他们用磁力连上了我们！我甩不掉他们！",
+      "reason": "shake them 指摆脱追踪/连接，不是“动摇他们”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0067",
+      "pdfPage": 4,
+      "en": "Nothing! Power's used up.",
+      "currentZh": "没什么！电量用完了。",
+      "proposedZh": "没反应！能量耗尽了。",
+      "reason": "承接 Fire the laser 的执行结果，Nothing! 表示激光炮没有反应，不是“没什么”。",
+      "category": "meaning",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0068",
+      "pdfPage": 4,
+      "en": "Release the boarding chute.",
+      "currentZh": "释放登机槽。",
+      "proposedZh": "放下登舰通道。",
+      "reason": "boarding chute 是登舰设施，不是“登机槽”。",
+      "category": "context",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0073",
+      "pdfPage": 5,
+      "en": "G forces they're dragging us down!",
+      "currentZh": "他们正在拖垮我们！",
+      "proposedZh": "G 力正把我们往下拖！",
+      "reason": "原译完全丢失 G forces 的受力含义。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0081",
+      "pdfPage": 5,
+      "en": "Save your energy. The Autobots have taken their last flight.",
+      "currentZh": "节省您的精力。汽车人已经完成了最后一次飞行。",
+      "proposedZh": "省点能量吧。汽车人的最后一次飞行已经结束了。",
+      "reason": "机器人说 energy 可兼有“省省力气”意味；此处更贴合能量及威震天认为对手已毁灭的语气。原译不是独立硬错。",
+      "category": "context",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0082",
+      "pdfPage": 5,
+      "en": "Thanks for the ride, Prime. Too bad you can't go the rest of the way.",
+      "currentZh": "感谢您搭乘，Prime。可惜你不能走剩下的路了。",
+      "proposedZh": "谢了，擎天柱，让我搭了趟便车。可惜你不能继续同行了。",
+      "reason": "Prime 应处理为角色名；Thanks for the ride 的动作关系被原译弄反。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0085",
+      "pdfPage": 5,
+      "en": "We'll set up here. Those rocks will serve as our base of operations. Soundwave, prepare plans for a new space cruiser. Starscream convert the area for construction.",
+      "currentZh": "我们就在这里安家。这些岩石将作为我们的行动基地。声波，准备新太空巡洋舰的计划。红蜘蛛将这片区域改造成建设用地。",
+      "proposedZh": "我们就在这里扎营。这些岩石将作为我们的行动基地。声波，拟定一艘新太空巡洋舰的设计方案。红蜘蛛，把这片地方清理成施工场地。",
+      "reason": "Soundwave / Starscream 后为直接命令，不是“红蜘蛛将……”的第三人称陈述；plans 在造船语境中是方案/设计。",
+      "category": "meaning",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0091",
+      "pdfPage": 5,
+      "en": "Rumble, activate pile drivers. Operation Destruction!",
+      "currentZh": "隆隆声，启动打桩机。毁灭行动！",
+      "proposedZh": "轰隆隆，启动打桩机。执行破坏行动！",
+      "reason": "Rumble 是角色名，不是声音“隆隆声”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0094",
+      "pdfPage": 5,
+      "en": "But the Decepticons must know this too. So we find them and stop them. Hound!",
+      "currentZh": "但霸天虎也一定知道这一点。所以我们找到他们并阻止他们。猎犬！",
+      "proposedZh": "但霸天虎肯定也知道。所以我们要找到他们，阻止他们。探长！",
+      "reason": "Hound 是角色名，不是“猎犬”。",
+      "category": "naming",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0095",
+      "pdfPage": 5,
+      "en": "Right here, Prime.",
+      "currentZh": "就在这里，Prime。",
+      "proposedZh": "我在这儿，擎天柱。",
+      "reason": "Prime 是角色名。",
+      "category": "naming",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0097",
+      "pdfPage": 6,
+      "en": "Just turn me loose Prime. I'll sniff 'em out.",
+      "currentZh": "放开我的 Prime 吧。我会把它们嗅出来。",
+      "proposedZh": "放我出去吧，擎天柱。我会把他们找出来。",
+      "reason": "Just turn me loose 是放我出去执行任务，不是“放开我的 Prime”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0098",
+      "pdfPage": 6,
+      "en": "I'm goin' too. I wanna boot some Decepticon right in his turbocharger!",
+      "currentZh": "我也要去。我想在他的涡轮增压器中启动霸天虎！",
+      "proposedZh": "我也去！我要狠狠踹某个霸天虎的涡轮增压器！",
+      "reason": "boot 在此为踢/踹，不是启动。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0099",
+      "pdfPage": 6,
+      "en": "Easy Cliffjumper. Just find them. We'll deal with them later. Good luck!",
+      "currentZh": "轻松的悬崖跳水。只要找到他们就可以了。我们稍后再处理他们。祝你好运！",
+      "proposedZh": "冷静点，飞过山。先找到他们，我们以后再对付他们。祝你们好运！",
+      "reason": "Easy 是劝冷静；Cliffjumper 是角色名，不是“悬崖跳水”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0101",
+      "pdfPage": 6,
+      "en": "Look Starscream, Megatron is strong and merciless. He can't be beaten...and you'll never be our leader.",
+      "currentZh": "看红蜘蛛，威震天强大又无情。他是无法被击败的……而你永远不会成为我们的领袖。",
+      "proposedZh": "听着，红蜘蛛，威震天强大而冷酷。没人能打败他……你永远成不了我们的领袖。",
+      "reason": "Look 作为引起注意的话语标记是“听着/你看”，不是“看红蜘蛛”的观看指令。",
+      "category": "meaning",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0103",
+      "pdfPage": 6,
+      "en": "Yeh? Well, not Megatron.",
+      "currentZh": "是吗？好吧，不是威震天。",
+      "proposedZh": "是吗？可威震天没有弱点。",
+      "reason": "not Megatron 承接 Everyone has a weakness，是省略“威震天没有弱点”，不是身份否定“不是威震天”。",
+      "category": "meaning",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0104",
+      "pdfPage": 6,
+      "en": "We shall see. Now shake things up a little. I'm impressed!",
+      "currentZh": "我们拭目以待。现在稍微改变一下。我印象深刻！",
+      "proposedZh": "等着瞧吧。现在把这里震一震。真让我佩服！",
+      "reason": "Rumble 用打桩机震动地面，shake things up 不是抽象“改变一下”。",
+      "category": "context",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0105",
+      "pdfPage": 6,
+      "en": "Sure is a lot different than Cybertron out here.",
+      "currentZh": "当然与这里的塞伯坦有很大不同。",
+      "proposedZh": "这里和赛博坦可真不一样。",
+      "reason": "原译把 here 错接成“这里的赛博坦”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0106",
+      "pdfPage": 6,
+      "en": "Don't fall in love with it, Hound. We won't be stayin' that long!",
+      "currentZh": "别爱上它，猎犬。我们不会呆那么久！",
+      "proposedZh": "可别爱上这里，探长。我们不会待很久的！",
+      "reason": "Hound 是角色名。",
+      "category": "naming",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0107",
+      "pdfPage": 6,
+      "en": "You smell something, Cliffjumper?",
+      "currentZh": "你闻到什么味道了吗，Cliffjumper？",
+      "proposedZh": "你闻到什么了吗，飞过山？",
+      "reason": "统一角色称呼。",
+      "category": "naming",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0109",
+      "pdfPage": 6,
+      "en": "I do. I think we just found the Decepticons. Follow me.",
+      "currentZh": "我愿意。我想我们刚刚找到了霸天虎。跟我来。",
+      "proposedZh": "我闻到了。我想我们找到霸天虎了。跟我来。",
+      "reason": "I do 回答是否闻到气味，不是“我愿意”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0111",
+      "pdfPage": 6,
+      "en": "Let's get down there and bend some metal.",
+      "currentZh": "让我们去那里弯曲一些金属。",
+      "proposedZh": "咱们下去，把他们的铁皮揍弯！",
+      "reason": "承接机器人交战的挑衅；补回上轮建议漏掉的 Let’s（咱们/我们），不是普通金属加工。",
+      "category": "context",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0112",
+      "pdfPage": 6,
+      "en": "Ease off your throttle, Cliff Jumper. Remember what Prime said. Just find 'em.",
+      "currentZh": "松开油门，Cliff Jumper。记住总理说过的话。只要找到他们。",
+      "proposedZh": "收收油门，飞过山。记住擎天柱说的：只找到他们就行。",
+      "reason": "Prime 不是“总理”；Cliff Jumper 在此仍指飞过山。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0116",
+      "pdfPage": 6,
+      "en": "We can concentrate the energy into Energon tubes and store them in the new space cruiser.",
+      "currentZh": "我们可以将能量集中到Energon管中并储存在新的太空巡洋舰中。",
+      "proposedZh": "我们可以把能量集中到 Energon 管里，再把它们存进新太空巡洋舰。〔Energon 的统一中文名称另定。〕",
+      "reason": "Energon 尚未本地化，宜统一术语；对白源确实是 tubes，不应因后文 cubes 就把英文擅改成 cubes。保留 Energon 原文，不擅造器具中文名。",
+      "category": "pending",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0118",
+      "pdfPage": 6,
+      "en": "These things are heavy, Thundercracker. Why do we have to carry 'em?",
+      "currentZh": "这些东西很重，雷霆。为什么我们必须携带它们？",
+      "proposedZh": "这些东西很重，惊天雷。为什么非得我们来搬？",
+      "reason": "Thundercracker 是角色名，不是“雷霆”。",
+      "category": "naming",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0119",
+      "pdfPage": 7,
+      "en": "Cliffjumper! What are you doing?",
+      "currentZh": "悬崖跳水者！你在干什么？",
+      "proposedZh": "飞过山！你在干什么？",
+      "reason": "角色名被误译成“悬崖跳水者”。",
+      "category": "naming",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0120",
+      "pdfPage": 7,
+      "en": "I've got Megatron dead center in my view finder.",
+      "currentZh": "我的取景器中出现了威震天的正中心。",
+      "proposedZh": "我的瞄准镜已经正对着威震天了。",
+      "reason": "dead center 表示正中瞄准，不是取景器中“出现了正中心”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0126",
+      "pdfPage": 7,
+      "en": "Soundwave, send Laserbeak to investigate.",
+      "currentZh": "声波，派激光喙去调查。",
+      "proposedZh": "声波，派激光鸟去调查。",
+      "reason": "Laserbeak 是角色名，应与本站词典统一。",
+      "category": "naming",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0127",
+      "pdfPage": 7,
+      "en": "Laserbeak, prepare for flight. Course heading northeast.",
+      "currentZh": "激光喙，准备飞行。航线向东北方向行驶。",
+      "proposedZh": "激光鸟，准备起飞。航向东北。",
+      "reason": "专名统一；飞行 course heading 不是车辆“行驶”。",
+      "category": "naming",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0128",
+      "pdfPage": 7,
+      "en": "Now you've done it!",
+      "currentZh": "现在你已经完成了！",
+      "proposedZh": "这下你闯祸了！",
+      "reason": "Now you’ve done it! 是责备惯用语，不是“现在你已经完成了”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0129",
+      "pdfPage": 7,
+      "en": "Let's burn rubber! What is that thing up there?",
+      "currentZh": "让我们燃烧橡胶吧！上面那个东西是什么？",
+      "proposedZh": "快开溜！上面那是什么东西？",
+      "reason": "burn rubber 是快速驾车离开的表达，不宜机械译为“燃烧橡胶”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0130",
+      "pdfPage": 7,
+      "en": "I don't know..but we can't seem to shake it.",
+      "currentZh": "我不知道..但我们似乎无法动摇它。",
+      "proposedZh": "不知道，可我们好像甩不掉它。",
+      "reason": "shake it 指摆脱追击，不是“动摇它”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0131",
+      "pdfPage": 7,
+      "en": "Let's split up. It can't follow both of us.",
+      "currentZh": "我们分手吧。它不能跟随我们两个。",
+      "proposedZh": "我们分头走。它没法同时追我们两个。",
+      "reason": "split up 指分开行动，不是恋爱“分手”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0132",
+      "pdfPage": 7,
+      "en": "Right! At least one of us will get back to Prime. Accelerator down! Eat my dust, birdbrain!",
+      "currentZh": "对了！我们中至少有一个人会回到 Prime。加速器关闭！吃掉我的灰尘吧，鸟脑！",
+      "proposedZh": "对！至少有一个能回到擎天柱那里。油门踩到底！跟在我后面吃灰吧，鸟脑袋！",
+      "reason": "accelerator down 是踩下油门，不是“加速器关闭”；Prime 为角色名。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0133",
+      "pdfPage": 7,
+      "en": "You couldn't hit an Autobot with a Moonbeam! Try this it's a gas!",
+      "currentZh": "你无法用月光击中汽车人！试试这个，这是气体！",
+      "proposedZh": "你连拿月光都打不中汽车人！尝尝这个——够你受的！〔gas 的气体/有趣双关待画面确认。〕",
+      "reason": "整句为嘲讽，原译“这是气体”丢掉语气。原稿可见 Moonbeam 与 gas，但不能无画面就指定武器型号或气体成分；建议中文不是唯一标准译法。",
+      "category": "context",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0134",
+      "pdfPage": 7,
+      "en": "You don't give up, do you? Help!",
+      "currentZh": "你不会放弃，是吗？帮助！",
+      "proposedZh": "你还真不肯放弃，是吧？救命！",
+      "reason": "Help! 是呼救，不是名词“帮助”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0136",
+      "pdfPage": 7,
+      "en": "Where'd they get you?",
+      "currentZh": "他们从哪里找到你的？",
+      "proposedZh": "他们打中你哪儿了？",
+      "reason": "战后检查伤势的问法，不是“他们从哪里找到你”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0137",
+      "pdfPage": 7,
+      "en": "I...I think it's my...my drive train.",
+      "currentZh": "我...我认为这是我...我的传动系统。",
+      "proposedZh": "我……我想是我的……传动系统受损了。",
+      "reason": "承接哪里受伤，it’s my drive train 不是在介绍“这是我的传动系统”。",
+      "category": "context",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0139",
+      "pdfPage": 7,
+      "en": "I, I don't think so.",
+      "currentZh": "我、我不这么认为。",
+      "proposedZh": "我……我想不行。",
+      "reason": "回答 Can you transform?，so 代指能否变形，原译“我不这么认为”生硬但不能一概判为语义错误。",
+      "category": "context",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0140",
+      "pdfPage": 7,
+      "en": "Yeah, right! Hauler! Pull em up!",
+      "currentZh": "对对对！搬运工！把他们拉起来！",
+      "proposedZh": "是啊，没错！Hauler，把他拉上来！",
+      "reason": "Full Script 物理第 37-39 页清楚写出 Hauler 是拖车角色，牵引的是受伤的 Hound，台词为 Pull ’im up。支持“他”而非“他们”；对白稿 em 的拼写仍应保留来源记录。Hauler 的正式中文译名不擅定。",
+      "category": "context",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0142",
+      "pdfPage": 7,
+      "en": "Neither can Megatron. I thought he'd blow a fuse when he found out. Hey. What's that?",
+      "currentZh": "威震天也不能。我以为他知道后会大发雷霆。嘿。那是什么？",
+      "proposedZh": "威震天也不敢相信。我还以为他听说后会气炸呢。嘿，那是什么？",
+      "reason": "Neither can Megatron 承接 can’t believe，不是“威震天也不能”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0144",
+      "pdfPage": 7,
+      "en": "O.K. Reflector; Let's see what you can see! Thundercracker to Soundwave...Thundercracker to Soundwave...",
+      "currentZh": "好的反射器；让我们看看你能看到什么！雷霆到声波...雷霆到声波...",
+      "proposedZh": "好，照相机，看看你能看见什么！惊天雷呼叫声波……惊天雷呼叫声波……",
+      "reason": "Reflector / Thundercracker 都是角色名；to Soundwave 为无线电呼叫。",
+      "category": "naming",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0145",
+      "pdfPage": 8,
+      "en": "Proceed Thundercracker.",
+      "currentZh": "继续惊雷。",
+      "proposedZh": "请讲，惊天雷。",
+      "reason": "Proceed 在无线电通话中是请继续报告；不是“继续惊雷”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0146",
+      "pdfPage": 8,
+      "en": "Alien vehicle approaching! Possible Autobot!",
+      "currentZh": "外星车辆逼近！可能的汽车人！",
+      "proposedZh": "有外来车辆接近！可能是汽车人！",
+      "reason": "Possible Autobot 为判断车辆可能属于汽车人，不是“可能的汽车人”这种名词堆叠。",
+      "category": "meaning",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0147",
+      "pdfPage": 8,
+      "en": "Release Ravage!",
+      "currentZh": "释放蹂躏！",
+      "proposedZh": "放出机器狗！",
+      "reason": "Ravage 是角色名，不是抽象动词“蹂躏”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0153",
+      "pdfPage": 8,
+      "en": "And, that's all we heard, Prime. They're gonna put the energy in some kind of cube, then haul it back to Cybertron.",
+      "currentZh": "而且，这就是我们所听到的，Prime。他们会将能量放入某种立方体中，然后将其运回塞伯坦。",
+      "proposedZh": "擎天柱，我们听到的就这些。他们打算把能量装进某种立方体里，再运回赛博坦。",
+      "reason": "Prime 在此还是擎天柱；Cybertron 与全篇保持同一中文名，不应部分段落保留 Prime。",
+      "category": "naming",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0154",
+      "pdfPage": 8,
+      "en": "Jazz – organize a battle unit. We're going after them.",
+      "currentZh": "Jazz – 组织一支战斗部队。我们要去追他们。",
+      "proposedZh": "爵士，组织一支战斗小队。我们去追他们。",
+      "reason": "Jazz 为角色名，需统一翻译。",
+      "category": "naming",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0155",
+      "pdfPage": 8,
+      "en": "Prowl. Trailbreaker. Wheeljack. Ironhide, Mirage, Sunstreaker, Sideswipe! Autobots – start your engines! Ready, Prime.",
+      "currentZh": "徘徊。开拓者。千斤顶。铁皮、幻影、飞燕、侧击！汽车人——启动你的引擎！准备好了，总理。",
+      "proposedZh": "警车、开路先锋、千斤顶、铁皮、幻影、飞毛腿、横炮！汽车人，启动引擎！准备好了，擎天柱。",
+      "reason": "多个人名误译：Prowl→徘徊、Sunstreaker→飞燕、Sideswipe→侧击、Prime→总理。",
+      "category": "naming",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0156",
+      "pdfPage": 8,
+      "en": "Let's roll.",
+      "currentZh": "让我们滚吧。",
+      "proposedZh": "出发！",
+      "reason": "Let’s roll 是出发命令，不是“让我们滚吧”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0157",
+      "pdfPage": 8,
+      "en": "Megatron...Laserbeak has returned. He has found a source of energy.",
+      "currentZh": "威震天...激光喙回来了。他找到了能量的来源。",
+      "proposedZh": "威震天……激光鸟回来了。他找到了一个能源来源。",
+      "reason": "同一 Laserbeak 角色应与第 25、126、127 段统一，不能有时当作普通“激光喙”。",
+      "category": "naming",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0159",
+      "pdfPage": 8,
+      "en": "Gimme a hand, Spike. We gotta raise this bit. Flush it out.",
+      "currentZh": "帮我一下，斯派克。我们必须提高这一点。将其冲洗掉。",
+      "proposedZh": "帮我一把，斯派克。得把钻头提起来，再冲洗一下。",
+      "reason": "钻井场景中 bit 指钻头，不是“这一点”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0160",
+      "pdfPage": 8,
+      "en": "Right Dad, I'll get the bailer.",
+      "currentZh": "对了爸爸，我去拿水桶。",
+      "proposedZh": "好的，爸爸。我去拿 bailer。〔钻井用器具，具体中文术语待核，不定为普通水桶。〕",
+      "reason": "Full Script 物理第 46 页明确海上钻井、提升钻头场景，不能仅凭常见义就确定是普通“水桶”；当前不强行给专业器具定名。",
+      "category": "pending",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0161",
+      "pdfPage": 8,
+      "en": "Dive! Dive!",
+      "currentZh": "潜水！潜水！",
+      "proposedZh": "俯冲！俯冲！",
+      "reason": "Full Script 物理第 47 页写明空中的霸天虎向钻井平台 DIVE；因此不是潜水。",
+      "category": "meaning",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0164",
+      "pdfPage": 8,
+      "en": "Everybody, come on!",
+      "currentZh": "大家加油！",
+      "proposedZh": "大家快走！",
+      "reason": "受袭时呼喊 Come on，不宜无差别译成比赛式“加油”；具体动作以成片为准。",
+      "category": "context",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0165",
+      "pdfPage": 8,
+      "en": "Come on!",
+      "currentZh": "加油！",
+      "proposedZh": "快走！",
+      "reason": "承接袭击场景的催促，属于语境优化，不把所有 Come on 一律改成同一句。",
+      "category": "context",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0166",
+      "pdfPage": 8,
+      "en": "Stop! Leggo my Dad!",
+      "currentZh": "停下来！乐高我的爸爸！",
+      "proposedZh": "住手！放开我爸爸！",
+      "reason": "Leggo 是 let go 的口语形式，不是“乐高”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0167",
+      "pdfPage": 8,
+      "en": "Spike!",
+      "currentZh": "秒杀！",
+      "proposedZh": "斯派克！",
+      "reason": "Spike 是人名，不是“秒杀”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0168",
+      "pdfPage": 8,
+      "en": "Starscream, activate the null ray. Now! Soundwave, prepare the Energon cubes.",
+      "currentZh": "红蜘蛛，激活无效射线。现在！声波，准备能量块。",
+      "proposedZh": "红蜘蛛，启动 null ray，快！声波，准备能量块。〔武器中文名待统一。〕",
+      "reason": "null ray 为武器专名，“无效射线”容易误解为没有效力的射线；无已核定译名时保留原文，不凭印象制造官方名称。",
+      "category": "pending",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0170",
+      "pdfPage": 9,
+      "en": "You fool Starscream! This is but a small fraction of the energy we need. We must suck this planet Earth dry!",
+      "currentZh": "你骗红蜘蛛！这只是我们所需能源的一小部分。我们必须把地球吸干！",
+      "proposedZh": "红蜘蛛，你这个蠢货！这些只是我们所需能量的一小部分。我们必须把地球的资源榨干！",
+      "reason": "You fool, Starscream! 是斥责，不是“你骗红蜘蛛”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0172",
+      "pdfPage": 9,
+      "en": "Decepticons, transform! Transform! Don't interfere Prime.",
+      "currentZh": "霸天虎，变身！转换！不要干扰Prime。",
+      "proposedZh": "霸天虎，变形！变形！擎天柱，别插手！",
+      "reason": "连续两个 transform 是同一命令，不能一次变身一次普通“转换”；Prime 仍为角色名。",
+      "category": "meaning",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0173",
+      "pdfPage": 9,
+      "en": "Give it up Megatron.",
+      "currentZh": "放弃威震天吧。",
+      "proposedZh": "投降吧，威震天。",
+      "reason": "Give it up 为放弃抵抗的命令，不是“放弃威震天”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    },
+    {
+      "id": "s1e01-0175",
+      "pdfPage": 9,
+      "en": "So long Prime. Have a nice swim. Here's something to keep you warm. (laughs)",
+      "currentZh": "再见 Prime。祝你游得愉快。这里有一些可以让你保持温暖的东西。 （笑）",
+      "proposedZh": "再见，擎天柱。好好游个泳吧。送你点东西暖暖身子。（笑）",
+      "reason": "Prime 译名补齐；原稿“保暖”是威震天制造火灾时的讽刺，可加语气提示，不能误当善意帮助。",
+      "category": "naming",
+      "carriedFromV1": false
+    },
+    {
+      "id": "s1e01-0180",
+      "pdfPage": 9,
+      "en": "Hold on, Juffer! I'm conin!",
+      "currentZh": "坚持住，尤弗！我是科宁！",
+      "proposedZh": "撑住，Huffer！我来了！",
+      "reason": "对白稿误写 Juffer / conin；Full Script 物理第 54 页、印刷页 52 可见 Brawn: Hold on, Huffer - I’m comin’!，且场景明确是 Brawn 游向被困的 Huffer。现译“我是科宁”语义错误。Huffer 中文名待全站名称表统一，不再造“尤弗”。",
+      "category": "meaning",
+      "carriedFromV1": true
+    }
+  ],
+  "perTurnCoverage": [
+    {
+      "id": "s1e01-0001",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0002",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0003",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0004",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0005",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0006",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0007",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0008",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0009",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0010",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0011",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0012",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0013",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0014",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0015",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0016",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0017",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0018",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0019",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0020",
+      "sourcePage": 2,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0021",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0022",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0023",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0024",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0025",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "pending"
+    },
+    {
+      "id": "s1e01-0026",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0027",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0028",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0029",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0030",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0031",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0032",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0033",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0034",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0035",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0036",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0037",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0038",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0039",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0040",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0041",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0042",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0043",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0044",
+      "sourcePage": 3,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0045",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0046",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0047",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0048",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0049",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0050",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0051",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0052",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0053",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0054",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0055",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0056",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0057",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0058",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0059",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0060",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0061",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0062",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0063",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0064",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0065",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0066",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0067",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0068",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0069",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0070",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0071",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0072",
+      "sourcePage": 4,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0073",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0074",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0075",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0076",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0077",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0078",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0079",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0080",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0081",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0082",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0083",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0084",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0085",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0086",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0087",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0088",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0089",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0090",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0091",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0092",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0093",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0094",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0095",
+      "sourcePage": 5,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0096",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0097",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0098",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0099",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0100",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0101",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0102",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0103",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0104",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0105",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0106",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0107",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0108",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0109",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0110",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0111",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0112",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0113",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0114",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0115",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0116",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "pending"
+    },
+    {
+      "id": "s1e01-0117",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0118",
+      "sourcePage": 6,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0119",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0120",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0121",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0122",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0123",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0124",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0125",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0126",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0127",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0128",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0129",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0130",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0131",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0132",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0133",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0134",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0135",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0136",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0137",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0138",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0139",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0140",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0141",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0142",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0143",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0144",
+      "sourcePage": 7,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0145",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0146",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0147",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0148",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0149",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0150",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0151",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0152",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0153",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0154",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0155",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0156",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0157",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0158",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0159",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0160",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "pending"
+    },
+    {
+      "id": "s1e01-0161",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0162",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0163",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0164",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0165",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "context"
+    },
+    {
+      "id": "s1e01-0166",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0167",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0168",
+      "sourcePage": 8,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "pending"
+    },
+    {
+      "id": "s1e01-0169",
+      "sourcePage": 9,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0170",
+      "sourcePage": 9,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0171",
+      "sourcePage": 9,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0172",
+      "sourcePage": 9,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0173",
+      "sourcePage": 9,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0174",
+      "sourcePage": 9,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0175",
+      "sourcePage": 9,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "naming"
+    },
+    {
+      "id": "s1e01-0176",
+      "sourcePage": 9,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0177",
+      "sourcePage": 9,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0178",
+      "sourcePage": 9,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0179",
+      "sourcePage": 9,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    },
+    {
+      "id": "s1e01-0180",
+      "sourcePage": 9,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "meaning"
+    },
+    {
+      "id": "s1e01-0181",
+      "sourcePage": 9,
+      "englishNormalizedMatches": true,
+      "chineseRead": true,
+      "reviewCategory": "no additional issue flagged in this pass"
+    }
+  ],
+  "preservedSourceConventions": [
+    "THUNDER is printed in the PDF at s1e01-0023/0142/0144; not an OCR error. Any display alias to Thundercracker must preserve sourceSpeaker.",
+    "PRIME, C. JUMPER and several source misspellings of role names already normalize to established display names; this is not missing dialogue.",
+    "Gonna, wanna, gotta, Gimme and Leggo are deliberate colloquial forms, not automatically spelling errors.",
+    "ADLIB FIGHTING on PDF page 9 is a direction and was correctly not appended to Megatron’s spoken text.",
+    "Curly quotes, ellipsis glyphs, whitespace and line wrapping normalize without changing words."
+  ],
+  "applied": false,
+  "deployed": false,
+  "remainingLimits": "No frame-by-frame final animation/audio check; original dialogue PDF contains errors, and Full Script is a different draft. Quartex/megamile conversions, Viewtrex/Hauler localization, operation assimilation/Autobot alert, gas pun, bailer and null ray need explicit terminology/context decisions. No claim of zero remaining errors or official subtitle equivalence."
+}

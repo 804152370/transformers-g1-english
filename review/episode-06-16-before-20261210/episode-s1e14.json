@@ -1,0 +1,885 @@
+{
+  "id": "s1e14",
+  "number": 14,
+  "title": "Countdown to Extinction",
+  "lines": 142,
+  "pages": 25,
+  "file": "data/episodes/s1e14.json",
+  "source": "14 Countdown to Extinction - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "14 Countdown to Extinction - Dialogue script.pdf",
+      "bytes": 1035022,
+      "sha256": "f7cc3229cc35c88df57ef7bd2ed29f111734a9ec91329dd9acac85eca83adcb0",
+      "role": "dialogue"
+    },
+    {
+      "filename": "14 Countdown to Extinction - Full Script.pdf",
+      "bytes": 15037591,
+      "sha256": "01715ded6b0956994be16d9b7eaeb9da0fc9273bba3e582994efc379220c5c96",
+      "role": "full-script-reference"
+    }
+  ],
+  "extraction": "tesseract-english",
+  "dialogue": [
+    {
+      "id": "s1e14-0001",
+      "speaker": "NARRATOR",
+      "en": "By bringing Cybertron into Earth's orbit and harvesting the unleashed energy, Megatron leaves the world in ruins. But Optimuis Prime and the Autobots fight back and destroy Megatron's starship, releasing enough energy to knock Cybertron of Earth's Orbit And now the Autobots begin the repair of the shattered planet!",
+      "page": 2
+    },
+    {
+      "id": "s1e14-0002",
+      "speaker": "WHEELJACK",
+      "en": "More! Straighten it up! There! That does it! Looking good, Slag! Now stamp it down good and solid!",
+      "page": 2
+    },
+    {
+      "id": "s1e14-0003",
+      "speaker": "HUFFER",
+      "en": "Yo, Gears! Get with it! that. slab in right or we're gonna be here till the big dipper gets rusty!",
+      "page": 2
+    },
+    {
+      "id": "s1e14-0004",
+      "speaker": "RUMBLE",
+      "en": "Can't you do anything right, Skywarp!?!",
+      "page": 2
+    },
+    {
+      "id": "s1e14-0005",
+      "speaker": "SKYWARP",
+      "en": "Watch it you metallic mini- meatball or I'll step on you!",
+      "page": 2
+    },
+    {
+      "id": "s1e14-0006",
+      "speaker": "RUMBLE",
+      "en": "You and what army, you maxi-turkey?",
+      "page": 3
+    },
+    {
+      "id": "s1e14-0007",
+      "speaker": "THUNDERCRACKER",
+      "en": "Alright, shape up, you two! There's still a lot of damage to repair!",
+      "page": 3
+    },
+    {
+      "id": "s1e14-0008",
+      "speaker": "SOUNDWAVE",
+      "en": "Look who's talking, Thundercracker!",
+      "page": 3
+    },
+    {
+      "id": "s1e14-0009",
+      "speaker": "THUNDERCRACKER",
+      "en": "Rumble! Start emptying the water pumps!",
+      "page": 3
+    },
+    {
+      "id": "s1e14-0010",
+      "speaker": "FRENZY",
+      "en": "Hey! I didn't volunteer for this geeky assignment! I want Skywarp's job.",
+      "page": 3
+    },
+    {
+      "id": "s1e14-0011",
+      "speaker": "SKYWARP",
+      "en": "But out, Frenzy! Geek work's made for a Geek, like you! Get off me you walking junkyard.",
+      "page": 3
+    },
+    {
+      "id": "s1e14-0012",
+      "speaker": "ALL",
+      "en": "(grunting and groaning)",
+      "page": 3
+    },
+    {
+      "id": "s1e14-0013",
+      "speaker": "MEGATRON",
+      "en": "Silence!",
+      "page": 3
+    },
+    {
+      "id": "s1e14-0014",
+      "speaker": "ALL",
+      "en": "MEGATRON?! !",
+      "page": 3
+    },
+    {
+      "id": "s1e14-0015",
+      "speaker": "RUMBLE",
+      "en": "But Megatron, we thought you were... you know..\"skreeb-dib\"... (makes a metallic, throat cutting type of sound)",
+      "page": 4
+    },
+    {
+      "id": "s1e14-0016",
+      "speaker": "MEGATRON",
+      "en": "Well, think again! I've only lost a starship, not the war! Now I have some unfinished business with the \"good doctor Arkeville\"!",
+      "page": 4
+    },
+    {
+      "id": "s1e14-0017",
+      "speaker": "THUNDERCRACKER",
+      "en": "He's gone! And so is Starscream!\"",
+      "page": 4
+    },
+    {
+      "id": "s1e14-0018",
+      "speaker": "MEGATRON",
+      "en": "I don't like that...I don't like that at all",
+      "page": 4
+    },
+    {
+      "id": "s1e14-0019",
+      "speaker": "SOUNDWAVE",
+      "en": "Laserbeak brings news! Playing back...",
+      "page": 4
+    },
+    {
+      "id": "s1e14-0020",
+      "speaker": "STARSCREAM",
+      "en": "Now that Megatron has been destroyed I am leader of the Decepticons. Yes Starscream I Understand, Doctor?!",
+      "page": 4
+    },
+    {
+      "id": "s1e14-0021",
+      "speaker": "DR. ARKEVILLE",
+      "en": "(resigned) Yes, Starscream. I understand,",
+      "page": 5
+    },
+    {
+      "id": "s1e14-0022",
+      "speaker": "STARSCREAM",
+      "en": "Good. Take me to your secret labor- atory - I have use for your other inventions!",
+      "page": 5
+    },
+    {
+      "id": "s1e14-0023",
+      "speaker": "MEGATRON",
+      "en": "We must stop those traitors. Decepticons, to the air!",
+      "page": 5
+    },
+    {
+      "id": "s1e14-0024",
+      "speaker": "WHEELJACK",
+      "en": "These final adjustments should put Teletraan I back on line, Prime...",
+      "page": 5
+    },
+    {
+      "id": "s1e14-0025",
+      "speaker": "CLIFFJUMPER",
+      "en": "Good going, Wheeljack. Everything's coming in clear!",
+      "page": 5
+    },
+    {
+      "id": "s1e14-0026",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Too clear, Cliffjumper! Megatron is operational We can't let him and the Decepticons regroup! Autobots, Roll out!",
+      "page": 5
+    },
+    {
+      "id": "s1e14-0027",
+      "speaker": "DR. ARKEVILLE",
+      "en": "There! Head downward! Into that clearing! My laboratory is close by. My lab is an impenetrable fortress until I activate the front portal with a voice command!",
+      "page": 5
+    },
+    {
+      "id": "s1e14-0028",
+      "speaker": "STARSCREAM",
+      "en": "(impatiently) Then activate your mouth!",
+      "page": 6
+    },
+    {
+      "id": "s1e14-0029",
+      "speaker": "DR. ARKEVILLE",
+      "en": "I, Doctor Arkeville, genius of science, say...\"Open Sesame.",
+      "page": 6
+    },
+    {
+      "id": "s1e14-0030",
+      "speaker": "STARSCREAM",
+      "en": "(sarcastically) How original. A small example to what happens when anyone tries my patience! Expecially you! Ah! Just as you told me ~- An exponential generator! The ultimate Power Source!",
+      "page": 6
+    },
+    {
+      "id": "s1e14-0031",
+      "speaker": "DR. ARKEVILLE",
+      "en": "Careful, Starscream! Disturb the generator's rhythmic pulse and the Earth and every living thing on it will cease to exist!!",
+      "page": 6
+    },
+    {
+      "id": "s1e14-0032",
+      "speaker": "STARSCREAM",
+      "en": "I do not care about this minor planet!",
+      "page": 6
+    },
+    {
+      "id": "s1e14-0033",
+      "speaker": "RUMBLE",
+      "en": "Megatron! Autobots following below!",
+      "page": 7
+    },
+    {
+      "id": "s1e14-0034",
+      "speaker": "MEGATRON",
+      "en": "Thundercracker! Skywarp! them!",
+      "page": 7
+    },
+    {
+      "id": "s1e14-0035",
+      "speaker": "THUNDERCRACKER",
+      "en": "Right, Megatron!",
+      "page": 7
+    },
+    {
+      "id": "s1e14-0036",
+      "speaker": "SKYWARP",
+      "en": "(VO) Ataaaack!",
+      "page": 7
+    },
+    {
+      "id": "s1e14-0037",
+      "speaker": "DR. ARKEVILLE",
+      "en": "This is my laboratory, Starscream! You must work under my supervision!",
+      "page": 7
+    },
+    {
+      "id": "s1e14-0038",
+      "speaker": "STARSCREAM",
+      "en": "Patience, Doctor! I'm almost finished. All right, Doctor, come in and marvel at my ingenuity. improved your exponential generator by interfacing it with timing device! When I flip this switch, it will begin building power to \"infinite capacity!\"",
+      "page": 7
+    },
+    {
+      "id": "s1e14-0039",
+      "speaker": "DR. ARKEVILLE",
+      "en": "(stunned) Infinite capacity! But it will explode and destroy the entire Earth!",
+      "page": 8
+    },
+    {
+      "id": "s1e14-0040",
+      "speaker": "STARSCREAM",
+      "en": "(gloating) Very good, Doctor! You understand perfectly! . : (reading) In exactly... hours, 58 minutes and 20 . seconds of your time, this : planet will erupt in a cosmic shower of free energy! . ; DR. ARKEVILLE: (losing control) No! I will not allow it!!! . STARSCREAM: You have no say in the matter, puny flesh creature! When Earths explodes, I will be on Cybertron, collecting the resulting energy! It will give me limitless power-- the power to dominate the . Universe!",
+      "page": 8
+    },
+    {
+      "id": "s1e14-0041",
+      "speaker": "DR. ARKEVILLE",
+      "en": "I will stay here to make , sure nothing goes wrong! ; ;",
+      "page": 8
+    },
+    {
+      "id": "s1e14-0042",
+      "speaker": "STARSCREAM",
+      "en": "(screaming) Do you take me for a fool?!! You would de- activate the timing device the instant I left...Oh, I have much different plans for you!",
+      "page": 9
+    },
+    {
+      "id": "s1e14-0043",
+      "speaker": "STARSCREAM",
+      "en": "Quickly...There's no time to waste!",
+      "page": 9
+    },
+    {
+      "id": "s1e14-0044",
+      "speaker": "STARSCREAM",
+      "en": "(VO/CONT) We must be safely back on Cybertron before Earth disintegrates!",
+      "page": 9
+    },
+    {
+      "id": "s1e14-0045",
+      "speaker": "DR. ARKEVILLE",
+      "en": "Starscream, I impore you-- The total destruction of my world is unthinkable",
+      "page": 9
+    },
+    {
+      "id": "s1e14-0046",
+      "speaker": "STARSCREAM",
+      "en": "(VO) Compassion from you, Doctor? (angry) Spare me your concern! Once we're on Cyberton, nothing will interfere with my plans! Before long, I shall be Lord Starscream, tyrant of the Firmament! q",
+      "page": 9
+    },
+    {
+      "id": "s1e14-0047",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Autobots, halt! Brawn, dig Bumblebee out. The rest of you transform and take cover",
+      "page": 10
+    },
+    {
+      "id": "s1e14-0048",
+      "speaker": "WHEELJACK",
+      "en": "I don't want to take cover. I wanna fight in the clear.",
+      "page": 10
+    },
+    {
+      "id": "s1e14-0049",
+      "speaker": "IRONHIDE",
+      "en": "Yeah! Let's clobber those flying garbage cans!",
+      "page": 10
+    },
+    {
+      "id": "s1e14-0050",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Return fire -- and Deploy!",
+      "page": 10
+    },
+    {
+      "id": "s1e14-0051",
+      "speaker": "MEGATRON",
+      "en": "Fall back, Decepticons! These Autobots are too \"hero-programmed\" to know when to quit!",
+      "page": 10
+    },
+    {
+      "id": "s1e14-0052",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Good work, Autobots! we don't want to loose track of them! Transform and... roll out!",
+      "page": 10
+    },
+    {
+      "id": "s1e14-0053",
+      "speaker": "STARSCREAM",
+      "en": "Greetings, Shockwave! I have come on a most urgent mission.",
+      "page": 11
+    },
+    {
+      "id": "s1e14-0054",
+      "speaker": "SHOCKWAVE",
+      "en": "Before you continue---this earth creature my not enter here! Megatron has so ordered.",
+      "page": 11
+    },
+    {
+      "id": "s1e14-0055",
+      "speaker": "STARSCREAM",
+      "en": "Megatron is no more!! I now lead the Decepticons!",
+      "page": 11
+    },
+    {
+      "id": "s1e14-0056",
+      "speaker": "STARSCREAM",
+      "en": "Then why not contact him, Shockwave?",
+      "page": 11
+    },
+    {
+      "id": "s1e14-0057",
+      "speaker": "SHOCKWAVE",
+      "en": "I cannot! Interference in the field has made Earth contact impossible! But, I assure you, I will keep trying.",
+      "page": 11
+    },
+    {
+      "id": "s1e14-0058",
+      "speaker": "STARSCREAM",
+      "en": "Enough! From now on, you will take orders from me!! And my first command is -- no further attempts to contact Earth! Do you understand?!? No further contact!!!",
+      "page": 11
+    },
+    {
+      "id": "s1e14-0059",
+      "speaker": "SHOCKWAVE",
+      "en": "(subdued) Yes, Commander Starcream. . STARSCREAM: We must begin setting up Energy Collectors. In less than three Earth hours. We will begin . receiving energy from a limitless new source! ! ,",
+      "page": 12
+    },
+    {
+      "id": "s1e14-0060",
+      "speaker": "STARSCREAM",
+      "en": "(CHUCKLE) You should feel honored You will be the only member of your species to survive the end of your : , world! Excellent! All is in readiness. : DR. ARKEVILLE (FRANTICALLY) I may not be able a to save the Earth, but I can stop . you from collecting the energy of its destruction! . Ahhhhhh! i2 .",
+      "page": 12
+    },
+    {
+      "id": "s1e14-0061",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) I have a buzzing in my logic circuits that tells me we've been led into some kind of trap!",
+      "page": 13
+    },
+    {
+      "id": "s1e14-0062",
+      "speaker": "BUMBLEBEE",
+      "en": "(VO) Prime! I'm sinking!",
+      "page": 13
+    },
+    {
+      "id": "s1e14-0063",
+      "speaker": "HOUND",
+      "en": "Some force is dragging us down!",
+      "page": 13
+    },
+    {
+      "id": "s1e14-0064",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's quicksand! Transform and pull out",
+      "page": 13
+    },
+    {
+      "id": "s1e14-0065",
+      "speaker": "ALL",
+      "en": "(grunting with effort)",
+      "page": 13
+    },
+    {
+      "id": "s1e14-0066",
+      "speaker": "MEGATRON",
+      "en": "(vO) I know you Autobots know how to tread water! But it's not quite the same in sand! (wild laughter) Laserbeak! stay behind and when you see the last Autobot sink slowly out of sight, rejoin us!",
+      "page": 13
+    },
+    {
+      "id": "s1e14-0067",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(vO) It isn't over yet, Megatron! Count on it!",
+      "page": 13
+    },
+    {
+      "id": "s1e14-0068",
+      "speaker": "STARSCREAM",
+      "en": "(LAUGHING) You fool! Only a Decepticon can touch the controls when the sentry monitor is Take him to repair bay! (thought) The Doctor must have the chance to interfere again!",
+      "page": 14
+    },
+    {
+      "id": "s1e14-0069",
+      "speaker": "MEGATRON",
+      "en": "(sarcastically) Dazzling deduction, Skywarp. We're headed for a scenic area known as the Valley of No Return!",
+      "page": 14
+    },
+    {
+      "id": "s1e14-0070",
+      "speaker": "RUMBLE",
+      "en": "Why're we going sightseeing?",
+      "page": 14
+    },
+    {
+      "id": "s1e14-0071",
+      "speaker": "MEGATRON",
+      "en": "We're not! But the Autobots will see something they'll never forget...",
+      "page": 14,
+      "sourceSpeaker": "MEGARTON"
+    },
+    {
+      "id": "s1e14-0072",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(Wondering) Why the aerieal stunt show?!",
+      "page": 14
+    },
+    {
+      "id": "s1e14-0073",
+      "speaker": "RATCHET",
+      "en": "(VO) Prime! The Decepticons are gone!",
+      "page": 14
+    },
+    {
+      "id": "s1e14-0074",
+      "speaker": "SIDESWIPE",
+      "en": "(VO) We better get after them!",
+      "page": 14
+    },
+    {
+      "id": "s1e14-0075",
+      "speaker": "MEGATRON",
+      "en": "(VO) No...But it will be! Decepticons! Move out! We've wasted enough time on these \"sunken treasures\". (laughs)",
+      "page": 15
+    },
+    {
+      "id": "s1e14-0076",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ironhide! Can you send a blast of super-cooled nitrogen into the quick-sand?",
+      "page": 15
+    },
+    {
+      "id": "s1e14-0077",
+      "speaker": "IRONHIDE",
+      "en": "Maybe Optimus! !(grunts in effort) If I can get an arm free..",
+      "page": 15
+    },
+    {
+      "id": "s1e14-0078",
+      "speaker": "CLIFFJUMPER",
+      "en": "Look out, Ironhide!",
+      "page": 15
+    },
+    {
+      "id": "s1e14-0079",
+      "speaker": "LASERBEAK",
+      "en": "(shriek of pain)",
+      "page": 15
+    },
+    {
+      "id": "s1e14-0080",
+      "speaker": "JAZZ",
+      "en": "Gotcha!",
+      "page": 15,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e14-0081",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Good work! Any luck Ironhide?",
+      "page": 15
+    },
+    {
+      "id": "s1e14-0082",
+      "speaker": "IRONHIDE",
+      "en": "I think we're in business!",
+      "page": 16
+    },
+    {
+      "id": "s1e14-0083",
+      "speaker": "JAZZ",
+      "en": "Optimus! How'd you like to hear number one on the Decepticon hot cassette charts?!?",
+      "page": 16,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e14-0084",
+      "speaker": "OPTIMUS PRIME",
+      "en": "As I believe the Earthlings --\"Lay it on me, man!\"",
+      "page": 16
+    },
+    {
+      "id": "s1e14-0085",
+      "speaker": "JAZZ",
+      "en": "(VO) You got it! Let's hear what Laserbeak taped...",
+      "page": 16,
+      "sourceSpeaker": "JAZ2ZZ"
+    },
+    {
+      "id": "s1e14-0086",
+      "speaker": "DR. ARKEVILLE",
+      "en": "(VO) Yes, Starscream. I understand.",
+      "page": 16
+    },
+    {
+      "id": "s1e14-0087",
+      "speaker": "STARSCREAM",
+      "en": "(VO) Good! Take me to your secret laboratory. I have use for your inventions.",
+      "page": 16
+    },
+    {
+      "id": "s1e14-0088",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(interrupt to all) That is our next destination, Autobots! Transform and roll!",
+      "page": 17
+    },
+    {
+      "id": "s1e14-0089",
+      "speaker": "MEGATRON",
+      "en": "If the information we received is true...This exponential generator is the source of ultimate power! destiny is to serve me, my potent beauty",
+      "page": 17,
+      "sourceSpeaker": "MEGARTON"
+    },
+    {
+      "id": "s1e14-0090",
+      "speaker": "RUMBLE",
+      "en": "{out of breath) Megatron... It's....It's the Autobots!",
+      "page": 17
+    },
+    {
+      "id": "s1e14-0091",
+      "speaker": "MEGATRON",
+      "en": "Impossible! They were doomed!",
+      "page": 17
+    },
+    {
+      "id": "s1e14-0092",
+      "speaker": "SKYWARP",
+      "en": "Don't worry -- we'll make 'em regret un-dooming themselves.",
+      "page": 17
+    },
+    {
+      "id": "s1e14-0093",
+      "speaker": "DECEPTICON",
+      "en": "(THE LYNCH MOB MOVING OUT)",
+      "page": 17
+    },
+    {
+      "id": "s1e14-0094",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Hello again, Megatron!",
+      "page": 18
+    },
+    {
+      "id": "s1e14-0095",
+      "speaker": "MEGATRON",
+      "en": "Here! Have a ton of fun!!!",
+      "page": 18
+    },
+    {
+      "id": "s1e14-0096",
+      "speaker": "RUMBLE",
+      "en": "(PAIN HOWL)",
+      "page": 18
+    },
+    {
+      "id": "s1e14-0097",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(laughter) Your aim's improving, Megatron!",
+      "page": 18
+    },
+    {
+      "id": "s1e14-0098",
+      "speaker": "STARSCREAM",
+      "en": "Forgive the crude work of my medicroids, Doctor. You're not pretty buy you are \"functional\"",
+      "page": 18
+    },
+    {
+      "id": "s1e14-0099",
+      "speaker": "DR. ARKEVILLE",
+      "en": "(shrieks) You've turned me into a mechanical freak!",
+      "page": 18
+    },
+    {
+      "id": "s1e14-0100",
+      "speaker": "STARSCREAM",
+      "en": "You were heavily damaged by the senty monitor, Doctor. Be grateful you exist at all!",
+      "page": 18
+    },
+    {
+      "id": "s1e14-0101",
+      "speaker": "DR. ARKEVILLE",
+      "en": "But I can't move!",
+      "page": 18
+    },
+    {
+      "id": "s1e14-0102",
+      "speaker": "STARSCREAM",
+      "en": "You deserve a rest, Dr. Arkeville. You must be exhausted from interfering with my affairs.",
+      "page": 19
+    },
+    {
+      "id": "s1e14-0103",
+      "speaker": "MEGATRON",
+      "en": "(VO) Get away from that, Optimus Prime! It belongs to mé!!",
+      "page": 19
+    },
+    {
+      "id": "s1e14-0104",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then, you're not foolish enough to fire at me while I'm standing in front of it are you, Megatron?",
+      "page": 19
+    },
+    {
+      "id": "s1e14-0105",
+      "speaker": "RUMBLE",
+      "en": "Let me blast him!",
+      "page": 19
+    },
+    {
+      "id": "s1e14-0106",
+      "speaker": "MEGATRON",
+      "en": "(cutting him off) Quiet! I always hit what I aim for, Prime. Stand clear!",
+      "page": 19
+    },
+    {
+      "id": "s1e14-0107",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Gladly. I hate standing at ground zero when an explosion is imminent! Or had'nt you noticed that your \"possession\" is in an unstable condition?!!",
+      "page": 19
+    },
+    {
+      "id": "s1e14-0108",
+      "speaker": "MEGATRON",
+      "en": "Leave! I only want what's mine!",
+      "page": 20
+    },
+    {
+      "id": "s1e14-0109",
+      "speaker": "SHOCKWAVE",
+      "en": "(VO) Megatron, come in! Megatron, this is shockwave. Acknowledge! ! If you are functional, Megatron.",
+      "page": 20
+    },
+    {
+      "id": "s1e14-0110",
+      "speaker": "MEGATRON",
+      "en": "(sharply) Of course I'm functional! Call back later--I'm busy!",
+      "page": 20
+    },
+    {
+      "id": "s1e14-0111",
+      "speaker": "SHOCKWAVE",
+      "en": "Megatron! You must find Dr. Arkeville's lab and disconnect the detonator on his exponential generator. It will explode any astro second!",
+      "page": 20
+    },
+    {
+      "id": "s1e14-0112",
+      "speaker": "OPTIMUS PRIME",
+      "en": "A timing mechanism",
+      "page": 20,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e14-0113",
+      "speaker": "SHOCKWAVE",
+      "en": "(VO) Megatron! Megatron, are you still there?!!",
+      "page": 20
+    },
+    {
+      "id": "s1e14-0114",
+      "speaker": "MEGATRON",
+      "en": "Everything's under control, Where is Starscream?",
+      "page": 20
+    },
+    {
+      "id": "s1e14-0115",
+      "speaker": "SHOCKWAVE",
+      "en": "(VO) On Cybertron! He planned to destroy the Earth and gather energy of the destruction!",
+      "page": 21
+    },
+    {
+      "id": "s1e14-0116",
+      "speaker": "MEGATRON",
+      "en": "When I get my hands on that traitor his catalytic data assembly is mine!",
+      "page": 21
+    },
+    {
+      "id": "s1e14-0117",
+      "speaker": "STARSCREAM",
+      "en": "The time's up! Why has there been no explosion?!? A malfunction in the timer! That must be it! You will go back to Earth to check it, Doctor!",
+      "page": 21
+    },
+    {
+      "id": "s1e14-0118",
+      "speaker": "DR. ARKEVILLE",
+      "en": "And how do you propose I get there!?! (Oooof!}...on my roller skates?!1! a",
+      "page": 21
+    },
+    {
+      "id": "s1e14-0119",
+      "speaker": "DR. ARKEVILLE",
+      "en": "(CONT.) (sarcastically) You're forgetting, Starscream-- you're the only one who knows how the timing device works! (VO) You are the one who mist return to Earth!",
+      "page": 22
+    },
+    {
+      "id": "s1e14-0120",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Careful, Megatron! It's still dangerous!",
+      "page": 22
+    },
+    {
+      "id": "s1e14-0121",
+      "speaker": "MEGATRON",
+      "en": "Prime?! I've ....I've been lost in my work..",
+      "page": 22
+    },
+    {
+      "id": "s1e14-0122",
+      "speaker": "OPTIMUS PRIME",
+      "en": "\"Lost\" is an appropriate word. Your plaything has melted your housing!",
+      "page": 22
+    },
+    {
+      "id": "s1e14-0123",
+      "speaker": "MEGATRON",
+      "en": "It's of no concern! (mimicking a human) I'll reduce temperature soon enough. Now get out of my way!",
+      "page": 22
+    },
+    {
+      "id": "s1e14-0124",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Anything you say, Megatron, I had to get this out of your hands!",
+      "page": 23
+    },
+    {
+      "id": "s1e14-0125",
+      "speaker": "MEGATRON",
+      "en": "Give it back!!!",
+      "page": 23
+    },
+    {
+      "id": "s1e14-0126",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Careful! It's at a critical stage! It's going to explode!!",
+      "page": 23
+    },
+    {
+      "id": "s1e14-0127",
+      "speaker": "MEGATRON",
+      "en": "Not here, if I can help it! No time to argue, Prime! Take this while I transform-- load me!",
+      "page": 23
+    },
+    {
+      "id": "s1e14-0128",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(Finishing the line) FIRE!",
+      "page": 23
+    },
+    {
+      "id": "s1e14-0129",
+      "speaker": "STARSCREAM",
+      "en": "(VO) What was--?!",
+      "page": 23
+    },
+    {
+      "id": "s1e14-0130",
+      "speaker": "MEGATRON",
+      "en": "(through clenched teeth) Welcome home, \"noble voyager!\"",
+      "page": 24
+    },
+    {
+      "id": "s1e14-0131",
+      "speaker": "STARSCREAM",
+      "en": "Megatron...I thought you were--- I mean everybody was sure you I...1",
+      "page": 24
+    },
+    {
+      "id": "s1e14-0132",
+      "speaker": "BUMBLEBEE",
+      "en": "(chuckles) Hey, Prime! What d'ya think Megatron's gonna do to Starscream?!",
+      "page": 24
+    },
+    {
+      "id": "s1e14-0133",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Nothing gentle, I would say.",
+      "page": 24,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e14-0134",
+      "speaker": "ALL",
+      "en": "(Laugh) I think we've seen that last of old Starcreep alright I that the first thing that gone right all day.",
+      "page": 24
+    },
+    {
+      "id": "s1e14-0135",
+      "speaker": "SPIKE",
+      "en": "Skyfire...no!",
+      "page": 25
+    },
+    {
+      "id": "s1e14-0136",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) He risked everything to save us and the Earth!",
+      "page": 25
+    },
+    {
+      "id": "s1e14-0137",
+      "speaker": "RATCHET",
+      "en": "The energy drain has been stopped.",
+      "page": 25
+    },
+    {
+      "id": "s1e14-0138",
+      "speaker": "BUMBLEBEE",
+      "en": "The Earth will heat up again!",
+      "page": 25
+    },
+    {
+      "id": "s1e14-0139",
+      "speaker": "HOUND",
+      "en": "And the Decepticons are defeated.",
+      "page": 25
+    },
+    {
+      "id": "s1e14-0140",
+      "speaker": "SPIKE",
+      "en": "But Skyfire is ...gone!",
+      "page": 25
+    },
+    {
+      "id": "s1e14-0141",
+      "speaker": "OPTIMUS PRIME",
+      "en": "He won't be forgotten, Spike. He shall live forever So long as freedom exists. We shall remember you, Skyfire!",
+      "page": 25
+    },
+    {
+      "id": "s1e14-0142",
+      "speaker": "ALL",
+      "en": "(VO) We shall remember!",
+      "page": 25
+    }
+  ]
+}

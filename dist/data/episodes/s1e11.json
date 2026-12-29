@@ -1,0 +1,1379 @@
+{
+  "id": "s1e11",
+  "number": 11,
+  "title": "The Ultimate Doom, part 1 (Brainwash)",
+  "lines": 192,
+  "pages": 25,
+  "file": "data/episodes/s1e11.json",
+  "source": "11 The Ultimate Doom, part 1 (Brainwash) - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "11 The Ultimate Doom, part 1 (Brainwash) - Dialogue script.pdf",
+      "bytes": 1142565,
+      "sha256": "9ff205bcf46d21a182e1d894cbc1b3bc71c7748cff51ebea88737a5de07549e0",
+      "role": "dialogue"
+    },
+    {
+      "filename": "11 The Ultimate Doom, part 1 (Brainwash) - Full Script.pdf",
+      "bytes": 14075758,
+      "sha256": "9cbf88fedfef3890e8c317ac9e44aef598b9a2ef02908b41a5f5708dc9cdfd32",
+      "role": "full-script-reference"
+    }
+  ],
+  "extraction": "tesseract-english",
+  "dialogue": [
+    {
+      "id": "s1e11-0001",
+      "speaker": "NARRATOR",
+      "en": "(VO) Off the Malabar coast of India...A Maharajah has converted his palace into a solar power station...as a gift to his people.",
+      "page": 2,
+      "sourceEn": "(vo Off the Malabar coast of India...A Maharajah has converted his palace into a solar power station... as a gift to his people."
+    },
+    {
+      "id": "s1e11-0002",
+      "speaker": "MAHA RAJAH",
+      "en": "(VO) (reading) The solar collectors are producing 300 units of energy per second. Excellent! What can be happening?!!",
+      "page": 2
+    },
+    {
+      "id": "s1e11-0003",
+      "speaker": "SKYWARP",
+      "en": "(sarcastically) I hear the Maharajah's holding an \"open house\"!",
+      "page": 2
+    },
+    {
+      "id": "s1e11-0004",
+      "speaker": "MAHARAJAH",
+      "en": "(cry of terror)",
+      "page": 2
+    },
+    {
+      "id": "s1e11-0005",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Autobot -- activate hydrofoils!",
+      "page": 2
+    },
+    {
+      "id": "s1e11-0006",
+      "speaker": "JAZZ",
+      "en": "Thanks for the crazy waterskis, Wheeljack! I always wanted to play motorboat!",
+      "page": 2,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e11-0007",
+      "speaker": "SUNSTREAKER",
+      "en": "(VO) Wish they were painted to match my base coat! They clash.",
+      "page": 2
+    },
+    {
+      "id": "s1e11-0008",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Redecorate later, Sunstreaker! Our primary concern is the Decepticons!",
+      "page": 3
+    },
+    {
+      "id": "s1e11-0009",
+      "speaker": "MAHARAJAH",
+      "en": "I've got to restore power (panicked scream)",
+      "page": 3
+    },
+    {
+      "id": "s1e11-0010",
+      "speaker": "SKYWARP",
+      "en": "(menacing laughter) Anyone for a game of \"catch?!\"",
+      "page": 3
+    },
+    {
+      "id": "s1e11-0011",
+      "speaker": "STARSCREAM",
+      "en": "We're not here to frolic, Skywarp! Get rid of him!!!",
+      "page": 3
+    },
+    {
+      "id": "s1e11-0012",
+      "speaker": "SKYWARP",
+      "en": "Spoilsport! (VO CONT.) (stunned) Optimus Prime!!!",
+      "page": 3
+    },
+    {
+      "id": "s1e11-0013",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots transform for action!!!",
+      "page": 3
+    },
+    {
+      "id": "s1e11-0014",
+      "speaker": "MEGATRON",
+      "en": "(VO) You'll get more action than you bargained for, Optimus Prime!!",
+      "page": 3
+    },
+    {
+      "id": "s1e11-0015",
+      "speaker": "DR. ARKEVILLE",
+      "en": "You promised me a guinea pig, Megatron. I need one for my experiment!",
+      "page": 3
+    },
+    {
+      "id": "s1e11-0016",
+      "speaker": "MEGATRON",
+      "en": "Patience Doctor Arkeville. Operation guinea pig is proceeding according to schedule..! Soundwave! Acknowledge! !",
+      "page": 4
+    },
+    {
+      "id": "s1e11-0017",
+      "speaker": "SOUNDWAVE",
+      "en": "(VO) Proceed, Megatron.",
+      "page": 4
+    },
+    {
+      "id": "s1e11-0018",
+      "speaker": "MEGATRON",
+      "en": "The Autobots have been successfully diverted! Begin phase two of the operation!",
+      "page": 4
+    },
+    {
+      "id": "s1e11-0019",
+      "speaker": "SOUNDWAVE",
+      "en": "Affirmative! Rumble, Transform!",
+      "page": 4
+    },
+    {
+      "id": "s1e11-0020",
+      "speaker": "IRONHIDE",
+      "en": "(pain) Ahhh! Watch it, Sparkplug!",
+      "page": 4,
+      "sourceSpeaker": "ITRONHIDE"
+    },
+    {
+      "id": "s1e11-0021",
+      "speaker": "SPARKPLUG",
+      "en": "What's wrong - The oil too hot?",
+      "page": 4
+    },
+    {
+      "id": "s1e11-0022",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage, Transform!",
+      "page": 4
+    },
+    {
+      "id": "s1e11-0023",
+      "speaker": "RAVAGE",
+      "en": "(snarl!!) (snarl away)",
+      "page": 4,
+      "sourceEn": "{snarl!!) (snarl away)"
+    },
+    {
+      "id": "s1e11-0024",
+      "speaker": "SIDESWIPE",
+      "en": "What's shaking?",
+      "page": 4
+    },
+    {
+      "id": "s1e11-0025",
+      "speaker": "IRONHIDE",
+      "en": "(VO) The center of the disturbance is over there!",
+      "page": 4
+    },
+    {
+      "id": "s1e11-0026",
+      "speaker": "BUMBLEBEE",
+      "en": "It's Rumble!",
+      "page": 4
+    },
+    {
+      "id": "s1e11-0027",
+      "speaker": "SOUNDWAVE",
+      "en": "Laserbeak, Transform!",
+      "page": 4
+    },
+    {
+      "id": "s1e11-0028",
+      "speaker": "LASERBEAK",
+      "en": "(condor shrieks)",
+      "page": 5
+    },
+    {
+      "id": "s1e11-0029",
+      "speaker": "SPIKE",
+      "en": "Ironhide! Bumblebee! What's going on?",
+      "page": 5
+    },
+    {
+      "id": "s1e11-0030",
+      "speaker": "SIDESWIPE",
+      "en": "Nothing a little flare-fire can't clear up..!",
+      "page": 5
+    },
+    {
+      "id": "s1e11-0031",
+      "speaker": "SPIKE",
+      "en": "(VO) Look out, Sideswipe!",
+      "page": 5
+    },
+    {
+      "id": "s1e11-0032",
+      "speaker": "RAVAGE",
+      "en": "(Nail it - Snarl (Pull it)",
+      "page": 5
+    },
+    {
+      "id": "s1e11-0033",
+      "speaker": "LASERBEAK",
+      "en": "(condor shrieks)",
+      "page": 5
+    },
+    {
+      "id": "s1e11-0034",
+      "speaker": "RAVAGE",
+      "en": "(pull snarl) (wit, reeling)",
+      "page": 5
+    },
+    {
+      "id": "s1e11-0035",
+      "speaker": "SPIKE",
+      "en": "Way to go, Sideswipe!",
+      "page": 5
+    },
+    {
+      "id": "s1e11-0036",
+      "speaker": "SPARKPLUG",
+      "en": "Clobber that Decepti-kitty!!",
+      "page": 5
+    },
+    {
+      "id": "s1e11-0037",
+      "speaker": "LASERBEAK",
+      "en": "(condor shrieks)",
+      "page": 5
+    },
+    {
+      "id": "s1e11-0038",
+      "speaker": "SPARKPLUG",
+      "en": "Lemme go! help!",
+      "page": 5
+    },
+    {
+      "id": "s1e11-0039",
+      "speaker": "LASERBEAK",
+      "en": "(VO) (triumphant condor shrieks)",
+      "page": 5,
+      "sourceEn": "(vo) (triumphant condor shreiks)"
+    },
+    {
+      "id": "s1e11-0040",
+      "speaker": "SPIKE",
+      "en": "(shocked) The Decepticons have captured my dad!",
+      "page": 5
+    },
+    {
+      "id": "s1e11-0041",
+      "speaker": "MEGATRON",
+      "en": "Decepticons! Operation guinea pig complete! Return to base!",
+      "page": 6
+    },
+    {
+      "id": "s1e11-0042",
+      "speaker": "STARSCREAM",
+      "en": "Decepticons - follow me!",
+      "page": 6
+    },
+    {
+      "id": "s1e11-0043",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(puzzled) They've pulled out!",
+      "page": 6
+    },
+    {
+      "id": "s1e11-0044",
+      "speaker": "JAZZ",
+      "en": "And, without any energon cubes!",
+      "page": 6,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e11-0045",
+      "speaker": "OPTIMUS PRIME",
+      "en": "That does not satisfy my logic circuits...",
+      "page": 6
+    },
+    {
+      "id": "s1e11-0046",
+      "speaker": "WHEELJACK",
+      "en": "Prime! The Decepticons have hit Autobot headquarters!!",
+      "page": 6
+    },
+    {
+      "id": "s1e11-0047",
+      "speaker": "PROWL",
+      "en": "We were set up!",
+      "page": 6
+    },
+    {
+      "id": "s1e11-0048",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots, transform and roll! to Headquarters at once!",
+      "page": 6
+    },
+    {
+      "id": "s1e11-0049",
+      "speaker": "MEGATRON",
+      "en": "(VO) Your guinea pig has arrived, Doctor Arkeville.",
+      "page": 6,
+      "sourceEn": "(VO Your guinea pig has arrived, Doctor Arkeville."
+    },
+    {
+      "id": "s1e11-0050",
+      "speaker": "DR. ARKEVILLE",
+      "en": "Excellent!",
+      "page": 6
+    },
+    {
+      "id": "s1e11-0051",
+      "speaker": "SPARKPLUG",
+      "en": "Let me go, you bakelite-beaked buzzard!",
+      "page": 7,
+      "sourceSpeaker": "SPARKPLGUG"
+    },
+    {
+      "id": "s1e11-0052",
+      "speaker": "MEGATRON",
+      "en": "Laserbeak! Where are your manners? Our guest needs a seat!",
+      "page": 7
+    },
+    {
+      "id": "s1e11-0053",
+      "speaker": "SPARKPLUG",
+      "en": "\"Guest\" huh...prisoner's more like it!",
+      "page": 7
+    },
+    {
+      "id": "s1e11-0054",
+      "speaker": "SKYWARP",
+      "en": "I say Megatron's plan was brilliant!",
+      "page": 7
+    },
+    {
+      "id": "s1e11-0055",
+      "speaker": "STARSCREAM",
+      "en": "And I say the diversionary attack on the solar plant was a waste of energy!",
+      "page": 7
+    },
+    {
+      "id": "s1e11-0056",
+      "speaker": "SKYWARP",
+      "en": "You waste more energy with your mouth! !",
+      "page": 7
+    },
+    {
+      "id": "s1e11-0057",
+      "speaker": "STARSCREAM",
+      "en": "Look, I...(cut off)",
+      "page": 7
+    },
+    {
+      "id": "s1e11-0058",
+      "speaker": "MEGATRON",
+      "en": "Silence! Control yourselves!",
+      "page": 7
+    },
+    {
+      "id": "s1e11-0059",
+      "speaker": "SPARKPLUG",
+      "en": "One of these might open a door out of here!",
+      "page": 7
+    },
+    {
+      "id": "s1e11-0060",
+      "speaker": "DR. ARKEVILLE",
+      "en": "Don't go yet! I have something which will interest you...",
+      "page": 8
+    },
+    {
+      "id": "s1e11-0061",
+      "speaker": "MEGATRON",
+      "en": "(VO) It had better function, Doctor, or you may cease functioning!",
+      "page": 8
+    },
+    {
+      "id": "s1e11-0062",
+      "speaker": "DR. ARKEVILLE",
+      "en": "I have worked too diligently to fail now, Megatron! Watch!",
+      "page": 8,
+      "sourceEn": "I have worked too diligently to now, Megatron! Watch!"
+    },
+    {
+      "id": "s1e11-0063",
+      "speaker": "SPARKPLUG",
+      "en": "Whatever you're doing, the Autobots will stop you!",
+      "page": 8
+    },
+    {
+      "id": "s1e11-0064",
+      "speaker": "MEGATRON",
+      "en": "(VO) Silence miserable flesh creature you are to be the first of a new breed, a breed of slaves!!!",
+      "page": 8
+    },
+    {
+      "id": "s1e11-0065",
+      "speaker": "BUMBLEBEE",
+      "en": "Cheer up, Spike. We'll get Sparkplug back safe, no matter what it takes (turns to Wheeljack) Got any inventions, Wheeljack?",
+      "page": 8
+    },
+    {
+      "id": "s1e11-0066",
+      "speaker": "WHEELJACK",
+      "en": "Maybe! But we'll need a plan! :",
+      "page": 8
+    },
+    {
+      "id": "s1e11-0067",
+      "speaker": "PROWL",
+      "en": "I've got the plan -- if all of you have the cast-iron manifolds for it!",
+      "page": 8,
+      "sourceEn": "I've got the plan -- If all of you've"
+    },
+    {
+      "id": "s1e11-0068",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We have!! Transform and roll out!",
+      "page": 9
+    },
+    {
+      "id": "s1e11-0069",
+      "speaker": "SHOCKWAVE",
+      "en": "Everything is in a readiness, Megatron!",
+      "page": 9
+    },
+    {
+      "id": "s1e11-0070",
+      "speaker": "MEGATRON",
+      "en": "Are you sure the new space bridge will be large enough to transport its special...\"Cargo?\"",
+      "page": 9
+    },
+    {
+      "id": "s1e11-0071",
+      "speaker": "SHOCKWAVE",
+      "en": "(VO) Affirmative. But... delivering the...\"Cargo\" will use up all our remaining energon cubes",
+      "page": 9
+    },
+    {
+      "id": "s1e11-0072",
+      "speaker": "MEGATRON",
+      "en": "We will worry about that later! Eavesdropping, Doctor?",
+      "page": 9
+    },
+    {
+      "id": "s1e11-0073",
+      "speaker": "DR. ARKEVILLE",
+      "en": "What's this about a space bridge and special cargo?",
+      "page": 9
+    },
+    {
+      "id": "s1e11-0074",
+      "speaker": "MEGATRON",
+      "en": "That's not your affair! The Earth shall be yours when we are through with it! That's all you need to know! Now give me a demonstration!",
+      "page": 9,
+      "sourceEn": "That's not your affair! Through with it! That's all you need to know! Now give me a demonstration!"
+    },
+    {
+      "id": "s1e11-0075",
+      "speaker": "DR. ARKEVILLE",
+      "en": "My Hypno-Chip has the power to override the will of the individual! I, and I alone, control the actions of my subject...",
+      "page": 10
+    },
+    {
+      "id": "s1e11-0076",
+      "speaker": "SPARKPLUG",
+      "en": "(gasp)",
+      "page": 10
+    },
+    {
+      "id": "s1e11-0077",
+      "speaker": "MEGATRON",
+      "en": "We shall test your theory, Doctor! Sparkplug! Say \"Hello\" to your friend!",
+      "page": 10
+    },
+    {
+      "id": "s1e11-0078",
+      "speaker": "STARSCREAM",
+      "en": "Optimus Prime? (to others) Prepare to attack!",
+      "page": 10
+    },
+    {
+      "id": "s1e11-0079",
+      "speaker": "MEGATRON",
+      "en": "Relax, you panic-monger! This is merely a model of our enemy!",
+      "page": 10
+    },
+    {
+      "id": "s1e11-0080",
+      "speaker": "DR. ARKEVILLE",
+      "en": "Sparkplug! Deal with him!",
+      "page": 10,
+      "sourceEn": "Sparkplug! Deal with him! will provide me with the means to conquer earth and the Autobots. once and for all."
+    },
+    {
+      "id": "s1e11-0192",
+      "speaker": "MEGATRON",
+      "en": "Excellent, Doctor. Your Hypno-Chip will provide me with the means to conquer Earth and the Autobots, once and for all!",
+      "page": 11
+    },
+    {
+      "id": "s1e11-0081",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You have your assignments -- Go for it!",
+      "page": 11
+    },
+    {
+      "id": "s1e11-0082",
+      "speaker": "JAZZ",
+      "en": "Into the ocean, let's be daring! Last one in's a rusty herring!",
+      "page": 11,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e11-0083",
+      "speaker": "SUNSTREAKER",
+      "en": "I hope the salt water doesn't bleach my body enamel!",
+      "page": 11
+    },
+    {
+      "id": "s1e11-0084",
+      "speaker": "BRAWN",
+      "en": "Activate your depth gauge, Cliffjumper We've got to know when we're below level!",
+      "page": 11
+    },
+    {
+      "id": "s1e11-0085",
+      "speaker": "CLIFFJUMPER",
+      "en": "Twenty seven point seven feet above, and descending...",
+      "page": 11
+    },
+    {
+      "id": "s1e11-0086",
+      "speaker": "BUMBLEBEE",
+      "en": "Scanner at twelve o'clock, Prime!",
+      "page": 11
+    },
+    {
+      "id": "s1e11-0087",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Let's see if it can scan this! Autobot --move in!",
+      "page": 11
+    },
+    {
+      "id": "s1e11-0088",
+      "speaker": "MEGATRON",
+      "en": "(menacing laugh) There's more where that came from!",
+      "page": 11
+    },
+    {
+      "id": "s1e11-0089",
+      "speaker": "SUNSTREAKER",
+      "en": "Ditto, Mega-dunce! Plenty more!",
+      "page": 11,
+      "sourceEn": "Ditto, Mega-dunce! Plenty more! {|"
+    },
+    {
+      "id": "s1e11-0090",
+      "speaker": "CLIFFJUMPER",
+      "en": "We're not only below sea level, we're below the ocean floor, Brawn! Hang a left and straighten out.",
+      "page": 12
+    },
+    {
+      "id": "s1e11-0091",
+      "speaker": "BUMBLEBEE",
+      "en": "(VO) Hey, Thundercracker! This belong to you?",
+      "page": 12
+    },
+    {
+      "id": "s1e11-0092",
+      "speaker": "WINDCHARGER",
+      "en": "We should be getting close!",
+      "page": 12
+    },
+    {
+      "id": "s1e11-0093",
+      "speaker": "CLIFFJUMPER",
+      "en": "You better pass me!",
+      "page": 12
+    },
+    {
+      "id": "s1e11-0094",
+      "speaker": "BRAWN",
+      "en": "Your magnetic field activated, Windcharger?!",
+      "page": 13
+    },
+    {
+      "id": "s1e11-0095",
+      "speaker": "WINDCHARGER",
+      "en": "Right! As soon as I feel a tug (ominously) we'll know we've reached Decepticon Headquarters!",
+      "page": 13
+    },
+    {
+      "id": "s1e11-0096",
+      "speaker": "BRAWN",
+      "en": "Everybody into the pool!",
+      "page": 13
+    },
+    {
+      "id": "s1e11-0097",
+      "speaker": "STARSCREAM",
+      "en": "I don't care what Megatron says, the prisoner stays!",
+      "page": 13
+    },
+    {
+      "id": "s1e11-0098",
+      "speaker": "DR. ARKEVILLE",
+      "en": "How would you like me to reprogram you into a trash compactor!",
+      "page": 13,
+      "sourceEn": "How would you like me to reprogram into a trash compactor!"
+    },
+    {
+      "id": "s1e11-0099",
+      "speaker": "WINDCHARGER",
+      "en": "Okay -- this must be the place!",
+      "page": 13
+    },
+    {
+      "id": "s1e11-0100",
+      "speaker": "BRAWN",
+      "en": "Give it the glass-gas, Cliffjumper!",
+      "page": 13
+    },
+    {
+      "id": "s1e11-0101",
+      "speaker": "STARSCREAM",
+      "en": "(Yell as he falls through)",
+      "page": 13
+    },
+    {
+      "id": "s1e11-0102",
+      "speaker": "BRAWN",
+      "en": "Gotta grab Sparkplug!",
+      "page": 13
+    },
+    {
+      "id": "s1e11-0103",
+      "speaker": "WINDCHARGER",
+      "en": "Hold your breath, Sparkplug!",
+      "page": 13
+    },
+    {
+      "id": "s1e11-0104",
+      "speaker": "STARSCREAM",
+      "en": "Those Autobots will pay for this!",
+      "page": 13
+    },
+    {
+      "id": "s1e11-0105",
+      "speaker": "DR. ARKEVILLE",
+      "en": "They certainly will! They've just taken our slave into their midst!",
+      "page": 14
+    },
+    {
+      "id": "s1e11-0106",
+      "speaker": "SUNSTREAKER",
+      "en": "Oooh!",
+      "page": 14
+    },
+    {
+      "id": "s1e11-0107",
+      "speaker": "RATCHET",
+      "en": "Will you hold still, Sunstreaker?",
+      "page": 14
+    },
+    {
+      "id": "s1e11-0108",
+      "speaker": "SUNSTREAKER",
+      "en": "Be careful with that thing! You'll leave scorch marks on my selenium shin-guards!",
+      "page": 14,
+      "sourceEn": "Be careful with that thing! You'll scorch marks on my selenium shin- guards!"
+    },
+    {
+      "id": "s1e11-0109",
+      "speaker": "SPIKE",
+      "en": "Gee, Dad, it's sure great to have you back. Dad?",
+      "page": 14
+    },
+    {
+      "id": "s1e11-0110",
+      "speaker": "SPARKPLUG",
+      "en": "No talk, there is work to be done! Who else needs repairs?",
+      "page": 14
+    },
+    {
+      "id": "s1e11-0111",
+      "speaker": "SPIKE",
+      "en": "Wheeljack! Something's wrong with Dad.",
+      "page": 14
+    },
+    {
+      "id": "s1e11-0112",
+      "speaker": "WHEELJACK",
+      "en": "You're not kidding.",
+      "page": 14
+    },
+    {
+      "id": "s1e11-0113",
+      "speaker": "RATCHET",
+      "en": "Hey, cut it out! My back's A.O.K..",
+      "page": 14
+    },
+    {
+      "id": "s1e11-0114",
+      "speaker": "DR. ARKEVILLE",
+      "en": "No, slave...\"Fix\" only the Autobots who are injured!",
+      "page": 15
+    },
+    {
+      "id": "s1e11-0115",
+      "speaker": "RATCHET",
+      "en": "Prime's circuits are fine, Sparkplug I told you I fixed them, didn't I.",
+      "page": 15
+    },
+    {
+      "id": "s1e11-0116",
+      "speaker": "SPARKPLUG",
+      "en": "I'm a mechanic! I know what I'm doing!",
+      "page": 15
+    },
+    {
+      "id": "s1e11-0117",
+      "speaker": "AUTOBOTS",
+      "en": "(ad lib confusion)",
+      "page": 15
+    },
+    {
+      "id": "s1e11-0118",
+      "speaker": "MEGATRON",
+      "en": "Attack! Spare no one!!!",
+      "page": 15
+    },
+    {
+      "id": "s1e11-0119",
+      "speaker": "BUMBLEBEE",
+      "en": "Teletraan I must have blown his Beta-Diodes!",
+      "page": 15,
+      "sourceEn": "Teletraan-I, must have blown his Beta-Biodes!"
+    },
+    {
+      "id": "s1e11-0120",
+      "speaker": "PROWL",
+      "en": "What's going on?",
+      "page": 15
+    },
+    {
+      "id": "s1e11-0121",
+      "speaker": "MEGATRON",
+      "en": "The destruction of your breed, Autobot!",
+      "page": 15
+    },
+    {
+      "id": "s1e11-0122",
+      "speaker": "BUMBLEBEE",
+      "en": "Quick! Hide!",
+      "page": 15
+    },
+    {
+      "id": "s1e11-0123",
+      "speaker": "SPIKE",
+      "en": "AHHHHHHHHHH!!! That's why the alarm didn't go off. (stunned) Dad sabotaged Teletraan!",
+      "page": 16,
+      "sourceEn": "AHHHHHHHHHH!!! That's why the alarm didn't go off. (stunned, Dad sabotaged Teletraan!"
+    },
+    {
+      "id": "s1e11-0124",
+      "speaker": "DR. ARKEVILLE",
+      "en": "(laughs) Excellent! Excellent!",
+      "page": 16
+    },
+    {
+      "id": "s1e11-0125",
+      "speaker": "SPIKE",
+      "en": "Dad, what's wrong? It's me, Spike!",
+      "page": 16
+    },
+    {
+      "id": "s1e11-0126",
+      "speaker": "SPARKPLUG",
+      "en": "(weakly) Don't know....can't stop myself...Decepticons want me to (cry of pain)",
+      "page": 16
+    },
+    {
+      "id": "s1e11-0127",
+      "speaker": "SPIKE",
+      "en": "What is it Dad?!!!",
+      "page": 16
+    },
+    {
+      "id": "s1e11-0128",
+      "speaker": "SPARKPLUG",
+      "en": "(fighting the pain) They want me to help (in agony) Help...help...(etc.)",
+      "page": 16
+    },
+    {
+      "id": "s1e11-0129",
+      "speaker": "DR. ARKEVILLE",
+      "en": "You will obey me, slave! You have no choice!",
+      "page": 16
+    },
+    {
+      "id": "s1e11-0130",
+      "speaker": "SPIKE",
+      "en": "Dad...!",
+      "page": 16
+    },
+    {
+      "id": "s1e11-0131",
+      "speaker": "SPARKPLUG",
+      "en": "Out of my way...must work.",
+      "page": 17
+    },
+    {
+      "id": "s1e11-0132",
+      "speaker": "SPIKE",
+      "en": "Dad, please",
+      "page": 17
+    },
+    {
+      "id": "s1e11-0133",
+      "speaker": "MEGATRON",
+      "en": "Parting is such sweet sorrow Farewell, Autobots, forever!!",
+      "page": 17
+    },
+    {
+      "id": "s1e11-0134",
+      "speaker": "SPIKE",
+      "en": "(vO) It's up to you, Teletraan!",
+      "page": 17
+    },
+    {
+      "id": "s1e11-0135",
+      "speaker": "THUNDERCRACKER",
+      "en": "My weapon",
+      "page": 17
+    },
+    {
+      "id": "s1e11-0136",
+      "speaker": "SKYWARP",
+      "en": "Can't we just bash 'em to pieces??",
+      "page": 17
+    },
+    {
+      "id": "s1e11-0137",
+      "speaker": "MEGATRON",
+      "en": "If we stay, this foam will permanently damage our circuitry! The Autobots are through anyway!",
+      "page": 17,
+      "sourceEn": "If we stay, this foam will permanently damage our ciruitry! The Autobots are through anyway!"
+    },
+    {
+      "id": "s1e11-0138",
+      "speaker": "SPARKPLUG",
+      "en": "Come! Join me and rule!",
+      "page": 17
+    },
+    {
+      "id": "s1e11-0139",
+      "speaker": "SPIKE",
+      "en": "Dad, you're not like the Decepticons!",
+      "page": 18
+    },
+    {
+      "id": "s1e11-0140",
+      "speaker": "SPARKPLUG",
+      "en": "Then you will fight against your own father! When next we meet, we are enemies!!",
+      "page": 18
+    },
+    {
+      "id": "s1e11-0141",
+      "speaker": "MEGATRON",
+      "en": "Coordinate the angles of the energy pylons!",
+      "page": 18
+    },
+    {
+      "id": "s1e11-0142",
+      "speaker": "DR. ARKEVILLE",
+      "en": "So Megatron, you're finally preparing this space bridge to send that \"special cargo\", eh?",
+      "page": 18,
+      "sourceEn": "So Megatron, you're finally preparing this space bridge to send that \"special cargo\" eh? ad MEGATRON Precisely, Doctor. And the cargo will be nothing less than our home planet of Cybertron!"
+    },
+    {
+      "id": "s1e11-0188",
+      "speaker": "MEGATRON",
+      "en": "Precisely, Doctor. And the cargo will be nothing less than our home planet of Cybertron!",
+      "page": 18
+    },
+    {
+      "id": "s1e11-0143",
+      "speaker": "DR. ARKEVILLE",
+      "en": "Your planet! You're bringing a planet to the earth?!",
+      "page": 19
+    },
+    {
+      "id": "s1e11-0144",
+      "speaker": "MEGATRON",
+      "en": "(VO) Yes...",
+      "page": 19
+    },
+    {
+      "id": "s1e11-0145",
+      "speaker": "DR. ARKEVILLE",
+      "en": "But the gravity of your planet will create earthquakes, tidal waves! It will devastate my planet!",
+      "page": 19
+    },
+    {
+      "id": "s1e11-0146",
+      "speaker": "MEGATRON",
+      "en": "(VO) That devastation will create a tremendous flow of energy! Energy which your Hypno-Chip slaves will collect into energon cubes The cubes will then easily be shipped to Cybertron for our use!",
+      "page": 19
+    },
+    {
+      "id": "s1e11-0147",
+      "speaker": "DR. ARKEVILLE",
+      "en": "But what will be left of earth then? I will be ruler of a dead world!!!",
+      "page": 19
+    },
+    {
+      "id": "s1e11-0148",
+      "speaker": "MEGATRON",
+      "en": "A small problem my dear Doctor, for amazing genius.",
+      "page": 19
+    },
+    {
+      "id": "s1e11-0149",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Has Teletraan-I been debugged?",
+      "page": 20
+    },
+    {
+      "id": "s1e11-0150",
+      "speaker": "RATCHET",
+      "en": "We're just checking it out...!",
+      "page": 20
+    },
+    {
+      "id": "s1e11-0151",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Good...Teletraan's Skyspy is functioning once more!",
+      "page": 20
+    },
+    {
+      "id": "s1e11-0152",
+      "speaker": "SPIKE",
+      "en": "(VO) Yeah ~ and look what it's picking up!",
+      "page": 20
+    },
+    {
+      "id": "s1e11-0153",
+      "speaker": "RATCHET",
+      "en": "(VO) Decepticons! Let's get a read out",
+      "page": 20
+    },
+    {
+      "id": "s1e11-0154",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) The angles of those energy pylons form a space pyramid with the apex beyond this galaxy!",
+      "page": 20
+    },
+    {
+      "id": "s1e11-0155",
+      "speaker": "BUMBLEBEE",
+      "en": "A space bridge! The biggest space bridge ever!!",
+      "page": 20
+    },
+    {
+      "id": "s1e11-0156",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We must investigate at once! roll for it!",
+      "page": 20
+    },
+    {
+      "id": "s1e11-0157",
+      "speaker": "SHOCKWAVE",
+      "en": "Space bridge completed. We are ready to transport Cybertron!",
+      "page": 20
+    },
+    {
+      "id": "s1e11-0158",
+      "speaker": "MEGATRON",
+      "en": "And we are ready to receive!",
+      "page": 21,
+      "sourceEn": "And we are ready to rceive!"
+    },
+    {
+      "id": "s1e11-0159",
+      "speaker": "THUNDERCRACKER",
+      "en": "Autobots!",
+      "page": 21
+    },
+    {
+      "id": "s1e11-0160",
+      "speaker": "MEGATRON",
+      "en": "Position the slaves, Doctor -- at once!",
+      "page": 21
+    },
+    {
+      "id": "s1e11-0161",
+      "speaker": "DR. ARKEVILLE",
+      "en": "As you wish, Megatron!",
+      "page": 21
+    },
+    {
+      "id": "s1e11-0162",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots! Transform -- and move in The game is over, Megatron!",
+      "page": 21
+    },
+    {
+      "id": "s1e11-0163",
+      "speaker": "MEGATRON",
+      "en": "On the contrary, Optimus Prime! I still have a trump card to play!",
+      "page": 21
+    },
+    {
+      "id": "s1e11-0164",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots! Hold your fire! We cannot endanger the humans.",
+      "page": 21
+    },
+    {
+      "id": "s1e11-0165",
+      "speaker": "MEGATRON",
+      "en": "(VO) You disappoint me, Prime! (sarcastically) I never dreamed you'd let a few worthless flesh creatures stand in the way of attacking us!",
+      "page": 22,
+      "sourceEn": "(VO) You disappont me, Prime..! (saracastically) I never dreamed you'd let a few worthless flesh creatures stand in the way of attacking us!!"
+    },
+    {
+      "id": "s1e11-0166",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's not over yet, Megatron!",
+      "page": 22
+    },
+    {
+      "id": "s1e11-0167",
+      "speaker": "SPIKE",
+      "en": "It's Dad!",
+      "page": 22
+    },
+    {
+      "id": "s1e11-0168",
+      "speaker": "DR. ARKEVILLE",
+      "en": "Slaves! ! Attack the Autobots! Attack the Autobots",
+      "page": 22
+    },
+    {
+      "id": "s1e11-0169",
+      "speaker": "JAZZ",
+      "en": "Hey! This is not my scene",
+      "page": 22,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e11-0170",
+      "speaker": "BUMBLEBEE",
+      "en": "Spike! I need your help!",
+      "page": 22
+    },
+    {
+      "id": "s1e11-0171",
+      "speaker": "SPIKE",
+      "en": "Dad! No! He's your friend! All the Autobots are our friends",
+      "page": 22
+    },
+    {
+      "id": "s1e11-0172",
+      "speaker": "SPARKPLUG",
+      "en": "Autobots? Friends? Spike? What's wrong? Are you ---- (pain winces)",
+      "page": 22
+    },
+    {
+      "id": "s1e11-0173",
+      "speaker": "DR. ARKEVILLE",
+      "en": "(angry) I'm getting bio-feedback from Sparkplug's Hypno-Chip...! I must recompute the control codes!!!",
+      "page": 23
+    },
+    {
+      "id": "s1e11-0174",
+      "speaker": "SPIKE",
+      "en": "Feeling better, Dad?",
+      "page": 23
+    },
+    {
+      "id": "s1e11-0175",
+      "speaker": "SPARKPLUG",
+      "en": "(slightly dazed) I...I think so, son!",
+      "page": 23,
+      "sourceEn": "(slightly dazed) 1I...I think so, son!"
+    },
+    {
+      "id": "s1e11-0176",
+      "speaker": "DR. ARKEVILLE",
+      "en": "This jolt will reactivate his Hypno-Chip!",
+      "page": 23
+    },
+    {
+      "id": "s1e11-0177",
+      "speaker": "SPARKPLUG",
+      "en": "(wincing)! Out of my way--!",
+      "page": 23
+    },
+    {
+      "id": "s1e11-0178",
+      "speaker": "SPIKE",
+      "en": "(a cry) Dad!",
+      "page": 23
+    },
+    {
+      "id": "s1e11-0179",
+      "speaker": "SPARKPLUG",
+      "en": "Don't call me that --- never again! (shouting, triumphant) Pylon number one...activated!!",
+      "page": 23,
+      "sourceEn": "Don't call me that --- never again! (shouting, triumphant) Pylon number one ... activated!! Entering final countdown phase! If energy pylons are not operational, Cybertron will be catapulted into oblivion!"
+    },
+    {
+      "id": "s1e11-0189",
+      "speaker": "SHOCKWAVE",
+      "en": "Entering final countdown phase! If energy pylons are not operational, Cybertron will be catapulted into oblivion!",
+      "page": 23
+    },
+    {
+      "id": "s1e11-0180",
+      "speaker": "MEGATRON",
+      "en": "(grunt of effort)",
+      "page": 23
+    },
+    {
+      "id": "s1e11-0181",
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's the last one you're activating Megatron!",
+      "page": 24
+    },
+    {
+      "id": "s1e11-0182",
+      "speaker": "MEGATRON",
+      "en": "Correct! You...will activate the last pylon and bring Cybertron here!",
+      "page": 24
+    },
+    {
+      "id": "s1e11-0183",
+      "speaker": "OPTIMUS PRIME",
+      "en": "As the Earthling's say -- fat chance, Fat Head!",
+      "page": 24
+    },
+    {
+      "id": "s1e11-0184",
+      "speaker": "MEGATRON",
+      "en": "If you don't, you will be responsible for Cybertron's destruction!",
+      "page": 24,
+      "sourceEn": "If you don't you will be responsible for Cybertron's destruction! = OPTIMUS PRIME Destruction?! But there are still Many inhabitants, friends on Cybertron...!"
+    },
+    {
+      "id": "s1e11-0190",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Destruction?! But there are still many inhabitants, friends on Cybertron...!",
+      "page": 24
+    },
+    {
+      "id": "s1e11-0185",
+      "speaker": "MEGATRON",
+      "en": "Then make your choice, Optimus Prime!",
+      "page": 24,
+      "sourceEn": "Then make your choice, Optimus Prime! - OPTIMUS PRIME (tortured) Very well, Megatron... You win!"
+    },
+    {
+      "id": "s1e11-0191",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(tortured) Very well, Megatron... You win!",
+      "page": 24
+    },
+    {
+      "id": "s1e11-0186",
+      "speaker": "MEGATRON",
+      "en": "(VO) This is only the beginning! The sum of Earth's magnificent energy will be mine! I have won! (he laughs)",
+      "page": 24,
+      "sourceEn": "(vO) This is only the beginning! The sum of Earth's magnificent energy will be mine! I have won! (he laughs) g"
+    },
+    {
+      "id": "s1e11-0187",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Have I saved Cybertron... only to destroy...the Earth?!",
+      "page": 25
+    }
+  ],
+  "contentReview": {
+    "date": "2026-12-15",
+    "version": 1,
+    "status": "reviewed-reference",
+    "scope": "All Dialogue PDF pages visually checked against English, speaker, scene order and Chinese learning references; ambiguous/missing portions cross-checked with corresponding Full Script. No animation/audio comparison.",
+    "corrections": [
+      {
+        "id": "s1e11-0040",
+        "after": {
+          "speaker": "SPIKE",
+          "en": "(shocked) The Decepticons have captured my dad!"
+        },
+        "pdfPage": 5,
+        "reason": "原页面可辨认完整台词为 “(shocked) The Decepticons have captured my dad!”；网站原文是 OCR 噪声。"
+      }
+    ],
+    "progressMigrations": [
+      {
+        "tag": "s1e11-recheck-20261215",
+        "mappings": [
+          {
+            "from": "s1e11-0142",
+            "to": "s1e11-0188",
+            "copy": true
+          },
+          {
+            "from": "s1e11-0179",
+            "to": "s1e11-0189",
+            "copy": true
+          },
+          {
+            "from": "s1e11-0184",
+            "to": "s1e11-0190",
+            "copy": true
+          },
+          {
+            "from": "s1e11-0185",
+            "to": "s1e11-0191",
+            "copy": true
+          },
+          {
+            "from": "s1e11-0080",
+            "to": "s1e11-0192",
+            "copy": true
+          }
+        ]
+      }
+    ],
+    "recheck20261215": {
+      "date": "2026-12-15",
+      "changes": [
+        "s1e11-0142",
+        "s1e11-0188",
+        "s1e11-0179",
+        "s1e11-0189",
+        "s1e11-0184",
+        "s1e11-0190",
+        "s1e11-0185",
+        "s1e11-0191",
+        "s1e11-0001",
+        "s1e11-0002",
+        "s1e11-0005",
+        "s1e11-0006",
+        "s1e11-0007",
+        "s1e11-0008",
+        "s1e11-0012",
+        "s1e11-0014",
+        "s1e11-0015",
+        "s1e11-0016",
+        "s1e11-0017",
+        "s1e11-0018",
+        "s1e11-0020",
+        "s1e11-0022",
+        "s1e11-0024",
+        "s1e11-0025",
+        "s1e11-0026",
+        "s1e11-0027",
+        "s1e11-0029",
+        "s1e11-0031",
+        "s1e11-0032",
+        "s1e11-0034",
+        "s1e11-0035",
+        "s1e11-0036",
+        "s1e11-0039",
+        "s1e11-0041",
+        "s1e11-0045",
+        "s1e11-0046",
+        "s1e11-0047",
+        "s1e11-0048",
+        "s1e11-0049",
+        "s1e11-0052",
+        "s1e11-0053",
+        "s1e11-0060",
+        "s1e11-0061",
+        "s1e11-0062",
+        "s1e11-0064",
+        "s1e11-0065",
+        "s1e11-0068",
+        "s1e11-0075",
+        "s1e11-0077",
+        "s1e11-0082",
+        "s1e11-0083",
+        "s1e11-0084",
+        "s1e11-0085",
+        "s1e11-0086",
+        "s1e11-0087",
+        "s1e11-0088",
+        "s1e11-0089",
+        "s1e11-0090",
+        "s1e11-0091",
+        "s1e11-0093",
+        "s1e11-0094",
+        "s1e11-0098",
+        "s1e11-0100",
+        "s1e11-0102",
+        "s1e11-0103",
+        "s1e11-0107",
+        "s1e11-0112",
+        "s1e11-0113",
+        "s1e11-0115",
+        "s1e11-0119",
+        "s1e11-0121",
+        "s1e11-0123",
+        "s1e11-0127",
+        "s1e11-0128",
+        "s1e11-0132",
+        "s1e11-0134",
+        "s1e11-0137",
+        "s1e11-0145",
+        "s1e11-0148",
+        "s1e11-0149",
+        "s1e11-0150",
+        "s1e11-0151",
+        "s1e11-0152",
+        "s1e11-0153",
+        "s1e11-0156",
+        "s1e11-0160",
+        "s1e11-0162",
+        "s1e11-0164",
+        "s1e11-0165",
+        "s1e11-0169",
+        "s1e11-0170",
+        "s1e11-0172",
+        "s1e11-0173",
+        "s1e11-0175",
+        "s1e11-0178",
+        "s1e11-0181",
+        "s1e11-0183",
+        "s1e11-0186",
+        "s1e11-0001",
+        "s1e11-0023",
+        "s1e11-0039",
+        "s1e11-0049",
+        "s1e11-0062",
+        "s1e11-0089",
+        "s1e11-0098",
+        "s1e11-0108",
+        "s1e11-0119",
+        "s1e11-0123",
+        "s1e11-0137",
+        "s1e11-0158",
+        "s1e11-0165",
+        "s1e11-0175",
+        "s1e11-0186",
+        "s1e11-0067",
+        "s1e11-0074",
+        "s1e11-0080",
+        "s1e11-0192"
+      ],
+      "evidence": "review/recheck-20261215-changes.json",
+      "finalized": true
+    }
+  }
+}

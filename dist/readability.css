@@ -1,0 +1,9 @@
+/* Shared minimums for task labels; metadata remains secondary but legible. */
+.speaker-tag,.mode-tabs button,.text-button,.pagination button,.practice-controls button,.practice-navigation button,.practice-card label,.subtle-button,.line-search input,.sidebar-search input {font-size:14px}
+.brand small,.tiny-label,.panel-overline,.season-heading .tiny-label,.season-heading h2 span,.episode-link-title small,.sidebar-bottom>span,.sidebar-bottom p,.sidebar-bottom button,.episode-kicker,.archive-tag,.episode-meta,.episode-meta button,.line-number,.lexicon-chip,.empty-lexicon p,.dictionary-entry .phonetic,.dictionary-entry .lemma,.dictionary-entry .dictionary-note,.mission-note .panel-overline,.mission-note small,.local-save-note,.pagination span,.practice-draft-meta,.main-footer,.main-footer>span:first-child,.translation-box .translation-meta {font-size:12px}
+.line-top {flex-wrap:wrap;row-gap:7px}
+.speaker-tag {max-width:100%;overflow-wrap:anywhere}
+.speaker-tag span[lang=en] {min-width:0}
+.line-number {flex:none}
+.study-aside .empty-lexicon h3 {font-size:16px}
+@media(max-width:700px){.mode-tabs button{padding:8px 10px}.line-search{max-width:142px}.line-search input{font-size:12px}.speaker-tag{font-size:12px}.line-number{font-size:12px}.episode-kicker{font-size:11px}.sidebar-bottom>span{font-size:11px}}

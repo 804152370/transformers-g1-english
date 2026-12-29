@@ -1,0 +1,227 @@
+{
+  "method": "Fresh pypdf extraction; line-start speaker parser independent of the site importer; manually handles wrapped DECEPT. LEADER and non-spoken ADLIB FIGHTING; quote/ellipsis/whitespace normalization only.",
+  "sourceSha256": "ecdc198c4ad9976c52300234ac217705d1deb2cac1b12d4249a28901766747ef",
+  "sourceTurnCount": 181,
+  "webTurnCount": 181,
+  "englishDifferences": [],
+  "speakerDifferences": [
+    {
+      "index": 11,
+      "source": "DECEPT.LEADER",
+      "web": "DECEPTICON",
+      "sourceSpeakerOnWeb": "DECEPT."
+    },
+    {
+      "index": 26,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 28,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 30,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 43,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 47,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 50,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 52,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 55,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 57,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 60,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 66,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 70,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 71,
+      "source": "MEAGTRON",
+      "web": "MEGATRON",
+      "sourceSpeakerOnWeb": "MEAGTRON"
+    },
+    {
+      "index": 72,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 74,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 75,
+      "source": "TELETRON I",
+      "web": "TELETRAAN I",
+      "sourceSpeakerOnWeb": "TELETRON I"
+    },
+    {
+      "index": 83,
+      "source": "TELETRAN I",
+      "web": "TELETRAAN I",
+      "sourceSpeakerOnWeb": "TELETRAN I"
+    },
+    {
+      "index": 84,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 93,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 94,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 96,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 98,
+      "source": "C. JUMPER",
+      "web": "CLIFFJUMPER",
+      "sourceSpeakerOnWeb": "C. JUMPER"
+    },
+    {
+      "index": 99,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 106,
+      "source": "C. JUMPER",
+      "web": "CLIFFJUMPER",
+      "sourceSpeakerOnWeb": "C. JUMPER"
+    },
+    {
+      "index": 108,
+      "source": "C. JUMPER",
+      "web": "CLIFFJUMPER",
+      "sourceSpeakerOnWeb": "C. JUMPER"
+    },
+    {
+      "index": 111,
+      "source": "C. JUMPER",
+      "web": "CLIFFJUMPER",
+      "sourceSpeakerOnWeb": "C. JUMPER"
+    },
+    {
+      "index": 113,
+      "source": "C. JUMPER",
+      "web": "CLIFFJUMPER",
+      "sourceSpeakerOnWeb": "C. JUMPER"
+    },
+    {
+      "index": 154,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 156,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 173,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    },
+    {
+      "index": 179,
+      "source": "PRIME",
+      "web": "OPTIMUS PRIME",
+      "sourceSpeakerOnWeb": "PRIME"
+    }
+  ],
+  "pageStartCounts": {
+    "1": 0,
+    "2": 20,
+    "3": 24,
+    "4": 28,
+    "5": 23,
+    "6": 23,
+    "7": 26,
+    "8": 24,
+    "9": 13
+  },
+  "uniqueOrderedIds": true,
+  "publicChecks": [
+    {
+      "url": "https://api.cassetteeeeee.top/g1-english/data/episodes/s1e01.json",
+      "status": 200,
+      "sha256": "7bed5a152894cd02118b5538619e00342146dc158df0098a81a90568c384817a",
+      "matchesLocal": true
+    },
+    {
+      "url": "https://api.cassetteeeeee.top/g1-english/data/translations/s1e01.json",
+      "status": 200,
+      "sha256": "3c79f3f929633bd5028eb43dd037ddd091f6632d8d8596c0acd0696d95606491",
+      "matchesLocal": true
+    }
+  ]
+}

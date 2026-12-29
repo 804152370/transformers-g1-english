@@ -1,0 +1,1187 @@
+{
+  "id": "s1e15",
+  "number": 15,
+  "title": "A Plague of Insecticons",
+  "lines": 191,
+  "pages": 28,
+  "file": "data/episodes/s1e15.json",
+  "source": "15 A Plague of Insecticons - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "15 A Plague of Insecticons - Dialogue script.pdf",
+      "bytes": 1043978,
+      "sha256": "5b595d24c1d7a4c5b44d7edce37ad610398dc1eefc2405e86a9c248fa4265d45",
+      "role": "dialogue"
+    },
+    {
+      "filename": "15 A Plague of Insecticons - Full Script.pdf",
+      "bytes": 17253241,
+      "sha256": "0e489a04a363c987b56e936a281b233bac0b9aa870c28e776e7c7eee93ef75ae",
+      "role": "full-script-reference"
+    }
+  ],
+  "extraction": "tesseract-english",
+  "dialogue": [
+    {
+      "id": "s1e15-0001",
+      "speaker": "NARRATOR",
+      "en": "(VO) On the tropical island of Bali, lies the ancient and mysterious expanse of watery jungle known as Demon Swamp...where a strange, new form of robot...now stalks the unwary traveler.",
+      "page": 2
+    },
+    {
+      "id": "s1e15-0002",
+      "speaker": "SHRAPNEL",
+      "en": "Food approaches! Approaches!",
+      "page": 2,
+      "sourceSpeaker": "SHARPNEL"
+    },
+    {
+      "id": "s1e15-0003",
+      "speaker": "BOATMAN #1",
+      "en": "There's something in the water! (scared yell)",
+      "page": 2
+    },
+    {
+      "id": "s1e15-0004",
+      "speaker": "BOMBSHELL",
+      "en": "(ROAR)",
+      "page": 2
+    },
+    {
+      "id": "s1e15-0005",
+      "speaker": "BOATMAN #2",
+      "en": "What is happening?!!?",
+      "page": 2
+    },
+    {
+      "id": "s1e15-0006",
+      "speaker": "SHRAPNEL",
+      "en": "Welcome to Demon Swamp!",
+      "page": 2
+    },
+    {
+      "id": "s1e15-0007",
+      "speaker": "BOATMAN #3",
+      "en": "Let's get out of here! Hurry!",
+      "page": 2
+    },
+    {
+      "id": "s1e15-0008",
+      "speaker": "BOATMAN #1",
+      "en": "Wait for me!...",
+      "page": 2
+    },
+    {
+      "id": "s1e15-0009",
+      "speaker": "BOMBSHELL",
+      "en": "GOBBLING",
+      "page": 3
+    },
+    {
+      "id": "s1e15-0010",
+      "speaker": "SHRAPNEL",
+      "en": "GOBBLING KICKBACK!!! Your meal is escaping, escaping!",
+      "page": 3
+    },
+    {
+      "id": "s1e15-0011",
+      "speaker": "KICKBACK",
+      "en": "In that case, I'd better hop to it! (Karate-like yell)",
+      "page": 3
+    },
+    {
+      "id": "s1e15-0012",
+      "speaker": "BOATMAN #2",
+      "en": "We must radio for help!",
+      "page": 3
+    },
+    {
+      "id": "s1e15-0013",
+      "speaker": "BOATMAN #3",
+      "en": "Yes We can't let those monsters to the farm!",
+      "page": 3
+    },
+    {
+      "id": "s1e15-0014",
+      "speaker": "KICKBACK",
+      "en": "(Gobbling noises) Farm?!? There's more food to devour on a farm!",
+      "page": 3
+    },
+    {
+      "id": "s1e15-0015",
+      "speaker": "SHRAPNEL",
+      "en": "Exactly!...Bombshell,...Kickback... Transform this snack into energy, energy!",
+      "page": 3
+    },
+    {
+      "id": "s1e15-0016",
+      "speaker": "BOMBSHELL",
+      "en": "It is done, Shrapnel!",
+      "page": 3
+    },
+    {
+      "id": "s1e15-0017",
+      "speaker": "KICKBACK",
+      "en": "To the farm and more food!",
+      "page": 4
+    },
+    {
+      "id": "s1e15-0018",
+      "speaker": "SPIKE",
+      "en": "Dad It's an S.0.S. from Bali!",
+      "page": 4
+    },
+    {
+      "id": "s1e15-0019",
+      "speaker": "SPARKPLUG",
+      "en": "(Reacting to what he hears over the headphones) They're being attacked by gigantic robot insects!",
+      "page": 4
+    },
+    {
+      "id": "s1e15-0020",
+      "speaker": "SKYFIRE",
+      "en": "Don't worry, Sparkplug! The Skyfire Exterminator Service is on the way! CHARGER/ Hey! Wait for me! Hold that door",
+      "page": 4
+    },
+    {
+      "id": "s1e15-0021",
+      "speaker": "BUMBLEBEE",
+      "en": "Bye, Sparkplug!",
+      "page": 4
+    },
+    {
+      "id": "s1e15-0022",
+      "speaker": "SPIKE",
+      "en": "(SHOUTING) Dad!! You better radio Optimus Prime!...I think we're gonna need all the help we can get!",
+      "page": 4
+    },
+    {
+      "id": "s1e15-0023",
+      "speaker": "MEGATRON",
+      "en": "(VO) Giant insects? Well done, Laserbeak! We must intercept them at once! Prepare for aerial rendez-vous! (cont) MEGATRON Soundwave, send Ravage to investigate",
+      "page": 4
+    },
+    {
+      "id": "s1e15-0024",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage, transform!",
+      "page": 5
+    },
+    {
+      "id": "s1e15-0025",
+      "speaker": "RAVAGE",
+      "en": "(Sniffing)...then a low snarl.",
+      "page": 5
+    },
+    {
+      "id": "s1e15-0026",
+      "speaker": "THUNDERCRACKER",
+      "en": "He's onto something! Let's go! A home for giant bugs!",
+      "page": 5
+    },
+    {
+      "id": "s1e15-0027",
+      "speaker": "MEGATRON",
+      "en": "Not so, Thundercracker. This is a Decepticon escape module! It was launched before our own starship crashed on Earth 4 million years ago!",
+      "page": 5
+    },
+    {
+      "id": "s1e15-0028",
+      "speaker": "THUNDERCRACKER",
+      "en": "Then...the giant bugs aren't bugs at all! They're Decepticons, like us! ! And their identocomputers adapted them for life on Earth by turning them into Insecticons!!",
+      "page": 5
+    },
+    {
+      "id": "s1e15-0029",
+      "speaker": "SHRAPNEL",
+      "en": "Insecticons, transform...transform! Attack! Attack!",
+      "page": 6
+    },
+    {
+      "id": "s1e15-0030",
+      "speaker": "FARMER",
+      "en": "A plague of monsters from the sky!",
+      "page": 6
+    },
+    {
+      "id": "s1e15-0031",
+      "speaker": "FARMER'S WIFE",
+      "en": "(SCREAM)",
+      "page": 6
+    },
+    {
+      "id": "s1e15-0032",
+      "speaker": "INSECTICONS",
+      "en": "(Noise Of Eating)",
+      "page": 6
+    },
+    {
+      "id": "s1e15-0033",
+      "speaker": "OPTIMUS PRIME",
+      "en": "According to the coordinates Sparkplug radioed we're getting close. So be prepared for anything!",
+      "page": 6
+    },
+    {
+      "id": "s1e15-0034",
+      "speaker": "IRONHIDE",
+      "en": "HIT THE BREAKS!!!",
+      "page": 6
+    },
+    {
+      "id": "s1e15-0035",
+      "speaker": "VILLAGERS",
+      "en": "(Sounds of happy revelry)",
+      "page": 6
+    },
+    {
+      "id": "s1e15-0036",
+      "speaker": "SUNSTREAKER",
+      "en": "That village celebration is blocking the road!",
+      "page": 6
+    },
+    {
+      "id": "s1e15-0037",
+      "speaker": "SIDESWIPE",
+      "en": "Haven't you guys ever heard of a short-cut? Come on!",
+      "page": 6
+    },
+    {
+      "id": "s1e15-0038",
+      "speaker": "SUNSTREAKER",
+      "en": "Since when do you know anything about this countryside? !?",
+      "page": 7
+    },
+    {
+      "id": "s1e15-0039",
+      "speaker": "SIDESWIPE",
+      "en": "Listen, I've got search instincts, like a proton-powered pathfinder!",
+      "page": 7
+    },
+    {
+      "id": "s1e15-0040",
+      "speaker": "WHEELJACK",
+      "en": "Proton-powered pathfinder, huh?!",
+      "page": 7
+    },
+    {
+      "id": "s1e15-0041",
+      "speaker": "SIDESWIPE",
+      "en": "(trying to recover his cool) Uh, well...sure! See...If we can't go through those villagers, we can go under them!",
+      "page": 7
+    },
+    {
+      "id": "s1e15-0042",
+      "speaker": "WORKER #1",
+      "en": "(To Harvester Operator) Run! There are monsters in the fields!",
+      "page": 7
+    },
+    {
+      "id": "s1e15-0043",
+      "speaker": "OPERATOR",
+      "en": "Monsters? What are they talking. KICKBACK/ (Menacing noises)",
+      "page": 7
+    },
+    {
+      "id": "s1e15-0044",
+      "speaker": "BOMBSHELL",
+      "en": "(Menacing noises)",
+      "page": 7
+    },
+    {
+      "id": "s1e15-0045",
+      "speaker": "OPERATOR",
+      "en": "I knew we should have sprayed the crops!!!",
+      "page": 7
+    },
+    {
+      "id": "s1e15-0046",
+      "speaker": "KICKBACK",
+      "en": "(contemptuous) Fool There is no spray to prevent this! AI-EEEEEEEEEE! !!!!1How was that, Shrapnel?",
+      "page": 8
+    },
+    {
+      "id": "s1e15-0047",
+      "speaker": "SHRAPNEL",
+      "en": "Restrain yourself, Kickback! We're here to feed, not to play, Play!",
+      "page": 8
+    },
+    {
+      "id": "s1e15-0048",
+      "speaker": "WORKER #1",
+      "en": "Look!",
+      "page": 8
+    },
+    {
+      "id": "s1e15-0049",
+      "speaker": "SHRAPNEL",
+      "en": "Let's give our visitors a fatal welcome Welcome!",
+      "page": 8
+    },
+    {
+      "id": "s1e15-0050",
+      "speaker": "SKYFIRE",
+      "en": "Okay! Everybody out!!",
+      "page": 8
+    },
+    {
+      "id": "s1e15-0051",
+      "speaker": "AUTOBOTS",
+      "en": "(ad lib) Yippee Geronimo!",
+      "page": 8
+    },
+    {
+      "id": "s1e15-0052",
+      "speaker": "SHRAPNEL",
+      "en": "Fire!! (Fire!!!)",
+      "page": 8,
+      "sourceSpeaker": "SHRAPENL"
+    },
+    {
+      "id": "s1e15-0053",
+      "speaker": "WINDCHARGER",
+      "en": "Boy! Talk about hot lips!!",
+      "page": 8
+    },
+    {
+      "id": "s1e15-0054",
+      "speaker": "BRAWN",
+      "en": "But not hot enough to singe our steel!",
+      "page": 8
+    },
+    {
+      "id": "s1e15-0055",
+      "speaker": "WINDCHARGER",
+      "en": "Yeah, those robot bedbugs aren't anything special...!",
+      "page": 9
+    },
+    {
+      "id": "s1e15-0056",
+      "speaker": "JETFIRE",
+      "en": "(picking up from Windcharger) We got 'em outgunned and out- numbered!",
+      "page": 9
+    },
+    {
+      "id": "s1e15-0057",
+      "speaker": "BOMBSHELL",
+      "en": "But not outsmarted! Try my Insecta-shells! They will even the odds.",
+      "page": 9
+    },
+    {
+      "id": "s1e15-0058",
+      "speaker": "SHRAPNEL",
+      "en": "And my electronic clone beams will spell your Doom! (Doom!)",
+      "page": 9
+    },
+    {
+      "id": "s1e15-0059",
+      "speaker": "BUMBLEBEE",
+      "en": "(nervously) How do they look to you guys?",
+      "page": 9
+    },
+    {
+      "id": "s1e15-0060",
+      "speaker": "BRAWN",
+      "en": "(scoffing) Aw...they're probably just optical illusions! TI hope!",
+      "page": 9
+    },
+    {
+      "id": "s1e15-0061",
+      "speaker": "SHRAPNEL",
+      "en": "Fire! Fire Fire! Fire!",
+      "page": 9
+    },
+    {
+      "id": "s1e15-0062",
+      "speaker": "JETFIRE",
+      "en": "(to Brawn) Still think they're Optical illusions, Brawn?",
+      "page": 10
+    },
+    {
+      "id": "s1e15-0063",
+      "speaker": "BOMBSHELL",
+      "en": "This is no illusion, Autobot (menacing snarl) Prepare for termination!",
+      "page": 10
+    },
+    {
+      "id": "s1e15-0064",
+      "speaker": "SHRAPNEL",
+      "en": "Destroy then now! (NOW!)",
+      "page": 10
+    },
+    {
+      "id": "s1e15-0065",
+      "speaker": "BUMBLEBEE",
+      "en": "I sure hope Prime got Sparkplug's message to meet us here!",
+      "page": 10
+    },
+    {
+      "id": "s1e15-0066",
+      "speaker": "SPIKE",
+      "en": "Yeah! He and the other Autobots should be here by now!",
+      "page": 10
+    },
+    {
+      "id": "s1e15-0067",
+      "speaker": "SIDESWIPE",
+      "en": "Tunnelling under those villagers is taking longer than I figured!",
+      "page": 10
+    },
+    {
+      "id": "s1e15-0068",
+      "speaker": "SUNSTREAKER",
+      "en": "You and your shortcuts!",
+      "page": 10
+    },
+    {
+      "id": "s1e15-0069",
+      "speaker": "SIDESWIPE",
+      "en": "I still think this is the best way to go! You'll see!",
+      "page": 10
+    },
+    {
+      "id": "s1e15-0070",
+      "speaker": "BOMBSHELL",
+      "en": "The cowards have hidden from us!",
+      "page": 11
+    },
+    {
+      "id": "s1e15-0071",
+      "speaker": "SHRAPNEL",
+      "en": "Well, not for long (Long! )",
+      "page": 11
+    },
+    {
+      "id": "s1e15-0072",
+      "speaker": "WINDCHARGER",
+      "en": "Quick! Behind me! Those spikes can't penetrate my repulsor field!",
+      "page": 11
+    },
+    {
+      "id": "s1e15-0073",
+      "speaker": "SPIKE",
+      "en": "Great work, Windcharger! But we're still in trouble!",
+      "page": 11
+    },
+    {
+      "id": "s1e15-0074",
+      "speaker": "JETFIRE",
+      "en": "I can't fly us outta here! That wallop from Kickback shorted my transform circuits!",
+      "page": 11
+    },
+    {
+      "id": "s1e15-0075",
+      "speaker": "BRAWN",
+      "en": "Well, let's look at the bright side At least they didn't bring that sawed-off Nerd, Rumble, along!",
+      "page": 11
+    },
+    {
+      "id": "s1e15-0076",
+      "speaker": "SHRAPNEL",
+      "en": "I don't know you, and yet I feel a kinship. (Kinship)",
+      "page": 12
+    },
+    {
+      "id": "s1e15-0077",
+      "speaker": "MEGATRON",
+      "en": "Decepticon science generated you just as it generated us!",
+      "page": 12
+    },
+    {
+      "id": "s1e15-0078",
+      "speaker": "SHRAPNEL",
+      "en": "In that case, it's my honor to ask you to help us destroy these animated scrap-piles! (Scrap-piles!)",
+      "page": 12
+    },
+    {
+      "id": "s1e15-0079",
+      "speaker": "MEGATRON",
+      "en": "With pleasure!",
+      "page": 12
+    },
+    {
+      "id": "s1e15-0080",
+      "speaker": "SIDESWIPE",
+      "en": "(Exhausted breathing)",
+      "page": 12
+    },
+    {
+      "id": "s1e15-0081",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Stand back, Sideswipe. It's my turn!",
+      "page": 12
+    },
+    {
+      "id": "s1e15-0082",
+      "speaker": "SIDESWIPE",
+      "en": "I'm not really tired, but if you insist...",
+      "page": 13
+    },
+    {
+      "id": "s1e15-0083",
+      "speaker": "SPIKE",
+      "en": "It's Optimus and the whole bunch! SUNSTREAKER/ (exhuberant battle cries)",
+      "page": 13
+    },
+    {
+      "id": "s1e15-0084",
+      "speaker": "SPIKE",
+      "en": "Boy, are we glad to see you",
+      "page": 13
+    },
+    {
+      "id": "s1e15-0085",
+      "speaker": "MEGATRON",
+      "en": "\"Airplane spin\" into toss!",
+      "page": 13
+    },
+    {
+      "id": "s1e15-0086",
+      "speaker": "SIDESWIPE",
+      "en": "Whoaaaaa.....",
+      "page": 13
+    },
+    {
+      "id": "s1e15-0087",
+      "speaker": "JETFIRE",
+      "en": "That's no way to travel, little fellah!",
+      "page": 13
+    },
+    {
+      "id": "s1e15-0088",
+      "speaker": "SIDESWIPE",
+      "en": "yeah--next time I'll call a cab!",
+      "page": 13
+    },
+    {
+      "id": "s1e15-0089",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots...attack!",
+      "page": 13,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e15-0090",
+      "speaker": "MEGATRON",
+      "en": "Decepticons...Insecticons, take to the air!! An oil refinery awaits our pleasure! Once we've taken its power...we will deal with our enemies, once and for all!!",
+      "page": 14
+    },
+    {
+      "id": "s1e15-0091",
+      "speaker": "WHEELJACK",
+      "en": "There ya go, Skyfire! Your transform mechanism's unfritzed!",
+      "page": 14
+    },
+    {
+      "id": "s1e15-0092",
+      "speaker": "JETFIRE",
+      "en": "Thanks! I'll keep an eye on the Decepticons from skyside...",
+      "page": 14
+    },
+    {
+      "id": "s1e15-0093",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Remember, Skyfire, we can't help you from the ground, so be careful!",
+      "page": 14,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e15-0094",
+      "speaker": "SOUNDWAVE",
+      "en": "My sensors indicate we are no longer alone.",
+      "page": 14
+    },
+    {
+      "id": "s1e15-0095",
+      "speaker": "MEGATRON",
+      "en": "All right, Insecticons...We'll take of your clones, you take care of Jetfire!",
+      "page": 15
+    },
+    {
+      "id": "s1e15-0096",
+      "speaker": "SHRAPNEL",
+      "en": "With pleasure, Megatron! Megatron!",
+      "page": 15
+    },
+    {
+      "id": "s1e15-0097",
+      "speaker": "SKYFIRE",
+      "en": "(VO) Uh oh! What I wouldn't for a laser-powered fly swatter!",
+      "page": 15
+    },
+    {
+      "id": "s1e15-0098",
+      "speaker": "KICKBACK",
+      "en": "Swat this, you Autobot booby!",
+      "page": 15
+    },
+    {
+      "id": "s1e15-0099",
+      "speaker": "JETFIRE",
+      "en": "Hey! (very startled) stop bugging me!",
+      "page": 15
+    },
+    {
+      "id": "s1e15-0100",
+      "speaker": "BOMBSHELL",
+      "en": "Bite down It's our only chance to hang on!!!",
+      "page": 16
+    },
+    {
+      "id": "s1e15-0101",
+      "speaker": "SPIKE",
+      "en": "(VO) Look! Jetfire's in trouble!",
+      "page": 16
+    },
+    {
+      "id": "s1e15-0102",
+      "speaker": "WHEELJACK",
+      "en": "I'm not exactly a flying ace but he needs help! Fire!!!",
+      "page": 16
+    },
+    {
+      "id": "s1e15-0103",
+      "speaker": "SHRAPNEL",
+      "en": "(Frustrated shriek)",
+      "page": 16
+    },
+    {
+      "id": "s1e15-0104",
+      "speaker": "JETFIRE",
+      "en": "Thanks for the hand, Wheeljack!",
+      "page": 16
+    },
+    {
+      "id": "s1e15-0105",
+      "speaker": "KICKBACK",
+      "en": "Now try a foot!",
+      "page": 16
+    },
+    {
+      "id": "s1e15-0106",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Contact, Wheeljack!",
+      "page": 16,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e15-0107",
+      "speaker": "WHEELJACK",
+      "en": "Thanks, Prime! Keep on truckin!",
+      "page": 16
+    },
+    {
+      "id": "s1e15-0108",
+      "speaker": "WORKER #1",
+      "en": "The monsters are back!",
+      "page": 16
+    },
+    {
+      "id": "s1e15-0109",
+      "speaker": "WORKER #2",
+      "en": "Run!!!",
+      "page": 17
+    },
+    {
+      "id": "s1e15-0110",
+      "speaker": "SOUNDWAVE",
+      "en": "Energon cubes in production!",
+      "page": 17
+    },
+    {
+      "id": "s1e15-0111",
+      "speaker": "MEGATRON",
+      "en": "Thundercracker! The pipes! Once we have energized, our enemies are finished! (evil laugh)",
+      "page": 17
+    },
+    {
+      "id": "s1e15-0112",
+      "speaker": "SHRAPNEL",
+      "en": "Distract Skyfire! I'm going to use my special override waves on friends below! They will be powerless to resist me! (Me!)",
+      "page": 17
+    },
+    {
+      "id": "s1e15-0113",
+      "speaker": "SUNSTREAKER",
+      "en": "Hey, somebody else is driving me!",
+      "page": 17
+    },
+    {
+      "id": "s1e15-0114",
+      "speaker": "SIDESWIPE",
+      "en": "That big ugly bug's running us!",
+      "page": 17
+    },
+    {
+      "id": "s1e15-0115",
+      "speaker": "SUNSTREAKER",
+      "en": "He's got us on collision course!!!",
+      "page": 17
+    },
+    {
+      "id": "s1e15-0116",
+      "speaker": "SIDESWIPE",
+      "en": "Prime, get out of the way!",
+      "page": 17
+    },
+    {
+      "id": "s1e15-0117",
+      "speaker": "SUNSTREAKER",
+      "en": "Somebody! Shoot out our tires before he makes us do it again!",
+      "page": 17
+    },
+    {
+      "id": "s1e15-0118",
+      "speaker": "SHRAPNEL",
+      "en": "You will destroy your friends! (Friends!)",
+      "page": 18
+    },
+    {
+      "id": "s1e15-0119",
+      "speaker": "TRAILBREAKER",
+      "en": "Save your tires, guy! Let's try a little force field to interrupt his override waves!",
+      "page": 18
+    },
+    {
+      "id": "s1e15-0120",
+      "speaker": "BRAWN",
+      "en": "Give me a toss, Optimus! I want to teach that bug a lesson!",
+      "page": 18
+    },
+    {
+      "id": "s1e15-0121",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Go get him, Brawn!",
+      "page": 18,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e15-0122",
+      "speaker": "BRAWN",
+      "en": "Gotcha, beetle~brain!!",
+      "page": 18
+    },
+    {
+      "id": "s1e15-0123",
+      "speaker": "KICKBACK",
+      "en": "Goodbye, Autobot!",
+      "page": 18
+    },
+    {
+      "id": "s1e15-0124",
+      "speaker": "BRAWN",
+      "en": "(Booted! )",
+      "page": 19
+    },
+    {
+      "id": "s1e15-0125",
+      "speaker": "KICKBACK",
+      "en": "That's what I call going down to defeat from de feet! (cackles and buzzes)",
+      "page": 19
+    },
+    {
+      "id": "s1e15-0126",
+      "speaker": "SKYFIRE",
+      "en": "Coming, Brawn! 23h BRAWN Thanks, Skyfire, I don't mind the take-offs, but the landings are murder!",
+      "page": 19
+    },
+    {
+      "id": "s1e15-0127",
+      "speaker": "SHRAPNEL",
+      "en": "We've wasted enough time on the Autobots! On to the oil refinery where we will claim our share of the energy! (Energy!)",
+      "page": 19
+    },
+    {
+      "id": "s1e15-0128",
+      "speaker": "RUMBLE",
+      "en": "Thundercracker, more cubes! Hurry!",
+      "page": 19
+    },
+    {
+      "id": "s1e15-0129",
+      "speaker": "SHRAPNEL",
+      "en": "You've been busy in our absence! (Absence!)",
+      "page": 19
+    },
+    {
+      "id": "s1e15-0130",
+      "speaker": "MEGATRON",
+      "en": "Yes, and I'm sure fighting Autobots has given you an appetite! Gnaw a hole in the side of that tanker, and drink your fill of cool, refreshing oil!!",
+      "page": 20
+    },
+    {
+      "id": "s1e15-0131",
+      "speaker": "BOMBSHELL",
+      "en": "Mmmmmm....",
+      "page": 20
+    },
+    {
+      "id": "s1e15-0132",
+      "speaker": "SHRAPNEL",
+      "en": "Oh, Delicious! Delicious !",
+      "page": 20
+    },
+    {
+      "id": "s1e15-0133",
+      "speaker": "BOMBSHELL",
+      "en": "And so rich in energy!",
+      "page": 20
+    },
+    {
+      "id": "s1e15-0134",
+      "speaker": "KICKBACK",
+      "en": "Hey, Watch it, dragon breath!",
+      "page": 20
+    },
+    {
+      "id": "s1e15-0135",
+      "speaker": "MEGATRON",
+      "en": "A visitor! Let's prepare a suitably warm welcome!",
+      "page": 20
+    },
+    {
+      "id": "s1e15-0136",
+      "speaker": "BOMBSHELL",
+      "en": "It's that crazy jet again!",
+      "page": 20
+    },
+    {
+      "id": "s1e15-0137",
+      "speaker": "KICKBACK",
+      "en": "Carefule, Shrapnel! You could set the whole place on fire!",
+      "page": 20
+    },
+    {
+      "id": "s1e15-0138",
+      "speaker": "MEGATRON",
+      "en": "More interlopers! Soundwave, activate the Ravage cassette!",
+      "page": 21
+    },
+    {
+      "id": "s1e15-0139",
+      "speaker": "RAVAGE",
+      "en": "(snarl)",
+      "page": 21
+    },
+    {
+      "id": "s1e15-0140",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Let's get them, Autobots!",
+      "page": 21,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e15-0141",
+      "speaker": "WHEELJACK",
+      "en": "This way, guys!",
+      "page": 21
+    },
+    {
+      "id": "s1e15-0142",
+      "speaker": "SHRAPNEL",
+      "en": "Allow me! (Me!) I think this calls for a Shrapnel Grenade! (Grenade!)",
+      "page": 21
+    },
+    {
+      "id": "s1e15-0143",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Exercise extreme caution! We're floating in a potential inferno!",
+      "page": 21,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e15-0144",
+      "speaker": "THUNDERCRACKER",
+      "en": "Megatron said to give you a \"Warm welcome!\"",
+      "page": 21
+    },
+    {
+      "id": "s1e15-0145",
+      "speaker": "LAS",
+      "en": "PRIME The oil tanker! Ironhide! Quick! If the flames reach the refinery, the whole place will explode!",
+      "page": 22
+    },
+    {
+      "id": "s1e15-0146",
+      "speaker": "SPIKE",
+      "en": "Quick, Bumblebee! In here!",
+      "page": 22
+    },
+    {
+      "id": "s1e15-0147",
+      "speaker": "KICKBACK",
+      "en": "(evilly elated) Bombshell! Shrapnel! Look Stormclouds! The is won!",
+      "page": 22
+    },
+    {
+      "id": "s1e15-0148",
+      "speaker": "MEGATRON",
+      "en": "What is that helium-headed grass- hopper talking about?",
+      "page": 22
+    },
+    {
+      "id": "s1e15-0149",
+      "speaker": "BOMBSHELL",
+      "en": "He's talking about the end of Autobots!",
+      "page": 22
+    },
+    {
+      "id": "s1e15-0150",
+      "speaker": "MEGATRON",
+      "en": "Our enemy is on the ground, not in the sky!",
+      "page": 22
+    },
+    {
+      "id": "s1e15-0151",
+      "speaker": "SHRAPNEL",
+      "en": "But our weapon is in the clouds, and Bombshell's explosion has brought it to us! (Us!)",
+      "page": 23
+    },
+    {
+      "id": "s1e15-0152",
+      "speaker": "SHRAPNEL",
+      "en": "You will---Now! (Now!) Taste the lightning.",
+      "page": 23
+    },
+    {
+      "id": "s1e15-0153",
+      "speaker": "WHEELJACK",
+      "en": "(weakly) It tastes terrible!",
+      "page": 23
+    },
+    {
+      "id": "s1e15-0154",
+      "speaker": "MEGATRON",
+      "en": "(Evil laughter) Magnificent!",
+      "page": 23
+    },
+    {
+      "id": "s1e15-0155",
+      "speaker": "BUMBLEBEE",
+      "en": "There's gotta be something we can do before we all get fired!",
+      "page": 23
+    },
+    {
+      "id": "s1e15-0156",
+      "speaker": "SPIKE",
+      "en": "(Thinking a moment) There is... Bumblebee, you've gotta transform...",
+      "page": 23
+    },
+    {
+      "id": "s1e15-0157",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Spike, Bumblebee! Stay back! You'll be destroyed!",
+      "page": 24,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e15-0158",
+      "speaker": "SHRAPNEL",
+      "en": "Perish, now! (Now!)",
+      "page": 24,
+      "sourceSpeaker": "SHARPNEL"
+    },
+    {
+      "id": "s1e15-0159",
+      "speaker": "SPIKE",
+      "en": "We're still okay!",
+      "page": 24
+    },
+    {
+      "id": "s1e15-0160",
+      "speaker": "SHRAPNEL",
+      "en": "What went wrong?!!! (Wrong?)",
+      "page": 24
+    },
+    {
+      "id": "s1e15-0161",
+      "speaker": "SPIKE",
+      "en": "Optimus! Everyone! Rubber tires are insulations! The lightning can't hurt you when you're rolling on them!",
+      "page": 24
+    },
+    {
+      "id": "s1e15-0162",
+      "speaker": "WHEELJACK",
+      "en": "Now you're talkin!!",
+      "page": 24
+    },
+    {
+      "id": "s1e15-0163",
+      "speaker": "SIDESWIPE",
+      "en": "Hop on, Wheeljack!",
+      "page": 24
+    },
+    {
+      "id": "s1e15-0164",
+      "speaker": "SUNSTREAKER",
+      "en": "But watch my enamel!",
+      "page": 24
+    },
+    {
+      "id": "s1e15-0165",
+      "speaker": "SHRAPNEL",
+      "en": "No You will not defeat Shrapnel! Shrapnel!",
+      "page": 24
+    },
+    {
+      "id": "s1e15-0166",
+      "speaker": "WHEELJACK",
+      "en": "Bug off, you Insecti-twerp!",
+      "page": 25
+    },
+    {
+      "id": "s1e15-0167",
+      "speaker": "SHRAPNEL",
+      "en": "Oh-no!!! (No!)",
+      "page": 25
+    },
+    {
+      "id": "s1e15-0168",
+      "speaker": "MEGATRON",
+      "en": "So much for weapons from the sky! I have the most powerful weapon of all floating in the sea When the refinery goes up, the Autobots will never know what hit them!",
+      "page": 25
+    },
+    {
+      "id": "s1e15-0169",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The tanker!",
+      "page": 25,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e15-0170",
+      "speaker": "SPIKE",
+      "en": "Trialbreaker Help!! Use your forcefield! It's our only chance",
+      "page": 25
+    },
+    {
+      "id": "s1e15-0171",
+      "speaker": "TRAILBREAKER",
+      "en": "You've got it, Spike!",
+      "page": 25
+    },
+    {
+      "id": "s1e15-0172",
+      "speaker": "SHRAPNEL",
+      "en": "He's cut off my control beam! Our clones are doomed! (Doomed!) g",
+      "page": 25
+    },
+    {
+      "id": "s1e15-0173",
+      "speaker": "SPIKE",
+      "en": "Whew! We made it!",
+      "page": 26
+    },
+    {
+      "id": "s1e15-0174",
+      "speaker": "MEGATRON",
+      "en": "Not yet, you puny human...",
+      "page": 26
+    },
+    {
+      "id": "s1e15-0175",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Megatron+--Catch!!!",
+      "page": 26,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e15-0176",
+      "speaker": "BOMBSHELL",
+      "en": "Maybe we've taken the wrong allies, Shrapnel!",
+      "page": 26
+    },
+    {
+      "id": "s1e15-0177",
+      "speaker": "SHRAPNEL",
+      "en": "We Insecticons need no allies... We shall preserve ourselves...",
+      "page": 26
+    },
+    {
+      "id": "s1e15-0178",
+      "speaker": "KICKBACK",
+      "en": "Well, we earned this energy! So let's eat it and get out of here!",
+      "page": 26
+    },
+    {
+      "id": "s1e15-0179",
+      "speaker": "MEGATRON",
+      "en": "(Sputtering mad) The traitors!... We befriended them and now they steal our power souce! Forget the Autobots!!",
+      "page": 26
+    },
+    {
+      "id": "s1e15-0180",
+      "speaker": "SHRAPNEL",
+      "en": "Insecticons, fly! (Fly!)",
+      "page": 27
+    },
+    {
+      "id": "s1e15-0181",
+      "speaker": "MEGATRON",
+      "en": "...Destroy the Insecticons!!!",
+      "page": 27
+    },
+    {
+      "id": "s1e15-0182",
+      "speaker": "BUMBLEBEE",
+      "en": "For once, I wish Megatron best of luck!",
+      "page": 27
+    },
+    {
+      "id": "s1e15-0183",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Unfortunately for us, the insecticons are decepticons too.",
+      "page": 27,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e15-0184",
+      "speaker": "WHEELJACK",
+      "en": "And with the same engineering, they won't stay enemies for long!",
+      "page": 27
+    },
+    {
+      "id": "s1e15-0185",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Very true, Wheeljack!...They'll be back. But when they return..",
+      "page": 27,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e15-0186",
+      "speaker": "BUMBLEBEE",
+      "en": "They'd better watch out...!",
+      "page": 27
+    },
+    {
+      "id": "s1e15-0187",
+      "speaker": "SPIKE",
+      "en": "Cause we'll be ready for",
+      "page": 27
+    },
+    {
+      "id": "s1e15-0188",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Spoken like a true Autobot, Spike!",
+      "page": 27,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e15-0189",
+      "speaker": "SPIKE",
+      "en": "Gee, do you really mean it? aa7 WHEELJACK Just say the word and I'll design a vehicle transform for you! would be something new!",
+      "page": 28
+    },
+    {
+      "id": "s1e15-0190",
+      "speaker": "SPIKE",
+      "en": "(Suddenly kind of worried at the prospect of gaining a new vehicular body) Uh...maybe we'd better wait until I'm old enough to drive!",
+      "page": 28
+    },
+    {
+      "id": "s1e15-0191",
+      "speaker": "WHEELJACK",
+      "en": "You've got yourself a deal!!!",
+      "page": 28
+    }
+  ]
+}

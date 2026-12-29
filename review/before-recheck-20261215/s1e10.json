@@ -1,0 +1,1263 @@
+{
+  "id": "s1e10",
+  "number": 10,
+  "title": "War of the Dinobots",
+  "lines": 134,
+  "pages": 20,
+  "file": "data/episodes/s1e10.json",
+  "source": "10 War of the Dinobots - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "10 War of the Dinobots - Dialogue script.pdf",
+      "bytes": 944967,
+      "sha256": "ad40e85e106c8036d2c1bc2e42acd71d11235ec4cf29681c9862fe0b4de60b94",
+      "role": "dialogue"
+    },
+    {
+      "filename": "10 War of the Dinobots - Full Script.pdf",
+      "bytes": 18909715,
+      "sha256": "02cd5d3ab5230ec18e903a10836b1091cad372de1850a7e886047b12cd4d1667",
+      "role": "full-script-reference"
+    }
+  ],
+  "extraction": "tesseract-english",
+  "dialogue": [
+    {
+      "id": "s1e10-0001",
+      "speaker": "CHIP CHASE",
+      "en": "I've never seen a bigger or more wierd meteor, Jeff... (VO And it's headed right for earth.",
+      "page": 2,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e10-0002",
+      "speaker": "JEFF",
+      "en": "I can't get a reading on it... (VO) That meteor's a mystery and a menace!",
+      "page": 2
+    },
+    {
+      "id": "s1e10-0003",
+      "speaker": "CHIP CHASE",
+      "en": "I'll radio the Autobots. (VO) They're the only ones who can save the earth",
+      "page": 2,
+      "sourceSpeaker": "CHIP",
+      "sourceEn": "I'll radio the Autobots. (vO) They're the only ones who can save the earth"
+    },
+    {
+      "id": "s1e10-0004",
+      "speaker": "SPIKE",
+      "en": "Well, Meteor or no meteor, Optimus Prime, its great not worrying about the Decepticons for a change.",
+      "page": 2
+    },
+    {
+      "id": "s1e10-0005",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) I always worry about the Decepticons, Spike. Autobots -- TRANSFORM!",
+      "page": 2
+    },
+    {
+      "id": "s1e10-0006",
+      "speaker": "CHIP CHASE",
+      "en": "(VO Thanks for coming so fast According to my calculations, the meteor should hit sometime tonight.",
+      "page": 2,
+      "sourceSpeaker": "CHIP",
+      "sourceEn": "(vo Thanks for coming so fast According to my calculations, the meteor should hit sometime tonight."
+    },
+    {
+      "id": "s1e10-0007",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The meteor could be an energy source of incalculable strength.",
+      "page": 3
+    },
+    {
+      "id": "s1e10-0008",
+      "speaker": "IRONHIDE",
+      "en": "(VO) Then we better get to it before the Decepticons do!",
+      "page": 3
+    },
+    {
+      "id": "s1e10-0009",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Affirmative -- and we'll take some heavy back up ...Wheeljack and Ratchet's creations ... the Dinobots.",
+      "page": 3
+    },
+    {
+      "id": "s1e10-0010",
+      "speaker": "DINOBOTS",
+      "en": "(ANGRY ROARS",
+      "page": 3,
+      "sourceEn": "{ANGRY ROARS"
+    },
+    {
+      "id": "s1e10-0011",
+      "speaker": "MEGATRON",
+      "en": "(VO) Enough I have seen enough My finest warriors defeated by those primitive, pea-brained beasts! Revolting!",
+      "page": 3,
+      "sourceEn": "(VO) Enough I have seen enough My finest warriors defeated by those primitive, pea~brained beasts! Revolting!"
+    },
+    {
+      "id": "s1e10-0012",
+      "speaker": "STARSCREAM",
+      "en": "We were brilliant in battle, Megatron The Dinobots overwhelmed us with sheer brute force.",
+      "page": 3
+    },
+    {
+      "id": "s1e10-0013",
+      "speaker": "MEGATRON",
+      "en": "Brilliant my boron compressor! The Dinobots bested you because you no strategy...But I have! We must probe The Dinobots for their weak points, and when we have found them... stike! Soundwave -- discover the Dinobot's \"soft spots\"",
+      "page": 4
+    },
+    {
+      "id": "s1e10-0014",
+      "speaker": "SOUNDWAVE",
+      "en": "As you command, Megatron.",
+      "page": 4
+    },
+    {
+      "id": "s1e10-0015",
+      "speaker": "LASERBEAK",
+      "en": "(CONDOR SHRIEK)",
+      "page": 4
+    },
+    {
+      "id": "s1e10-0016",
+      "speaker": "RAVAGE",
+      "en": "(FELINE SNARL)",
+      "page": 4
+    },
+    {
+      "id": "s1e10-0017",
+      "speaker": "CHIP CHASE",
+      "en": "Thanks for lettin' me tag along, Optimus Prime.",
+      "page": 4,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e10-0018",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You sighted the meteor, Chip. It's only fair.",
+      "page": 4
+    },
+    {
+      "id": "s1e10-0019",
+      "speaker": "SPIKE",
+      "en": "Maybe we'll even name it after you... Meteorini Chipperoni, or something.",
+      "page": 4
+    },
+    {
+      "id": "s1e10-0020",
+      "speaker": "HOUND",
+      "en": "(VO) Get ready! It's entering earth's atmosphere.",
+      "page": 4
+    },
+    {
+      "id": "s1e10-0021",
+      "speaker": "SPIKE",
+      "en": "There -- I can see it!",
+      "page": 5
+    },
+    {
+      "id": "s1e10-0022",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Everyone, take cover!",
+      "page": 5
+    },
+    {
+      "id": "s1e10-0023",
+      "speaker": "LASERBEAK",
+      "en": "(scared SHRIEK)",
+      "page": 5,
+      "sourceSpeaker": "LASEERBEAK"
+    },
+    {
+      "id": "s1e10-0024",
+      "speaker": "IRONHIDE",
+      "en": "Spike...! Move it! (to Ironhide) Thanks pal!",
+      "page": 5
+    },
+    {
+      "id": "s1e10-0025",
+      "speaker": "CHIP CHASE",
+      "en": "No wonder he's called Ironhide!",
+      "page": 5,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e10-0026",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Stay back! This meterite may contain energies beyond even Autobot science. We must analyze a fragment at once...",
+      "page": 5,
+      "sourceEn": "Stay back! This meterite may contain energies beyond even Autobot science, We must analyze a fragment at once..."
+    },
+    {
+      "id": "s1e10-0027",
+      "speaker": "WHEELJACK",
+      "en": "I can't wait to get to work on this!",
+      "page": 5
+    },
+    {
+      "id": "s1e10-0028",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Meanwhile, Slag, Grimlock and Sludge will guard the meteorite against the Decepticons. All right, Autobots...transform",
+      "page": 5
+    },
+    {
+      "id": "s1e10-0029",
+      "speaker": "CHIP CHASE",
+      "en": "No matter how many times I see it it's always outrageous!",
+      "page": 6,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e10-0030",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO)...and roll out! am pleased with the Dinobots, Spike think I'll have Wheeljack and Ratchet build two more.",
+      "page": 6,
+      "sourceEn": "(VO)...and roll out! am pleased with the Dinobots, Spike think I'll have Wheeljack and Ratchet build two more,"
+    },
+    {
+      "id": "s1e10-0031",
+      "speaker": "CHIP CHASE",
+      "en": "(VO) A Stegosaurus is a great model for the first Dinobot. But for the second -- How about giving Autobots a little extra flying power..(VO) A Pteranodon!",
+      "page": 6,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e10-0032",
+      "speaker": "RATCHET",
+      "en": "Excellent choices, Chip. We'll start building them right away.",
+      "page": 6
+    },
+    {
+      "id": "s1e10-0033",
+      "speaker": "SPARKPLUG",
+      "en": "Stego-whatsis and Pteranowhosis. Is there anything you don't know about Chip?",
+      "page": 6
+    },
+    {
+      "id": "s1e10-0034",
+      "speaker": "SPIKE",
+      "en": "Oh, wow! Can Chip and I help out!?",
+      "page": 6
+    },
+    {
+      "id": "s1e10-0035",
+      "speaker": "SOUNDWAVE",
+      "en": "(to himself) Initiate brain scan...",
+      "page": 6
+    },
+    {
+      "id": "s1e10-0036",
+      "speaker": "SLAG",
+      "en": "(VO) (reverb) Me, Slag want to fight enemies.",
+      "page": 6
+    },
+    {
+      "id": "s1e10-0037",
+      "speaker": "GRIMLOCK",
+      "en": "(VO (reverb) Optimus strong But me, Grimlock stronger!",
+      "page": 7,
+      "sourceEn": "(vo (reverb) Optimus strong But me, Grimlock stronger!"
+    },
+    {
+      "id": "s1e10-0038",
+      "speaker": "SLUDGE",
+      "en": "(VO) (reverb) Me, Sludge, obey strongest leader. Always obey.",
+      "page": 7,
+      "sourceEn": "(VO) (reverb) Me, Sludge, obey Strongest leader. Always obey."
+    },
+    {
+      "id": "s1e10-0039",
+      "speaker": "MEGATRON",
+      "en": "(VO) I was right! The Dinobots do have weaknesses....Slag is hostile, Grimlock, arrogant, and Sludge, stupid...I will use those weaknesses to turn them against Optimus Prime.. and then...Force the Dinobots to help us obtain the limitless energies seething within the giant meteorite!!",
+      "page": 7,
+      "sourceEn": "(vO) I was right! The Dinobots do have weaknesses....Slag is hostile, Grimlock, arrogant, and Sludge, stupid...I will use those weaknesses to turn them against Optimus Prime.. and then...Force the Dinobots to help us obtain the limitless energies seething within the giant meteorite!!"
+    },
+    {
+      "id": "s1e10-0040",
+      "speaker": "SLUDGE",
+      "en": "Planes?!",
+      "page": 7
+    },
+    {
+      "id": "s1e10-0041",
+      "speaker": "GRIMLOCK",
+      "en": "Not planes. Decepticons!",
+      "page": 7
+    },
+    {
+      "id": "s1e10-0042",
+      "speaker": "SLAG",
+      "en": "Good -- then me, Slag, can fight!",
+      "page": 7
+    },
+    {
+      "id": "s1e10-0043",
+      "speaker": "GRIMLOCK",
+      "en": "Dinobots -- Transform!",
+      "page": 7
+    },
+    {
+      "id": "s1e10-0044",
+      "speaker": "DINOBOTS",
+      "en": "(ANGRY ROARS)",
+      "page": 7
+    },
+    {
+      "id": "s1e10-0045",
+      "speaker": "MEGATRON",
+      "en": "(VO) Why do you fight, Dinobots? Because you were ordered to by your master, Optimus Prime? I do not wish to fight you. You are stronger than I...just as you are stronger than Optimus Prime. You are stronger than all the autobots and whoever is strongest should lead",
+      "page": 8
+    },
+    {
+      "id": "s1e10-0046",
+      "speaker": "GRIMLOCK",
+      "en": "Me, Grimlock, stronger! Me, Grimlock must lead!",
+      "page": 8
+    },
+    {
+      "id": "s1e10-0047",
+      "speaker": "SLAG",
+      "en": "Optimus Prime is leader now. He will fight if Grimlock lead",
+      "page": 8
+    },
+    {
+      "id": "s1e10-0048",
+      "speaker": "GRIMLOCK",
+      "en": "You, Slag, like fight, yes!",
+      "page": 9
+    },
+    {
+      "id": "s1e10-0049",
+      "speaker": "SLAG",
+      "en": "Yes! You Sludge...you follow Grimlock?",
+      "page": 9
+    },
+    {
+      "id": "s1e10-0050",
+      "speaker": "SLUDGE",
+      "en": "Me, Sludge, follow strongest leader. Always.",
+      "page": 9
+    },
+    {
+      "id": "s1e10-0051",
+      "speaker": "MEGATRON",
+      "en": "Speak, Dinobots -- what have you decided?",
+      "page": 9,
+      "sourceEn": "Speak, Dinobots -~ what have you decided?"
+    },
+    {
+      "id": "s1e10-0052",
+      "speaker": "SLAG",
+      "en": "Words make sense!",
+      "page": 9
+    },
+    {
+      "id": "s1e10-0053",
+      "speaker": "SLUDGE",
+      "en": "Autobots now enemies!",
+      "page": 9
+    },
+    {
+      "id": "s1e10-0054",
+      "speaker": "GRIMLOCK",
+      "en": "Optimus Prime will be destroyed! We destroy Optimus Prime!",
+      "page": 9
+    },
+    {
+      "id": "s1e10-0055",
+      "speaker": "SLAG",
+      "en": "And him, Grimlock, be new leader.",
+      "page": 9
+    },
+    {
+      "id": "s1e10-0056",
+      "speaker": "SLUDGE",
+      "en": "Hail him, Grimlock!",
+      "page": 9,
+      "sourceSpeaker": "SLUGE"
+    },
+    {
+      "id": "s1e10-0057",
+      "speaker": "MEGATRON",
+      "en": "Just as I predicted...The slow-witted Dinobots now serve The Decepticon cause. (LAUGHS) Starscream...Skywarp...Thundercracker. transport the meteorite to the place I selected The rest of you join them -- while I remain behind to discuss a plan with our \"brilliant\" Dinobots allies. It it please you, o superior ones -- might one as unworthy as I suggest a course of action to assist in the destruction of our enemy -- Optimus Prime?",
+      "page": 10,
+      "sourceEn": "Just as I predicted...The slow-witted Dinobots now serve The Decepticon cause. (LAUGHS) Starscream. ..Skywarp...Thundercracker. transport the meteorite to the place I selected The rest of you join them -~ while I remain behind to discuss a plan with our \"brilliant\" Dinobots allies. It it please you, o superior ones -- might one as unworthy as I suggest a course of action to assist in the destruction of our enemy -- Optimus Prime?"
+    },
+    {
+      "id": "s1e10-0058",
+      "speaker": "WHEELJACK",
+      "en": "(VO) Wheeljack calling, Optimus Prime. Please come to my lab and bring Trailbreaker and Chip fast!",
+      "page": 10,
+      "sourceEn": "(VO) Wheeljack calling, Optimus Prime. Please come to my lab and bring Trailbreaker and Chip fast! [0"
+    },
+    {
+      "id": "s1e10-0059",
+      "speaker": "WHEELJACK",
+      "en": "(VO) If this fragment is typical, the meteorite is just cooking with unstable energies, it's liable to explode at any second.",
+      "page": 11
+    },
+    {
+      "id": "s1e10-0060",
+      "speaker": "TRAILBREAKER",
+      "en": "Not if I can help it! (jokingly) I really got a bang out of that! (LAUGHS)",
+      "page": 11
+    },
+    {
+      "id": "s1e10-0061",
+      "speaker": "CHIP CHASE",
+      "en": "(worried) If the whole meteorite explodes!",
+      "page": 11,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e10-0062",
+      "speaker": "WHEELJACK",
+      "en": "(VO) There's no telling what might happen!",
+      "page": 11
+    },
+    {
+      "id": "s1e10-0063",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then we must destroy the meteroite before it explodes and jeopardizes this planet And we don't have much time! Finish assemblying the new Dinobots. I will be in contact soon!",
+      "page": 11
+    },
+    {
+      "id": "s1e10-0064",
+      "speaker": "CHIP CHASE",
+      "en": "It's hard to believe I'm actually taking part in a Dino-Design Project",
+      "page": 11,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e10-0065",
+      "speaker": "RATCHET",
+      "en": "And now, we'd like our new Dinobots to, uh, introduce themselves!",
+      "page": 11
+    },
+    {
+      "id": "s1e10-0066",
+      "speaker": "SNARL",
+      "en": "(slow, gutteral) I am...Snarl!",
+      "page": 12
+    },
+    {
+      "id": "s1e10-0067",
+      "speaker": "SWOOP",
+      "en": "(faster, higher-pitch) Call me Swoop!",
+      "page": 12
+    },
+    {
+      "id": "s1e10-0068",
+      "speaker": "WHEELJACK",
+      "en": "New Dinobots...",
+      "page": 12
+    },
+    {
+      "id": "s1e10-0069",
+      "speaker": "WHEELJACK & RATCHET",
+      "en": "(together) Transform!",
+      "page": 12,
+      "sourceEn": "& (together) Transform!"
+    },
+    {
+      "id": "s1e10-0070",
+      "speaker": "SNARL",
+      "en": "(DEFIANT SNARL)",
+      "page": 12
+    },
+    {
+      "id": "s1e10-0071",
+      "speaker": "WING",
+      "en": "(SHRILL SHRIEK)",
+      "page": 12
+    },
+    {
+      "id": "s1e10-0072",
+      "speaker": "WHEELJACK",
+      "en": "(VO) Snarl reaches maximum strength when drawing power from the sun. Now, for the test. Bluestreak, Sideswipe, Ironhide, Prowl...",
+      "page": 12,
+      "sourceEn": "(VO) Snarl reaches maximum strength when drawing power from the sun, Now, for the test. Bluestreak, Sideswipe, Ironhide, Prowl..."
+    },
+    {
+      "id": "s1e10-0073",
+      "speaker": "RATCHET",
+      "en": "Stop the Dinobots...if you can!",
+      "page": 12
+    },
+    {
+      "id": "s1e10-0074",
+      "speaker": "SNARL",
+      "en": "(LOUD, ANGRY SNARL)",
+      "page": 12
+    },
+    {
+      "id": "s1e10-0075",
+      "speaker": "WING",
+      "en": "(DEFIANT SHRIEK)",
+      "page": 12
+    },
+    {
+      "id": "s1e10-0076",
+      "speaker": "SIDESWIPE",
+      "en": "Great! I'm finally gonna get in a fight!",
+      "page": 12
+    },
+    {
+      "id": "s1e10-0077",
+      "speaker": "IRONHIDE",
+      "en": "(angrily) Tricky, aren't you Dino-do do!",
+      "page": 13
+    },
+    {
+      "id": "s1e10-0078",
+      "speaker": "BLUESTREAK",
+      "en": "Hang on, Ironhide! I mean, hold tight! I mean...aww, forget it! Whoa! Look out below -- !!",
+      "page": 13,
+      "sourceEn": "Hang on, Ironhide! I mean, hold tight! I mean...awww, forget it! Whoa! Look out below -- 11"
+    },
+    {
+      "id": "s1e10-0079",
+      "speaker": "WHEELJACK",
+      "en": "(VO You can stop now! The test is over.",
+      "page": 13,
+      "sourceEn": "(vo You can stop now! The test is over."
+    },
+    {
+      "id": "s1e10-0080",
+      "speaker": "BLUESTREAK",
+      "en": "In a real fight, we'd have creamed 'em...maybe",
+      "page": 13
+    },
+    {
+      "id": "s1e10-0081",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) The meteorite and the Dinobots are gone! Optimus Prime calling Autobot Headquarters... (astounded) Slag! Why did you attack me?",
+      "page": 13
+    },
+    {
+      "id": "s1e10-0082",
+      "speaker": "SLAG",
+      "en": "(cutting Prime off) Me, Slag, no like questions from enemy!",
+      "page": 14
+    },
+    {
+      "id": "s1e10-0083",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Enemy? Don't you recognize me?",
+      "page": 14
+    },
+    {
+      "id": "s1e10-0084",
+      "speaker": "GRIMLOCK",
+      "en": "(VO) Me, Grimlock, know you -- you old leader!",
+      "page": 14
+    },
+    {
+      "id": "s1e10-0085",
+      "speaker": "SLUDGE",
+      "en": "Leader no more! (LAUGHS)",
+      "page": 14
+    },
+    {
+      "id": "s1e10-0086",
+      "speaker": "GRIMLOCK & SLUDGE",
+      "en": "(ANGRY ROARS & GROWLS)",
+      "page": 14
+    },
+    {
+      "id": "s1e10-0087",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I do not want to fight you but you leave me no choice!",
+      "page": 14
+    },
+    {
+      "id": "s1e10-0088",
+      "speaker": "MEGATRON",
+      "en": "Megatron calling Starscream. Our Dinobots have triumphed. I shall rejoin you now",
+      "page": 14
+    },
+    {
+      "id": "s1e10-0089",
+      "speaker": "SLAG",
+      "en": "(DEFIANT ROAR)",
+      "page": 14
+    },
+    {
+      "id": "s1e10-0090",
+      "speaker": "SLUDGE",
+      "en": "(ANGRY ROARS)",
+      "page": 14
+    },
+    {
+      "id": "s1e10-0091",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Please...this is senseless...we are friends...",
+      "page": 14
+    },
+    {
+      "id": "s1e10-0092",
+      "speaker": "GRIMLOCK",
+      "en": "(VO) Goodbye...friend...You are weak so you must be destroyed!",
+      "page": 15
+    },
+    {
+      "id": "s1e10-0093",
+      "speaker": "SLUDGE",
+      "en": "Optimus Prime...terminated?",
+      "page": 15
+    },
+    {
+      "id": "s1e10-0094",
+      "speaker": "GRIMLOCK",
+      "en": "No Must be more stronger than me, Grimlock, think.",
+      "page": 15
+    },
+    {
+      "id": "s1e10-0095",
+      "speaker": "SLAG",
+      "en": "Then we melt him down, now.",
+      "page": 15
+    },
+    {
+      "id": "s1e10-0096",
+      "speaker": "GRIMLOCK",
+      "en": "No! Wait---!",
+      "page": 15
+    },
+    {
+      "id": "s1e10-0097",
+      "speaker": "SLAG",
+      "en": "Why, you, Grimlock, stop me, Slag?",
+      "page": 15
+    },
+    {
+      "id": "s1e10-0098",
+      "speaker": "GRIMLOCK",
+      "en": "Why---? Not know.",
+      "page": 15
+    },
+    {
+      "id": "s1e10-0099",
+      "speaker": "SLUDGE",
+      "en": "Me, Sludge, not know, too, but will leader, Grimlock.",
+      "page": 15,
+      "sourceEn": "Me, Sludge, not know, too, but will leader, Grimlock, o OPTIMUS PRIME (weakly, to o.S. Dinobots) Traces of Autobot training...remain in your circuits."
+    },
+    {
+      "id": "s1e10-0100",
+      "speaker": "GRIMLOCK",
+      "en": "No talk -- or we terminate you now... Battle over, Megatron. Now we come to you.",
+      "page": 15
+    },
+    {
+      "id": "s1e10-0101",
+      "speaker": "MEGATRON",
+      "en": "(VO) (radio voice) Splended, o mighty Dinobots. Splendid!",
+      "page": 16
+    },
+    {
+      "id": "s1e10-0102",
+      "speaker": "STARSCREAM",
+      "en": "(VO) The meteorite's energies appear dangerously unstable, Megatron...",
+      "page": 16,
+      "sourceEn": "(vO) The meteorite's energies appear dangerously unstable, Megatron..."
+    },
+    {
+      "id": "s1e10-0103",
+      "speaker": "MEGATRON",
+      "en": "(sarcastically) Oh, does that frighten you Starscream? Then perhaps you'd better not use any to recharge your power core. I'll gladly take share for my personal supply.",
+      "page": 16
+    },
+    {
+      "id": "s1e10-0104",
+      "speaker": "STARSCREAM",
+      "en": "Something's approaching...",
+      "page": 16
+    },
+    {
+      "id": "s1e10-0105",
+      "speaker": "MEGATRON",
+      "en": "(VO It's those dull-witted Dinobots!",
+      "page": 16
+    },
+    {
+      "id": "s1e10-0106",
+      "speaker": "STARSCREAM",
+      "en": "(VO) What're they carrying?",
+      "page": 16
+    },
+    {
+      "id": "s1e10-0107",
+      "speaker": "MEGATRON",
+      "en": "It's Optimus Prime! (VO) Why does Optimus Prime still function!?",
+      "page": 16
+    },
+    {
+      "id": "s1e10-0108",
+      "speaker": "GRIMLOCK",
+      "en": "Me, Grimlock, destroy him -- when me, Grimlock, say time is right!",
+      "page": 16
+    },
+    {
+      "id": "s1e10-0109",
+      "speaker": "STARSCREAM",
+      "en": "Don't believe him, Megatron. Grimlock never destroy his former master! Deep within his circuits, this Dinobot still has the sentimental- softness of an Autobot slave!",
+      "page": 17
+    },
+    {
+      "id": "s1e10-0110",
+      "speaker": "GRIMLOCK",
+      "en": "No! Noooooooo...!",
+      "page": 17
+    },
+    {
+      "id": "s1e10-0111",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) (Weakly) Megatron...listen! ...meteorite unstable...at any moment...could explode...",
+      "page": 17,
+      "sourceEn": "(VO) (Weakly) Megatron...listen! ..-Meteorite unstable...at any moment...could explode..."
+    },
+    {
+      "id": "s1e10-0112",
+      "speaker": "MEGATRON",
+      "en": "How big a fool do you take me for? Our work will go on in spite of your pathetic lie!",
+      "page": 17
+    },
+    {
+      "id": "s1e10-0113",
+      "speaker": "CHIP CHASE",
+      "en": "I'm worried, Sparkplug. I don't know why Optimus Prime isn't answering our calls!",
+      "page": 18,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e10-0114",
+      "speaker": "WHEELJACK",
+      "en": "Chip...Sparkplug...Teletraan I picked up the meteorite again...(VO) It's been moved to a different location.",
+      "page": 18,
+      "sourceEn": "Chip...Sparkplug...Teletraan I picked : up the meteorite again...(VO) It's been moved to a different location. :"
+    },
+    {
+      "id": "s1e10-0115",
+      "speaker": "SPARKPLUG",
+      "en": "Can you get a fix on it?",
+      "page": 18
+    },
+    {
+      "id": "s1e10-0116",
+      "speaker": "WHEELJACK",
+      "en": "(VO) The meteorite looks ready to blow! But we can't get there in time to do anything about it!",
+      "page": 18,
+      "sourceEn": "(VO) The meteorite looks ready to blow! But we can't get there in time to do anything about it! - SPIKE We can't...but I know who can!"
+    },
+    {
+      "id": "s1e10-0117",
+      "speaker": "MEGATRON",
+      "en": "(VO) There is an odd instability in the energon cubes.",
+      "page": 18
+    },
+    {
+      "id": "s1e10-0118",
+      "speaker": "STARSCREAM",
+      "en": "(sarcastic) You picked a wonderful time to notice it... (angry, defiant) I knew something like that would happen Megatron! But you wouldn't consult with anyone before choosing your...what?",
+      "page": 18
+    },
+    {
+      "id": "s1e10-0119",
+      "speaker": "GRIMLOCK",
+      "en": "(VO) You, Megatron, tricked us-- make us fight good leader, Optimus Prime...Prime, risk own life...to save us Bad Megatron!",
+      "page": 19
+    },
+    {
+      "id": "s1e10-0120",
+      "speaker": "MEGATRON",
+      "en": "Decepticons -- retreat! Now! Quick! At once!",
+      "page": 19
+    },
+    {
+      "id": "s1e10-0121",
+      "speaker": "CHIP CHASE",
+      "en": "You're all okay! Terrific!",
+      "page": 19,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e10-0122",
+      "speaker": "GRIMLOCK",
+      "en": "Optimus Prime, (shy, uncertain) Can you forgive? Me, Grimlock, jealous of you",
+      "page": 19
+    },
+    {
+      "id": "s1e10-0123",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The meteorite menace is gone. let's roll home!",
+      "page": 19,
+      "sourceEn": "The meteorite menace is gone. let's roll home! CHART OF GROWLS, SNARLS, ROARS ETC. DINOBOTS. To be held in SFX library, and cut into shows as needed a"
+    },
+    {
+      "id": "s1e10-0124",
+      "speaker": "MEGATRON",
+      "en": "(astounded) New Dinobots? (commandingly) Grimlock...Slag. Sludge...(VO) Transform...and attack!",
+      "page": 20,
+      "sourceEn": "(astounded) New Dinobots? (commandingly) Grimlock...Slag. Sludge...(VO) MTransform...and attack!"
+    },
+    {
+      "id": "s1e10-0125",
+      "speaker": "OLD DINOBOTS",
+      "en": "(SAVAGE, ANGRY ROARS, GROWLS)",
+      "page": 20
+    },
+    {
+      "id": "s1e10-0126",
+      "speaker": "SNARL",
+      "en": "(SNARLS SAVAGELY)",
+      "page": 20
+    },
+    {
+      "id": "s1e10-0127",
+      "speaker": "WING",
+      "en": "(WIND, SHRILL SHRIEKS)",
+      "page": 20
+    },
+    {
+      "id": "s1e10-0128",
+      "speaker": "SLAG",
+      "en": "(ANGRY ROARS)",
+      "page": 20
+    },
+    {
+      "id": "s1e10-0129",
+      "speaker": "WING",
+      "en": "(ANGRY SHRIEKS)",
+      "page": 20
+    },
+    {
+      "id": "s1e10-0130",
+      "speaker": "SLAG",
+      "en": "(CONFUSED ROARING)",
+      "page": 20,
+      "sourceEn": "{CONFUSED ROARING)"
+    },
+    {
+      "id": "s1e10-0131",
+      "speaker": "MEGATRON",
+      "en": "(shouting angrily) Don't let them win, you Dino-Dolts! Destroy them! Destroy them I say!",
+      "page": 20,
+      "sourceEn": "(shouting angrily) Don't let them win, you Dino~Dolts! Destroy them! Destroy them I say!"
+    },
+    {
+      "id": "s1e10-0132",
+      "speaker": "SLAG",
+      "en": "(ROARS ANGRILY)",
+      "page": 20
+    },
+    {
+      "id": "s1e10-0133",
+      "speaker": "STARSCREAM",
+      "en": "Megatron -- the meteorite!",
+      "page": 20
+    },
+    {
+      "id": "s1e10-0134",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I think the worst is over...The danger has passed.",
+      "page": 20,
+      "sourceEn": "I think the worst is over...The danger has passed. Zo"
+    }
+  ],
+  "contentReview": {
+    "date": "2026-12-10",
+    "version": 1,
+    "status": "reviewed-reference",
+    "scope": "All Dialogue PDF pages visually compared with website turns for speaker, English text, punctuation, order and Chinese reference translation. No animation-audio comparison.",
+    "corrections": [
+      {
+        "id": "s1e10-0003",
+        "after": {
+          "speaker": "CHIP CHASE",
+          "en": "I'll radio the Autobots. (VO) They're the only ones who can save the earth"
+        },
+        "pdfPage": 2,
+        "reason": "原稿 VO 是大写字母，网页识别成 vO。"
+      },
+      {
+        "id": "s1e10-0006",
+        "after": {
+          "speaker": "CHIP CHASE",
+          "en": "(VO Thanks for coming so fast According to my calculations, the meteor should hit sometime tonight."
+        },
+        "pdfPage": 2,
+        "reason": "VO 原稿大写；缺右括号和 fast 后标点为原稿已有问题，未私自补写。"
+      },
+      {
+        "id": "s1e10-0010",
+        "after": {
+          "speaker": "DINOBOTS",
+          "en": "(ANGRY ROARS"
+        },
+        "pdfPage": 3,
+        "reason": "原稿开括号 ( 被 OCR 识别为 {；原稿未印右括号。"
+      },
+      {
+        "id": "s1e10-0011",
+        "after": {
+          "speaker": "MEGATRON",
+          "en": "(VO) Enough I have seen enough My finest warriors defeated by those primitive, pea-brained beasts! Revolting!"
+        },
+        "pdfPage": 3,
+        "reason": "pea-brained 中连字符在网页变成了 ~。"
+      },
+      {
+        "id": "s1e10-0026",
+        "after": {
+          "speaker": "OPTIMUS PRIME",
+          "en": "Stay back! This meterite may contain energies beyond even Autobot science. We must analyze a fragment at once..."
+        },
+        "pdfPage": 5,
+        "reason": "原稿 science 后为句号，不是逗号；meterite 是源稿错拼。"
+      },
+      {
+        "id": "s1e10-0030",
+        "after": {
+          "speaker": "OPTIMUS PRIME",
+          "en": "(VO)...and roll out! am pleased with the Dinobots, Spike think I'll have Wheeljack and Ratchet build two more."
+        },
+        "pdfPage": 6,
+        "reason": "原稿末尾是句号，不是逗号。源稿 am / think 前均缺 I，未按猜测补写。"
+      },
+      {
+        "id": "s1e10-0037",
+        "after": {
+          "speaker": "GRIMLOCK",
+          "en": "(VO (reverb) Optimus strong But me, Grimlock stronger!"
+        },
+        "pdfPage": 7,
+        "reason": "VO 大小写 OCR 错误；原稿缺右括号保留。"
+      },
+      {
+        "id": "s1e10-0038",
+        "after": {
+          "speaker": "SLUDGE",
+          "en": "(VO) (reverb) Me, Sludge, obey strongest leader. Always obey."
+        },
+        "pdfPage": 7,
+        "reason": "原稿 strongest 小写。"
+      },
+      {
+        "id": "s1e10-0039",
+        "after": {
+          "speaker": "MEGATRON",
+          "en": "(VO) I was right! The Dinobots do have weaknesses....Slag is hostile, Grimlock, arrogant, and Sludge, stupid...I will use those weaknesses to turn them against Optimus Prime.. and then...Force the Dinobots to help us obtain the limitless energies seething within the giant meteorite!!"
+        },
+        "pdfPage": 7,
+        "reason": "原稿 VO 大写。"
+      },
+      {
+        "id": "s1e10-0051",
+        "after": {
+          "speaker": "MEGATRON",
+          "en": "Speak, Dinobots -- what have you decided?"
+        },
+        "pdfPage": 9,
+        "reason": "原稿双连字符 --，网页误成 -~。"
+      },
+      {
+        "id": "s1e10-0057",
+        "after": {
+          "speaker": "MEGATRON",
+          "en": "Just as I predicted...The slow-witted Dinobots now serve The Decepticon cause. (LAUGHS) Starscream...Skywarp...Thundercracker. transport the meteorite to the place I selected The rest of you join them -- while I remain behind to discuss a plan with our \"brilliant\" Dinobots allies. It it please you, o superior ones -- might one as unworthy as I suggest a course of action to assist in the destruction of our enemy -- Optimus Prime?"
+        },
+        "pdfPage": 10,
+        "reason": "清除 OCR 打散的省略号空格和误读的 -~；源稿 It it / 句首小写 / 缺标点仍保留。"
+      },
+      {
+        "id": "s1e10-0058",
+        "after": {
+          "speaker": "WHEELJACK",
+          "en": "(VO) Wheeljack calling, Optimus Prime. Please come to my lab and bring Trailbreaker and Chip fast!"
+        },
+        "pdfPage": 10,
+        "reason": "末尾 [0 是页码 10 的 OCR 噪声。"
+      },
+      {
+        "id": "s1e10-0066",
+        "after": {
+          "speaker": "SNARL",
+          "en": "(slow, gutteral) I am...Snarl!"
+        },
+        "pdfPage": 12,
+        "reason": "原稿 I am 后为三点省略号；gutteral 为源稿拼写。"
+      },
+      {
+        "id": "s1e10-0069",
+        "after": {
+          "speaker": "WHEELJACK & RATCHET",
+          "en": "(together) Transform!"
+        },
+        "pdfPage": 12,
+        "reason": "联合说话人第二行 RATCHET 丢失，& 错进台词。"
+      },
+      {
+        "id": "s1e10-0072",
+        "after": {
+          "speaker": "WHEELJACK",
+          "en": "(VO) Snarl reaches maximum strength when drawing power from the sun. Now, for the test. Bluestreak, Sideswipe, Ironhide, Prowl..."
+        },
+        "pdfPage": 12,
+        "reason": "sun 后原稿句号，网页误成逗号。"
+      },
+      {
+        "id": "s1e10-0078",
+        "after": {
+          "speaker": "BLUESTREAK",
+          "en": "Hang on, Ironhide! I mean, hold tight! I mean...aww, forget it! Whoa! Look out below -- !!"
+        },
+        "pdfPage": 13,
+        "reason": "原稿 aww 两个 w；末尾两个感叹号被错识别为 11。"
+      },
+      {
+        "id": "s1e10-0079",
+        "after": {
+          "speaker": "WHEELJACK",
+          "en": "(VO You can stop now! The test is over."
+        },
+        "pdfPage": 13,
+        "reason": "VO 大小写 OCR 错误；原稿缺右括号保留。"
+      },
+      {
+        "id": "s1e10-0086",
+        "after": {
+          "speaker": "GRIMLOCK & SLUDGE",
+          "en": "(ANGRY ROARS & GROWLS)"
+        },
+        "pdfPage": 14,
+        "reason": "联合说话人上行 GRIMLOCK & 丢失。"
+      },
+      {
+        "id": "s1e10-0099",
+        "after": {
+          "speaker": "SLUDGE",
+          "en": "Me, Sludge, not know, too, but will leader, Grimlock."
+        },
+        "pdfPage": 15,
+        "reason": "随后 OPTIMUS PRIME 的新段被粘入此段；will leader 为源稿缺词，不能猜补。"
+      },
+      {
+        "id": "s1e10-0102",
+        "after": {
+          "speaker": "STARSCREAM",
+          "en": "(VO) The meteorite's energies appear dangerously unstable, Megatron..."
+        },
+        "pdfPage": 16,
+        "reason": "VO 大小写 OCR 错误。"
+      },
+      {
+        "id": "s1e10-0111",
+        "after": {
+          "speaker": "OPTIMUS PRIME",
+          "en": "(VO) (Weakly) Megatron...listen! ...meteorite unstable...at any moment...could explode..."
+        },
+        "pdfPage": 17,
+        "reason": "小写 meteorite 和前面的三点省略号被识别成 ..-Meteorite。"
+      },
+      {
+        "id": "s1e10-0114",
+        "after": {
+          "speaker": "WHEELJACK",
+          "en": "Chip...Sparkplug...Teletraan I picked up the meteorite again...(VO) It's been moved to a different location."
+        },
+        "pdfPage": 18,
+        "reason": "扫描杂点被识别成两个多余冒号；源稿无冒号。"
+      },
+      {
+        "id": "s1e10-0116",
+        "after": {
+          "speaker": "WHEELJACK",
+          "en": "(VO) The meteorite looks ready to blow! But we can't get there in time to do anything about it!"
+        },
+        "pdfPage": 18,
+        "reason": "随后 SPIKE 独立台词被粘入 Wheeljack 段。"
+      },
+      {
+        "id": "s1e10-0123",
+        "after": {
+          "speaker": "OPTIMUS PRIME",
+          "en": "The meteorite menace is gone. let's roll home!"
+        },
+        "pdfPage": 19,
+        "reason": "后面 CHART OF GROWLS... 是音效库制作说明，不能当作擎天柱的台词，尾部手写页码同样清除。"
+      },
+      {
+        "id": "s1e10-0124",
+        "after": {
+          "speaker": "MEGATRON",
+          "en": "(astounded) New Dinobots? (commandingly) Grimlock...Slag. Sludge...(VO) Transform...and attack!"
+        },
+        "pdfPage": 20,
+        "reason": "原稿 Transform 前无 M，省略号为三点；网页把噪声混入单词。"
+      },
+      {
+        "id": "s1e10-0130",
+        "after": {
+          "speaker": "SLAG",
+          "en": "(CONFUSED ROARING)"
+        },
+        "pdfPage": 20,
+        "reason": "原稿左圆括号被识别成花括号。"
+      },
+      {
+        "id": "s1e10-0131",
+        "after": {
+          "speaker": "MEGATRON",
+          "en": "(shouting angrily) Don't let them win, you Dino-Dolts! Destroy them! Destroy them I say!"
+        },
+        "pdfPage": 20,
+        "reason": "Dino-Dolts 中连字符误识别成 ~。"
+      },
+      {
+        "id": "s1e10-0134",
+        "after": {
+          "speaker": "OPTIMUS PRIME",
+          "en": "I think the worst is over...The danger has passed."
+        },
+        "pdfPage": 20,
+        "reason": "末尾 Zo 为页码 20 的 OCR 噪声。"
+      }
+    ],
+    "unresolvedSourceIssues": [
+      {
+        "episode": 10,
+        "pdfPage": 2,
+        "id": "s1e10-0001",
+        "source": "wierd / (VO And",
+        "suggestion": "wierd → weird",
+        "issue": "错拼和括号缺失均在原稿。",
+        "status": "source-typo-not-applied"
+      },
+      {
+        "episode": 10,
+        "pdfPage": 2,
+        "id": "s1e10-0004",
+        "source": "its great",
+        "suggestion": "it's great",
+        "issue": "原稿缺撇号。",
+        "status": "source-typo-not-applied"
+      },
+      {
+        "episode": 10,
+        "pdfPage": 4,
+        "id": "s1e10-0013",
+        "source": "because you no strategy / stike!",
+        "suggestion": "stike → strike",
+        "issue": "原稿缺词和错拼。",
+        "status": "source-typo-and-gap-not-applied"
+      },
+      {
+        "episode": 10,
+        "pdfPage": 5,
+        "id": "s1e10-0024",
+        "source": "IRONHIDE Spike...! Move it! (to Ironhide) Thanks pal!",
+        "issue": "原稿 Thanks pal! 段前缺说话人标签，上下文似 Spike；需 Full Script 确认再拆出角色，不直接猜。",
+        "status": "unresolved-speaker"
+      },
+      {
+        "episode": 10,
+        "pdfPage": 5,
+        "id": "s1e10-0026",
+        "source": "meterite",
+        "suggestion": "meteorite",
+        "issue": "原稿原生错拼。",
+        "status": "source-typo-not-applied"
+      },
+      {
+        "episode": 10,
+        "pdfPage": 6,
+        "id": "s1e10-0030",
+        "source": "am pleased with the Dinobots, Spike think I'll have",
+        "issue": "am / think 前似缺 I，原稿确实留白，不补写。",
+        "status": "unresolved-source-gap"
+      },
+      {
+        "episode": 10,
+        "pdfPage": 10,
+        "id": "s1e10-0057",
+        "source": "It it please you",
+        "suggestion": "If it please you",
+        "issue": "原稿 It it 非 OCR。",
+        "status": "source-typo-not-applied"
+      },
+      {
+        "episode": 10,
+        "pdfPage": 11,
+        "id": "s1e10-0063",
+        "source": "meteroite / assemblying",
+        "suggestion": "meteorite / assembling",
+        "issue": "原稿自身错拼。",
+        "status": "source-typo-not-applied"
+      },
+      {
+        "episode": 10,
+        "pdfPage": 12,
+        "id": "s1e10-0066",
+        "source": "gutteral",
+        "suggestion": "guttural",
+        "issue": "原稿自身错拼。",
+        "status": "source-typo-not-applied"
+      },
+      {
+        "episode": 10,
+        "pdfPages": [
+          12,
+          20
+        ],
+        "source": "WING",
+        "issue": "原稿用 WING 表示翼龙角色，但本集自报名字是 Swoop。保留源标签，若做显示名别名应明确记录 WING→SWOOP，不属 OCR 修复。",
+        "status": "source-character-alias"
+      },
+      {
+        "episode": 10,
+        "pdfPage": 15,
+        "id": "s1e10-0099",
+        "source": "but will leader, Grimlock.",
+        "issue": "原稿缺词，无法逐字恢复。",
+        "status": "unresolved-source-gap"
+      },
+      {
+        "episode": 10,
+        "pdfPage": 16,
+        "id": "s1e10-0101",
+        "source": "Splended",
+        "suggestion": "Splendid",
+        "issue": "原稿自身错拼。",
+        "status": "source-typo-not-applied"
+      },
+      {
+        "episode": 10,
+        "pdfPage": 16,
+        "id": "s1e10-0103",
+        "source": "I'll gladly take share for my personal supply.",
+        "issue": "share 前原稿缺词，不补。",
+        "status": "unresolved-source-gap"
+      },
+      {
+        "episode": 10,
+        "pdfPage": 17,
+        "id": "s1e10-0109",
+        "source": "Grimlock never destroy his former master!",
+        "issue": "原稿语法不完整，不据影视剧情自行改为 will never。",
+        "status": "unresolved-source-gap"
+      },
+      {
+        "episode": 10,
+        "pdfPages": [
+          19,
+          20
+        ],
+        "source": "p19 contains final let's roll home! and SFX library note; p20 contains New Dinobots? through The danger has passed.",
+        "issue": "PDF 物理页顺序自身含剧情错位，非网站提取顺序错误。请以 Full Script 证实后将 p20 剧情移至正确位置；不能仅根据常识重排。音效库说明不是台词。",
+        "status": "unresolved-source-page-order"
+      }
+    ]
+  }
+}

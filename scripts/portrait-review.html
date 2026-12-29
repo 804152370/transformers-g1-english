@@ -1,0 +1,4 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>Local portrait QA</title>
+<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/g1-theme.css">
+<style>body{padding:20px;background:#eef3f7}.heads{display:grid;grid-template-columns:repeat(8,1fr);gap:18px}.head{padding:12px;background:white;border:1px solid #b6c8d4;font:12px/1.5 monospace}.head .character-avatar{width:84px;height:84px;margin:0 auto 8px;display:flex}.head .character-avatar .faction-emblem{width:50px;height:50px}.head b{display:block;text-align:center}</style>
+<div class="heads"></div><script type="module">import{knownCharacters}from'/characters.js';import{portraitMarkup}from'/portraits.js';document.querySelector('.heads').innerHTML=knownCharacters.map(name=>`<div class="head">${portraitMarkup(name)}<b>${name}</b></div>`).join('');</script></html>

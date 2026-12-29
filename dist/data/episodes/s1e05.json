@@ -1,0 +1,2032 @@
+{
+  "id": "s1e05",
+  "number": 5,
+  "title": "Roll For It",
+  "lines": 210,
+  "pages": 26,
+  "file": "data/episodes/s1e05.json",
+  "source": "05 Roll For It - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "05 Roll For It - Dialogue script.pdf",
+      "bytes": 1312399,
+      "sha256": "8d6ba46207246af61dbbf36040904026c163677fec3e49dac8531b165d3d3f12",
+      "role": "dialogue"
+    },
+    {
+      "filename": "05 Roll For It - Full Script.pdf",
+      "bytes": 19630423,
+      "sha256": "07bdf3d7a5f753fd222a5182e9145d91e107c0b8ed200a239a1b8fd35d562d34",
+      "role": "full-script-reference"
+    }
+  ],
+  "extraction": "tesseract-english",
+  "dialogue": [
+    {
+      "id": "s1e05-0212",
+      "speaker": "STARSCREAM",
+      "en": "Thundercracker, Soundwave - follow me!",
+      "page": 1,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 3,
+        "reason": "Dialogue PDF missing opening printed page 1; follow legible handwritten revision."
+      }
+    },
+    {
+      "id": "s1e05-0213",
+      "speaker": "THUNDERCRACKER",
+      "en": "Since when do you give the orders, Starscream?",
+      "page": 1,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 3,
+        "reason": "Dialogue PDF missing opening printed page 1; follow legible handwritten revision."
+      }
+    },
+    {
+      "id": "s1e05-0214",
+      "speaker": "STARSCREAM",
+      "en": "Since Megatron deserted us in our hour of need, Thundercracker. I am the new leader of the Decepticons and we still have a mission.",
+      "page": 1,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 3,
+        "reason": "Dialogue PDF missing opening printed page 1; follow legible handwritten revision."
+      }
+    },
+    {
+      "id": "s1e05-0215",
+      "speaker": "THUNDERCRACKER",
+      "en": "Yes, we must seize all the energy on earth.",
+      "page": 1,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 4,
+        "reason": "Dialogue PDF missing opening printed page 1; follow legible handwritten revision."
+      }
+    },
+    {
+      "id": "s1e05-0216",
+      "speaker": "STARSCREAM",
+      "en": "And any who oppose us are doomed!",
+      "page": 1,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 4,
+        "reason": "Dialogue PDF missing opening printed page 1; follow legible handwritten revision."
+      }
+    },
+    {
+      "id": "s1e05-0217",
+      "speaker": "WORKER #1",
+      "en": "Those jets sound like they're going to land in our laps.",
+      "page": 1,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 4,
+        "reason": "Dialogue PDF missing opening printed page 1; follow legible handwritten revision."
+      }
+    },
+    {
+      "id": "s1e05-0218",
+      "speaker": "WORKER #2",
+      "en": "That's because...they are!",
+      "page": 1,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 4,
+        "reason": "Dialogue PDF missing opening printed page 1; follow legible handwritten revision."
+      }
+    },
+    {
+      "id": "s1e05-0219",
+      "speaker": "WORKER #1",
+      "en": "Hey, those aren't jets, they're Decepticons!",
+      "page": 1,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 4,
+        "reason": "Dialogue PDF missing opening printed page 1; follow legible handwritten revision."
+      }
+    },
+    {
+      "id": "s1e05-0220",
+      "speaker": "WORKER #1",
+      "en": "Run for it!",
+      "page": 1,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 5,
+        "reason": "Dialogue PDF missing opening printed page 1; follow legible handwritten revision."
+      }
+    },
+    {
+      "id": "s1e05-0221",
+      "speaker": "WORKER #3",
+      "en": "(into phone) Mayday! Decepticons! Send help!",
+      "page": 1,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 5,
+        "reason": "Dialogue PDF missing opening printed page 1; follow legible handwritten revision."
+      }
+    },
+    {
+      "id": "s1e05-0222",
+      "speaker": "GUARD #1",
+      "en": "(to other guards) Defense, ho! All right, you overgrown bolt buckets, halt! We've got you covered!",
+      "page": 1,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 5,
+        "reason": "Dialogue PDF missing opening printed page 1; follow legible handwritten revision."
+      }
+    },
+    {
+      "id": "s1e05-0011",
+      "speaker": "STARSCREAM",
+      "en": "My transistors are trembling!",
+      "page": 3
+    },
+    {
+      "id": "s1e05-0012",
+      "speaker": "GUARD #1",
+      "en": "Get out of here, men!",
+      "page": 3
+    },
+    {
+      "id": "s1e05-0013",
+      "speaker": "STARSCREAM",
+      "en": "Who needs Megatron! (VO) The Earth energy shall be ours, Soundwave. (VO) ...Prepare the Energon cubes!",
+      "page": 3
+    },
+    {
+      "id": "s1e05-0014",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Conflict zone up ahead! Autobots, roll!",
+      "page": 3,
+      "sourceSpeaker": "OPTIMUS"
+    },
+    {
+      "id": "s1e05-0015",
+      "speaker": "STARSCREAM",
+      "en": "What was that?",
+      "page": 3
+    },
+    {
+      "id": "s1e05-0016",
+      "speaker": "CLIFFJUMPER",
+      "en": "Just your friendly neighborhood Decepticon Wreckers.",
+      "page": 3,
+      "sourceSpeaker": "CLIFEJUMPER"
+    },
+    {
+      "id": "s1e05-0017",
+      "speaker": "BRAWN",
+      "en": "Can the chat and start kicking pig-iron!",
+      "page": 3,
+      "sourceEn": "Cut the chatter and start kicking pig iron!"
+    },
+    {
+      "id": "s1e05-0018",
+      "speaker": "CLIFFJUMPER",
+      "en": "One bash coming up!",
+      "page": 3
+    },
+    {
+      "id": "s1e05-0019",
+      "speaker": "THUNDERCRACKER",
+      "en": "It sure is!",
+      "page": 3
+    },
+    {
+      "id": "s1e05-0020",
+      "speaker": "CLIFFJUMPER",
+      "en": "(grunt)",
+      "page": 3
+    },
+    {
+      "id": "s1e05-0021",
+      "speaker": "BRAWN",
+      "en": "Okay, little buddy...you feel tough enough for another go-round?",
+      "page": 3
+    },
+    {
+      "id": "s1e05-0022",
+      "speaker": "CLIFFJUMPER",
+      "en": "Sure thing, Brawn! Let me at",
+      "page": 4
+    },
+    {
+      "id": "s1e05-0023",
+      "speaker": "BRAWN",
+      "en": "I love your attitude, Cliffjumper.",
+      "page": 4
+    },
+    {
+      "id": "s1e05-0024",
+      "speaker": "PROWL",
+      "en": "Way to go, Cliffjumper!",
+      "page": 4
+    },
+    {
+      "id": "s1e05-0025",
+      "speaker": "BRAWN",
+      "en": "I told ya the little piston pusher was tougher than he looked.",
+      "page": 4
+    },
+    {
+      "id": "s1e05-0026",
+      "speaker": "CLIFFJUMPER",
+      "en": "(HEARTY \"GOOD FEELING\" LAUGH)",
+      "page": 4
+    },
+    {
+      "id": "s1e05-0027",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(yell) Cliffjumper – above you!",
+      "page": 4,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e05-0028",
+      "speaker": "STARSCREAM",
+      "en": "You're about to become instant junk.",
+      "page": 4
+    },
+    {
+      "id": "s1e05-0029",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Try picking on a mechanism your own size.",
+      "page": 4,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e05-0030",
+      "speaker": "STARSCREAM",
+      "en": "Stop!",
+      "page": 4
+    },
+    {
+      "id": "s1e05-0031",
+      "speaker": "SOUNDWAVE",
+      "en": "Decepticons! Retreat!",
+      "page": 4
+    },
+    {
+      "id": "s1e05-0032",
+      "speaker": "STARSCREAM",
+      "en": "You'll pay for this, Prime!",
+      "page": 4
+    },
+    {
+      "id": "s1e05-0033",
+      "speaker": "PROWL",
+      "en": "Not so fast, Soundwave!",
+      "page": 5
+    },
+    {
+      "id": "s1e05-0034",
+      "speaker": "SOUNDWAVE",
+      "en": "Aaaaaahhhh!",
+      "page": 5
+    },
+    {
+      "id": "s1e05-0035",
+      "speaker": "STARSCREAM",
+      "en": "Transform, you fool! Now!",
+      "page": 5
+    },
+    {
+      "id": "s1e05-0036",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Bluestreak! Prowl! Follow them - but don't bite off more than you can shred!",
+      "page": 5,
+      "sourceSpeaker": "PRIME",
+      "sourceEn": "Bluestreak! Prowl! Follow them – but don't bite off more than you can chew!"
+    },
+    {
+      "id": "s1e05-0037",
+      "speaker": "BLUESTREAK",
+      "en": "Who, me? Come on, Prowl. Autobots, roll!",
+      "page": 5
+    },
+    {
+      "id": "s1e05-0038",
+      "speaker": "THUNDERCRACKER",
+      "en": "Some leader you turned out to be, Starscream!",
+      "page": 5
+    },
+    {
+      "id": "s1e05-0039",
+      "speaker": "MEGATRON",
+      "en": "Shockwave, I must get back to Earth. There's no telling what damage that fool Starscream has done in my absence.",
+      "page": 5
+    },
+    {
+      "id": "s1e05-0040",
+      "speaker": "SHOCKWAVE",
+      "en": "You'll know soon enough, Megatron.",
+      "page": 5
+    },
+    {
+      "id": "s1e05-0041",
+      "speaker": "MEGATRON",
+      "en": "(VO) Starscream, Thundercracker. You two look like Optimus Prime ran you through a laser-powered trash compactor!",
+      "page": 5
+    },
+    {
+      "id": "s1e05-0042",
+      "speaker": "STARSCREAM",
+      "en": "Megatron, you're still alive!",
+      "page": 6
+    },
+    {
+      "id": "s1e05-0043",
+      "speaker": "MEGATRON",
+      "en": "Don't sound so pleased. Now pay attention! We will attack the laboratory as planned!",
+      "page": 6
+    },
+    {
+      "id": "s1e05-0044",
+      "speaker": "MEGATRON",
+      "en": "(CONT) (VO-CONT) The antimatter formula will give us the key to ultimate power.",
+      "page": 6
+    },
+    {
+      "id": "s1e05-0045",
+      "speaker": "THUNDERCRACKER",
+      "en": "Wonderful, Megatron, with your leadership, we can't fail",
+      "page": 6
+    },
+    {
+      "id": "s1e05-0046",
+      "speaker": "STARSCREAM",
+      "en": "Leadership, my sine function! If we don't get parts to repair ourselves, we'll conk out before we get your precious formula!",
+      "page": 6
+    },
+    {
+      "id": "s1e05-0047",
+      "speaker": "MEGATRON",
+      "en": "Replace your parts and be quick about it! Meet me in the desert near the laboratory in five billion astro-seconds!",
+      "page": 6
+    },
+    {
+      "id": "s1e05-0048",
+      "speaker": "SHOCKWAVE",
+      "en": "Have a safe journey, Megatron.",
+      "page": 6
+    },
+    {
+      "id": "s1e05-0049",
+      "speaker": "MEGATRON",
+      "en": "Greetings, Laserbeak...Rumble.",
+      "page": 7
+    },
+    {
+      "id": "s1e05-0050",
+      "speaker": "RUMBLE",
+      "en": "Megatron, I got news for ya. Reflector'll be back soon with the lab report!",
+      "page": 7
+    },
+    {
+      "id": "s1e05-0051",
+      "speaker": "MEGATRON",
+      "en": "Excellent!!",
+      "page": 7
+    },
+    {
+      "id": "s1e05-0052",
+      "speaker": "GATE GUARD",
+      "en": "Chip, Spike! Great to see you guys!",
+      "page": 7
+    },
+    {
+      "id": "s1e05-0053",
+      "speaker": "BUMBLEBEE",
+      "en": "No kind words for me?",
+      "page": 7
+    },
+    {
+      "id": "s1e05-0054",
+      "speaker": "GATE GUARD",
+      "en": "Wow! I've never met an Autobot before! I don't know who left this here...but I doubt they'll mind if I take one picture! Okay with you?",
+      "page": 7
+    },
+    {
+      "id": "s1e05-0055",
+      "speaker": "CHIP CHASE",
+      "en": "My pleasure! Say cheese!",
+      "page": 7,
+      "sourceSpeaker": "CHIP",
+      "sourceEn": "My pleasure! Say cheese! (BUMBLEBEE, SPIKE, and GUARD take the picture.) Electrons!"
+    },
+    {
+      "id": "s1e05-0211",
+      "speaker": "BUMBLEBEE / SPIKE / GUARD",
+      "en": "Electrons!",
+      "page": 7
+    },
+    {
+      "id": "s1e05-0056",
+      "speaker": "GATE GUARD",
+      "en": "Hey, terrific! Thanks! Now let me get you through our security doors!",
+      "page": 7
+    },
+    {
+      "id": "s1e05-0057",
+      "speaker": "REFLECTOR",
+      "en": "There! That was the last bit of info I needed! Stealing the antimatter formula is gonna be a piece of oil cake!",
+      "page": 8
+    },
+    {
+      "id": "s1e05-0058",
+      "speaker": "GUARD #1",
+      "en": "Hi, Chip!",
+      "page": 8
+    },
+    {
+      "id": "s1e05-0059",
+      "speaker": "GUARD #2",
+      "en": "Welcome back, Chip. Keep up the good work, Chip!",
+      "page": 8
+    },
+    {
+      "id": "s1e05-0060",
+      "speaker": "SPIKE",
+      "en": "Gee Chip...What are you... Some kind of VIP?",
+      "page": 8
+    },
+    {
+      "id": "s1e05-0061",
+      "speaker": "CHIP CHASE",
+      "en": "Aw, C'mon Spike...",
+      "page": 8,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e05-0062",
+      "speaker": "ALCAZAR",
+      "en": "Yes, that's exactly what he is! Our anti-matter formula may be top secret. -.-but without Chip's help, it would be a mystery to us as well!",
+      "page": 8
+    },
+    {
+      "id": "s1e05-0063",
+      "speaker": "BUMBLEBEE",
+      "en": "And I thought you were just another Pretty face!",
+      "page": 8
+    },
+    {
+      "id": "s1e05-0064",
+      "speaker": "ALCAZAR",
+      "en": "Chip, I asked you to come by for this. This diskette will let your home computer talk with old Betsy Brainiac here – anytime, day or night!",
+      "page": 8
+    },
+    {
+      "id": "s1e05-0065",
+      "speaker": "CHIP CHASE",
+      "en": "Can't wait to test it out! I've never seen a bird like that before!",
+      "page": 9,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e05-0066",
+      "speaker": "BUMBLEBEE",
+      "en": "There aren't any birds on Cybertron!",
+      "page": 9
+    },
+    {
+      "id": "s1e05-0067",
+      "speaker": "SPIKE",
+      "en": "Hey! That's no bird! It's...Laserbeak!",
+      "page": 9
+    },
+    {
+      "id": "s1e05-0068",
+      "speaker": "SPIKE",
+      "en": "Bumblebee! Head for the underground parking entrance!",
+      "page": 9
+    },
+    {
+      "id": "s1e05-0069",
+      "speaker": "MEGATRON",
+      "en": "They got away! They'll contact Optimus Prime! We cannot wait for Starscream. We must attack the laboratory now!",
+      "page": 9
+    },
+    {
+      "id": "s1e05-0070",
+      "speaker": "CHIP CHASE",
+      "en": "I'll get on my computer and warn Dr. Alcazar at the lab!",
+      "page": 9,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e05-0071",
+      "speaker": "SPIKE",
+      "en": "Prime's already on his way there! And Bumblebee's gonna call Bluestreak and Prowl.",
+      "page": 9
+    },
+    {
+      "id": "s1e05-0072",
+      "speaker": "PROWL",
+      "en": "Yeah, and so is this!",
+      "page": 10
+    },
+    {
+      "id": "s1e05-0073",
+      "speaker": "BLUESTREAK",
+      "en": "We tracked down Starscream's raiding party, Bumblebee! They're munchin' jets for lunch!",
+      "page": 10
+    },
+    {
+      "id": "s1e05-0074",
+      "speaker": "BLUESTREAK",
+      "en": "He sure can't manifold-mouth!",
+      "page": 10
+    },
+    {
+      "id": "s1e05-0075",
+      "speaker": "PROWL",
+      "en": "And neither can the rest of you!",
+      "page": 10
+    },
+    {
+      "id": "s1e05-0076",
+      "speaker": "BLUESTREAK",
+      "en": "Let's cook a few crankcases!",
+      "page": 10
+    },
+    {
+      "id": "s1e05-0077",
+      "speaker": "THUNDERCRACKER",
+      "en": "You don't have Prime and Brawn to bail you out this time!",
+      "page": 10
+    },
+    {
+      "id": "s1e05-0078",
+      "speaker": "RAVAGE",
+      "en": "(MENACING SNARL)",
+      "page": 10
+    },
+    {
+      "id": "s1e05-0079",
+      "speaker": "STARSCREAM",
+      "en": "Say goodbye to your terminals, Autobots!",
+      "page": 10
+    },
+    {
+      "id": "s1e05-0080",
+      "speaker": "BLUESTREAK",
+      "en": "Maybe we should have gone to help Prime after all!",
+      "page": 10
+    },
+    {
+      "id": "s1e05-0081",
+      "speaker": "STARSCREAM",
+      "en": "Fire!",
+      "page": 10
+    },
+    {
+      "id": "s1e05-0082",
+      "speaker": "RAVAGE",
+      "en": "(ROAR)",
+      "page": 10
+    },
+    {
+      "id": "s1e05-0083",
+      "speaker": "MEGATRON",
+      "en": "(VO) Unlimited energy is almost mine! (evil laugh)",
+      "page": 10
+    },
+    {
+      "id": "s1e05-0084",
+      "speaker": "GATE GUARD",
+      "en": "(terrified scream) Oh, no!",
+      "page": 11
+    },
+    {
+      "id": "s1e05-0085",
+      "speaker": "MEGATRON",
+      "en": "No. If they hear us coming, they'll destroy the antimatter formula. This way, we'll grab it before they know what hit them!",
+      "page": 11
+    },
+    {
+      "id": "s1e05-0086",
+      "speaker": "CHIP CHASE",
+      "en": "(getting frantic) Come on, Doctor Alcazar! Acknowledge!",
+      "page": 11,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e05-0087",
+      "speaker": "DR. ALCAZAR",
+      "en": "(reading) The Decepticons are coming to steal the anti-matter formula?",
+      "page": 11
+    },
+    {
+      "id": "s1e05-0088",
+      "speaker": "MEGATRON",
+      "en": "The anti-matter formula, flesh creature, I want it!",
+      "page": 11
+    },
+    {
+      "id": "s1e05-0089",
+      "speaker": "DR. ALCAZAR",
+      "en": "You're too late! I erased it!",
+      "page": 11
+    },
+    {
+      "id": "s1e05-0090",
+      "speaker": "MEGATRON",
+      "en": "He lies! He uploaded the formula to someone...I don't know who...but I soon will! Let this human go. We seek another.",
+      "page": 11
+    },
+    {
+      "id": "s1e05-0091",
+      "speaker": "CHIP CHASE",
+      "en": "Oh, wow! Dr. Alcazar sent me the antimatter formula! I've got to keep it safe.",
+      "page": 12,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e05-0092",
+      "speaker": "RAVAGE",
+      "en": "(snarl",
+      "page": 12
+    },
+    {
+      "id": "s1e05-0093",
+      "speaker": "BLUESTREAK",
+      "en": "(grunt of effort)",
+      "page": 12
+    },
+    {
+      "id": "s1e05-0094",
+      "speaker": "PROWL",
+      "en": "Stay clear, Bluestreak!",
+      "page": 12
+    },
+    {
+      "id": "s1e05-0095",
+      "speaker": "RAVAGE",
+      "en": "(yelp of pain)",
+      "page": 12
+    },
+    {
+      "id": "s1e05-0096",
+      "speaker": "PROWL",
+      "en": "My battle computer is down. I am helpless!",
+      "page": 12
+    },
+    {
+      "id": "s1e05-0097",
+      "speaker": "BLUESTREAK",
+      "en": "Get out of here, Prowl! I'll cover you!",
+      "page": 12
+    },
+    {
+      "id": "s1e05-0098",
+      "speaker": "PROWL",
+      "en": "No. I must link up with another online computer...searching, searching. This is Autobot Prowl calling. I need help badly! Please acknowledge! My battle computer is down. Do you read me?",
+      "page": 12
+    },
+    {
+      "id": "s1e05-0099",
+      "speaker": "CHIP CHASE",
+      "en": "An Autobot! (CONT, into mike) Prowl, this is Chip Chase! Don't worry – I'm assuming control now!",
+      "page": 13,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e05-0100",
+      "speaker": "PROWL",
+      "en": "You had me execute a fantastic move, Chip! You think like a regular mainframe! (VO, computer synthesized)",
+      "page": 13
+    },
+    {
+      "id": "s1e05-0101",
+      "speaker": "CHIP CHASE",
+      "en": "Thanks, Prowl! I'm doin' my best!",
+      "page": 13,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e05-0102",
+      "speaker": "PROWL",
+      "en": "Please keep it up! We make a terrific team!",
+      "page": 13
+    },
+    {
+      "id": "s1e05-0103",
+      "speaker": "STARSCREAM",
+      "en": "Get him before he can escape!",
+      "page": 13
+    },
+    {
+      "id": "s1e05-0104",
+      "speaker": "BLUESTREAK",
+      "en": "Not so fast, you guys!",
+      "page": 13
+    },
+    {
+      "id": "s1e05-0105",
+      "speaker": "CHIP CHASE",
+      "en": "I just hope this works!",
+      "page": 13,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e05-0106",
+      "speaker": "PROWL",
+      "en": "Chip, why are you directing me to take this action?",
+      "page": 13
+    },
+    {
+      "id": "s1e05-0107",
+      "speaker": "CHIP CHASE",
+      "en": "You'll see in a minute! Ha! If they thought that was something, wait till they see what's next!",
+      "page": 13,
+      "sourceSpeaker": "CHIP",
+      "sourceEn": "You'll see in a minute! Ha If they thought that was something."
+    },
+    {
+      "id": "s1e05-0223",
+      "speaker": "PROWL",
+      "en": "(delighted) Ah! Now this is a human after my own central processor!",
+      "page": 13,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 33,
+        "reason": "Restore dialogue omitted by missing printed Dialogue page 13."
+      }
+    },
+    {
+      "id": "s1e05-0224",
+      "speaker": "STARSCREAM",
+      "en": "Let's get outta here!",
+      "page": 13,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 34,
+        "reason": "Restore dialogue omitted by missing printed Dialogue page 13."
+      }
+    },
+    {
+      "id": "s1e05-0225",
+      "speaker": "REFLECTOR",
+      "en": "Ravage!",
+      "page": 13,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 34,
+        "reason": "Restore dialogue omitted by missing printed Dialogue page 13."
+      }
+    },
+    {
+      "id": "s1e05-0226",
+      "speaker": "PROWL",
+      "en": "Chip, for a human being, you make one heck of an Autobot!",
+      "page": 13,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 34,
+        "reason": "Restore dialogue omitted by missing printed Dialogue page 13."
+      }
+    },
+    {
+      "id": "s1e05-0227",
+      "speaker": "MEGATRON",
+      "en": "Finally! I've located the antimatter formula! Starscream, an outside computer now holds the formula we seek. I will transmit the coordinates so you can get the formula and bring it here immediately!",
+      "page": 13,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 35,
+        "reason": "Restore dialogue omitted by missing printed Dialogue page 13."
+      }
+    },
+    {
+      "id": "s1e05-0108",
+      "speaker": "THUNDERCRACKER",
+      "en": "(with an axe to grind) And I wouldn't be surprised if it's the same computer that helped Prowl clobber us!",
+      "page": 14
+    },
+    {
+      "id": "s1e05-0109",
+      "speaker": "STARSCREAM",
+      "en": "(vengefully) In that case, pulverizing it...will be a pleasure!",
+      "page": 14
+    },
+    {
+      "id": "s1e05-0110",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage! Eject!... ---Operation Retrieval!",
+      "page": 14
+    },
+    {
+      "id": "s1e05-0111",
+      "speaker": "RAVAGE",
+      "en": "(growl) (menacing snarls)",
+      "page": 14
+    },
+    {
+      "id": "s1e05-0112",
+      "speaker": "CHIP CHASE",
+      "en": "Oh, no! Decepticons! I've memorized the formula, so once I rip this up, there's no way the Decepticons can learn to make antimatter! (bravely) You're too late, Ravage! The information's already been destroyed!",
+      "page": 14,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e05-0113",
+      "speaker": "RAVAGE",
+      "en": "(roar)",
+      "page": 14
+    },
+    {
+      "id": "s1e05-0114",
+      "speaker": "SOUNDWAVE",
+      "en": "Excellent, Ravage!",
+      "page": 14
+    },
+    {
+      "id": "s1e05-0115",
+      "speaker": "SPIKE",
+      "en": "(VO) Dr. Alcazar's lab – I thought we'd never get here! They've got Chip!",
+      "page": 15
+    },
+    {
+      "id": "s1e05-0116",
+      "speaker": "RUMBLE",
+      "en": "And if you try anything stupid, your little friend is doomed!",
+      "page": 15
+    },
+    {
+      "id": "s1e05-0117",
+      "speaker": "STARSCREAM",
+      "en": "And even if they don't, you're doomed just the same!",
+      "page": 15
+    },
+    {
+      "id": "s1e05-0118",
+      "speaker": "RUMBLE",
+      "en": "(nasty laughter)",
+      "page": 15
+    },
+    {
+      "id": "s1e05-0119",
+      "speaker": "SPIKE",
+      "en": "But Prime...we can't desert Chip now!",
+      "page": 15
+    },
+    {
+      "id": "s1e05-0120",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Who's deserting? We're just following Rumble's advice not to do anything stupid. Autobots, transform for action! Now, here's my plan!",
+      "page": 15,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e05-0121",
+      "speaker": "MEGATRON",
+      "en": "Arrogant flesh creature! Did you think you could hide the antimatter formula inside your primitive brain?",
+      "page": 15
+    },
+    {
+      "id": "s1e05-0129",
+      "speaker": "SOUNDWAVE",
+      "en": "Formula extracted Megatron!",
+      "page": 17
+    },
+    {
+      "id": "s1e05-0130",
+      "speaker": "CHIP CHASE",
+      "en": "(very upset) But you can't use our research for destruction. It's...it's wrong!",
+      "page": 17,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e05-0131",
+      "speaker": "MEGATRON",
+      "en": "Get rid of the boy! The time has come to create antimatter! (gestures to Soundwave)",
+      "page": 17
+    },
+    {
+      "id": "s1e05-0132",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Where's Mirage?",
+      "page": 17,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e05-0133",
+      "speaker": "MIRAGE",
+      "en": "Sorry, Chief!-- --I was just getting ready!",
+      "page": 17
+    },
+    {
+      "id": "s1e05-0134",
+      "speaker": "HOUND",
+      "en": "So were we! I...that is...me and my two holographic twins!",
+      "page": 17
+    },
+    {
+      "id": "s1e05-0135",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Fine! Now let's begin Operation Antimatter...and be careful!",
+      "page": 17,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e05-0136",
+      "speaker": "RUMBLE",
+      "en": "Hey! I don't remember seeing that-- Now what's that?",
+      "page": 17
+    },
+    {
+      "id": "s1e05-0137",
+      "speaker": "MIRAGE",
+      "en": "Good question.",
+      "page": 18
+    },
+    {
+      "id": "s1e05-0138",
+      "speaker": "RUMBLE",
+      "en": "Who said that? There's no one here! I must have static in my rectifiers!",
+      "page": 18
+    },
+    {
+      "id": "s1e05-0139",
+      "speaker": "MIRAGE",
+      "en": "Now that's the smartest thing you've said all day!",
+      "page": 18
+    },
+    {
+      "id": "s1e05-0140",
+      "speaker": "RUMBLE",
+      "en": "Really? ! (BEAT) Hey! What's goin' on???",
+      "page": 18
+    },
+    {
+      "id": "s1e05-0141",
+      "speaker": "MEGATRON",
+      "en": "Now, Soundwave. Activate the master computer! Amazing! I have generated antimatter, the key to our conquest of the universe! Bring the Energon cubes!",
+      "page": 18
+    },
+    {
+      "id": "s1e05-0142",
+      "speaker": "CHIP CHASE",
+      "en": "No! I won't let you!",
+      "page": 18,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e05-0143",
+      "speaker": "MEGATRON",
+      "en": "Increase power to maximum potential! And I thought I ordered someone to get rid of that boy!",
+      "page": 18
+    },
+    {
+      "id": "s1e05-0144",
+      "speaker": "THUNDERCRACKER",
+      "en": "With pleasure!",
+      "page": 19
+    },
+    {
+      "id": "s1e05-0145",
+      "speaker": "MIRAGE",
+      "en": "Hold it right there!",
+      "page": 19
+    },
+    {
+      "id": "s1e05-0146",
+      "speaker": "MEGATRON",
+      "en": "Who said that?!",
+      "page": 19
+    },
+    {
+      "id": "s1e05-0147",
+      "speaker": "HOUND",
+      "en": "We did! We did...we did...we did...we did...",
+      "page": 19,
+      "sourceEn": "We did! (holographic voices)"
+    },
+    {
+      "id": "s1e05-0148",
+      "speaker": "MEGATRON",
+      "en": "Blast them!",
+      "page": 19
+    },
+    {
+      "id": "s1e05-0149",
+      "speaker": "SPIKE",
+      "en": "Chip!",
+      "page": 19
+    },
+    {
+      "id": "s1e05-0150",
+      "speaker": "CHIP CHASE",
+      "en": "Boy, am I glad to see you!!",
+      "page": 19,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e05-0151",
+      "speaker": "MIRAGE",
+      "en": "Stick it in your optic sensor, garbage can!",
+      "page": 19,
+      "sourceSpeaker": "MIRAGAE"
+    },
+    {
+      "id": "s1e05-0152",
+      "speaker": "BUMBLEBEE",
+      "en": "Okay guys, let's haul cylinders!",
+      "page": 19
+    },
+    {
+      "id": "s1e05-0153",
+      "speaker": "MEGATRON",
+      "en": "Stop them! They must not escape!",
+      "page": 19
+    },
+    {
+      "id": "s1e05-0154",
+      "speaker": "RUMBLE",
+      "en": "Hey, where'd they come from?",
+      "page": 19
+    },
+    {
+      "id": "s1e05-0155",
+      "speaker": "BUMBLEBEE",
+      "en": "Chip's safe, Prime. It's your game now!",
+      "page": 19
+    },
+    {
+      "id": "s1e05-0156",
+      "speaker": "RUMBLE",
+      "en": "Yiiiiil!",
+      "page": 20
+    },
+    {
+      "id": "s1e05-0157",
+      "speaker": "SUNSTREAKER",
+      "en": "Autobots, roll! Come on, guys! We've got to get those antimatter cubes before it's too late!",
+      "page": 20
+    },
+    {
+      "id": "s1e05-0158",
+      "speaker": "MEGATRON",
+      "en": "It...is too late! (echoing laughter)",
+      "page": 20
+    },
+    {
+      "id": "s1e05-0159",
+      "speaker": "AUTOBOTS",
+      "en": "(cough, cough)",
+      "page": 20
+    },
+    {
+      "id": "s1e05-0160",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots, transform! Roll out!!",
+      "page": 20,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e05-0161",
+      "speaker": "MEGATRON",
+      "en": "(evilly gloating chuckle) The destruction of the Autobots is now at hand! Powered by antimatter Energon cubes, I will reduce them to dust molecules!",
+      "page": 20,
+      "sourceEn": "(evilly gloating chuckle) The destruction of the Autobots is at hand! Powered by antimatter Energon cubes, I will reduce them to dust molecules! There's a little project I'm working on, and I think you two guys can help!"
+    },
+    {
+      "id": "s1e05-0228",
+      "speaker": "SPARKPLUG",
+      "en": "Ouch! You guys look like the guests of honor at a fifty-car pileup!",
+      "page": 21,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 49,
+        "reason": "Restore missing printed Dialogue page 20 and identify Wheeljack continuation."
+      }
+    },
+    {
+      "id": "s1e05-0229",
+      "speaker": "SPIKE",
+      "en": "Dad, you and Ratchet have gotta solder them together again, and fast - before the Decepticons attack!",
+      "page": 21,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 49,
+        "reason": "Restore missing printed Dialogue page 20 and identify Wheeljack continuation."
+      }
+    },
+    {
+      "id": "s1e05-0230",
+      "speaker": "RATCHET",
+      "en": "You guys are in pathetic shape!",
+      "page": 21,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 49,
+        "reason": "Restore missing printed Dialogue page 20 and identify Wheeljack continuation."
+      }
+    },
+    {
+      "id": "s1e05-0231",
+      "speaker": "SUNSTREAKER",
+      "en": "Ooohhh...that's a very sensitive junction!",
+      "page": 21,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 50,
+        "reason": "Restore missing printed Dialogue page 20 and identify Wheeljack continuation."
+      }
+    },
+    {
+      "id": "s1e05-0232",
+      "speaker": "BRAWN",
+      "en": "Quit complaining, Sunstreaker! It could be a lot worse! It could be me.",
+      "page": 21,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 50,
+        "reason": "Restore missing printed Dialogue page 20 and identify Wheeljack continuation."
+      }
+    },
+    {
+      "id": "s1e05-0233",
+      "speaker": "TELETRAAN I",
+      "en": "Damage extensive.",
+      "page": 21,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 50,
+        "reason": "Restore missing printed Dialogue page 20 and identify Wheeljack continuation."
+      }
+    },
+    {
+      "id": "s1e05-0234",
+      "speaker": "CHIP CHASE",
+      "en": "This is all my fault. Megatron would never have gotten the antimatter formula if I hadn't memorized it.",
+      "page": 21,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 50,
+        "reason": "Restore missing printed Dialogue page 20 and identify Wheeljack continuation."
+      }
+    },
+    {
+      "id": "s1e05-0235",
+      "speaker": "WHEELJACK",
+      "en": "Chip, there's no way you could've erased your brain. Anyway, I've got a much better use for it! There's a little project I'm working on, and I think you two guys can help!",
+      "page": 21,
+      "sourceReference": {
+        "filename": "05 Roll For It - Full Script.pdf",
+        "page": 50,
+        "reason": "Restore missing printed Dialogue page 20 and identify Wheeljack continuation."
+      }
+    },
+    {
+      "id": "s1e05-0162",
+      "speaker": "MEGATRON",
+      "en": "This time none of the Autobots will escape! Total victory shall be mine!",
+      "page": 21
+    },
+    {
+      "id": "s1e05-0163",
+      "speaker": "RATCHET",
+      "en": "Hey, everybody, listen up! Teletraan just picked up the Decepticons! They're on their way!",
+      "page": 21
+    },
+    {
+      "id": "s1e05-0164",
+      "speaker": "AUTOBOTS",
+      "en": "(REACTION)",
+      "page": 21
+    },
+    {
+      "id": "s1e05-0165",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I don't have to tell you what lies ahead. They've got to be stopped, and we're the only ones who can do it!",
+      "page": 21,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e05-0166",
+      "speaker": "RATCHET",
+      "en": "They're within attack range!",
+      "page": 21
+    },
+    {
+      "id": "s1e05-0167",
+      "speaker": "SUNSTREAKER",
+      "en": "When we're done with them...",
+      "page": 21,
+      "sourceSpeaker": "SUNSTREAK"
+    },
+    {
+      "id": "s1e05-0168",
+      "speaker": "SIDESWIPE",
+      "en": "They're gonna wish they'd never been assembled! All right, bro...let's go.",
+      "page": 21,
+      "sourceSpeaker": "SIDESWI PE"
+    },
+    {
+      "id": "s1e05-0169",
+      "speaker": "SUNSTREAKER",
+      "en": "Okay, big noise...let's see how tough you are!",
+      "page": 21
+    },
+    {
+      "id": "s1e05-0178",
+      "speaker": "SIDESWIPE",
+      "en": "Hey! Check out this move!! Yeee-haw!",
+      "page": 23
+    },
+    {
+      "id": "s1e05-0179",
+      "speaker": "STARSCREAM",
+      "en": "The one thing you showoffs are forgetting is me!!",
+      "page": 23
+    },
+    {
+      "id": "s1e05-0180",
+      "speaker": "SUNSTREAKER",
+      "en": "Yes!",
+      "page": 23
+    },
+    {
+      "id": "s1e05-0181",
+      "speaker": "SIDESWIPE",
+      "en": "(grunt)",
+      "page": 23,
+      "sourceSpeaker": "SIDESWI PE"
+    },
+    {
+      "id": "s1e05-0182",
+      "speaker": "SUNSTREAKER",
+      "en": "Hey! I get the feeling our \"jet judo\" needs a little more work!",
+      "page": 23
+    },
+    {
+      "id": "s1e05-0183",
+      "speaker": "SIDESWIPE",
+      "en": "Oh? What makes you say that?",
+      "page": 23
+    },
+    {
+      "id": "s1e05-0184",
+      "speaker": "MEGATRON",
+      "en": "Thundercracker! The antimatter! Quickly! Beware, Autobots! I am about to transform into the most powerful weapon in the universe!",
+      "page": 23
+    },
+    {
+      "id": "s1e05-0185",
+      "speaker": "STARSCREAM",
+      "en": "And I am about to transform the Autobots into atomic particles!",
+      "page": 23
+    },
+    {
+      "id": "s1e05-0186",
+      "speaker": "HOUND",
+      "en": "Hey! Get me outta here!",
+      "page": 23
+    },
+    {
+      "id": "s1e05-0187",
+      "speaker": "STARSCREAM",
+      "en": "I...am invincible! No one can stand against me! No one!",
+      "page": 24
+    },
+    {
+      "id": "s1e05-0188",
+      "speaker": "PROWL",
+      "en": "Nail him!",
+      "page": 24
+    },
+    {
+      "id": "s1e05-0189",
+      "speaker": "STARSCREAM",
+      "en": "Never!",
+      "page": 24
+    },
+    {
+      "id": "s1e05-0190",
+      "speaker": "WHEELJACK",
+      "en": "Alright, guys... It's now or never!",
+      "page": 24,
+      "sourceSpeaker": "WHEEL JACK"
+    },
+    {
+      "id": "s1e05-0191",
+      "speaker": "SPIKE",
+      "en": "Then, let's do it!",
+      "page": 24
+    },
+    {
+      "id": "s1e05-0192",
+      "speaker": "STARSCREAM",
+      "en": "At last! The extermination of Optimus Prime!!!",
+      "page": 24
+    },
+    {
+      "id": "s1e05-0193",
+      "speaker": "BRAWN",
+      "en": "Okay, Prime... Let's hit it!",
+      "page": 24
+    },
+    {
+      "id": "s1e05-0194",
+      "speaker": "STARSCREAM",
+      "en": "What?! Skywarp, help! Get the antimatter gun!",
+      "page": 24
+    },
+    {
+      "id": "s1e05-0195",
+      "speaker": "SKYWARP",
+      "en": "You little fool! You're no match for Skywarp!",
+      "page": 24,
+      "sourceSpeaker": "SK YWARP"
+    },
+    {
+      "id": "s1e05-0196",
+      "speaker": "CHIP CHASE",
+      "en": "Spike!",
+      "page": 24,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e05-0197",
+      "speaker": "SKYWARP",
+      "en": "You...you microbe! For that I'll blast you first!",
+      "page": 25,
+      "sourceSpeaker": "SK YWARP"
+    },
+    {
+      "id": "s1e05-0198",
+      "speaker": "CHIP CHASE",
+      "en": "Not if Wheeljack's invention works, you won't!",
+      "page": 25,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e05-0199",
+      "speaker": "TELETRAAN I",
+      "en": "Computer override accomplished. New target selected.",
+      "page": 25,
+      "sourceSpeaker": "TELETRAN I"
+    },
+    {
+      "id": "s1e05-0200",
+      "speaker": "WHEELJACK",
+      "en": "Chip! Spike! We did it!",
+      "page": 25,
+      "sourceSpeaker": "WHEEL JACK"
+    },
+    {
+      "id": "s1e05-0201",
+      "speaker": "SKYWARP",
+      "en": "What's going on? I'm not in control of my own winches!",
+      "page": 25
+    },
+    {
+      "id": "s1e05-0202",
+      "speaker": "RUMBLE",
+      "en": "help!",
+      "page": 25
+    },
+    {
+      "id": "s1e05-0203",
+      "speaker": "MEGATRON",
+      "en": "Skywarp, you fool! Teletraan has overridden your reflexes! My antimatter is reaching ignition temperature! I've got to get rid of it before it destroys me! We've been cheated of our victory. Decepticons, retreat!",
+      "page": 25
+    },
+    {
+      "id": "s1e05-0204",
+      "speaker": "AUTOBOTS",
+      "en": "(CHEER)",
+      "page": 25
+    },
+    {
+      "id": "s1e05-0205",
+      "speaker": "SUNSTREAKER",
+      "en": "Congratulations, Chip! You saved the day! You're a hero!",
+      "page": 25
+    },
+    {
+      "id": "s1e05-0206",
+      "speaker": "CHIP CHASE",
+      "en": "I am? I did? Really?",
+      "page": 26,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e05-0207",
+      "speaker": "SPIKE",
+      "en": "You sure did.",
+      "page": 26
+    },
+    {
+      "id": "s1e05-0208",
+      "speaker": "BUMBLEBEE",
+      "en": "You may not be an Autobot, but when you rolled for broke back there, you sure could have fooled me!",
+      "page": 26
+    },
+    {
+      "id": "s1e05-0209",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We're proud to have you as our friend!",
+      "page": 26,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e05-0210",
+      "speaker": "MEGATRON",
+      "en": "One small boy came between me and mastery of the universe! But soon, revenge and victory will be mine!!!",
+      "page": 26
+    }
+  ],
+  "contentReview": {
+    "progressMigrations": [
+      {
+        "tag": "s1e05-remove-duplicated-script-pages-v1",
+        "mappings": [
+          {
+            "from": "s1e05-0001",
+            "to": "s1e05-0011"
+          },
+          {
+            "from": "s1e05-0002",
+            "to": "s1e05-0012"
+          },
+          {
+            "from": "s1e05-0003",
+            "to": "s1e05-0013"
+          },
+          {
+            "from": "s1e05-0004",
+            "to": "s1e05-0014"
+          },
+          {
+            "from": "s1e05-0005",
+            "to": "s1e05-0015"
+          },
+          {
+            "from": "s1e05-0006",
+            "to": "s1e05-0016"
+          },
+          {
+            "from": "s1e05-0007",
+            "to": "s1e05-0017"
+          },
+          {
+            "from": "s1e05-0008",
+            "to": "s1e05-0018"
+          },
+          {
+            "from": "s1e05-0009",
+            "to": "s1e05-0019"
+          },
+          {
+            "from": "s1e05-0010",
+            "to": "s1e05-0021"
+          },
+          {
+            "from": "s1e05-0122",
+            "to": "s1e05-0115"
+          },
+          {
+            "from": "s1e05-0123",
+            "to": "s1e05-0116"
+          },
+          {
+            "from": "s1e05-0124",
+            "to": "s1e05-0117"
+          },
+          {
+            "from": "s1e05-0125",
+            "to": "s1e05-0118"
+          },
+          {
+            "from": "s1e05-0126",
+            "to": "s1e05-0119"
+          },
+          {
+            "from": "s1e05-0127",
+            "to": "s1e05-0120"
+          },
+          {
+            "from": "s1e05-0128",
+            "to": "s1e05-0121"
+          },
+          {
+            "from": "s1e05-0170",
+            "to": "s1e05-0162"
+          },
+          {
+            "from": "s1e05-0171",
+            "to": "s1e05-0163"
+          },
+          {
+            "from": "s1e05-0172",
+            "to": "s1e05-0164"
+          },
+          {
+            "from": "s1e05-0173",
+            "to": "s1e05-0165"
+          },
+          {
+            "from": "s1e05-0174",
+            "to": "s1e05-0166"
+          },
+          {
+            "from": "s1e05-0175",
+            "to": "s1e05-0167"
+          },
+          {
+            "from": "s1e05-0176",
+            "to": "s1e05-0168"
+          },
+          {
+            "from": "s1e05-0177",
+            "to": "s1e05-0169"
+          }
+        ]
+      },
+      {
+        "tag": "s1e05-recheck-20261215",
+        "mappings": [
+          {
+            "from": "s1e05-0055",
+            "to": "s1e05-0211",
+            "copy": true
+          }
+        ]
+      }
+    ],
+    "date": "2026-12-15",
+    "version": 1,
+    "scope": "All Dialogue PDF pages visually checked against English, speaker, scene order and Chinese learning references; ambiguous/missing portions cross-checked with corresponding Full Script. No animation/audio comparison.",
+    "englishCorrections": [
+      {
+        "id": "s1e05-0013",
+        "field": "en",
+        "before": "Who needs Megatron! (VO) The earth - energy shall be ours, Soundwave (VO) «.e-prepare the Energon Cubes!",
+        "after": "Who needs Megatron! (VO) The Earth energy shall be ours, Soundwave. (VO) ...Prepare the Energon cubes!"
+      },
+      {
+        "id": "s1e05-0014",
+        "field": "en",
+        "before": "Conflict zone up ahead! Autobots, roll!",
+        "after": "Conflict zone up ahead! Autobots, roll!"
+      },
+      {
+        "id": "s1e05-0017",
+        "field": "en",
+        "before": "Can the chat and start kicking pig-iron!",
+        "after": "Cut the chatter and start kicking pig iron!"
+      },
+      {
+        "id": "s1e05-0018",
+        "field": "en",
+        "before": "One bash coming up!",
+        "after": "One bash coming up!"
+      },
+      {
+        "id": "s1e05-0020",
+        "field": "en",
+        "before": "Out",
+        "after": "(grunt)"
+      },
+      {
+        "id": "s1e05-0021",
+        "field": "en",
+        "before": "Okay, little buddy... ++-you feel tough enough another go round?",
+        "after": "Okay, little buddy...you feel tough enough for another go-round?"
+      },
+      {
+        "id": "s1e05-0027",
+        "field": "en",
+        "before": "(YELL) CLIFFJUMPER ~ ABOVE YOU!",
+        "after": "(yell) Cliffjumper – above you!"
+      },
+      {
+        "id": "s1e05-0029",
+        "field": "en",
+        "before": "Try picking on a mechanism your own size.",
+        "after": "Try picking on a mechanism your own size."
+      },
+      {
+        "id": "s1e05-0035",
+        "field": "en",
+        "before": "Transform you fool! Now!",
+        "after": "Transform, you fool! Now!"
+      },
+      {
+        "id": "s1e05-0036",
+        "field": "en",
+        "before": "Bluestreak! Prowl! Follow them- But don't bite off more than you can shred,",
+        "after": "Bluestreak! Prowl! Follow them – but don't bite off more than you can chew!"
+      },
+      {
+        "id": "s1e05-0037",
+        "field": "en",
+        "before": "Who, me? Come on, Prowl. Autobots, roll!",
+        "after": "Who, me? Come on, Prowl. Autobots, roll!"
+      },
+      {
+        "id": "s1e05-0041",
+        "field": "en",
+        "before": "(VO) Starscream, Thundercracker. two look like Optimus Prime ran you thru... -e.a laser-powered trash compactor!",
+        "after": "(VO) Starscream, Thundercracker. You two look like Optimus Prime ran you through a laser-powered trash compactor!"
+      },
+      {
+        "id": "s1e05-0043",
+        "field": "en",
+        "before": "Don't sound so pleased Now pay attention! We will attack the laboratory as planned!.",
+        "after": "Don't sound so pleased. Now pay attention! We will attack the laboratory as planned!"
+      },
+      {
+        "id": "s1e05-0044",
+        "field": "en",
+        "before": "(CONT) (VO-CONT) The anti-matter formula will give us the key to ultimate power.",
+        "after": "(CONT) (VO-CONT) The antimatter formula will give us the key to ultimate power."
+      },
+      {
+        "id": "s1e05-0046",
+        "field": "en",
+        "before": "Leadership my sine function! I£ we don't get parts to repair ourselves, we'll conk out before we get your precious formula!",
+        "after": "Leadership, my sine function! If we don't get parts to repair ourselves, we'll conk out before we get your precious formula!"
+      },
+      {
+        "id": "s1e05-0054",
+        "field": "en",
+        "before": "Wow! I've never met an autobot before! I don't know who left this here... «--bDut I dout that they'll mind if I take one picture!! Okay with you?",
+        "after": "Wow! I've never met an Autobot before! I don't know who left this here...but I doubt they'll mind if I take one picture! Okay with you?"
+      },
+      {
+        "id": "s1e05-0057",
+        "field": "en",
+        "before": "(S) There! That was the last bit of info I needed! Stealing the anti-matter formula is gonna be a piece of oil-cake!",
+        "after": "There! That was the last bit of info I needed! Stealing the antimatter formula is gonna be a piece of oil cake!"
+      },
+      {
+        "id": "s1e05-0064",
+        "field": "en",
+        "before": "Chip, I asked you to come by for this. This diskette will let your home computer talk with old Betsy Brainiac here - anytime, day or night!",
+        "after": "Chip, I asked you to come by for this. This diskette will let your home computer talk with old Betsy Brainiac here – anytime, day or night!"
+      },
+      {
+        "id": "s1e05-0067",
+        "field": "en",
+        "before": "Hey! That's no bird! It's.. ---Laserbeak!",
+        "after": "Hey! That's no bird! It's...Laserbeak!"
+      },
+      {
+        "id": "s1e05-0074",
+        "field": "en",
+        "before": "He sure can't manifold mouth!",
+        "after": "He sure can't manifold-mouth!"
+      },
+      {
+        "id": "s1e05-0077",
+        "field": "en",
+        "before": "You don't have Prime and Braown to bail you out this time!",
+        "after": "You don't have Prime and Brawn to bail you out this time!"
+      },
+      {
+        "id": "s1e05-0079",
+        "field": "en",
+        "before": "Say goodbye to your terminals Autobots!",
+        "after": "Say goodbye to your terminals, Autobots!"
+      },
+      {
+        "id": "s1e05-0080",
+        "field": "en",
+        "before": "maybe we should have gone to help Prime after all!",
+        "after": "Maybe we should have gone to help Prime after all!"
+      },
+      {
+        "id": "s1e05-0081",
+        "field": "en",
+        "before": "Fire!",
+        "after": "Fire!"
+      },
+      {
+        "id": "s1e05-0083",
+        "field": "en",
+        "before": "(VO) Unlimited energy --is almost mine! (evil",
+        "after": "(VO) Unlimited energy is almost mine! (evil laugh)"
+      },
+      {
+        "id": "s1e05-0084",
+        "field": "en",
+        "before": "terrified scream) Oh no!",
+        "after": "(terrified scream) Oh, no!"
+      },
+      {
+        "id": "s1e05-0085",
+        "field": "en",
+        "before": "No. If they hear us coming --they'll destroy the anti-matter formula. This way, we'll grab it '-before they know what hit them!",
+        "after": "No. If they hear us coming, they'll destroy the antimatter formula. This way, we'll grab it before they know what hit them!"
+      },
+      {
+        "id": "s1e05-0090",
+        "field": "en",
+        "before": "He lies! He uploaded the formula to someone... «I don't know who...But I soon will! ...Let this human go. We seek another.",
+        "after": "He lies! He uploaded the formula to someone...I don't know who...but I soon will! Let this human go. We seek another."
+      },
+      {
+        "id": "s1e05-0091",
+        "field": "en",
+        "before": "Oh wow! Doctor Alcazar sent me the anti- matter formula! I've got to keep it safe,",
+        "after": "Oh, wow! Dr. Alcazar sent me the antimatter formula! I've got to keep it safe."
+      },
+      {
+        "id": "s1e05-0096",
+        "field": "en",
+        "before": "---my battle computer is down I'm helpless",
+        "after": "My battle computer is down. I am helpless!"
+      },
+      {
+        "id": "s1e05-0098",
+        "field": "en",
+        "before": "No. I-must link up with another on- line computer-- --searching, searching This is Autobot Prowl calling. I need help badly! Please acknowledge! My battle computer is down. Do you read me?",
+        "after": "No. I must link up with another online computer...searching, searching. This is Autobot Prowl calling. I need help badly! Please acknowledge! My battle computer is down. Do you read me?"
+      },
+      {
+        "id": "s1e05-0099",
+        "field": "en",
+        "before": "An Autobot (Cont - into mike) Prowl This is Chip Chase! Don't worry ---I'm assuming control now!",
+        "after": "An Autobot! (CONT, into mike) Prowl, this is Chip Chase! Don't worry – I'm assuming control now!"
+      },
+      {
+        "id": "s1e05-0100",
+        "field": "en",
+        "before": "You had me execute a fantastic move Chip! You think. (VO- computer synthesized) just like a regular mainframe!",
+        "after": "You had me execute a fantastic move, Chip! You think like a regular mainframe! (VO, computer synthesized)"
+      },
+      {
+        "id": "s1e05-0108",
+        "field": "en",
+        "before": "(an axe to grind) And I wouldn't surprised if it's the same computer that helped Prowl clobber us!",
+        "after": "(with an axe to grind) And I wouldn't be surprised if it's the same computer that helped Prowl clobber us!"
+      },
+      {
+        "id": "s1e05-0112",
+        "field": "en",
+        "before": "Oh, no! Decepticons! I've memorized the formula... ».SO once I rip this up there's no way the Decepticons can learn ---to make anti-matter! (bravely) You're too late, Ravage! The information's already been destroyed!",
+        "after": "Oh, no! Decepticons! I've memorized the formula, so once I rip this up, there's no way the Decepticons can learn to make antimatter! (bravely) You're too late, Ravage! The information's already been destroyed!"
+      },
+      {
+        "id": "s1e05-0116",
+        "field": "en",
+        "before": "And if you try anything stupid, your little friend is doomed!",
+        "after": "And if you try anything stupid, your little friend is doomed!"
+      },
+      {
+        "id": "s1e05-0120",
+        "field": "en",
+        "before": "Who's deserting! We're just following Rumble's advice +»not to do anything stupid Autobots, transform for action! Now here's my plan!",
+        "after": "Who's deserting? We're just following Rumble's advice not to do anything stupid. Autobots, transform for action! Now, here's my plan!"
+      },
+      {
+        "id": "s1e05-0121",
+        "field": "en",
+        "before": "Arrogant flesh creature! Did you think you could hide the anti- Matter formula inside your primative brain?",
+        "after": "Arrogant flesh creature! Did you think you could hide the antimatter formula inside your primitive brain?"
+      },
+      {
+        "id": "s1e05-0131",
+        "field": "en",
+        "before": "gestures to Soundwave, very excited about their information) Get rid of the boy! The time has come to create anti- matter!",
+        "after": "Get rid of the boy! The time has come to create antimatter! (gestures to Soundwave)"
+      },
+      {
+        "id": "s1e05-0134",
+        "field": "en",
+        "before": "So were -- was.. --we! I...that is...me +.eand my two.. «. holographic twins!",
+        "after": "So were we! I...that is...me and my two holographic twins!"
+      },
+      {
+        "id": "s1e05-0141",
+        "field": "en",
+        "before": "Now, Soundwave. Activate the master computer! Amazing!! I have generated anti- matter! The key to our conquest of the universe!!! Bring the Energon cubes!",
+        "after": "Now, Soundwave. Activate the master computer! Amazing! I have generated antimatter, the key to our conquest of the universe! Bring the Energon cubes!"
+      },
+      {
+        "id": "s1e05-0143",
+        "field": "en",
+        "before": "Increase power to maximum potential And I thought I ordered someone to get rid of that boy!!",
+        "after": "Increase power to maximum potential! And I thought I ordered someone to get rid of that boy!"
+      },
+      {
+        "id": "s1e05-0145",
+        "field": "en",
+        "before": "Hold it right there!",
+        "after": "Hold it right there!"
+      },
+      {
+        "id": "s1e05-0147",
+        "field": "en",
+        "before": "We didi!!! We did...we did. we did...we did...etc.",
+        "after": "We did! (holographic voices)"
+      },
+      {
+        "id": "s1e05-0151",
+        "field": "en",
+        "before": "Stick it-in your optic sensor, garbage can!",
+        "after": "Stick it in your optic sensor, garbage can!"
+      },
+      {
+        "id": "s1e05-0155",
+        "field": "en",
+        "before": "Chip's safe, Prime. It's your game now! !",
+        "after": "Chip's safe, Prime. It's your game now!"
+      },
+      {
+        "id": "s1e05-0157",
+        "field": "en",
+        "before": "Autobots, roll! Come on, guys! We've got to get those anti-matter cubes before it's too late!",
+        "after": "Autobots, roll! Come on, guys! We've got to get those antimatter cubes before it's too late!"
+      },
+      {
+        "id": "s1e05-0161",
+        "field": "en",
+        "before": "(evilly gloating chuckle) The destruction of the Autobots is now at hand! Powered by anti-matter energon cubes, I will reduce them to dust molecules! There's a little project I'm working on and I think you two guys can help!",
+        "after": "(evilly gloating chuckle) The destruction of the Autobots is at hand! Powered by antimatter Energon cubes, I will reduce them to dust molecules! There's a little project I'm working on, and I think you two guys can help!"
+      },
+      {
+        "id": "s1e05-0163",
+        "field": "en",
+        "before": "Hey everybody, listen up! Teletran just picked up the Decepticons! They're on their way!",
+        "after": "Hey, everybody, listen up! Teletraan just picked up the Decepticons! They're on their way!"
+      },
+      {
+        "id": "s1e05-0165",
+        "field": "en",
+        "before": "I don't have to tell you what is ahead of us-- They've got to be stopped and we're the only ones who can do it!",
+        "after": "I don't have to tell you what lies ahead. They've got to be stopped, and we're the only ones who can do it!"
+      },
+      {
+        "id": "s1e05-0167",
+        "field": "en",
+        "before": "When we're done with 'em...",
+        "after": "When we're done with them..."
+      },
+      {
+        "id": "s1e05-0168",
+        "field": "en",
+        "before": "They're gonna wish they'd never been assembled!! All right, bro,...let's go.",
+        "after": "They're gonna wish they'd never been assembled! All right, bro...let's go."
+      },
+      {
+        "id": "s1e05-0169",
+        "field": "en",
+        "before": "Okay, big noise...let's see how tough you are! There's a little project I'm working on and I think you two guys can help!",
+        "after": "Okay, big noise...let's see how tough you are!"
+      },
+      {
+        "id": "s1e05-0180",
+        "field": "en",
+        "before": "Yos!",
+        "after": "Yes!"
+      },
+      {
+        "id": "s1e05-0181",
+        "field": "en",
+        "before": "Ouffft! irl",
+        "after": "(grunt)"
+      },
+      {
+        "id": "s1e05-0184",
+        "field": "en",
+        "before": "Thundercracker! The anti-matter! Quickly! Beware, Autobots! I am about to transform into the most powerful weapon in the universe!",
+        "after": "Thundercracker! The antimatter! Quickly! Beware, Autobots! I am about to transform into the most powerful weapon in the universe!"
+      },
+      {
+        "id": "s1e05-0185",
+        "field": "en",
+        "before": "And I am about to transform the Autobots into atomic particles! *",
+        "after": "And I am about to transform the Autobots into atomic particles!"
+      },
+      {
+        "id": "s1e05-0194",
+        "field": "en",
+        "before": "What?!!l! Skywarp, help! Get the anti-matter gun!!",
+        "after": "What?! Skywarp, help! Get the antimatter gun!"
+      },
+      {
+        "id": "s1e05-0198",
+        "field": "en",
+        "before": "Not if Wheeljack's invention works, you won't!!",
+        "after": "Not if Wheeljack's invention works, you won't!"
+      },
+      {
+        "id": "s1e05-0199",
+        "field": "en",
+        "before": "Computer over-ride accomplished New target selected.",
+        "after": "Computer override accomplished. New target selected."
+      },
+      {
+        "id": "s1e05-0201",
+        "field": "en",
+        "before": "What's going on! [I'm-not in control of my own-winches.",
+        "after": "What's going on? I'm not in control of my own winches!"
+      },
+      {
+        "id": "s1e05-0206",
+        "field": "en",
+        "before": "Iam? I did? Really?",
+        "after": "I am? I did? Really?"
+      },
+      {
+        "id": "s1e05-0208",
+        "field": "en",
+        "before": "You may not be an Autoabot, but when you rolled for broke back there, you sure could have fooled me",
+        "after": "You may not be an Autobot, but when you rolled for broke back there, you sure could have fooled me!"
+      },
+      {
+        "id": "s1e05-0049",
+        "field": "en",
+        "before": "Greetings, Laserbeak,...Rumble,",
+        "after": "Greetings, Laserbeak...Rumble."
+      },
+      {
+        "id": "s1e05-0055",
+        "field": "en",
+        "before": "My pleasure! Say cheese! BUMBLEBEE,SPIKE,GUARD Electrons!",
+        "after": "My pleasure! Say cheese! (BUMBLEBEE, SPIKE, and GUARD take the picture.) Electrons!"
+      },
+      {
+        "id": "s1e05-0109",
+        "field": "en",
+        "before": "vengefully) In that ccase, pulverizing it... ...will be... »..a pleasure!",
+        "after": "(vengefully) In that case, pulverizing it...will be a pleasure!"
+      },
+      {
+        "id": "s1e05-0115",
+        "field": "en",
+        "before": "(VO) Dr. Alcazar's lab -- 1 thought we'd nevewr get here! They've got Chip!",
+        "after": "(VO) Dr. Alcazar's lab – I thought we'd never get here! They've got Chip!"
+      },
+      {
+        "id": "s1e05-0135",
+        "field": "en",
+        "before": "Fine! Now let's begin operation Anti-Matter...and be careful!",
+        "after": "Fine! Now let's begin Operation Antimatter...and be careful!"
+      },
+      {
+        "id": "s1e05-0203",
+        "field": "en",
+        "before": "Skywarp, you fool! Teletran has overridden your reflexes! And, my anti-matter's reaching ignition temperaturel!! I've got to get rid of it before it destroys me! We've been cheated of our victory. Decepticons, retreat!",
+        "after": "Skywarp, you fool! Teletraan has overridden your reflexes! My antimatter is reaching ignition temperature! I've got to get rid of it before it destroys me! We've been cheated of our victory. Decepticons, retreat!"
+      }
+    ],
+    "recheck20261215": {
+      "date": "2026-12-15",
+      "changes": [
+        "s1e05-0017",
+        "s1e05-0036",
+        "s1e05-0055",
+        "s1e05-0211",
+        "s1e05-0074",
+        "s1e05-0147",
+        "s1e05-0151",
+        "s1e05-0152",
+        "s1e05-0161",
+        "s1e05-0168",
+        "s1e05-0212",
+        "s1e05-0213",
+        "s1e05-0214",
+        "s1e05-0215",
+        "s1e05-0216",
+        "s1e05-0217",
+        "s1e05-0218",
+        "s1e05-0219",
+        "s1e05-0220",
+        "s1e05-0221",
+        "s1e05-0222",
+        "s1e05-0198",
+        "s1e05-0167",
+        "s1e05-0107",
+        "s1e05-0223",
+        "s1e05-0224",
+        "s1e05-0225",
+        "s1e05-0226",
+        "s1e05-0227",
+        "s1e05-0228",
+        "s1e05-0229",
+        "s1e05-0230",
+        "s1e05-0231",
+        "s1e05-0232",
+        "s1e05-0233",
+        "s1e05-0234",
+        "s1e05-0235"
+      ],
+      "evidence": "review/recheck-20261215-changes.json",
+      "finalized": true
+    },
+    "status": "reviewed-reference"
+  }
+}

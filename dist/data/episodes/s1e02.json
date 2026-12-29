@@ -1,0 +1,1338 @@
+{
+  "id": "s1e02",
+  "number": 2,
+  "title": "More Than Meets The Eye, part 2",
+  "lines": 192,
+  "pages": 10,
+  "file": "data/episodes/s1e02.json",
+  "source": "02 More Than Meets The Eye, part 2 (Mini-Series – DAY 2) - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "02 More Than Meets The Eye, part 2 (Mini-Series – DAY 2) - Dialogue script.pdf",
+      "bytes": 2187113,
+      "sha256": "d5c947ce01a3c346d75fb7c2fd42bca076e259ce5361313613c6f5491e8247f8",
+      "role": "dialogue"
+    },
+    {
+      "filename": "01 More Than Meets The Eye, part 1 (Mini-Series – DAY 1) - Full Script.pdf",
+      "bytes": 45412455,
+      "sha256": "be8e108de96db914c109373af65b7ed370616e233d12d76232df3fe7357a8519",
+      "role": "full-script-reference"
+    }
+  ],
+  "extraction": "native-text",
+  "dialogue": [
+    {
+      "id": "s1e02-0001",
+      "speaker": "NARRATOR",
+      "en": "In search of precious energy, the Autobots venture forth into outer space. But the evil Decepticons attack them! Four million years later, the Autobots and Decepticons are re-activated. The Decepticons convert oil into Energon cubes and leave workers and their Autobot rescuers trapped....As we begin the second episode of the Transformers.",
+      "page": 2
+    },
+    {
+      "id": "s1e02-0002",
+      "speaker": "HUFFER",
+      "en": "My arm! It's jammed in here! I can't get it out!",
+      "page": 2,
+      "sourceEn": "y arm! It's jammed in here! I can't get it out!"
+    },
+    {
+      "id": "s1e02-0003",
+      "speaker": "BRAWN",
+      "en": "I'll get you loose, Huffer – don't panic.",
+      "page": 2
+    },
+    {
+      "id": "s1e02-0004",
+      "speaker": "HUFFER",
+      "en": "There are two things I really hate, Brawn.",
+      "page": 2,
+      "sourceEn": "There's too things I really hate, Brawn."
+    },
+    {
+      "id": "s1e02-0005",
+      "speaker": "BRAWN",
+      "en": "What are they?",
+      "page": 2
+    },
+    {
+      "id": "s1e02-0006",
+      "speaker": "HUFFER",
+      "en": "Fire and water.",
+      "page": 2
+    },
+    {
+      "id": "s1e02-0007",
+      "speaker": "BRAWN",
+      "en": "Great. You're in the right place. There!",
+      "page": 2
+    },
+    {
+      "id": "s1e02-0008",
+      "speaker": "HUFFER",
+      "en": "Thanks, Brawn. Let's take off!",
+      "page": 2
+    },
+    {
+      "id": "s1e02-0009",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Trailbreaker!",
+      "page": 2,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0010",
+      "speaker": "TRAILBREAKER",
+      "en": "Here, Prime!",
+      "page": 2
+    },
+    {
+      "id": "s1e02-0011",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Activate your force shield and take a shot at that fire!",
+      "page": 2,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0012",
+      "speaker": "WHEELJACK",
+      "en": "I'll give him a hand.",
+      "page": 2
+    },
+    {
+      "id": "s1e02-0013",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(straining) Almost have it...there!",
+      "page": 2,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0014",
+      "speaker": "JAZZ",
+      "en": "Catch.",
+      "page": 2
+    },
+    {
+      "id": "s1e02-0015",
+      "speaker": "SPARKPLUG",
+      "en": "I don't know who you are...but you saved our lives.",
+      "page": 2
+    },
+    {
+      "id": "s1e02-0016",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We're Autobots – we're from Cybertron, a planet far from earth.",
+      "page": 2,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0017",
+      "speaker": "SPIKE",
+      "en": "Another Planet! That's awesome!",
+      "page": 2
+    },
+    {
+      "id": "s1e02-0018",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Those who tried to harm you are called Decepticons...we must stop them before they destroy your world!",
+      "page": 2,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0019",
+      "speaker": "SPIKE",
+      "en": "Can we help?",
+      "page": 2
+    },
+    {
+      "id": "s1e02-0020",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We are the only ones who can stop the Decepticons.",
+      "page": 2,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0021",
+      "speaker": "SPARKPLUG",
+      "en": "But my son Spike and I know more about Earth than you do!",
+      "page": 2
+    },
+    {
+      "id": "s1e02-0022",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hmmm...Maybe you can help us.",
+      "page": 2,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0023",
+      "speaker": "SPIKE",
+      "en": "The Autobots are a highly advanced form of robot. I don't really know if they're from the past or the future – but they can think – and have real feelings... I can't believe this is happening to me. Huh, wonder who left this here? Hey, tell me more about Cybertron.",
+      "page": 3,
+      "sourceEn": "The Autobots are highly advanced form of robot. I don't really know if they're from the past or the future – but they can think – and have real feelings... I can't believe this is happening to me. Huh, wonder who left this here? Hey, tell me more about Cybertron."
+    },
+    {
+      "id": "s1e02-0024",
+      "speaker": "TRAILBREAKER",
+      "en": "What would you like to know?",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0025",
+      "speaker": "SPIKE",
+      "en": "For one thing, why do you transform into cars and things?",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0026",
+      "speaker": "TRAILBREAKER",
+      "en": "Simple. Disguise! Besides, it sure beats walking.",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0027",
+      "speaker": "SPIKE",
+      "en": "Yeh but... how do you do it?",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0028",
+      "speaker": "TRAILBREAKER",
+      "en": "Spike here wants to know how we transform, Hound.",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0029",
+      "speaker": "HOUND",
+      "en": "Easy...like this!",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0030",
+      "speaker": "SPIKE",
+      "en": "Incredible!",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0031",
+      "speaker": "HOUND",
+      "en": "Now, watch this!",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0032",
+      "speaker": "SPIKE",
+      "en": "Who's he?",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0033",
+      "speaker": "TRAILBREAKER",
+      "en": "Nobody. He doesn't really exist, Spike. It's a hologram.",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0034",
+      "speaker": "SPIKE",
+      "en": "What other tricks can you do?",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0035",
+      "speaker": "MIRAGE",
+      "en": "Try this one, Spike... Now you see me... now you don't.",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0036",
+      "speaker": "SPIKE",
+      "en": "Hey, where'd Mirage go?",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0037",
+      "speaker": "MIRAGE",
+      "en": "Over here.",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0038",
+      "speaker": "SPIKE",
+      "en": "Disappearing! That's the best disguise of all.",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0039",
+      "speaker": "HOUND",
+      "en": "Hop in, Spike. I'm gonna take you for the ride of your life. Belt up, and hang on.",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0040",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage...enter Teletraan one.. acquire knowledge of Earth's resources.",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0041",
+      "speaker": "HOUND",
+      "en": "Sure is pretty out here, Spike. Earth must be a nice place to live.",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0042",
+      "speaker": "SPIKE",
+      "en": "It's okay, but tell me about Cybertron.",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0043",
+      "speaker": "HOUND",
+      "en": "Before the war with the Decepticons, it was quiet and peaceful.",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0044",
+      "speaker": "SPIKE",
+      "en": "You miss it?",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0045",
+      "speaker": "HOUND",
+      "en": "Sometimes. Hold tight!",
+      "page": 3
+    },
+    {
+      "id": "s1e02-0046",
+      "speaker": "SPIKE",
+      "en": "Hey! What's going on here? Who...who are you?",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0047",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage! Eject...eject!!",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0048",
+      "speaker": "OPTIMUS PRIME",
+      "en": "A Decepticon! Get him!",
+      "page": 4,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0049",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage!",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0050",
+      "speaker": "PROWL",
+      "en": "There he is! Get him! Fire!",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0051",
+      "speaker": "GEARS",
+      "en": "It's too dark!",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0052",
+      "speaker": "HOUND",
+      "en": "Can't see him.",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0053",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Gears! Activate your infra-red!",
+      "page": 4,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0054",
+      "speaker": "GEARS",
+      "en": "There he is!",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0055",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Fire the net!!  We got him!!",
+      "page": 4,
+      "sourceSpeaker": "PRIME",
+      "previousEn": "Fire the net!! We got him!! ELECTRONIC Sherman Dam is the largest in the Western"
+    },
+    {
+      "id": "s1e02-0056",
+      "speaker": "ELECTRONIC VOICE",
+      "en": "Sherman Dam is the largest in the Western Hemisphere.  The hydro electric power plant has a capacity of one million seven hundred fifty thousand kilowatts.",
+      "page": 4,
+      "previousEn": "Hemisphere. The hydro electric power plant has a capacity of one million seven hundred fifty thousand kilowatts.",
+      "previousSpeaker": "VOICE",
+      "sourceSpeaker": "ELECTRONIC VOICE"
+    },
+    {
+      "id": "s1e02-0057",
+      "speaker": "MEGATRON",
+      "en": "Good work, Soundwave.",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0058",
+      "speaker": "STARSCREAM",
+      "en": "But that's not enough electrical power to make the Energon cubes.",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0059",
+      "speaker": "MEGATRON",
+      "en": "Your knowledge is only over-shadowed by your stupidity, Starscream. We are going to create a tidal wave. One that will send enough power surging through that dam to make all the energon cubes we need.",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0060",
+      "speaker": "MEGATRON",
+      "en": "We attack the dam at sunrise! Soundwave, dispatch Rumble!",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0061",
+      "speaker": "SOUNDWAVE",
+      "en": "Rumble, activate pile drivers. Operation Tidal Wave.",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0062",
+      "speaker": "MEGATRON",
+      "en": "It's working...excellent. (beat) Decepticons! To the power plant!",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0063",
+      "speaker": "WORKER #1",
+      "en": "Hey, Ed! Look at this gauge!",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0064",
+      "speaker": "WORKER #2",
+      "en": "It's going crazy!",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0065",
+      "speaker": "WORKER #1",
+      "en": "Somethin' must be wrong!",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0066",
+      "speaker": "WORKER #3",
+      "en": "The river's rising! Man your emergency stations!!",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0067",
+      "speaker": "SPIKE",
+      "en": "There's some sort of trouble at Sherman Dam. Yeah, a tidal wave! The power output's ten times normal!!",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0068",
+      "speaker": "JAZZ",
+      "en": "Could be the Decepticons, all right. I'll tell Prime.",
+      "page": 4
+    },
+    {
+      "id": "s1e02-0069",
+      "speaker": "MEGATRON",
+      "en": "I am Megatron... Leader of the Decepticons! You will do exactly as I say!",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0070",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots! Accelerate!",
+      "page": 5,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0071",
+      "speaker": "MEGATRON",
+      "en": "Starscream; Prepare the null ray!",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0072",
+      "speaker": "WORKER #1",
+      "en": "We gotta get outta here! She's gonna blow!! I tell ya, it's gonna blow! This whole place is gonna go sky high!",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0073",
+      "speaker": "MEGATRON",
+      "en": "Perfect! The electrical output is at its peak! Exactly where I want it! Starscream! Activate Null Ray! Soundwave! Prepare the energon cubes! Quickly, quickly!",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0074",
+      "speaker": "PROWL",
+      "en": "You uh, think the Decepticons did this?",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0075",
+      "speaker": "MEGATRON",
+      "en": "You're too late, Prime!",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0076",
+      "speaker": "OPTIMUS PRIME",
+      "en": "There's your answer, Prowl...Autobots! To the air!",
+      "page": 5,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0077",
+      "speaker": "SPIKE",
+      "en": "Looks like the heart of the Tidal Wave right here!",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0078",
+      "speaker": "HOUND",
+      "en": "Only one way to find out!",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0079",
+      "speaker": "SPIKE",
+      "en": "Be careful Hound!",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0080",
+      "speaker": "BUMBLEBEE",
+      "en": "Ironhide, we gotta stop that water.",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0081",
+      "speaker": "IRONHIDE",
+      "en": "Stop talkin', tighten your shock absorbers and get in! We're gonna make a new river!",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0082",
+      "speaker": "BUMBLEBEE",
+      "en": "Let's go!",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0083",
+      "speaker": "PEOPLE",
+      "en": "(Cheers of appreciation) \"Hey great!\" \"Oh thanks, you did it!\" Thanks, neighbors!",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0084",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots! To the power plant!",
+      "page": 5,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0085",
+      "speaker": "MEGATRON",
+      "en": "Gather the energon cubes! Return to base!",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0086",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Stick it in neutral, Megatron! You're not going anywhere!",
+      "page": 5,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0087",
+      "speaker": "MEGATRON",
+      "en": "Try and stop me, Prime!",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0088",
+      "speaker": "SPARKPLUG",
+      "en": "Hurry! Follow me!",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0089",
+      "speaker": "CLIFFJUMPER",
+      "en": "For someone who doesn't like to fight, you're not bad, Mirage.",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0090",
+      "speaker": "MEGATRON",
+      "en": "It's a long way down, Prime. Any last words?",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0091",
+      "speaker": "OPTIMUS PRIME",
+      "en": "None you'd want to hear, Megatron.",
+      "page": 5,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0092",
+      "speaker": "MEGATRON",
+      "en": "Nothing can stop me now... Not even you!",
+      "page": 5
+    },
+    {
+      "id": "s1e02-0093",
+      "speaker": "STARSCREAM",
+      "en": "So long, Autobots! Here's one Starscream's been savin' for you!",
+      "page": 6
+    },
+    {
+      "id": "s1e02-0094",
+      "speaker": "MEGATRON",
+      "en": "You fool, Starscream! Help save the energon cubes...get them out of here!",
+      "page": 6
+    },
+    {
+      "id": "s1e02-0095",
+      "speaker": "STARSCREAM",
+      "en": "Follow me!",
+      "page": 6
+    },
+    {
+      "id": "s1e02-0096",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You destroy everything you touch, Megatron.",
+      "page": 6,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0097",
+      "speaker": "MEGATRON",
+      "en": "Because everything I touch is food for my hunger...my hunger for power!",
+      "page": 6
+    },
+    {
+      "id": "s1e02-0098",
+      "speaker": "OPTIMUS PRIME",
+      "en": "No! I'm going to end your hunger once and for all!",
+      "page": 6,
+      "sourceSpeaker": "PRIME",
+      "sourceEn": "No! I'm going to end you Hunger once and for all!"
+    },
+    {
+      "id": "s1e02-0099",
+      "speaker": "MEGATRON",
+      "en": "Almost, Prime – but almost doesn't get the job done! You can't stop me!",
+      "page": 6
+    },
+    {
+      "id": "s1e02-0100",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You're old Megatron..yesterday's model, ready for the scrap heap!",
+      "page": 6,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0101",
+      "speaker": "MEGATRON",
+      "en": "We'll see who's ready for the scrapheap!",
+      "page": 6
+    },
+    {
+      "id": "s1e02-0102",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Junk! That's what you are! Junk!",
+      "page": 6,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0103",
+      "speaker": "MEGATRON",
+      "en": "Silence! (laugh) When I'm through with you, Prime, there won't be enough pieces to sweep up!",
+      "page": 6
+    },
+    {
+      "id": "s1e02-0104",
+      "speaker": "SPIKE",
+      "en": "Hound? Hound? You alright down there? Hey! Where's Hound? Help! Help!",
+      "page": 6
+    },
+    {
+      "id": "s1e02-0105",
+      "speaker": "MEGATRON",
+      "en": "Who's the scrap metal now, Prime? You'll never stop me! (laugh maniacally)",
+      "page": 6
+    },
+    {
+      "id": "s1e02-0106",
+      "speaker": "JAZZ",
+      "en": "Prime! Use this for an emergency brake! Hy-draulic, Prime! You did it!",
+      "page": 6
+    },
+    {
+      "id": "s1e02-0107",
+      "speaker": "SPIKE",
+      "en": "Hound? Are you down there? (coughing and sputtering)",
+      "page": 6
+    },
+    {
+      "id": "s1e02-0108",
+      "speaker": "HOUND",
+      "en": "Easy, Spike – you almost flooded your engine!",
+      "page": 6
+    },
+    {
+      "id": "s1e02-0109",
+      "speaker": "SPIKE",
+      "en": "Thanks, Hound. You saved my –",
+      "page": 6
+    },
+    {
+      "id": "s1e02-0110",
+      "speaker": "HOUND",
+      "en": "We're even – Okay?",
+      "page": 6
+    },
+    {
+      "id": "s1e02-0111",
+      "speaker": "SPIKE",
+      "en": "Okay.",
+      "page": 6,
+      "previousEn": "Okay. Mirage: Maybe we should repair our ship and go back to Cybertron and forget about the Decepticons."
+    },
+    {
+      "id": "s1e02-0192",
+      "speaker": "MIRAGE",
+      "sourceSpeaker": "Mirage",
+      "en": "Maybe we should repair our ship and go back to Cybertron and forget about the Decepticons.",
+      "page": 6,
+      "recoveredFrom": "s1e02-0111"
+    },
+    {
+      "id": "s1e02-0112",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We can't do that Mirage. If Megatron succeeds here, he'll be impossible to beat on Cybertron.",
+      "page": 6,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0113",
+      "speaker": "HUFFER",
+      "en": "But we're not fighters like they are, Prime!",
+      "page": 6
+    },
+    {
+      "id": "s1e02-0114",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We must have courage Huffer...we can't ignore the danger....we must conquer it!",
+      "page": 7,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0115",
+      "speaker": "SOUNDWAVE",
+      "en": "Space cruiser nearly complete.",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0116",
+      "speaker": "MEGATRON",
+      "en": "And the energon cubes!",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0117",
+      "speaker": "SOUNDWAVE",
+      "en": "Three thousand astroliters more required.",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0118",
+      "speaker": "MEGATRON",
+      "en": "We need one more source of energy Soundwave.",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0119",
+      "speaker": "SOUNDWAVE",
+      "en": "The ruby crystals of Burma!",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0120",
+      "speaker": "MEGATRON",
+      "en": "Right. They're the richest source of energy on the face of the earth. I can almost see those ruby crystals now! What was that?",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0121",
+      "speaker": "MEGATRON",
+      "en": "(furious) Starscream! What in the universe are you doing?",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0122",
+      "speaker": "STARSCREAM",
+      "en": "Testing the energon cubes! They work!",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0123",
+      "speaker": "MEGATRON",
+      "en": "Of course they work!",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0124",
+      "speaker": "STARSCREAM",
+      "en": "(arrogant) You didn't know. You never tested them...I proved it!",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0125",
+      "speaker": "MEGATRON",
+      "en": "(furious) You only proved your defective mentality! Now we need two strikes before we'll have enough energy to return to Cybertron!",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0126",
+      "speaker": "STARSCREAM",
+      "en": "What's the difference. There's plenty here for us.",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0127",
+      "speaker": "MEGATRON",
+      "en": "The difference is time you fool. You've set us back!",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0128",
+      "speaker": "SOUNDWAVE",
+      "en": "Rocket fuel is another highly concentrated form of energy.",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0129",
+      "speaker": "MEGATRON",
+      "en": "Despite your stupidity, Starscream...our mission will succeed. First we strike the Burma Crystal mines...And then we'll locate the rocket fuel we need!",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0130",
+      "speaker": "SPARKPLUG",
+      "en": "That's what we've been waiting to hear..Let's radio Prime!",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0131",
+      "speaker": "STARSCREAM",
+      "en": "Don't push me Megatron! My desire for power is as great as yours!",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0132",
+      "speaker": "MEGATRON",
+      "en": "Power flows to the one who knows how – Desire alone is not enough!",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0133",
+      "speaker": "STARSCREAM",
+      "en": "Time makes all things possible... I can wait...",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0134",
+      "speaker": "MEGATRON",
+      "en": "(brusque) Assemble the Strike Force!",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0135",
+      "speaker": "SOUNDWAVE",
+      "en": "Strike Force assembled!",
+      "page": 7
+    },
+    {
+      "id": "s1e02-0136",
+      "speaker": "MEGATRON",
+      "en": "Scramble!! To the crystal mines!",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0137",
+      "speaker": "SPARKPLUG",
+      "en": "You know something? I like bein' a spy a lot better than workin' the oil rigs!",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0138",
+      "speaker": "SPIKE",
+      "en": "Look, Dad! No hands!",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0139",
+      "speaker": "TRAILBREAKER",
+      "en": "Big deal! I'm driving!",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0140",
+      "speaker": "SPARKPLUG",
+      "en": "Uh oh, I think we got company.",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0141",
+      "speaker": "SPIKE",
+      "en": "Can't you go any faster, Trailbreaker?",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0142",
+      "speaker": "TRAILBREAKER",
+      "en": "Sorry, this is it. I'm not built for speed.",
+      "page": 8,
+      "sourceEn": "Sorry, this is it? I'm not built for speed."
+    },
+    {
+      "id": "s1e02-0143",
+      "speaker": "SPARKPLUG",
+      "en": "We're gonna need a hand, then!",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0144",
+      "speaker": "TRAILBREAKER",
+      "en": "Radio home base!",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0145",
+      "speaker": "SPARKPLUG",
+      "en": "Sparkplug to Autobots. We're being attacked by Decepticons! Send help!",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0146",
+      "speaker": "SPIKE",
+      "en": "Hurry!",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0147",
+      "speaker": "TRAILBREAKER",
+      "en": "I may not be fast but I'm tough! It's Sunstreaker and Sideswipe!",
+      "page": 8,
+      "sourceEn": "I may bot be fast but I'm tuff! It's Sunstreaker and Sideswipe!"
+    },
+    {
+      "id": "s1e02-0148",
+      "speaker": "SUNSTREAKER",
+      "en": "Hey! That's a new paint job!!",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0149",
+      "speaker": "SPIKE",
+      "en": "Man, that's hot!",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0150",
+      "speaker": "DECEPTICON #1",
+      "en": "I'm heading in for repairs!",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0151",
+      "speaker": "DECEPTICON #2",
+      "en": "I'll shadow you back.",
+      "page": 8,
+      "sourceEn": "I'll shadow your back."
+    },
+    {
+      "id": "s1e02-0152",
+      "speaker": "TRAILBREAKER",
+      "en": "Thanks for your help brothers!",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0153",
+      "speaker": "SUNSTREAKER",
+      "en": "What about my paint?",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0154",
+      "speaker": "SIDESWIPE",
+      "en": "Don't worry. Nobody'll notice. Just make left turns... (laugh)",
+      "page": 8,
+      "sourceSpeaker": "SIDESWIPER"
+    },
+    {
+      "id": "s1e02-0155",
+      "speaker": "STARSCREAM",
+      "en": "Let's go! Hurry up! Get this car loaded! Faster!",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0156",
+      "speaker": "MEGATRON",
+      "en": "Ahh! This place is magnificent! Unbelievable!",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0157",
+      "speaker": "SOUNDWAVE",
+      "en": "Enough here to power the entire planet of Cybertron.",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0158",
+      "speaker": "MEGATRON",
+      "en": "Exactly! I will build the ultimate weapon to defeat the Autobots, to control the planet, to conquer the universe! (maniacal laughter)",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0159",
+      "speaker": "OPTIMUS PRIME",
+      "en": "There they are!",
+      "page": 8,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0160",
+      "speaker": "JAZZ",
+      "en": "Megatron and the other Decepticons must be inside the mine.",
+      "page": 8
+    },
+    {
+      "id": "s1e02-0161",
+      "speaker": "IRONHIDE",
+      "en": "Let's blast their tail rudders outta there!",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0162",
+      "speaker": "WHEELJACK",
+      "en": "We've got just the trick to do it with too..there's enough explosive in here to bury them forever!",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0163",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Not so fast Wheeljack. We know they're in there, but we don't know where.",
+      "page": 9,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0164",
+      "speaker": "SPARKPLUG",
+      "en": "I'll go. I've worked these mines. I know my way around.",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0165",
+      "speaker": "BUMBLEBEE",
+      "en": "And since I'm the smallest – I have the best chance of getting through. I'll stick that bomb right under their nose gear. Hop in, Sparkplug.",
+      "page": 9,
+      "sourceEn": "And since I'm the smallest – I have the best chance of getting though. I'll stick that bomb right under their nose gear. Hop in, Sparkplug."
+    },
+    {
+      "id": "s1e02-0166",
+      "speaker": "WHEELJACK",
+      "en": "Once you set this timer here – you've got sixty seconds. Remember, once it's set – that's it. No turning back.",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0167",
+      "speaker": "SPARKPLUG",
+      "en": "I understand.",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0168",
+      "speaker": "OPTIMUS PRIME",
+      "en": "If there's any problem – get out of there. We'll find another way.",
+      "page": 9,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0169",
+      "speaker": "SPARKPLUG",
+      "en": "There won't be any problem, Prime. This one's for Cybertron and Earth. Let's go Bumblebee!",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0170",
+      "speaker": "BUMBLEBEE",
+      "en": "C'mon. let's go inside. I've never seen anything like this.",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0171",
+      "speaker": "SPARKPLUG",
+      "en": "It's the Ruby Crystals that make it glow. They're almost alive.",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0172",
+      "speaker": "BUMBLEBEE",
+      "en": "What's that?",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0173",
+      "speaker": "THUNDERCRACKER",
+      "en": "You know, Skywarp – I can't wait to get back to Cybertron. Earth's so... flat.",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0174",
+      "speaker": "SKYWARP",
+      "en": "Yeah, I know what you mean Thundercracker.",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0175",
+      "speaker": "SPARKPLUG",
+      "en": "This way!",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0176",
+      "speaker": "BUMBLEBEE",
+      "en": "We found 'em!",
+      "page": 9,
+      "sourceSpeaker": "BUMBLEEBEE"
+    },
+    {
+      "id": "s1e02-0177",
+      "speaker": "MEGATRON",
+      "en": "This is the last load. Get ready to pull out!",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0178",
+      "speaker": "SPARKPLUG",
+      "en": "We have to do it now!",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0179",
+      "speaker": "BUMBLEBEE",
+      "en": "It's done.",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0180",
+      "speaker": "SPARKPLUG",
+      "en": "Let's move it! Oh no!",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0181",
+      "speaker": "JAZZ",
+      "en": "They oughta be outta there by now.",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0182",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I don't like it. Something's wrong!",
+      "page": 9,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0183",
+      "speaker": "IRONHIDE",
+      "en": "I'll check it out!",
+      "page": 9
+    },
+    {
+      "id": "s1e02-0184",
+      "speaker": "OPTIMUS PRIME",
+      "en": "No! I'll go. I'll use Roller. He's small enough to get in there without being seen.",
+      "page": 10,
+      "sourceSpeaker": "PRIME",
+      "sourceEn": "o! I'll go. I'll use Roller. He's small enough to get in there without being seen."
+    },
+    {
+      "id": "s1e02-0185",
+      "speaker": "PROWL",
+      "en": "We'll come with you!",
+      "page": 10
+    },
+    {
+      "id": "s1e02-0186",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Stay there! If I'm not back in five minutes – come get me!",
+      "page": 10,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0187",
+      "speaker": "SKYWARP",
+      "en": "Let's give Megatron a little present.",
+      "page": 10
+    },
+    {
+      "id": "s1e02-0188",
+      "speaker": "THUNDERCRACKER",
+      "en": "Huh! Maybe we oughtta wrap 'em up and put a little bow on 'em.",
+      "page": 10
+    },
+    {
+      "id": "s1e02-0189",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's up to you Roller. Find out what's going on in there... and be careful! Roller!",
+      "page": 10,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e02-0190",
+      "speaker": "JAZZ",
+      "en": "Prime!",
+      "page": 10
+    },
+    {
+      "id": "s1e02-0191",
+      "speaker": "NARRATOR",
+      "en": "In the next episode of The Transformers, the Autobots create an astonishing illusion to trap the treacherous Decepticons. And Optimus Prime risks his very existence as The Decepticons rocket back to Cybertron with enough energy to rule the universe...all in the third and final part of The Transformers.",
+      "page": 10
+    }
+  ],
+  "contentReview": {
+    "date": "2026-12-08",
+    "version": 1,
+    "scope": "All 10 dialogue-PDF pages and all speaking turns; targeted Full Script context; not a final animation-audio comparison",
+    "englishCorrections": [
+      {
+        "id": "s1e02-0002",
+        "field": "en",
+        "before": "y arm! It's jammed in here! I can't get it out!",
+        "after": "My arm! It's jammed in here! I can't get it out!",
+        "reason": "对白稿 y arm 丢首字母；完整剧本物理第 55 页清楚写作 My arm。",
+        "kind": "source-typo"
+      },
+      {
+        "id": "s1e02-0004",
+        "field": "en",
+        "before": "There's too things I really hate, Brawn.",
+        "after": "There are two things I really hate, Brawn.",
+        "reason": "too 应为 two，后接 Fire and water；完整剧本物理第 55 页为 There’re two things。展开缩写并规范复数语法用于学习。",
+        "kind": "source-typo-and-grammar-normalization"
+      },
+      {
+        "id": "s1e02-0023",
+        "field": "en",
+        "before": "The Autobots are highly advanced form of robot. I don't really know if they're from the past or the future – but they can think – and have real feelings... I can't believe this is happening to me. Huh, wonder who left this here? Hey, tell me more about Cybertron.",
+        "after": "The Autobots are a highly advanced form of robot. I don't really know if they're from the past or the future – but they can think – and have real feelings... I can't believe this is happening to me. Huh, wonder who left this here? Hey, tell me more about Cybertron.",
+        "reason": "a highly advanced form 的单数可数名词结构补冠词；是语法规范化，不声称新增口述单词已与音轨确认。",
+        "kind": "grammar-normalization"
+      },
+      {
+        "id": "s1e02-0055",
+        "field": "boundary",
+        "before": "Fire the net!! We got him!! ELECTRONIC Sherman Dam is the largest in the Western",
+        "after": "Fire the net!!  We got him!!",
+        "reason": "修复跨行 ELECTRONIC VOICE 标签造成的前后句错接。"
+      },
+      {
+        "id": "s1e02-0056",
+        "field": "boundary",
+        "before": "Hemisphere. The hydro electric power plant has a capacity of one million seven hundred fifty thousand kilowatts.",
+        "after": "Sherman Dam is the largest in the Western Hemisphere.  The hydro electric power plant has a capacity of one million seven hundred fifty thousand kilowatts.",
+        "reason": "修复跨行 ELECTRONIC VOICE 标签造成的前后句错接。"
+      },
+      {
+        "id": "s1e02-0056",
+        "field": "speaker",
+        "before": "VOICE",
+        "after": "ELECTRONIC VOICE",
+        "reason": "原稿标签 ELECTRONIC / VOICE 分两行，恢复完整标签。"
+      },
+      {
+        "id": "s1e02-0098",
+        "field": "en",
+        "before": "No! I'm going to end you Hunger once and for all!",
+        "after": "No! I'm going to end your hunger once and for all!",
+        "reason": "原稿 you Hunger 为错拼；完整剧本物理第 84 页为 your hunger。",
+        "kind": "source-typo"
+      },
+      {
+        "id": "s1e02-0111",
+        "field": "boundary",
+        "before": "Okay. Mirage: Maybe we should repair our ship and go back to Cybertron and forget about the Decepticons.",
+        "after": "Okay.",
+        "reason": "将误合并的 Mirage 发言另列，原 ID 只保留 Spike 的 Okay。"
+      },
+      {
+        "id": "s1e02-0142",
+        "field": "en",
+        "before": "Sorry, this is it? I'm not built for speed.",
+        "after": "Sorry, this is it. I'm not built for speed.",
+        "reason": "此处回答最快速度，不是提问；完整剧本物理第 94 页使用句号。",
+        "kind": "punctuation-normalization"
+      },
+      {
+        "id": "s1e02-0147",
+        "field": "en",
+        "before": "I may bot be fast but I'm tuff! It's Sunstreaker and Sideswipe!",
+        "after": "I may not be fast but I'm tough! It's Sunstreaker and Sideswipe!",
+        "reason": "bot 应为 not；tuff 按学习用途规范为 tough，完整剧本物理第 95 页支持 not/tough。不把全部口语拼写都判成错误。",
+        "kind": "source-typo-and-spelling-normalization"
+      },
+      {
+        "id": "s1e02-0151",
+        "field": "en",
+        "before": "I'll shadow your back.",
+        "after": "I'll shadow you back.",
+        "reason": "对白稿 your back 与完整剧本物理第 96 页 you back 不同；后者对应一架飞机跟随另一架返回的动作。保留原稿版本差异记录。",
+        "kind": "corroborated-source-variant"
+      },
+      {
+        "id": "s1e02-0165",
+        "field": "en",
+        "before": "And since I'm the smallest – I have the best chance of getting though. I'll stick that bomb right under their nose gear. Hop in, Sparkplug.",
+        "after": "And since I'm the smallest – I have the best chance of getting through. I'll stick that bomb right under their nose gear. Hop in, Sparkplug.",
+        "reason": "though 应为 through；完整剧本物理第 98 页支持 getting through。",
+        "kind": "source-typo"
+      },
+      {
+        "id": "s1e02-0184",
+        "field": "en",
+        "before": "o! I'll go. I'll use Roller. He's small enough to get in there without being seen.",
+        "after": "No! I'll go. I'll use Roller. He's small enough to get in there without being seen.",
+        "reason": "对白稿 o! 丢首字母；完整剧本物理第 103 页明确为 No!。",
+        "kind": "source-typo"
+      }
+    ],
+    "recoveredTurn": {
+      "id": "s1e02-0192",
+      "speaker": "MIRAGE",
+      "after": "s1e02-0111",
+      "before": "s1e02-0112"
+    },
+    "progressMigration": "s1e02-split-0111-v1"
+  }
+}

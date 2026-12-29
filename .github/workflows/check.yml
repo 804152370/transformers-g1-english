@@ -1,0 +1,33 @@
+name: Check and package
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Check scripts, learning data, and preview
+        run: npm run check
+      - name: Package static site
+        shell: bash
+        run: node scripts/package-selfhost.mjs "$(date -u +%Y%m%dT%H%M%SZ)" "$RUNNER_TEMP/g1-release"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: g1-static-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/g1-release/*
+          if-no-files-found: error
+          retention-days: 14

@@ -1,0 +1,1361 @@
+{
+  "id": "s1e03",
+  "number": 3,
+  "title": "More Than Meets The Eye, part 3",
+  "lines": 214,
+  "pages": 11,
+  "file": "data/episodes/s1e03.json",
+  "source": "03 More Than Meets The Eye, part 3 (Mini-Series – DAY 3) - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "03 More Than Meets The Eye, part 3 (Mini-Series – DAY 3) - Dialogue script.pdf",
+      "bytes": 2396851,
+      "sha256": "559eda7f29ac9e2134822a0de9d76d9c4e743427d9441a19c06059ceea48c35b",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "native-text",
+  "dialogue": [
+    {
+      "id": "s1e03-0001",
+      "speaker": "NARRATOR",
+      "en": "In search of precious energy, the Autobots venture forth into outer space. But the evil Decepticons attack them. Four million years later the Autobots and Decepticons are reactivated. The Autobots track the Decepticons to the crystal mines of Burma, but their dangerous mission backfires...as we begin the final episode of...The Transformers.",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0002",
+      "speaker": "JAZZ",
+      "en": "...Prime! You alright?",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0003",
+      "speaker": "PROWL",
+      "en": "...Looks bad, Jazz.",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0004",
+      "speaker": "JAZZ",
+      "en": "Ratchet! See what repairs are needed!",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0005",
+      "speaker": "RATCHET",
+      "en": "Let's get him up on his wheels!",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0006",
+      "speaker": "JAZZ",
+      "en": "...Ready.....LIFT!",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0007",
+      "speaker": "RATCHET",
+      "en": "Careful...easy...easy...good!...Prime! Can you hear me?",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0008",
+      "speaker": "PRIME'S VOICE",
+      "en": "(moaning) ...ohhhhhhh!",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0009",
+      "speaker": "JAZZ",
+      "en": "He's still generatin'!",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0010",
+      "speaker": "PRIME'S VOICE",
+      "en": "Roller. Wha...what happened to him?",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0011",
+      "speaker": "JAZZ",
+      "en": "Down but not out – Roller's one tough little Autobot.",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0012",
+      "speaker": "RATCHET",
+      "en": "Prime – can you transform?",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0013",
+      "speaker": "PRIME'S VOICE",
+      "en": "I...I'll try. I...don't know...if I can do it. Uhhhh...uhhh...I've almost got it.",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0014",
+      "speaker": "GEARS",
+      "en": "Come on, Prime, you can do it! Try harder!",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0015",
+      "speaker": "HUFFER",
+      "en": "You got it...you got it!",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0016",
+      "speaker": "CLIFFJUMPER",
+      "en": "Come on!",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0017",
+      "speaker": "PRIME'S VOICE",
+      "en": "Uhhh...uhhh...there!",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0018",
+      "speaker": "JAZZ",
+      "en": "Welcome back to the land of moving parts.",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0019",
+      "speaker": "RATCHET",
+      "en": "That was some blast you took.",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0020",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The blast! Bumblebee – and Sparkplug! They're still inside.",
+      "page": 2,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0021",
+      "speaker": "PROWL",
+      "en": "How will we ever find them under all that rock?",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0022",
+      "speaker": "IRONHIDE",
+      "en": "Only one way. Stand back!",
+      "page": 2
+    },
+    {
+      "id": "s1e03-0023",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Start digging!",
+      "page": 3,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0024",
+      "speaker": "JAZZ",
+      "en": "...I found them! Over here!",
+      "page": 3
+    },
+    {
+      "id": "s1e03-0025",
+      "speaker": "SPARKPLUG",
+      "en": "Jazz...I thought we'd had it!",
+      "page": 3
+    },
+    {
+      "id": "s1e03-0026",
+      "speaker": "OPTIMUS PRIME",
+      "en": "...Thanks to you two – the Decepticons are finished.",
+      "page": 3,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0027",
+      "speaker": "BUMBLEBEE",
+      "en": "We were almost finished, too.",
+      "page": 3
+    },
+    {
+      "id": "s1e03-0028",
+      "speaker": "SPARKPLUG",
+      "en": "Wheeljack wasn't kidding when he said it would blow in sixty seconds.",
+      "page": 3
+    },
+    {
+      "id": "s1e03-0029",
+      "speaker": "WHEELJACK",
+      "en": "Fifty-nine point nine-nine, to be exact.",
+      "page": 3
+    },
+    {
+      "id": "s1e03-0030",
+      "speaker": "OPTIMUS PRIME",
+      "en": "With the Decepticons buried under all that rock – we can resume our search for the resources we need.",
+      "page": 3,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0031",
+      "speaker": "MIRAGE",
+      "en": "And we can return to Cybertron?",
+      "page": 3
+    },
+    {
+      "id": "s1e03-0032",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Very soon, Mirage – very soon.",
+      "page": 3,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0033",
+      "speaker": "IRONHIDE",
+      "en": "Leakin' lubricant",
+      "page": 3
+    },
+    {
+      "id": "s1e03-0034",
+      "speaker": "MEGATRON",
+      "en": "...It worked! We're free! We can get out!...We are indestructible! Power to the Decepticons FOREVER!",
+      "page": 3
+    },
+    {
+      "id": "s1e03-0035",
+      "speaker": "DECEPTICONS",
+      "en": "Yeah!",
+      "page": 3
+    },
+    {
+      "id": "s1e03-0036",
+      "speaker": "SOUNDWAVE",
+      "en": "Energon Cubes still functional.",
+      "page": 3,
+      "sourceSpeaker": "SOUND WAVE"
+    },
+    {
+      "id": "s1e03-0037",
+      "speaker": "MEGATRON",
+      "en": "Take them – and follow me. (beat) SCRAMBLE!!",
+      "page": 3
+    },
+    {
+      "id": "s1e03-0038",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The Decepticons! They're escaping!",
+      "page": 3,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0039",
+      "speaker": "IRONHIDE",
+      "en": "...After them! They're...",
+      "page": 3
+    },
+    {
+      "id": "s1e03-0040",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Save it, Ironhide. They're too fast for us in the air!",
+      "page": 3,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0041",
+      "speaker": "IRONHIDE",
+      "en": "Well, I'm tired of suckin' their vapor trail! I'll stop 'em!",
+      "page": 3
+    },
+    {
+      "id": "s1e03-0042",
+      "speaker": "OPTIMUS PRIME",
+      "en": "...Ironhide! Come back!",
+      "page": 3,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0043",
+      "speaker": "BLUESTREAK",
+      "en": "I'll get him!",
+      "page": 3,
+      "sourceSpeaker": "BLUE STREAK"
+    },
+    {
+      "id": "s1e03-0044",
+      "speaker": "JAZZ",
+      "en": "Blue Streak...NO!",
+      "page": 3
+    },
+    {
+      "id": "s1e03-0045",
+      "speaker": "BLUESTREAK",
+      "en": "...Call it off, Ironhide! There's too many of 'em! They're outta reach!",
+      "page": 3,
+      "sourceSpeaker": "BLUE STREAK"
+    },
+    {
+      "id": "s1e03-0046",
+      "speaker": "IRONHIDE",
+      "en": "Stop yappin', Blue Streak! This is my fight!",
+      "page": 3
+    },
+    {
+      "id": "s1e03-0047",
+      "speaker": "BLUESTREAK",
+      "en": "...Make it our fight!",
+      "page": 3,
+      "sourceSpeaker": "BLUE STREAK"
+    },
+    {
+      "id": "s1e03-0048",
+      "speaker": "SKYWARP",
+      "en": "Skywarp to Megatron. Request permission to teleport!",
+      "page": 3
+    },
+    {
+      "id": "s1e03-0049",
+      "speaker": "MEGATRON",
+      "en": "Permission granted. Teleport and destroy!",
+      "page": 4
+    },
+    {
+      "id": "s1e03-0050",
+      "speaker": "BLUESTREAK",
+      "en": "It's like fightin' a shadow!",
+      "page": 4,
+      "sourceSpeaker": "BLUE STREAK"
+    },
+    {
+      "id": "s1e03-0051",
+      "speaker": "IRONHIDE",
+      "en": "Don't worry – we'll get 'im. Aaarggg!",
+      "page": 4
+    },
+    {
+      "id": "s1e03-0052",
+      "speaker": "BLUESTREAK",
+      "en": "...Ironhide!! I'm comin', Ironhide!...THROW ME A LINE!",
+      "page": 4,
+      "sourceSpeaker": "BLUE STREAK"
+    },
+    {
+      "id": "s1e03-0053",
+      "speaker": "JAZZ",
+      "en": "You got it!",
+      "page": 4
+    },
+    {
+      "id": "s1e03-0054",
+      "speaker": "BLUESTREAK",
+      "en": "...PULL!",
+      "page": 4,
+      "sourceSpeaker": "BLUE STREAK"
+    },
+    {
+      "id": "s1e03-0055",
+      "speaker": "IRONHIDE",
+      "en": "...I can't move.",
+      "page": 4
+    },
+    {
+      "id": "s1e03-0056",
+      "speaker": "OPTIMUS PRIME",
+      "en": "At least you can still talk, old buddy.",
+      "page": 4,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0057",
+      "speaker": "RATCHET",
+      "en": "...Where'd you get hit?",
+      "page": 4
+    },
+    {
+      "id": "s1e03-0058",
+      "speaker": "IRONHIDE",
+      "en": "Back end somewhere – think my linkage is busted.",
+      "page": 4
+    },
+    {
+      "id": "s1e03-0059",
+      "speaker": "RATCHET",
+      "en": "I'll check it. Get him inside.",
+      "page": 4
+    },
+    {
+      "id": "s1e03-0060",
+      "speaker": "OPTIMUS PRIME",
+      "en": "...You gave us all a pretty good scare.",
+      "page": 4,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0061",
+      "speaker": "IRONHIDE",
+      "en": "It's been worse. I remember the time on Cybertron –-",
+      "page": 4
+    },
+    {
+      "id": "s1e03-0062",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(interrupting) Save the war stories, hotshot – just remember there's a thin line between being a hero and being a memory.",
+      "page": 4,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0063",
+      "speaker": "JAZZ",
+      "en": "Maybe Ironhide's ready for a nice cushy office job.",
+      "page": 4
+    },
+    {
+      "id": "s1e03-0064",
+      "speaker": "IRONHIDE",
+      "en": "Hey, no way! Soon as Ratchet tightens a few bolts, I'll be right back in action!",
+      "page": 4
+    },
+    {
+      "id": "s1e03-0065",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We'll see. ...Let's get outta here!",
+      "page": 4,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0066",
+      "speaker": "SPIKE'S VOICE",
+      "en": "Optimus Prime cares a lot for his fellow robots...and he doesn't want anything to happen to them. I think he'd make a neat President.",
+      "page": 4
+    },
+    {
+      "id": "s1e03-0067",
+      "speaker": "RAVAGE",
+      "en": "GROWL",
+      "page": 4
+    },
+    {
+      "id": "s1e03-0068",
+      "speaker": "HOUND",
+      "en": "...Uh uh, Ravage – this key's not for you. (to Mirage) Ha, ha..'don't think he likes being a prisoner.",
+      "page": 4
+    },
+    {
+      "id": "s1e03-0069",
+      "speaker": "MIRAGE",
+      "en": "Can't say I blame him. You know, I'm surprised the Decepticons haven't tried to rescue him.",
+      "page": 4
+    },
+    {
+      "id": "s1e03-0070",
+      "speaker": "HOUND",
+      "en": "I'm not. They don't care about anyone not even their own. (beat) ...Hey, Ravage – watch this! Ha, ha...Here's your friend Megatron to keep you company.",
+      "page": 4
+    },
+    {
+      "id": "s1e03-0071",
+      "speaker": "RAVAGE",
+      "en": "ROARS",
+      "page": 4
+    },
+    {
+      "id": "s1e03-0072",
+      "speaker": "MIRAGE",
+      "en": "Hound when we get back to Cybertron will you make me a big house – with a four-car garage. Holograms look so real, nobody'll know the difference.",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0073",
+      "speaker": "HOUND",
+      "en": "...Mirage – you just gave me a great idea!",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0074",
+      "speaker": "OPTIMUS PRIME",
+      "en": "...A Hologram?",
+      "page": 5,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0075",
+      "speaker": "HOUND",
+      "en": "(excited) That's right, Prime. But I mean a big one.",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0076",
+      "speaker": "PROWL",
+      "en": "What did you have in mind?",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0077",
+      "speaker": "HOUND",
+      "en": "A giant illusion that'll trick the Decepticons into coming to us – on our terms.",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0078",
+      "speaker": "JAZZ",
+      "en": "It might just work.",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0079",
+      "speaker": "PROWL",
+      "en": "What's the Hologram of?",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0080",
+      "speaker": "OPTIMUS PRIME",
+      "en": "...I've got an idea!",
+      "page": 5,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0081",
+      "speaker": "HOUND",
+      "en": "...I just saw Prime – He told me Teletraan One's located a secret supply of rocket fuel.",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0082",
+      "speaker": "MIRAGE",
+      "en": "Where?",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0083",
+      "speaker": "HOUND",
+      "en": "Not too far from here – about 140 kilometers due west.",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0084",
+      "speaker": "MIRAGE",
+      "en": "Then maybe we can go back to Cybertron?",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0085",
+      "speaker": "HOUND",
+      "en": "Whey there's enough rocket fuel at that base to make four trips to Cybertron. Come on, let's tell Ironhide – make him feel better.",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0086",
+      "speaker": "MIRAGE",
+      "en": "But what about Ravage?",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0087",
+      "speaker": "HOUND",
+      "en": "Don't worry about him – he's not going anywhere.",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0088",
+      "speaker": "MIRAGE",
+      "en": "It's Ravage!",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0089",
+      "speaker": "HOUND",
+      "en": "...He's getting away!",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0090",
+      "speaker": "MIRAGE",
+      "en": "After him!",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0091",
+      "speaker": "OPTIMUS PRIME",
+      "en": "...What happened?",
+      "page": 5,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0092",
+      "speaker": "MIRAGE",
+      "en": "Ravage, he escaped.",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0093",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Perfect.",
+      "page": 5,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0094",
+      "speaker": "RAVAGE'S VOICE",
+      "en": "...The rocket base is 140 kilometers due west of the Autobot camp.",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0095",
+      "speaker": "MEGATRON",
+      "en": "Excellent, Ravage excellent! That rocket fuel is the last resource we need to defeat the Autobots and control Cybertron.",
+      "page": 5
+    },
+    {
+      "id": "s1e03-0096",
+      "speaker": "STARSCREAM",
+      "en": "(flippant) Right on schedule, aren't we?",
+      "page": 6
+    },
+    {
+      "id": "s1e03-0097",
+      "speaker": "MEGATRON",
+      "en": "No thanks to you, Starscream.",
+      "page": 6
+    },
+    {
+      "id": "s1e03-0098",
+      "speaker": "STARSCREAM",
+      "en": "(pointedly) I've made my contribution.",
+      "page": 6
+    },
+    {
+      "id": "s1e03-0099",
+      "speaker": "MEGATRON",
+      "en": "You've also made celar your desire to replace me as leader of the Decepticons – mistake number one!",
+      "page": 6
+    },
+    {
+      "id": "s1e03-0100",
+      "speaker": "STARSCREAM",
+      "en": "It's time for a change, Megatron. It's time for action – not words. I am the leader of the future.",
+      "page": 6
+    },
+    {
+      "id": "s1e03-0101",
+      "speaker": "MEGATRON",
+      "en": "You couldn't lead antroids to a picnic! How can you pretend to lead the Decepticons?",
+      "page": 6
+    },
+    {
+      "id": "s1e03-0102",
+      "speaker": "SOUNDWAVE",
+      "en": "...MEGATRON!",
+      "page": 6,
+      "sourceSpeaker": "SOUND WAVE"
+    },
+    {
+      "id": "s1e03-0103",
+      "speaker": "STARSCREAM",
+      "en": "It's – it's empty!",
+      "page": 6
+    },
+    {
+      "id": "s1e03-0104",
+      "speaker": "MEGATRON",
+      "en": "You failed to dispose of me when you had the chance, Starscream – mistake number two. Now it's my turn.",
+      "page": 6
+    },
+    {
+      "id": "s1e03-0105",
+      "speaker": "STARSCREAM",
+      "en": "Please...don't fire...I...I was wrong. I shouldn't have done it. Please... don't shoot... Megatron! Megatron!!",
+      "page": 6
+    },
+    {
+      "id": "s1e03-0106",
+      "speaker": "MEGATRON",
+      "en": "...We attack the Rocket Base at Sunrise!",
+      "page": 6
+    },
+    {
+      "id": "s1e03-0107",
+      "speaker": "MEGATRON",
+      "en": "Decepticons...attack!",
+      "page": 6
+    },
+    {
+      "id": "s1e03-0108",
+      "speaker": "MEGATRON",
+      "en": "...ATTACK!!",
+      "page": 6
+    },
+    {
+      "id": "s1e03-0109",
+      "speaker": "OPTIMUS PRIME",
+      "en": "...HOLD IT! STOP FIGHTING! What in the Universe is going on here?",
+      "page": 6,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0110",
+      "speaker": "JAZZ",
+      "en": "...Scrap!",
+      "page": 6
+    },
+    {
+      "id": "s1e03-0111",
+      "speaker": "PROWL",
+      "en": "...Springs!",
+      "page": 6
+    },
+    {
+      "id": "s1e03-0112",
+      "speaker": "HOUND",
+      "en": "...Junk!",
+      "page": 6
+    },
+    {
+      "id": "s1e03-0113",
+      "speaker": "OPTIMUS PRIME",
+      "en": "...We've been had!",
+      "page": 6,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0114",
+      "speaker": "MEGATRON",
+      "en": "...That's right, Prime! I was on to your little scheme from the start! Did you really think you could fool me by allowing Ravage to escape? Did you??",
+      "page": 6
+    },
+    {
+      "id": "s1e03-0115",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Go on, Megatron – you're in the driver's seat!",
+      "page": 6,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0116",
+      "speaker": "MEGATRON",
+      "en": "While you and the other Autobots have been fighting a bunch of loose screws – the real Decepticons have been at the real Rocket Site. You've lost, Prime! The Decepticons have won! (laugh)",
+      "page": 7
+    },
+    {
+      "id": "s1e03-0117",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The race isn't over yet, Megatron.",
+      "page": 7,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0118",
+      "speaker": "MEGATRON",
+      "en": "Oh, it's over Prime – you just don't know it! (laugh)",
+      "page": 7
+    },
+    {
+      "id": "s1e03-0119",
+      "speaker": "RADAR MAN",
+      "en": "...Unidentified aircraft approaching, sir! A lot of 'em!",
+      "page": 7
+    },
+    {
+      "id": "s1e03-0120",
+      "speaker": "OFFICER #1",
+      "en": "...This is Cape Carlson Control Tower – identify youselves, identify! Over.",
+      "page": 7
+    },
+    {
+      "id": "s1e03-0121",
+      "speaker": "RADAR MAN",
+      "en": "They're movin' fast, Captain.",
+      "page": 7
+    },
+    {
+      "id": "s1e03-0122",
+      "speaker": "OFFICER #1",
+      "en": "Repeat. Cape Carlson to aircraft. Give us an I.D. and a flight mission – that's an order!",
+      "page": 7
+    },
+    {
+      "id": "s1e03-0123",
+      "speaker": "OFFICER #2",
+      "en": "...LOOK! They're comin' down!",
+      "page": 7
+    },
+    {
+      "id": "s1e03-0124",
+      "speaker": "OFFICER #1",
+      "en": "Sound the alarm! Who are they? What's happening down there?",
+      "page": 7
+    },
+    {
+      "id": "s1e03-0125",
+      "speaker": "OFFICER #2",
+      "en": "Our weapons are totally ineffective. There's nothing we can —-",
+      "page": 7
+    },
+    {
+      "id": "s1e03-0126",
+      "speaker": "MEGATRON",
+      "en": "...Excellent! EXCELLENT! Prepare the Energon Cubes!!",
+      "page": 7
+    },
+    {
+      "id": "s1e03-0127",
+      "speaker": "SOUNDWAVE",
+      "en": "...Course back to Cybertron charted. Space Cruiser fuelled and ready for departure. What are your orders, Megatron?",
+      "page": 7,
+      "sourceSpeaker": "SOUND WAVE"
+    },
+    {
+      "id": "s1e03-0128",
+      "speaker": "MEGATRON",
+      "en": "Prepare for blast-off!",
+      "page": 7
+    },
+    {
+      "id": "s1e03-0129",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We have come to a moment of truth. The Decepticons are in position to return to Cybertron. We have no choice but to attack them directly. But this battle will be most dangerous, so I asd for volunteers.",
+      "page": 7,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0130",
+      "speaker": "OPTIMUS PRIME",
+      "en": "...Jazz.",
+      "page": 7,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0131",
+      "speaker": "JAZZ",
+      "en": "Volunteers...step forward! Autobots...TRANSFORM. Start your engines! ...Ready, Prime.",
+      "page": 7
+    },
+    {
+      "id": "s1e03-0132",
+      "speaker": "OPTIMUS PRIME",
+      "en": "LET'S ROLL!",
+      "page": 7,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0133",
+      "speaker": "MEGATRON",
+      "en": "So close Soundwave.",
+      "page": 7
+    },
+    {
+      "id": "s1e03-0134",
+      "speaker": "SOUNDWAVE",
+      "en": "...Space Cruiser ready for boarding.",
+      "page": 7,
+      "sourceSpeaker": "SOUND WAVE"
+    },
+    {
+      "id": "s1e03-0135",
+      "speaker": "MEGATRON",
+      "en": "...so very, very close to conquest.",
+      "page": 7
+    },
+    {
+      "id": "s1e03-0136",
+      "speaker": "PRIME'S VOICE",
+      "en": "...Prime to Autobots: encircle the base!",
+      "page": 7
+    },
+    {
+      "id": "s1e03-0137",
+      "speaker": "MEGATRON",
+      "en": "...Decepticons! It is time to return to Cybertron...and conquer the Autobots forever!",
+      "page": 8
+    },
+    {
+      "id": "s1e03-0138",
+      "speaker": "DECEPTICONS",
+      "en": "(adlib) cheers",
+      "page": 8
+    },
+    {
+      "id": "s1e03-0139",
+      "speaker": "MEGATRON",
+      "en": "Board the Space Cruiser!",
+      "page": 8,
+      "sourceSpeaker": "MEGA TRON"
+    },
+    {
+      "id": "s1e03-0140",
+      "speaker": "OPTIMUS PRIME",
+      "en": "...Autobots TRANSFORM!",
+      "page": 8,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0141",
+      "speaker": "MEGATRON",
+      "en": "We're under siege! Decepticons TRANSFORM!",
+      "page": 8
+    },
+    {
+      "id": "s1e03-0142",
+      "speaker": "SOUNDWAVE",
+      "en": "Rumble...Laserbeak...Ravage! Prepare for battle. Operation warfare! Eject! Eject! Eject!",
+      "page": 8,
+      "sourceSpeaker": "SOUND WAVE"
+    },
+    {
+      "id": "s1e03-0143",
+      "speaker": "HOUND",
+      "en": "...I owe you one from Sherman Dam, Rumble.",
+      "page": 8
+    },
+    {
+      "id": "s1e03-0144",
+      "speaker": "RUMBLE",
+      "en": "You couldn't swim, what makes you think you can fight?",
+      "page": 8
+    },
+    {
+      "id": "s1e03-0145",
+      "speaker": "HOUND",
+      "en": "Watch me!",
+      "page": 8
+    },
+    {
+      "id": "s1e03-0146",
+      "speaker": "OPTIMUS PRIME",
+      "en": "...FIRE! ...It's just you and me now, Megatron!",
+      "page": 8,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0147",
+      "speaker": "MEGATRON",
+      "en": "Then you better get some help, Prime.",
+      "page": 8
+    },
+    {
+      "id": "s1e03-0148",
+      "speaker": "OPTIMUS PRIME",
+      "en": "OH, no – I've been waiting for this chance.",
+      "page": 8,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0149",
+      "speaker": "MEGATRON",
+      "en": "UGGGH!!!",
+      "page": 8
+    },
+    {
+      "id": "s1e03-0150",
+      "speaker": "OPTIMUS PRIME",
+      "en": "...Only one of us is going back, Megatron!",
+      "page": 8,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0151",
+      "speaker": "MEGATRON",
+      "en": "It won't be you, Prime!",
+      "page": 8
+    },
+    {
+      "id": "s1e03-0152",
+      "speaker": "STARSCREAM",
+      "en": "...Hey! Who did that?!",
+      "page": 8
+    },
+    {
+      "id": "s1e03-0153",
+      "speaker": "OPTIMUS PRIME",
+      "en": "...You're finished, Megatron. Call it off...CALL IT OFF!!",
+      "page": 8,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0154",
+      "speaker": "MEGATRON",
+      "en": "Never, Prime! You and every last Autobot will be destroyed! ...To the Space Cruiser!...BLAST OFF!",
+      "page": 8
+    },
+    {
+      "id": "s1e03-0155",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(A WAIL) ...MEGATRONNNNNNNNNNNNNN!!",
+      "page": 8,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0156",
+      "speaker": "JAZZ",
+      "en": "(SOLEMNLY) ...It's over, Prime – we've lost.",
+      "page": 8
+    },
+    {
+      "id": "s1e03-0157",
+      "speaker": "OPTIMUS PRIME",
+      "en": "No, not yet. Sideswipe! Give me your rocket pack.",
+      "page": 8,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0158",
+      "speaker": "SIDESWIPE",
+      "en": "My rocket pack?",
+      "page": 8
+    },
+    {
+      "id": "s1e03-0159",
+      "speaker": "OPTIMUS PRIME",
+      "en": "NOW!!",
+      "page": 8,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0160",
+      "speaker": "SIDESWIPE",
+      "en": "Uh...yeah, right!",
+      "page": 8
+    },
+    {
+      "id": "s1e03-0161",
+      "speaker": "JAZZ",
+      "en": "...This is crazy, Prime – you'll never catch it.",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0162",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'll be back, Jazz.",
+      "page": 9,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0163",
+      "speaker": "MEGATRON",
+      "en": "...It's done! We've seen the last of the Autobots and Optimus Prime!",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0164",
+      "speaker": "STARSCREAM",
+      "en": "...Not yet, Megatron! Prime is right behind us!",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0165",
+      "speaker": "MEGATRON",
+      "en": "That's impossible! Open the artillery hatch!...FIRE!",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0166",
+      "speaker": "STARSCREAM",
+      "en": "...You got 'im! You got 'im!",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0167",
+      "speaker": "MEGATRON",
+      "en": "Sound Wave – full throttle! We're going home! Our home!",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0168",
+      "speaker": "JAZZ",
+      "en": "...It's Prime! He's been hit!",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0169",
+      "speaker": "PROWL",
+      "en": "He's out of control!",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0170",
+      "speaker": "JAZZ",
+      "en": "...Don't move, Prime – we'll take care of you.",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0171",
+      "speaker": "OPTIMUS PRIME",
+      "en": "...I'm fine! I'm all right!!",
+      "page": 9,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0172",
+      "speaker": "PROWL",
+      "en": "Let Ratchet check you out.",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0173",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I said I'm fine!",
+      "page": 9,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0174",
+      "speaker": "SPARKPLUG",
+      "en": "You did all anyone could do, Prime.",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0175",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I don't know, maybe. ...Where's Mirage?",
+      "page": 9,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0176",
+      "speaker": "PROWL",
+      "en": "...That's strange. I saw him before – during the fight.",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0177",
+      "speaker": "JAZZ",
+      "en": "He's gone now!",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0178",
+      "speaker": "MEGATRON",
+      "en": "...At last, total victory is within my grasp!",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0179",
+      "speaker": "STARSCREAM",
+      "en": "Not yours, Megatron – MINE!",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0180",
+      "speaker": "MEGATRON",
+      "en": "(A LAUGH) ...I see that you have learned nothing, Starscream.",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0181",
+      "speaker": "STARSCREAM",
+      "en": "Wrong! I've learned a great deal. I won't miss this time.",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0182",
+      "speaker": "MEGATRON",
+      "en": "Beware, Starscream – if you dispose of me there will always be someone waiting to dispose of you!",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0183",
+      "speaker": "STARSCREAM",
+      "en": "Let them try! I've waited for this moment a long time, Megatron – and my time is now!",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0184",
+      "speaker": "SOUNDWAVE",
+      "en": "Autobot invader! Autobot invader!",
+      "page": 9,
+      "sourceSpeaker": "SOUND WAVE"
+    },
+    {
+      "id": "s1e03-0185",
+      "speaker": "STARSCREAM",
+      "en": "NO!!",
+      "page": 9
+    },
+    {
+      "id": "s1e03-0186",
+      "speaker": "MEGATRON",
+      "en": "...Extinction to all traitors!!",
+      "page": 10
+    },
+    {
+      "id": "s1e03-0187",
+      "speaker": "SOUNDWAVE",
+      "en": "Space Cruiser losing power!",
+      "page": 10,
+      "sourceSpeaker": "SOUND WAVE"
+    },
+    {
+      "id": "s1e03-0188",
+      "speaker": "MEGATRON",
+      "en": "Do something, Sound Wave. Regain control!!",
+      "page": 10
+    },
+    {
+      "id": "s1e03-0189",
+      "speaker": "SOUNDWAVE",
+      "en": "...Control impossible. Prepare for impact!",
+      "page": 10,
+      "sourceSpeaker": "SOUND WAVE"
+    },
+    {
+      "id": "s1e03-0190",
+      "speaker": "RUMBLE",
+      "en": "We're going to crash! We'll be destroyed!",
+      "page": 10
+    },
+    {
+      "id": "s1e03-0191",
+      "speaker": "MEGATRON",
+      "en": "(LOSING IT) NO! You can't let us crash, Sound Wave. Do something...DO SOMETHING!!",
+      "page": 10
+    },
+    {
+      "id": "s1e03-0192",
+      "speaker": "MIRAGE",
+      "en": "...I'll say 'hello' to Prime for you, Megatron. Happy landing!",
+      "page": 10
+    },
+    {
+      "id": "s1e03-0193",
+      "speaker": "MEGATRON",
+      "en": "STOP HIM!!",
+      "page": 10
+    },
+    {
+      "id": "s1e03-0194",
+      "speaker": "OPTIMUS PRIME",
+      "en": "...They're going to crash!!",
+      "page": 10,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0195",
+      "speaker": "AUTOBOTS",
+      "en": "(CHEER)",
+      "page": 10
+    },
+    {
+      "id": "s1e03-0196",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The Decepticons are gone! Our path is clear now.",
+      "page": 10,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0197",
+      "speaker": "JAZZ",
+      "en": "They were on their way to Cybertron. Musta been a mechanical failure.",
+      "page": 10
+    },
+    {
+      "id": "s1e03-0198",
+      "speaker": "PROWL",
+      "en": "I don't thin it was a mechanical failure, Jazz ...look!",
+      "page": 10
+    },
+    {
+      "id": "s1e03-0199",
+      "speaker": "AUTOBOTS",
+      "en": "Mirage! You did it! You stopped the Decepticons! (ad lib cheer)",
+      "page": 10
+    },
+    {
+      "id": "s1e03-0200",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We knew you were anxious to get back to Cybertron – but at least you could've waited for us.",
+      "page": 10,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0201",
+      "speaker": "MIRAGE",
+      "en": "Sorry, Prime – the ship was full.",
+      "page": 10
+    },
+    {
+      "id": "s1e03-0202",
+      "speaker": "AUTOBOTS",
+      "en": "(LAUGHING)",
+      "page": 10
+    },
+    {
+      "id": "s1e03-0203",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Well done, Mirage.",
+      "page": 10,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0204",
+      "speaker": "JAZZ",
+      "en": "Well, let's get back to the base – we have a ship of our own to repair.",
+      "page": 10
+    },
+    {
+      "id": "s1e03-0205",
+      "speaker": "SPIKE",
+      "en": "Can I go to Cybertron with you?",
+      "page": 10
+    },
+    {
+      "id": "s1e03-0206",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Maybe you better ask your father.",
+      "page": 10,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0207",
+      "speaker": "SPIKE",
+      "en": "Can I, Dad?",
+      "page": 10
+    },
+    {
+      "id": "s1e03-0208",
+      "speaker": "SPARKPLUG",
+      "en": "Only if I can go with ya.",
+      "page": 10
+    },
+    {
+      "id": "s1e03-0209",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Alright! Let's go home! Autobots: TRANSFORM.",
+      "page": 10,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0210",
+      "speaker": "SPIKE'S VOICE",
+      "en": "\"...Because the Autobots stopped the Decepticons from stealing Earth's resources...\"...the Governments of the World have agreed to give Optimus Prime the energy he needs to revitalize Cybertron. (beat) It's probably the first time all the Governments ever agreed on anything.",
+      "page": 11
+    },
+    {
+      "id": "s1e03-0211",
+      "speaker": "SPIKE'S VOICE",
+      "en": "(beat) ... Well, that's it from Earth – next (CONT): stop Cybertron.\"",
+      "page": 11
+    },
+    {
+      "id": "s1e03-0212",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ready, Spike? It's almost time to blast off!",
+      "page": 11,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e03-0213",
+      "speaker": "SPIKE",
+      "en": "I'll be right there, Prime!",
+      "page": 11
+    },
+    {
+      "id": "s1e03-0214",
+      "speaker": "SPIKE'S VOICE",
+      "en": "\"One more thing – I sure am glad we don't have to worry about Megatron and all those Decepticons anymore.\"",
+      "page": 11
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Transformers G1 English",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "forwardPorts": [4186],
+  "portsAttributes": {
+    "4186": {
+      "label": "G1 English preview",
+      "onAutoForward": "openBrowser",
+      "protocol": "http"
+    }
+  },
+  "containerEnv": {
+    "HOST": "0.0.0.0",
+    "PORT": "4186"
+  },
+  "postCreateCommand": "npm run check",
+  "postStartCommand": "nohup npm run dev > /tmp/g1-preview.log 2>&1 &",
+  "remoteUser": "node",
+  "customizations": {
+    "codespaces": {
+      "openFiles": ["CLOUD_DEVELOPMENT.md", "dist/app.js"]
+    }
+  }
+}

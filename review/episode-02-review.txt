@@ -1,0 +1,1265 @@
+第二集核对及修正清单（2026-12-08）
+范围：10 页对白 PDF 全部目视检查；原网页 191 段，修复后 192 段。
+状态：修改已应用并上线，版本 20261208T075537Z；上一版 20261208T072444Z 保留可回退。
+线上：127 个资源逐字节、类型及入口检查通过，其他网站及词流 API 正常。
+页面：本地手机布局下确认第二集 192 段、电子播报完整、幻影独立发言及复核译文。线上内嵌浏览器导航超时，未完成线上 UI 复查。
+回执：../server_backups/g1-deployment-20261208T075537Z.json
+公网校验：../server_backups/g1-public-verification-20261208T075537Z.json
+
+1. 原有 191 个编号不重排、不删除；新恢复的幻影发言采用 s1e02-0192，按原稿位置放在 0111 与 0112 之间。
+2. 第 55/56 段错误连句恢复为擎天柱的捕捉网命令，以及完整 ELECTRONIC VOICE 播报。
+3. 第 111 段只保留斯派克 Okay；幻影的劝返台词单独恢复。
+4. 9 段英文作原稿错拼/语法/标点规范化，保留 sourceEn 和修改理由；不将口语形式一概当错。
+5. 192 段中文全部逐句核对；已有 167 段译文更新，另补 1 段；包含表达整理，不是相同数量的独立硬错。
+6. 旧阅读状态、收藏、草稿兼容保留，合并句的状态仅一次复制到恢复句，不覆盖用户之后的选择。
+7. 第一集及其他集内容不在此次修改范围。
+8. 不保证等同动画音轨或官方字幕；完整剧本只为场景和错拼提供佐证，不增补另一稿全部台词。
+
+对白依据：02 More Than Meets The Eye, part 2 (Mini-Series – DAY 2) - Dialogue script.pdf
+上下文参考：01 More Than Meets The Eye, part 1 (Mini-Series – DAY 1) - Full Script.pdf
+
+英文与结构修正
+
+s1e02-0002 / en
+修改前：y arm! It's jammed in here! I can't get it out!
+修改后：My arm! It's jammed in here! I can't get it out!
+依据：对白稿 y arm 丢首字母；完整剧本物理第 55 页清楚写作 My arm。
+
+s1e02-0004 / en
+修改前：There's too things I really hate, Brawn.
+修改后：There are two things I really hate, Brawn.
+依据：too 应为 two，后接 Fire and water；完整剧本物理第 55 页为 There’re two things。展开缩写并规范复数语法用于学习。
+
+s1e02-0023 / en
+修改前：The Autobots are highly advanced form of robot. I don't really know if they're from the past or the future – but they can think – and have real feelings... I can't believe this is happening to me. Huh, wonder who left this here? Hey, tell me more about Cybertron.
+修改后：The Autobots are a highly advanced form of robot. I don't really know if they're from the past or the future – but they can think – and have real feelings... I can't believe this is happening to me. Huh, wonder who left this here? Hey, tell me more about Cybertron.
+依据：a highly advanced form 的单数可数名词结构补冠词；是语法规范化，不声称新增口述单词已与音轨确认。
+
+s1e02-0055 / boundary
+修改前：Fire the net!! We got him!! ELECTRONIC Sherman Dam is the largest in the Western
+修改后：Fire the net!!  We got him!!
+依据：修复跨行 ELECTRONIC VOICE 标签造成的前后句错接。
+
+s1e02-0056 / boundary
+修改前：Hemisphere. The hydro electric power plant has a capacity of one million seven hundred fifty thousand kilowatts.
+修改后：Sherman Dam is the largest in the Western Hemisphere.  The hydro electric power plant has a capacity of one million seven hundred fifty thousand kilowatts.
+依据：修复跨行 ELECTRONIC VOICE 标签造成的前后句错接。
+
+s1e02-0056 / speaker
+修改前：VOICE
+修改后：ELECTRONIC VOICE
+依据：原稿标签 ELECTRONIC / VOICE 分两行，恢复完整标签。
+
+s1e02-0098 / en
+修改前：No! I'm going to end you Hunger once and for all!
+修改后：No! I'm going to end your hunger once and for all!
+依据：原稿 you Hunger 为错拼；完整剧本物理第 84 页为 your hunger。
+
+s1e02-0111 / boundary
+修改前：Okay. Mirage: Maybe we should repair our ship and go back to Cybertron and forget about the Decepticons.
+修改后：Okay.
+依据：将误合并的 Mirage 发言另列，原 ID 只保留 Spike 的 Okay。
+
+s1e02-0142 / en
+修改前：Sorry, this is it? I'm not built for speed.
+修改后：Sorry, this is it. I'm not built for speed.
+依据：此处回答最快速度，不是提问；完整剧本物理第 94 页使用句号。
+
+s1e02-0147 / en
+修改前：I may bot be fast but I'm tuff! It's Sunstreaker and Sideswipe!
+修改后：I may not be fast but I'm tough! It's Sunstreaker and Sideswipe!
+依据：bot 应为 not；tuff 按学习用途规范为 tough，完整剧本物理第 95 页支持 not/tough。不把全部口语拼写都判成错误。
+
+s1e02-0151 / en
+修改前：I'll shadow your back.
+修改后：I'll shadow you back.
+依据：对白稿 your back 与完整剧本物理第 96 页 you back 不同；后者对应一架飞机跟随另一架返回的动作。保留原稿版本差异记录。
+
+s1e02-0165 / en
+修改前：And since I'm the smallest – I have the best chance of getting though. I'll stick that bomb right under their nose gear. Hop in, Sparkplug.
+修改后：And since I'm the smallest – I have the best chance of getting through. I'll stick that bomb right under their nose gear. Hop in, Sparkplug.
+依据：though 应为 through；完整剧本物理第 98 页支持 getting through。
+
+s1e02-0184 / en
+修改前：o! I'll go. I'll use Roller. He's small enough to get in there without being seen.
+修改后：No! I'll go. I'll use Roller. He's small enough to get in there without being seen.
+依据：对白稿 o! 丢首字母；完整剧本物理第 103 页明确为 No!。
+
+逐段译文及核对说明
+
+s1e02-0001 / PDF 第 2 页 / NARRATOR
+In search of precious energy, the Autobots venture forth into outer space. But the evil Decepticons attack them! Four million years later, the Autobots and Decepticons are re-activated. The Decepticons convert oil into Energon cubes and leave workers and their Autobot rescuers trapped....As we begin the second episode of the Transformers.
+原译：为了寻找宝贵的能量，汽车人冒险进入外太空。但邪恶的霸天虎袭击了他们！四百万年后，汽车人和霸天虎重新激活。霸天虎将石油转化为能量块，并让工人和他们的汽车人救援人员被困……当我们开始变形金刚的第二集时。
+现译：为了寻找宝贵的能源，汽车人冒险进入外太空，却遭到邪恶霸天虎的袭击！四百万年后，汽车人和霸天虎重新苏醒。霸天虎把石油转化成能量块，留下工人和前来营救他们的汽车人困在险境中……《变形金刚》第二集的故事就此展开。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0002 / PDF 第 2 页 / HUFFER
+My arm! It's jammed in here! I can't get it out!
+原译：你的手臂！居然卡在这儿了！我拿不出来！
+现译：我的手臂！卡在这里了！我拔不出来！
+说明：y arm 错拼导致中文误成“你的手臂”；应为自己手臂被卡。
+
+s1e02-0003 / PDF 第 2 页 / BRAWN
+I'll get you loose, Huffer – don't panic.
+原译：我会让你松手的，赫弗——别惊慌。
+现译：我会把你救出来的，Huffer——别慌。
+说明：get you loose 是解救、解除束缚，不是让对方松手。
+注：Huffer、Brawn 保留英文角色名，不临时杜撰中文译名。
+
+s1e02-0004 / PDF 第 2 页 / HUFFER
+There are two things I really hate, Brawn.
+原译：我真的讨厌的东西太多了，布朗。
+现译：Brawn，有两样东西是我最讨厌的。
+说明：two things 指两样东西，不是“讨厌的东西太多”。
+
+s1e02-0005 / PDF 第 2 页 / BRAWN
+What are they?
+原译：它们是什么？
+现译：是哪两样？
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0006 / PDF 第 2 页 / HUFFER
+Fire and water.
+原译：火和水。
+现译：火和水。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0007 / PDF 第 2 页 / BRAWN
+Great. You're in the right place. There!
+原译：太棒了。您来对地方了。那里！
+现译：真棒。你还真来对地方了。好了！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+注：You’re in the right place 是置身火与水之间的反话；There! 表示终于解开了束缚。
+
+s1e02-0008 / PDF 第 2 页 / HUFFER
+Thanks, Brawn. Let's take off!
+原译：谢谢，布朗。我们起飞吧！
+现译：谢谢，Brawn。咱们起飞吧！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0009 / PDF 第 2 页 / OPTIMUS PRIME
+Trailbreaker!
+原译：开拓者！
+现译：开路先锋！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0010 / PDF 第 2 页 / TRAILBREAKER
+Here, Prime!
+原译：在这里，Prime！
+现译：我在这儿，擎天柱！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0011 / PDF 第 2 页 / OPTIMUS PRIME
+Activate your force shield and take a shot at that fire!
+原译：激活你的力量护盾并射击那火焰！
+现译：启动你的力场护盾，设法挡住那片大火！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+注：完整剧本中护盾用于阻断火势，take a shot 在这里不是把火焰当作敌人射击。
+
+s1e02-0012 / PDF 第 2 页 / WHEELJACK
+I'll give him a hand.
+原译：我会帮他的。
+现译：我来帮他一把。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0013 / PDF 第 2 页 / OPTIMUS PRIME
+(straining) Almost have it...there!
+原译：（紧张）快要了……就在那里！
+现译：（使劲）快弄开了……好了！
+说明：straining 是使劲用力，不是心理紧张；there 表示成功。
+
+s1e02-0014 / PDF 第 2 页 / JAZZ
+Catch.
+原译：抓住。
+现译：接住！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0015 / PDF 第 2 页 / SPARKPLUG
+I don't know who you are...but you saved our lives.
+原译：我不知道你是谁……但你救了我们的命。
+现译：我不知道你是谁……但你救了我们的命。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0016 / PDF 第 2 页 / OPTIMUS PRIME
+We're Autobots – we're from Cybertron, a planet far from earth.
+原译：我们是汽车人 – 我们来自塞伯坦，一颗远离地球的星球。
+现译：我们是汽车人，来自赛博坦——一颗远离地球的星球。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0017 / PDF 第 2 页 / SPIKE
+Another Planet! That's awesome!
+原译：另一个星球！太棒了！
+现译：另一个星球！太棒了！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0018 / PDF 第 2 页 / OPTIMUS PRIME
+Those who tried to harm you are called Decepticons...we must stop them before they destroy your world!
+原译：那些试图伤害你的人被称为霸天虎......我们必须在他们摧毁你的世界之前阻止他们！
+现译：那些试图伤害你们的家伙叫霸天虎……我们必须在他们摧毁你们的世界之前阻止他们！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0019 / PDF 第 2 页 / SPIKE
+Can we help?
+原译：我们可以帮忙吗？
+现译：我们可以帮忙吗？
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0020 / PDF 第 2 页 / OPTIMUS PRIME
+We are the only ones who can stop the Decepticons.
+原译：我们是唯一能够阻止霸天虎的人。
+现译：只有我们能阻止霸天虎。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0021 / PDF 第 2 页 / SPARKPLUG
+But my son Spike and I know more about Earth than you do!
+原译：但是我和我的儿子斯派克比你更了解地球！
+现译：可是，我和儿子斯派克对地球的了解可比你们多！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0022 / PDF 第 2 页 / OPTIMUS PRIME
+Hmmm...Maybe you can help us.
+原译：嗯...也许你可以帮助我们。
+现译：嗯……也许你们能帮上忙。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0023 / PDF 第 3 页 / SPIKE
+The Autobots are a highly advanced form of robot. I don't really know if they're from the past or the future – but they can think – and have real feelings... I can't believe this is happening to me. Huh, wonder who left this here? Hey, tell me more about Cybertron.
+原译：汽车人是高度先进的机器人形式。我真的不知道他们是来自过去还是未来 - 但他们可以思考 - 并且有真实的感受......我不敢相信这发生在我身上。哈，想知道是谁把这个留在这里的？嘿，告诉我更多关于塞伯坦的事。
+现译：汽车人是一种高度先进的机器人。我还不清楚他们究竟来自过去还是未来，但他们能思考，也有真实的情感……真不敢相信这些事会发生在我身上。咦，不知道是谁把这东西落在这里了？嘿，再给我讲讲赛博坦吧。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0024 / PDF 第 3 页 / TRAILBREAKER
+What would you like to know?
+原译：你想知道什么？
+现译：你想知道什么？
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0025 / PDF 第 3 页 / SPIKE
+For one thing, why do you transform into cars and things?
+原译：一方面，你为什么要变成汽车和东西？
+现译：比如说，你们为什么要变成汽车之类的东西？
+说明：For one thing 是举例提出一个问题；cars and things 为汽车之类，并非汽车和抽象的东西。
+
+s1e02-0026 / PDF 第 3 页 / TRAILBREAKER
+Simple. Disguise! Besides, it sure beats walking.
+原译：简单。伪装！此外，它肯定胜过步行。
+现译：很简单，为了伪装！再说，这可比走路强多了。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0027 / PDF 第 3 页 / SPIKE
+Yeh but... how do you do it?
+原译：是的，但是...你是怎么做到的？
+现译：是啊，可是……你们是怎么做到的？
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0028 / PDF 第 3 页 / TRAILBREAKER
+Spike here wants to know how we transform, Hound.
+原译：斯派克想知道我们如何变形，猎犬。
+现译：探长，斯派克想知道我们是怎么变形的。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0029 / PDF 第 3 页 / HOUND
+Easy...like this!
+原译：简单...就像这样！
+现译：很简单……像这样！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0030 / PDF 第 3 页 / SPIKE
+Incredible!
+原译：难以置信！
+现译：难以置信！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0031 / PDF 第 3 页 / HOUND
+Now, watch this!
+原译：现在，看这个！
+现译：现在，再看这个！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0032 / PDF 第 3 页 / SPIKE
+Who's he?
+原译：他是谁？
+现译：他是谁？
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0033 / PDF 第 3 页 / TRAILBREAKER
+Nobody. He doesn't really exist, Spike. It's a hologram.
+原译：没有人。他并不真的存在，斯派克。这是全息图。
+现译：不是什么人。他并不真的存在，斯派克。那只是个全息影像。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0034 / PDF 第 3 页 / SPIKE
+What other tricks can you do?
+原译：你还能做什么其他技巧？
+现译：你们还有什么本领？
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0035 / PDF 第 3 页 / MIRAGE
+Try this one, Spike... Now you see me... now you don't.
+原译：试试这个，斯派克...现在你看到了我...现在你看不到了。
+现译：看看这招，斯派克……现在你看得见我……现在又看不见了。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0036 / PDF 第 3 页 / SPIKE
+Hey, where'd Mirage go?
+原译：嘿，Mirage 去哪儿了？
+现译：嘿，幻影去哪儿了？
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0037 / PDF 第 3 页 / MIRAGE
+Over here.
+原译：在这里。
+现译：在这里。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0038 / PDF 第 3 页 / SPIKE
+Disappearing! That's the best disguise of all.
+原译：消失了！这是最好的伪装。
+现译：消失了！这才是最厉害的伪装。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0039 / PDF 第 3 页 / HOUND
+Hop in, Spike. I'm gonna take you for the ride of your life. Belt up, and hang on.
+原译：上车，斯派克。我将带你踏上人生的旅程。系好安全带，坚持住。
+现译：上车，斯派克。我带你体验一趟终生难忘的兜风。系好安全带，抓稳了。
+说明：ride of your life 是终生难忘的兜风，不是抽象的人生旅程；hang on 为抓稳。
+
+s1e02-0040 / PDF 第 3 页 / SOUNDWAVE
+Ravage...enter Teletraan one.. acquire knowledge of Earth's resources.
+原译：蹂躏...进入 Teletraan one.. 获取有关地球资源的知识。
+现译：机器狗……进入 Teletraan I……获取地球资源的信息。
+说明：Ravage/Teletraan 为专名，不译成“蹂躏”。
+注：Ravage 是角色“机器狗”；Teletraan I 为电脑名称，保留原名。
+
+s1e02-0041 / PDF 第 3 页 / HOUND
+Sure is pretty out here, Spike. Earth must be a nice place to live.
+原译：这里确实很漂亮，斯派克。地球一定是一个适合居住的地方。
+现译：这里真漂亮，斯派克。地球一定很适合居住。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0042 / PDF 第 3 页 / SPIKE
+It's okay, but tell me about Cybertron.
+原译：没关系，但告诉我有关塞伯坦的事。
+现译：是还不错，不过还是给我讲讲赛博坦吧。
+说明：It’s okay 承接地球适不适合居住，表示还不错，不是安慰“没关系”。
+
+s1e02-0043 / PDF 第 3 页 / HOUND
+Before the war with the Decepticons, it was quiet and peaceful.
+原译：与霸天虎开战之前，这里安静祥和。
+现译：在与霸天虎开战之前，那里安静而祥和。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0044 / PDF 第 3 页 / SPIKE
+You miss it?
+原译：你想念吗？
+现译：你想念那里吗？
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0045 / PDF 第 3 页 / HOUND
+Sometimes. Hold tight!
+原译：有时。抓紧！
+现译：有时候会。抓紧了！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0046 / PDF 第 4 页 / SPIKE
+Hey! What's going on here? Who...who are you?
+原译：嘿！这是怎么回事？你……你是谁？
+现译：嘿！这是怎么回事？你……你是谁？
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0047 / PDF 第 4 页 / SOUNDWAVE
+Ravage! Eject...eject!!
+原译：蹂躏！弹出……弹出！！
+现译：机器狗！弹出……弹出！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0048 / PDF 第 4 页 / OPTIMUS PRIME
+A Decepticon! Get him!
+原译：霸天虎！抓住他！
+现译：霸天虎！抓住他！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0049 / PDF 第 4 页 / SOUNDWAVE
+Ravage!
+原译：蹂躏！
+现译：机器狗！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0050 / PDF 第 4 页 / PROWL
+There he is! Get him! Fire!
+原译：他来了！抓住他！火！
+现译：他在那儿！抓住他！开火！
+说明：Fire 是开火命令；There he is 是发现位置，不是他来了。
+
+s1e02-0051 / PDF 第 4 页 / GEARS
+It's too dark!
+原译：太黑了！
+现译：太黑了！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0052 / PDF 第 4 页 / HOUND
+Can't see him.
+原译：看不到他。
+现译：看不见他。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0053 / PDF 第 4 页 / OPTIMUS PRIME
+Gears! Activate your infra-red!
+原译：齿轮！激活你的红外线！
+现译：Gears，启动你的红外探测！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+注：Gears 是角色名，不按普通机械零件“齿轮”理解。
+
+s1e02-0054 / PDF 第 4 页 / GEARS
+There he is!
+原译：他来了！
+现译：他在那儿！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0055 / PDF 第 4 页 / OPTIMUS PRIME
+Fire the net!!  We got him!!
+原译：火网！！我们抓到他了！！电子谢尔曼大坝是西部最大的
+现译：发射捕捉网！我们抓住他了！
+说明：移除误并入的电子播报，Fire the net 是发射捕捉网。
+
+s1e02-0056 / PDF 第 4 页 / ELECTRONIC VOICE
+Sherman Dam is the largest in the Western Hemisphere.  The hydro electric power plant has a capacity of one million seven hundred fifty thousand kilowatts.
+原译：半球。水力发电厂容量为一百七十五万千瓦。
+现译：谢尔曼大坝是西半球最大的水坝。这座水力发电厂的装机容量为一百七十五万千瓦。
+说明：恢复被并入上段的前半句，电子播报单独归属 ELECTRONIC VOICE；数字换算核对。
+注：原稿给出的容量为 1,750,000 kilowatts，即一百七十五万千瓦；这是剧情中的播报。
+
+s1e02-0057 / PDF 第 4 页 / MEGATRON
+Good work, Soundwave.
+原译：干得好，声波。
+现译：干得好，声波。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0058 / PDF 第 4 页 / STARSCREAM
+But that's not enough electrical power to make the Energon cubes.
+原译：但这不足以制造能量块。
+现译：但这点电力还不足以制造能量块。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0059 / PDF 第 4 页 / MEGATRON
+Your knowledge is only over-shadowed by your stupidity, Starscream. We are going to create a tidal wave. One that will send enough power surging through that dam to make all the energon cubes we need.
+原译：你的知识只会被你的愚蠢所掩盖，红蜘蛛。我们将掀起一股浪潮。它将通过大坝输送足够的能量来制造我们需要的所有能量块。
+现译：红蜘蛛，能盖过你那点知识的，也只有你的愚蠢了。我们要制造一股巨浪，让足够的能量涌过大坝，造出我们需要的所有能量块。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0060 / PDF 第 4 页 / MEGATRON
+We attack the dam at sunrise! Soundwave, dispatch Rumble!
+原译：我们在日出时攻击水坝！声波，派遣轰隆隆！
+现译：日出时进攻大坝！声波，派轰隆隆出动！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0061 / PDF 第 4 页 / SOUNDWAVE
+Rumble, activate pile drivers. Operation Tidal Wave.
+原译：隆隆声，启动打桩机。潮汐行动。
+现译：轰隆隆，启动打桩机。执行巨浪行动。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+注：Tidal Wave 是本段行动名称，按河流巨浪语境译为“巨浪行动”。
+
+s1e02-0062 / PDF 第 4 页 / MEGATRON
+It's working...excellent. (beat) Decepticons! To the power plant!
+原译：正在工作......非常好。 （停顿）霸天虎！到发电厂去！
+现译：奏效了……很好。（停顿）霸天虎，前往发电厂！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0063 / PDF 第 4 页 / WORKER #1
+Hey, Ed! Look at this gauge!
+原译：嘿，艾德！看看这个仪表！
+现译：嘿，艾德！看看这个仪表！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0064 / PDF 第 4 页 / WORKER #2
+It's going crazy!
+原译：太疯狂了！
+现译：读数简直乱套了！
+说明：承接仪表读数的异常，不是无对象的“太疯狂”。
+
+s1e02-0065 / PDF 第 4 页 / WORKER #1
+Somethin' must be wrong!
+原译：一定是出了什么问题！
+现译：一定是出问题了！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0066 / PDF 第 4 页 / WORKER #3
+The river's rising! Man your emergency stations!!
+原译：河水上涨！管理你的应急站！
+现译：河水在上涨！各就各位，启动应急处置！
+说明：man 为到岗值守，不是管理站点。
+
+s1e02-0067 / PDF 第 4 页 / SPIKE
+There's some sort of trouble at Sherman Dam. Yeah, a tidal wave! The power output's ten times normal!!
+原译：谢尔曼大坝出了点麻烦。是啊，海啸！输出功率是普通的十倍！！
+现译：谢尔曼大坝那边出事了。对，是一股巨浪！输出功率达到了正常值的十倍！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0068 / PDF 第 4 页 / JAZZ
+Could be the Decepticons, all right. I'll tell Prime.
+原译：可能是霸天虎，好吧。我会告诉总理。
+现译：没错，可能是霸天虎干的。我去告诉擎天柱。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0069 / PDF 第 5 页 / MEGATRON
+I am Megatron... Leader of the Decepticons! You will do exactly as I say!
+原译：我是威震天...霸天虎的领袖！你一定会完全按照我说的去做！
+现译：我是威震天，霸天虎的领袖！你们必须完全照我说的去做！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0070 / PDF 第 5 页 / OPTIMUS PRIME
+Autobots! Accelerate!
+原译：汽车人！加速！
+现译：汽车人，加速！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0071 / PDF 第 5 页 / MEGATRON
+Starscream; Prepare the null ray!
+原译：红蜘蛛；准备零射线！
+现译：红蜘蛛，准备 null ray！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+注：null ray 为武器专名，与第一集一样暂保留英文。
+
+s1e02-0072 / PDF 第 5 页 / WORKER #1
+We gotta get outta here! She's gonna blow!! I tell ya, it's gonna blow! This whole place is gonna go sky high!
+原译：我们必须离开这里！她要吹了！！我告诉你，它会爆炸！这整个地方将会升到天上！
+现译：我们得赶紧离开这儿！这里要爆炸了！我告诉你，要爆炸了！整个地方都会被炸上天！
+说明：blow/go sky high 指爆炸；she 是对设施的拟称，不是女性要吹气。
+
+s1e02-0073 / PDF 第 5 页 / MEGATRON
+Perfect! The electrical output is at its peak! Exactly where I want it! Starscream! Activate Null Ray! Soundwave! Prepare the energon cubes! Quickly, quickly!
+原译：完美！电力输出达到峰值！正是我想要的地方！红蜘蛛！激活无效射线！声波！准备能量块！快点，快点！
+现译：完美！电力输出已达峰值，正是我要的水平！红蜘蛛，启动 null ray！声波，准备能量块！快，快！
+说明：where 指期望的输出水平，而非地理地点。
+注：null ray 为武器专名，不译成“无效射线”。
+
+s1e02-0074 / PDF 第 5 页 / PROWL
+You uh, think the Decepticons did this?
+原译：你呃，认为这是霸天虎干的吗？
+现译：你，呃……觉得这是霸天虎干的吗？
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0075 / PDF 第 5 页 / MEGATRON
+You're too late, Prime!
+原译：你来得太晚了，Prime！
+现译：你来得太晚了，擎天柱！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0076 / PDF 第 5 页 / OPTIMUS PRIME
+There's your answer, Prowl...Autobots! To the air!
+原译：这就是你的答案，警车……汽车人！到空中！
+现译：这就是答案，警车……汽车人，升空！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0077 / PDF 第 5 页 / SPIKE
+Looks like the heart of the Tidal Wave right here!
+原译：看起来就像潮汐波的心脏就在这里！
+现译：看来巨浪的源头就在这里！
+说明：heart 在巨浪生成场景为中心/源头，不是人体心脏。
+
+s1e02-0078 / PDF 第 5 页 / HOUND
+Only one way to find out!
+原译：只有一种方法可以找到答案！
+现译：只有一个办法能查清楚！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0079 / PDF 第 5 页 / SPIKE
+Be careful Hound!
+原译：小心猎犬！
+现译：探长，小心！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0080 / PDF 第 5 页 / BUMBLEBEE
+Ironhide, we gotta stop that water.
+原译：铁皮，我们得阻止那水。
+现译：铁皮，我们得挡住那些水。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0081 / PDF 第 5 页 / IRONHIDE
+Stop talkin', tighten your shock absorbers and get in! We're gonna make a new river!
+原译：别说话了，拧紧减震器，上车吧！我们要开辟一条新河！
+现译：别说了，拧紧你的减震器，快进来！我们要开辟一条新河道！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0082 / PDF 第 5 页 / BUMBLEBEE
+Let's go!
+原译：出发吧！
+现译：出发吧！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0083 / PDF 第 5 页 / PEOPLE
+(Cheers of appreciation) "Hey great!" "Oh thanks, you did it!" Thanks, neighbors!
+原译：（赞赏的干杯）“嘿太棒了！” “噢，谢谢，你做到了！”谢谢邻居们！
+现译：（感激地欢呼）“嘿，太棒了！”“哦，谢谢，你们做到了！”谢谢你们，好邻居们！
+说明：cheers 是欢呼，不是碰杯干杯。
+
+s1e02-0084 / PDF 第 5 页 / OPTIMUS PRIME
+Autobots! To the power plant!
+原译：汽车人！到发电厂去！
+现译：汽车人，前往发电厂！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0085 / PDF 第 5 页 / MEGATRON
+Gather the energon cubes! Return to base!
+原译：收集能量块！返回基地！
+现译：收集能量块！返回基地！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0086 / PDF 第 5 页 / OPTIMUS PRIME
+Stick it in neutral, Megatron! You're not going anywhere!
+原译：保持中立，威震天！你哪儿也去不了！
+现译：挂空挡停下吧，威震天！你哪儿也别想去！
+说明：neutral 在变速器语境是空挡，不是保持中立。
+注：neutral 是变速器的空挡，机器人借行车用语叫对方停下，并非政治上的中立。
+
+s1e02-0087 / PDF 第 5 页 / MEGATRON
+Try and stop me, Prime!
+原译：尝试阻止我，Prime！
+现译：有本事就来阻止我，擎天柱！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0088 / PDF 第 5 页 / SPARKPLUG
+Hurry! Follow me!
+原译：快点！跟我来！
+现译：快！跟我来！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0089 / PDF 第 5 页 / CLIFFJUMPER
+For someone who doesn't like to fight, you're not bad, Mirage.
+原译：对于不喜欢战斗的人来说，你也不错，幻影。
+现译：对一个不喜欢打架的人来说，你打得还不错，幻影。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0090 / PDF 第 5 页 / MEGATRON
+It's a long way down, Prime. Any last words?
+原译：还有很长的路要走，Prime。最后还有什么话要说吗？
+现译：擎天柱，从这儿摔下去可有够远的。还有什么遗言吗？
+说明：a long way down 为高处掉落的距离，非还有很长的路要走。
+
+s1e02-0091 / PDF 第 5 页 / OPTIMUS PRIME
+None you'd want to hear, Megatron.
+原译：没有你想听的，威震天。
+现译：没有你想听的，威震天。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0092 / PDF 第 5 页 / MEGATRON
+Nothing can stop me now... Not even you!
+原译：现在没有什么可以阻止我......甚至你也不能！
+现译：现在谁也阻止不了我……就连你也不行！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0093 / PDF 第 6 页 / STARSCREAM
+So long, Autobots! Here's one Starscream's been savin' for you!
+原译：再见，汽车人！这是红蜘蛛为您保存的！
+现译：再见，汽车人！红蜘蛛可一直给你们留着这一招！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0094 / PDF 第 6 页 / MEGATRON
+You fool, Starscream! Help save the energon cubes...get them out of here!
+原译：你这个傻瓜，红蜘蛛！帮助拯救能量块……把它们带出这里！
+现译：红蜘蛛，你这个蠢货！快帮忙保住能量块……把它们运出去！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0095 / PDF 第 6 页 / STARSCREAM
+Follow me!
+原译：关注我！
+现译：跟我来！
+说明：Follow me 是行动命令“跟我来”，不是社交媒体“关注我”。
+
+s1e02-0096 / PDF 第 6 页 / OPTIMUS PRIME
+You destroy everything you touch, Megatron.
+原译：你摧毁了你接触到的一切，威震天。
+现译：你碰到什么就毁掉什么，威震天。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0097 / PDF 第 6 页 / MEGATRON
+Because everything I touch is food for my hunger...my hunger for power!
+原译：因为我接触到的一切都是我饥饿的食物......我对权力的渴望！
+现译：因为我碰到的一切，都是喂饱我饥渴的食粮……我对力量的饥渴！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0098 / PDF 第 6 页 / OPTIMUS PRIME
+No! I'm going to end your hunger once and for all!
+原译：不！我将一劳永逸地结束你的饥饿！
+现译：不！我要彻底终结你的贪欲！
+说明：hunger 承接力量欲望，不是吃饭意义的饥饿。
+
+s1e02-0099 / PDF 第 6 页 / MEGATRON
+Almost, Prime – but almost doesn't get the job done! You can't stop me!
+原译：几乎，Prime – 但几乎没有完成工作！你阻止不了我！
+现译：就差一点了，擎天柱。可“差一点”不算成功！你阻止不了我！
+说明：almost doesn’t get the job done 是差点不算成功，不是几乎没有完成工作。
+
+s1e02-0100 / PDF 第 6 页 / OPTIMUS PRIME
+You're old Megatron..yesterday's model, ready for the scrap heap!
+原译：你是老威震天了……昨天的模型，准备好被扔进废品堆了！
+现译：你老了，威震天……过时的型号，该进废品堆了！
+说明：yesterday’s model 指过时型号，不是昨天做的模型。
+
+s1e02-0101 / PDF 第 6 页 / MEGATRON
+We'll see who's ready for the scrapheap!
+原译：我们来看看谁已经准备好进入废品堆了！
+现译：那就看看谁该进废品堆吧！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0102 / PDF 第 6 页 / OPTIMUS PRIME
+Junk! That's what you are! Junk!
+原译：垃圾！你就是这样！垃圾！
+现译：废铁！你就是一堆废铁！废铁！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0103 / PDF 第 6 页 / MEGATRON
+Silence! (laugh) When I'm through with you, Prime, there won't be enough pieces to sweep up!
+原译：安静！ （笑）当我和你打完之后，Prime，就没有足够的碎片来清理了！
+现译：闭嘴！（笑）等我收拾完你，擎天柱，你连能扫起来的碎片都剩不下多少了！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0104 / PDF 第 6 页 / SPIKE
+Hound? Hound? You alright down there? Hey! Where's Hound? Help! Help!
+原译：猎犬？猎犬？你在下面还好吗？嘿！猎犬在哪里？帮助！帮助！
+现译：探长？探长？你在下面还好吗？嘿！探长去哪儿了？救命！救命！
+说明：Help 为呼救，不是名词帮助。
+
+s1e02-0105 / PDF 第 6 页 / MEGATRON
+Who's the scrap metal now, Prime? You'll never stop me! (laugh maniacally)
+原译：现在谁是废金属，Prime？你永远不会阻止我！ （疯狂地笑）
+现译：现在谁才是废铁，擎天柱？你永远也阻止不了我！（狂笑）
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0106 / PDF 第 6 页 / JAZZ
+Prime! Use this for an emergency brake! Hy-draulic, Prime! You did it!
+原译：总理！用它来紧急制动！液压，总理！你做到了！
+现译：擎天柱！用这个紧急刹住！太棒了，擎天柱！你做到了！
+说明：Prime 为人名；Hy-draulic 是喝彩措辞，附保守注释。
+注：原稿用 Hy-draulic 作为机器人式的喝彩；中文按欢呼语气表达，不把它误作操作液压设备的命令。
+
+s1e02-0107 / PDF 第 6 页 / SPIKE
+Hound? Are you down there? (coughing and sputtering)
+原译：猎犬？你在下面吗？ （咳嗽和喷水）
+现译：探长？你在下面吗？（咳嗽、呛水）
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0108 / PDF 第 6 页 / HOUND
+Easy, Spike – you almost flooded your engine!
+原译：简单，斯派克——你的引擎差点被淹了！
+现译：缓一缓，斯派克——你差点把自己的“发动机”给淹了！
+说明：Easy 是劝缓一缓，不是简单；发动机比喻呛水。
+注：flooded your engine 以发动机比喻斯派克呛水，是机器人式的玩笑。
+
+s1e02-0109 / PDF 第 6 页 / SPIKE
+Thanks, Hound. You saved my –
+原译：谢谢，猎犬。你救了我的——
+现译：谢谢，探长。你救了我的——
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+注：原稿的句子被探长打断，因此保留未说完的破折号，不擅自补写英文。
+
+s1e02-0110 / PDF 第 6 页 / HOUND
+We're even – Okay?
+原译：我们扯平了——好吗？
+现译：咱们扯平了，好吗？
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0111 / PDF 第 6 页 / SPIKE
+Okay.
+原译：好的。 Mirage：也许我们应该修理我们的船并返回塞伯坦并忘记霸天虎。
+现译：好的。
+说明：斯派克只说 Okay；幻影发言另恢复为 s1e02-0192。
+
+s1e02-0192 / PDF 第 6 页 / MIRAGE
+Maybe we should repair our ship and go back to Cybertron and forget about the Decepticons.
+原译：（原网页未单独列出）
+现译：也许我们应该修好飞船，回赛博坦去，别再管霸天虎了。
+说明：对白稿中 mixed-case Mirage: 被漏识别；恢复幻影独立发言。
+
+s1e02-0112 / PDF 第 6 页 / OPTIMUS PRIME
+We can't do that Mirage. If Megatron succeeds here, he'll be impossible to beat on Cybertron.
+原译：我们不能这么做，Mirage。如果威震天在这里取得成功，他将无法在塞伯坦上被击败。
+现译：不能这么做，幻影。要是威震天在这里得手，我们就不可能在赛博坦打败他了。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0113 / PDF 第 6 页 / HUFFER
+But we're not fighters like they are, Prime!
+原译：但我们不像他们那样是战士，Prime！
+现译：可是，我们不像他们那样是战士，擎天柱！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0114 / PDF 第 7 页 / OPTIMUS PRIME
+We must have courage Huffer...we can't ignore the danger....we must conquer it!
+原译：我们必须有勇气赫弗...我们不能忽视危险...我们必须征服它！
+现译：Huffer，我们必须拿出勇气……不能无视危险……必须战胜它！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0115 / PDF 第 7 页 / SOUNDWAVE
+Space cruiser nearly complete.
+原译：太空巡洋舰即将完成。
+现译：太空巡洋舰快造好了。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0116 / PDF 第 7 页 / MEGATRON
+And the energon cubes!
+原译：还有能量块！
+现译：那能量块呢？
+说明：And the energon cubes 接着询问能量块准备情况，不是机械并列。
+
+s1e02-0117 / PDF 第 7 页 / SOUNDWAVE
+Three thousand astroliters more required.
+原译：还需要三千星升。
+现译：还差三千 astroliters。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+注：astroliters 是科幻计量用语，暂保留原词，不擅自换算成现实单位。
+
+s1e02-0118 / PDF 第 7 页 / MEGATRON
+We need one more source of energy Soundwave.
+原译：我们还需要一种能源声波。
+现译：声波，我们还得再找一个能源来源。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0119 / PDF 第 7 页 / SOUNDWAVE
+The ruby crystals of Burma!
+原译：缅甸红宝石晶体！
+现译：缅甸的红宝石晶体！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0120 / PDF 第 7 页 / MEGATRON
+Right. They're the richest source of energy on the face of the earth. I can almost see those ruby crystals now! What was that?
+原译：对。它们是地球表面最丰富的能源。我现在几乎可以看到那些红宝石晶体了！那是什么？
+现译：没错。那是地球上最丰富的能源来源。我仿佛已经看见那些红宝石晶体了！刚才那是什么？
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0121 / PDF 第 7 页 / MEGATRON
+(furious) Starscream! What in the universe are you doing?
+原译：（愤怒）红蜘蛛！你在宇宙中做什么？
+现译：（愤怒）红蜘蛛！你到底在干什么？
+说明：what in the universe 是加强语气“到底”，不是问在宇宙哪里。
+
+s1e02-0122 / PDF 第 7 页 / STARSCREAM
+Testing the energon cubes! They work!
+原译：测试能量块！他们工作！
+现译：测试能量块！它们能用！
+说明：They work 指有效/能用，不是他们工作。
+
+s1e02-0123 / PDF 第 7 页 / MEGATRON
+Of course they work!
+原译：当然有效！
+现译：它们当然能用！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0124 / PDF 第 7 页 / STARSCREAM
+(arrogant) You didn't know. You never tested them...I proved it!
+原译：（傲慢）你不知道。你从未测试过它们......我证明了这一点！
+现译：（傲慢）你又不知道。你从来没试过……是我证明了它们能用！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0125 / PDF 第 7 页 / MEGATRON
+(furious) You only proved your defective mentality! Now we need two strikes before we'll have enough energy to return to Cybertron!
+原译：（怒）你这只能证明你心态有问题！现在我们需要两次打击才能有足够的能量返回塞伯坦！
+现译：（愤怒）你只证明了自己脑子有毛病！现在我们得发动两次袭击，才能攒够返回赛博坦的能量！
+说明：strikes 是后续袭击行动，不是两次普通打击；专名统一。
+
+s1e02-0126 / PDF 第 7 页 / STARSCREAM
+What's the difference. There's plenty here for us.
+原译：有什么区别。这里有很多给我们的。
+现译：那又有什么区别？这里的能源多的是，够我们用。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0127 / PDF 第 7 页 / MEGATRON
+The difference is time you fool. You've set us back!
+原译：区别就是时间，你这个傻瓜。你让我们倒退了！
+现译：区别就在时间，你这个蠢货！你耽误了我们的进度！
+说明：set us back 是耽误进度，不是空间倒退。
+
+s1e02-0128 / PDF 第 7 页 / SOUNDWAVE
+Rocket fuel is another highly concentrated form of energy.
+原译：火箭燃料是另一种高度集中的能源形式。
+现译：火箭燃料是另一种高度浓缩的能源。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0129 / PDF 第 7 页 / MEGATRON
+Despite your stupidity, Starscream...our mission will succeed. First we strike the Burma Crystal mines...And then we'll locate the rocket fuel we need!
+原译：尽管你很愚蠢，红蜘蛛……我们的任务一定会成功。首先我们袭击缅甸水晶矿......然后我们将找到我们需要的火箭燃料！
+现译：红蜘蛛，尽管你这么愚蠢，我们的任务还是会成功。先袭击缅甸的红宝石矿……然后再找所需的火箭燃料！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0130 / PDF 第 7 页 / SPARKPLUG
+That's what we've been waiting to hear..Let's radio Prime!
+原译：这就是我们一直在等待听到的..让我们收听 Prime 广播吧！
+现译：这就是我们一直在等的消息……咱们用无线电通知擎天柱！
+说明：radio 用作动词是无线电联系，不是收听广播。
+
+s1e02-0131 / PDF 第 7 页 / STARSCREAM
+Don't push me Megatron! My desire for power is as great as yours!
+原译：别推我威震天！我对权力的渴望和你一样强烈！
+现译：别逼我，威震天！我对权力的渴望和你一样强烈！
+说明：Don’t push me 是不要逼迫，不是别推身体。
+
+s1e02-0132 / PDF 第 7 页 / MEGATRON
+Power flows to the one who knows how – Desire alone is not enough!
+原译：力量流向懂得如何做的人 – 仅有欲望是不够的！
+现译：权力会落到懂得掌握它的人手里。光有欲望还不够！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0133 / PDF 第 7 页 / STARSCREAM
+Time makes all things possible... I can wait...
+原译：时间让一切成为可能...我可以等待...
+现译：时间会让一切成为可能……我可以等……
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0134 / PDF 第 7 页 / MEGATRON
+(brusque) Assemble the Strike Force!
+原译：（粗鲁）集结打击部队！
+现译：（生硬地）集结突击队！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0135 / PDF 第 7 页 / SOUNDWAVE
+Strike Force assembled!
+原译：突击队集结！
+现译：突击队集结完毕！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0136 / PDF 第 8 页 / MEGATRON
+Scramble!! To the crystal mines!
+原译：争夺！！前往水晶矿！
+现译：紧急出动！前往晶体矿！
+说明：Scramble 是紧急出动命令，不是争夺。
+
+s1e02-0137 / PDF 第 8 页 / SPARKPLUG
+You know something? I like bein' a spy a lot better than workin' the oil rigs!
+原译：你知道吗？比起在石油钻井平台工作，我更喜欢当间谍！
+现译：你知道吗？比起在石油钻井平台工作，我更喜欢当间谍！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0138 / PDF 第 8 页 / SPIKE
+Look, Dad! No hands!
+原译：看，爸爸！没有手！
+现译：看，爸爸！我不用手扶方向盘！
+说明：No hands 是松开方向盘的炫耀，不是没有双手。
+
+s1e02-0139 / PDF 第 8 页 / TRAILBREAKER
+Big deal! I'm driving!
+原译：大事！我在开车！
+现译：有什么了不起！是我在开车！
+说明：Big deal 在此为讽刺“有什么了不起”，不是宣布大事。
+
+s1e02-0140 / PDF 第 8 页 / SPARKPLUG
+Uh oh, I think we got company.
+原译：呃哦，我想我们有伴。
+现译：不好，我看有人跟上来了。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0141 / PDF 第 8 页 / SPIKE
+Can't you go any faster, Trailbreaker?
+原译：开拓者你就不能走快一点吗？
+现译：开路先锋，你就不能再开快点吗？
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0142 / PDF 第 8 页 / TRAILBREAKER
+Sorry, this is it. I'm not built for speed.
+原译：抱歉，是这个吗？我不是为了速度而生的。
+现译：抱歉，最快就这样了。我本来就不是速度型的。
+说明：this is it 表示速度已到极限，不是“是这个吗”。
+
+s1e02-0143 / PDF 第 8 页 / SPARKPLUG
+We're gonna need a hand, then!
+原译：那么我们需要一只手！
+现译：那我们得找人帮忙了！
+说明：need a hand 是需要帮忙，不是真的要一只手。
+
+s1e02-0144 / PDF 第 8 页 / TRAILBREAKER
+Radio home base!
+原译：无线电基地！
+现译：用无线电联系总部！
+说明：Radio 是联系总部的动词。
+
+s1e02-0145 / PDF 第 8 页 / SPARKPLUG
+Sparkplug to Autobots. We're being attacked by Decepticons! Send help!
+原译：火花塞到汽车人。我们正受到霸天虎的攻击！发送帮助！
+现译：Sparkplug 呼叫汽车人。我们遭到霸天虎袭击！快派人支援！
+说明：Sparkplug 为人名，to 为无线电呼叫，send help 为请求支援。
+注：Sparkplug 是斯派克父亲的人名，这里是无线电呼叫，不是汽车零件“火花塞”。
+
+s1e02-0146 / PDF 第 8 页 / SPIKE
+Hurry!
+原译：快点！
+现译：快点！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0147 / PDF 第 8 页 / TRAILBREAKER
+I may not be fast but I'm tough! It's Sunstreaker and Sideswipe!
+原译：我可能速度很快，但我很凝灰岩！这是Sunstreaker 和Sideswipe！
+现译：我也许不快，但我可结实着呢！是飞毛腿和横炮！
+说明：not 的否定必须保留；tough 指结实；Sunstreaker/Sideswipe 为角色名。
+注：原稿 bot / tuff 已按完整剧本改为 not / tough；tough 在此表示坚固、耐打，不是凝灰岩。
+
+s1e02-0148 / PDF 第 8 页 / SUNSTREAKER
+Hey! That's a new paint job!!
+原译：嘿！这是新的油漆工作！！
+现译：嘿！我这可是刚喷的新漆！
+说明：paint job 指车身喷漆，不是油漆工作任务。
+
+s1e02-0149 / PDF 第 8 页 / SPIKE
+Man, that's hot!
+原译：伙计，太热了！
+现译：哇，够火爆的！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+注：hot 既回应火焰画面，也带有惊叹“够厉害”的意味。
+
+s1e02-0150 / PDF 第 8 页 / DECEPTICON #1
+I'm heading in for repairs!
+原译：我要去修理！
+现译：我得回去修理了！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0151 / PDF 第 8 页 / DECEPTICON #2
+I'll shadow you back.
+原译：我会遮住你的背影。
+现译：我跟着你一起回去。
+说明：shadow you back 指跟随返回，完整剧本支持；不是遮住背影。
+注：完整剧本为 I’ll shadow you back，随后写两架飞机一前一后返回；据此修正对白稿的 your back。
+
+s1e02-0152 / PDF 第 8 页 / TRAILBREAKER
+Thanks for your help brothers!
+原译：谢谢兄弟们的帮助！
+现译：谢谢兄弟们的帮助！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0153 / PDF 第 8 页 / SUNSTREAKER
+What about my paint?
+原译：我的油漆呢？
+现译：那我的车漆怎么办？
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0154 / PDF 第 8 页 / SIDESWIPE
+Don't worry. Nobody'll notice. Just make left turns... (laugh)
+原译：别担心。没有人会注意到。左转就行了……（笑）
+现译：别担心，没人会注意到的。你只管向左转就行了……（笑）
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0155 / PDF 第 8 页 / STARSCREAM
+Let's go! Hurry up! Get this car loaded! Faster!
+原译：出发吧！赶快！把这辆车装上！快点！
+现译：快干活！快点！把这辆矿车装满！再快点！
+说明：loaded 的宾语是被装满的矿车，不是把整辆车装上去。
+注：完整剧本明确 car 是装载能量块、沿矿道轨道运行的矿车。
+
+s1e02-0156 / PDF 第 8 页 / MEGATRON
+Ahh! This place is magnificent! Unbelievable!
+原译：啊！这个地方太棒了！难以置信！
+现译：啊！这地方太壮观了！难以置信！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0157 / PDF 第 8 页 / SOUNDWAVE
+Enough here to power the entire planet of Cybertron.
+原译：这里的电力足以为整个塞伯坦星球提供动力。
+现译：这里的能源足够供应整个赛博坦星球。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0158 / PDF 第 8 页 / MEGATRON
+Exactly! I will build the ultimate weapon to defeat the Autobots, to control the planet, to conquer the universe! (maniacal laughter)
+原译：没错！我将打造终极武器，打败汽车人，控制地球，征服宇宙！ （疯狂的笑声）
+现译：没错！我要造出终极武器，击败汽车人，控制整个星球，征服宇宙！（狂笑）
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+注：the planet 没有在这句话中指明哪颗星球，因此不擅自补成“地球”。
+
+s1e02-0159 / PDF 第 8 页 / OPTIMUS PRIME
+There they are!
+原译：他们在那里！
+现译：他们在那儿！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0160 / PDF 第 8 页 / JAZZ
+Megatron and the other Decepticons must be inside the mine.
+原译：威震天和其他霸天虎必须在矿井内。
+现译：威震天和其他霸天虎一定就在矿井里。
+说明：must 在此作推断“一定”，不是命令“必须待在矿内”。
+
+s1e02-0161 / PDF 第 9 页 / IRONHIDE
+Let's blast their tail rudders outta there!
+原译：让我们把他们的尾舵炸飞吧！
+现译：咱们把他们的“尾舵”轰出矿洞！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+注：tail rudders 是机器人用机械部位代指对手的夸张说法，保留“尾舵”的措辞。
+
+s1e02-0162 / PDF 第 9 页 / WHEELJACK
+We've got just the trick to do it with too..there's enough explosive in here to bury them forever!
+原译：我们也有办法做到这一点......这里有足够的炸药可以永远埋葬他们！
+现译：我们也正好有个办法……这装置里的炸药足够把他们永远埋在地下！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+注：完整剧本中的 here 指手中的定时炸弹装置，不是说矿井本来存有炸药。
+
+s1e02-0163 / PDF 第 9 页 / OPTIMUS PRIME
+Not so fast Wheeljack. We know they're in there, but we don't know where.
+原译：千斤顶没那么快。我们知道他们在那里，但我们不知道在哪里。
+现译：别急，千斤顶。我们知道他们在里面，却不知道具体位置。
+说明：Not so fast 表示别急，不是在评价千斤顶的速度。
+
+s1e02-0164 / PDF 第 9 页 / SPARKPLUG
+I'll go. I've worked these mines. I know my way around.
+原译：我去。我曾经在这些矿井工作过。我知道我的路。
+现译：我去。我在这些矿井里干过活，熟悉里面的路。
+说明：know my way around 是熟悉矿道，不是知道我自己的路。
+
+s1e02-0165 / PDF 第 9 页 / BUMBLEBEE
+And since I'm the smallest – I have the best chance of getting through. I'll stick that bomb right under their nose gear. Hop in, Sparkplug.
+原译：因为我是最小的——所以我有最好的机会获得成功。我会把炸弹放在他们的前起落架下面。上车吧，火花塞。
+现译：我个头最小，最有机会通过。我会把炸弹放到他们鼻子底下。上车吧，Sparkplug。
+说明：through 拼写修正；小体型便于通行；nose gear 保留机械化拟人解释。
+注：nose gear 是机械化拟人措辞；这里按“在他们鼻子底下”的语境理解，不是给飞机起落架安装零件。
+
+s1e02-0166 / PDF 第 9 页 / WHEELJACK
+Once you set this timer here – you've got sixty seconds. Remember, once it's set – that's it. No turning back.
+原译：一旦你在这里设置了这个计时器——你就有六十秒的时间。请记住，一旦设置完毕 – 就这样了。没有回头路。
+现译：一旦启动这个计时器，你们就只有六十秒。记住，一旦启动就定了，没法回头。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0167 / PDF 第 9 页 / SPARKPLUG
+I understand.
+原译：我明白了。
+现译：我明白了。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0168 / PDF 第 9 页 / OPTIMUS PRIME
+If there's any problem – get out of there. We'll find another way.
+原译：如果有任何问题 – 离开那里。我们会找到另一种方式。
+现译：一有问题就赶紧出来。我们会另想办法。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0169 / PDF 第 9 页 / SPARKPLUG
+There won't be any problem, Prime. This one's for Cybertron and Earth. Let's go Bumblebee!
+原译：不会有任何问题的，Prime。这是塞伯坦和地球的。我们一起去大黄蜂吧！
+现译：不会有问题的，擎天柱。这一次是为了赛博坦和地球。走吧，大黄蜂！
+说明：This one’s for 为了两颗星球；Let’s go 是招呼大黄蜂一起走。
+
+s1e02-0170 / PDF 第 9 页 / BUMBLEBEE
+C'mon. let's go inside. I've never seen anything like this.
+原译：来吧。我们进去吧。我从来没有见过这样的事情。
+现译：来，咱们进去吧。我从没见过这样的景象。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0171 / PDF 第 9 页 / SPARKPLUG
+It's the Ruby Crystals that make it glow. They're almost alive.
+原译：红宝石晶体使它发光。他们几乎还活着。
+现译：是红宝石晶体让这里发光的。它们简直像有生命一样。
+说明：almost alive 为仿佛有生命，不是原本活着尚未死去。
+
+s1e02-0172 / PDF 第 9 页 / BUMBLEBEE
+What's that?
+原译：那是什么？
+现译：那是什么？
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0173 / PDF 第 9 页 / THUNDERCRACKER
+You know, Skywarp – I can't wait to get back to Cybertron. Earth's so... flat.
+原译：你知道，闹翻天 – 我迫不及待地想回到塞伯坦。地球是如此……平坦。
+现译：闹翻天，我都等不及要回赛博坦了。地球实在太……平坦了。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0174 / PDF 第 9 页 / SKYWARP
+Yeah, I know what you mean Thundercracker.
+原译：是的，我知道你的意思，雷霆。
+现译：是啊，我懂你的意思，惊天雷。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0175 / PDF 第 9 页 / SPARKPLUG
+This way!
+原译：这边！
+现译：这边！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0176 / PDF 第 9 页 / BUMBLEBEE
+We found 'em!
+原译：我们找到了他们！
+现译：我们找到他们了！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0177 / PDF 第 9 页 / MEGATRON
+This is the last load. Get ready to pull out!
+原译：这是最后一次加载。准备好撤退吧！
+现译：这是最后一批货。准备撤离！
+说明：load 是一批货，不是软件加载。
+
+s1e02-0178 / PDF 第 9 页 / SPARKPLUG
+We have to do it now!
+原译：我们必须现在就做！
+现译：我们得马上动手！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0179 / PDF 第 9 页 / BUMBLEBEE
+It's done.
+原译：完成了。
+现译：完成了。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0180 / PDF 第 9 页 / SPARKPLUG
+Let's move it! Oh no!
+原译：让我们动起来吧！哦不！
+现译：赶紧走！哦，不！
+说明：move it 为赶紧走，不是号召活动身体。
+
+s1e02-0181 / PDF 第 9 页 / JAZZ
+They oughta be outta there by now.
+原译：他们现在应该已经离开那里了。
+现译：他们现在应该已经出来了。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0182 / PDF 第 9 页 / OPTIMUS PRIME
+I don't like it. Something's wrong!
+原译：我不喜欢。出事了！
+现译：我觉得不对劲。出事了！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0183 / PDF 第 9 页 / IRONHIDE
+I'll check it out!
+原译：我去看看！
+现译：我去看看！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0184 / PDF 第 10 页 / OPTIMUS PRIME
+No! I'll go. I'll use Roller. He's small enough to get in there without being seen.
+原译：哦！我去吧。我会用滚轮。他太小了，可以在不被发现的情况下进入那里。
+现译：不！我去。我会派 Roller。他个头够小，能不被发现地进去。
+说明：No 被原稿截成 o；small enough 为足够小，不是带否定结果的太小；Roller 为专名。
+注：Roller 是机器人名称，保留原名，不译成滚轮或滚筒。
+
+s1e02-0185 / PDF 第 10 页 / PROWL
+We'll come with you!
+原译：我们会和你一起去！
+现译：我们和你一起去！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0186 / PDF 第 10 页 / OPTIMUS PRIME
+Stay there! If I'm not back in five minutes – come get me!
+原译：呆在那里！如果我五分钟后还没有回来——来找我吧！
+现译：待在这儿！要是我五分钟后还没回来，就来接应我！
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0187 / PDF 第 10 页 / SKYWARP
+Let's give Megatron a little present.
+原译：让我们给威震天一份小礼物吧。
+现译：咱们给威震天送份小礼物吧。
+说明：逐句核对后整理语气、名称或指代；未改动的句子保留。表达优化并不等于原译存在独立硬错。
+
+s1e02-0188 / PDF 第 10 页 / THUNDERCRACKER
+Huh! Maybe we oughtta wrap 'em up and put a little bow on 'em.
+原译：哈！也许我们应该把它们包起来并在上面系上一个小蝴蝶结。
+现译：哈！也许该把他们包起来，再系个小蝴蝶结。
+说明：them 指被俘的两个人，中文用他们。
+
+s1e02-0189 / PDF 第 10 页 / OPTIMUS PRIME
+It's up to you Roller. Find out what's going on in there... and be careful! Roller!
+原译：这取决于你，滚轮。找出里面发生了什么......并且要小心！滚筒！
+现译：靠你了，Roller。查清里面出了什么事……小心！Roller！
+说明：It’s up to you 是把任务托付给 Roller，不是抽象因果取决于滚轮。
+
+s1e02-0190 / PDF 第 10 页 / JAZZ
+Prime!
+原译：总理！
+现译：擎天柱！
+说明：Prime 是擎天柱，不是总理。
+
+s1e02-0191 / PDF 第 10 页 / NARRATOR
+In the next episode of The Transformers, the Autobots create an astonishing illusion to trap the treacherous Decepticons. And Optimus Prime risks his very existence as The Decepticons rocket back to Cybertron with enough energy to rule the universe...all in the third and final part of The Transformers.
+原译：在《变形金刚》的下一集中，汽车人创造了一个惊人的幻象来困住奸诈的霸天虎。擎天柱冒着生命危险，霸天虎带着足够的能量飞回塞伯坦来统治宇宙……这一切都发生在《变形金刚》的第三部分，也是最后一部分。
+现译：在下一集《变形金刚》中，汽车人制造出惊人的幻象，设下陷阱对付奸诈的霸天虎。霸天虎带着足以统治宇宙的能量飞回赛博坦，擎天柱则冒着自身毁灭的危险……一切尽在这段三部曲的第三部，也是最终篇。
+说明：预告中的第三部最终篇指迷你三部曲，不暗示全系列到此结束。
+注：“最终篇”指这段三部曲的第三部，并不是整部《变形金刚》系列的终结。

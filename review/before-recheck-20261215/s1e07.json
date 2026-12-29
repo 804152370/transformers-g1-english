@@ -1,0 +1,1179 @@
+{
+  "id": "s1e07",
+  "number": 7,
+  "title": "Fire in the Sky",
+  "lines": 182,
+  "pages": 24,
+  "file": "data/episodes/s1e07.json",
+  "source": "07 Fire in the Sky - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "07 Fire in the Sky - Dialogue script.pdf",
+      "bytes": 1077416,
+      "sha256": "663448bfae45389a8c5eea502c7384fbefd4b37c1600815ed6b53fb2b2975b90",
+      "role": "dialogue"
+    },
+    {
+      "filename": "07 Fire in the Sky - Full Script.pdf",
+      "bytes": 15985332,
+      "sha256": "33929b81dfa0b8418430feab54a7faba52bca2d4f387af095f7746a889f5b7a3",
+      "role": "full-script-reference"
+    }
+  ],
+  "extraction": "tesseract-english",
+  "dialogue": [
+    {
+      "id": "s1e07-0001",
+      "speaker": "SPIKE",
+      "en": "(VO) Wow! That's the biggest snowman I ever saw!",
+      "page": 2
+    },
+    {
+      "id": "s1e07-0002",
+      "speaker": "JAZZ'S VOICE",
+      "en": "Not snowman, Spike -- snowbot! Here's a flurry in a hurry!",
+      "page": 2,
+      "sourceSpeaker": "JAZZZ'S VOICE"
+    },
+    {
+      "id": "s1e07-0003",
+      "speaker": "BUT SPIKE",
+      "en": "(LAUGHTER )",
+      "page": 2
+    },
+    {
+      "id": "s1e07-0004",
+      "speaker": "SPIKE",
+      "en": "(groans) Thanks, Jazzz! I get the drift! Ok,Spheriod projectiles ready...fire!!!",
+      "page": 2
+    },
+    {
+      "id": "s1e07-0005",
+      "speaker": "JAZZ",
+      "en": "(LAUGHS) (muffled) Hey guys, that's no fair!",
+      "page": 2,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e07-0006",
+      "speaker": "SPIKE",
+      "en": "Ratchet! Watch out for Bumblebee!!",
+      "page": 2
+    },
+    {
+      "id": "s1e07-0007",
+      "speaker": "BUMBLEBEE",
+      "en": "Okay Spike, you rat on me, I'll \"splat\" on you! eg ge SPIKE Whoaa---! (Oooo00f!1!)",
+      "page": 2
+    },
+    {
+      "id": "s1e07-0008",
+      "speaker": "BUMBLEBEE",
+      "en": "Ooof!",
+      "page": 2
+    },
+    {
+      "id": "s1e07-0009",
+      "speaker": "HOUND",
+      "en": "Ugh!!",
+      "page": 3
+    },
+    {
+      "id": "s1e07-0010",
+      "speaker": "SPIKE",
+      "en": "(LAUGHS) I can't believe I'm ina snow ball fight, in July, in the middle of the desert! It's amazing",
+      "page": 3
+    },
+    {
+      "id": "s1e07-0011",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(to himself) And perhaps dangerous...Teletraan I, activate all atmospheric sensors for a world-wide weather report!",
+      "page": 3
+    },
+    {
+      "id": "s1e07-0012",
+      "speaker": "TELETRAAN I",
+      "en": "(VO) Temperatures now forty degrees below normal...and falling rapidly. Entire planet freezing.",
+      "page": 3
+    },
+    {
+      "id": "s1e07-0013",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The heat energy from the earth's core is somehow being drained away.",
+      "page": 3
+    },
+    {
+      "id": "s1e07-0014",
+      "speaker": "GEARS",
+      "en": "Megatron and the Decepticons...I bet they're behind this!",
+      "page": 3
+    },
+    {
+      "id": "s1e07-0015",
+      "speaker": "SKYWARP",
+      "en": "Tunnel blasting completed! Lay in the new pipe! Soon hundreds of energon cubes will be filled to capacity!",
+      "page": 3
+    },
+    {
+      "id": "s1e07-0016",
+      "speaker": "STARSCREAM",
+      "en": "(VO) All is proceeding on schedule Megatron! Locating the crystal shaft leading to the earth's core was the hard part. But pumping the heat energy out is simplicity itself.",
+      "page": 4
+    },
+    {
+      "id": "s1e07-0017",
+      "speaker": "MEGATRON",
+      "en": "Soon this entire planet will freeze into an icy tomb! And we will return to Cybertron with enough energon cubes to dominate the universe!",
+      "page": 4
+    },
+    {
+      "id": "s1e07-0018",
+      "speaker": "SKYWARP",
+      "en": "Problems, Rumble? (in baby talk) Is the big, bad ice too tough for you?",
+      "page": 4
+    },
+    {
+      "id": "s1e07-0019",
+      "speaker": "RUMBLE",
+      "en": "Hhmmph !",
+      "page": 4
+    },
+    {
+      "id": "s1e07-0020",
+      "speaker": "SKYWARP",
+      "en": "(Whooaaa---)",
+      "page": 4,
+      "sourceSpeaker": "SKY WARP"
+    },
+    {
+      "id": "s1e07-0021",
+      "speaker": "RUMBLE",
+      "en": "Run for it! What's that?",
+      "page": 4
+    },
+    {
+      "id": "s1e07-0022",
+      "speaker": "SKYWARP",
+      "en": "(VO) Something frozen in the ice...",
+      "page": 4
+    },
+    {
+      "id": "s1e07-0023",
+      "speaker": "STARSCREAM",
+      "en": "(sharp, accusatory) Why are you standing around like lumps at a smelter? There's work to do!",
+      "page": 5
+    },
+    {
+      "id": "s1e07-0024",
+      "speaker": "SKYWARP",
+      "en": "We found something...!",
+      "page": 5
+    },
+    {
+      "id": "s1e07-0025",
+      "speaker": "MEGATRON",
+      "en": "So you did...! Starscream I want a clearer look!",
+      "page": 5
+    },
+    {
+      "id": "s1e07-0026",
+      "speaker": "STARSCREAM",
+      "en": "You shall have it, leader!",
+      "page": 5
+    },
+    {
+      "id": "s1e07-0027",
+      "speaker": "MEGATRON",
+      "en": "(VO) It appears to be a robot of unknown classification With his size and probable strenght he will make an excellent Decepticon!",
+      "page": 5
+    },
+    {
+      "id": "s1e07-0028",
+      "speaker": "TELETRAAN I",
+      "en": "Abnormally large energy expenditure in the arctic circle.",
+      "page": 5
+    },
+    {
+      "id": "s1e07-0029",
+      "speaker": "SPIKE",
+      "en": "What's that weird light the sky-spy just passed over?",
+      "page": 5
+    },
+    {
+      "id": "s1e07-0030",
+      "speaker": "TELETRAAN I",
+      "en": "(VO) Heat loss at optimum level.",
+      "page": 5
+    },
+    {
+      "id": "s1e07-0031",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(vO) Then we've found the source of earth's problem.",
+      "page": 6
+    },
+    {
+      "id": "s1e07-0032",
+      "speaker": "JAZZ",
+      "en": "Maybe it's some kind of natural phenomenon!",
+      "page": 6,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e07-0033",
+      "speaker": "TELETRAAN I",
+      "en": "(VO) Decepticon activity sighted...",
+      "page": 6
+    },
+    {
+      "id": "s1e07-0179",
+      "speaker": "OPTIMUS PRIME",
+      "en": "If we don't stop Megatron and his bunch, the earth is doomed! Autobots TRANSFORM and ROLL-OUT!",
+      "page": 6
+    },
+    {
+      "id": "s1e07-0034",
+      "speaker": "SPIKE",
+      "en": "Arctic Circle, here we come!",
+      "page": 6
+    },
+    {
+      "id": "s1e07-0035",
+      "speaker": "THUNDERCRACKER",
+      "en": "Whatever it is, being on ice kept it fresh.",
+      "page": 6
+    },
+    {
+      "id": "s1e07-0036",
+      "speaker": "SKYWARP",
+      "en": "But not perfect...Impulse center's down.",
+      "page": 6
+    },
+    {
+      "id": "s1e07-0037",
+      "speaker": "STARSCREAM",
+      "en": "Then give him fifty thousand volts to activate his memory monitor!",
+      "page": 6
+    },
+    {
+      "id": "s1e07-0038",
+      "speaker": "MEGATRON",
+      "en": "Starscream, why are you so concerned about this?",
+      "page": 6
+    },
+    {
+      "id": "s1e07-0180",
+      "speaker": "STARSCREAM",
+      "en": "Because, I knew him once!...a time ago on Cybertron! (louder) Again--this time a million volts!",
+      "page": 7
+    },
+    {
+      "id": "s1e07-0039",
+      "speaker": "STARSCREAM",
+      "en": "Memory monitor activating!",
+      "page": 7
+    },
+    {
+      "id": "s1e07-0040",
+      "speaker": "MEGATRON",
+      "en": "You knew him?",
+      "page": 7
+    },
+    {
+      "id": "s1e07-0041",
+      "speaker": "STARSCREAM",
+      "en": "His name is Skyfire! Observe history as it was recorded before his icy imprisonment Skyfire and I were both explorers from Cybertron!",
+      "page": 7
+    },
+    {
+      "id": "s1e07-0042",
+      "speaker": "MEGATRON",
+      "en": "(VO) That must have been shortly before our final falling out with the Autobots!",
+      "page": 7
+    },
+    {
+      "id": "s1e07-0181",
+      "speaker": "STARSCREAM",
+      "en": "Yes, Skyfire and I were exploring an uncharted planet at that time! one Earth! We detected no intelligent life on the surface but Skyfire insisted we look closer. A polar windstorm came up suddenly! And Skyfire and I were separated. I circled half the globe searching for him! But he was gone!",
+      "page": 7
+    },
+    {
+      "id": "s1e07-0043",
+      "speaker": "MEGATRON",
+      "en": "And now -- millions of earth years later you have found him!",
+      "page": 8
+    },
+    {
+      "id": "s1e07-0044",
+      "speaker": "SKYFIRE",
+      "en": "(GROANS!) What happened? Starscream! It's you! You have rescued me! where am I? This is not Cybertron!",
+      "page": 8
+    },
+    {
+      "id": "s1e07-0045",
+      "speaker": "STARSCREAM",
+      "en": "No--this is Earth Where you crashed many years ago!",
+      "page": 8
+    },
+    {
+      "id": "s1e07-0046",
+      "speaker": "MEGATRON",
+      "en": "I am Megatron, Skyfire...Supreme leader of all Decepticons...We are on this planet to collect the energy we need to revive Cybertron and conquer the universe.. And the Autobots are now our enemies!",
+      "page": 8
+    },
+    {
+      "id": "s1e07-0047",
+      "speaker": "SPIKE",
+      "en": "(VO) There they are, Optimus! Aurora Borealis--the Northern Lights! Aren't they terrific?!",
+      "page": 9
+    },
+    {
+      "id": "s1e07-0048",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Indeed, very pleasing to my my optic sensors. Forward, Autobots!",
+      "page": 9
+    },
+    {
+      "id": "s1e07-0049",
+      "speaker": "MEGATRON",
+      "en": "(vO) ...and with this symbol, you Skyfire...become a member of the exalted Decepticon forces! Hail, Cybertron!",
+      "page": 9
+    },
+    {
+      "id": "s1e07-0050",
+      "speaker": "SKYFIRE",
+      "en": "Hail, Cybertron!",
+      "page": 9
+    },
+    {
+      "id": "s1e07-0051",
+      "speaker": "MEGATRON",
+      "en": "And destruction to all Autobots!",
+      "page": 9
+    },
+    {
+      "id": "s1e07-0052",
+      "speaker": "SKYFIRE",
+      "en": "(more to himself) Destruction.",
+      "page": 9
+    },
+    {
+      "id": "s1e07-0053",
+      "speaker": "MEGATRON",
+      "en": "(to Starscream) Put him on guard patrol..",
+      "page": 9
+    },
+    {
+      "id": "s1e07-0054",
+      "speaker": "SKYFIRE",
+      "en": "(vO) Are you happier being a warrior than a scientist, Starscream?",
+      "page": 9
+    },
+    {
+      "id": "s1e07-0055",
+      "speaker": "STARSCREAM",
+      "en": "Yes! It's far more exciting and one day, I not Megatron will lead us! And then you will be my second in command.",
+      "page": 10
+    },
+    {
+      "id": "s1e07-0056",
+      "speaker": "SKYFIRE",
+      "en": "I am grateful to you for freeing me from my tomb of ice...I shall try to bring you credit. (hushed) Something's approaching from the south! Several unusual vehicles... Earth mechanisms, perhaps It seems the time has come for me to make the change from science to war! a OPTIMUS PRIME (VO) We are near the location of the energy drain.",
+      "page": 10
+    },
+    {
+      "id": "s1e07-0057",
+      "speaker": "SPIKE",
+      "en": "Prime! What...is that?!",
+      "page": 10
+    },
+    {
+      "id": "s1e07-0058",
+      "speaker": "SKYFIRE",
+      "en": "Halt! Identify yourself!!",
+      "page": 10
+    },
+    {
+      "id": "s1e07-0059",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Autobots...transform!",
+      "page": 10
+    },
+    {
+      "id": "s1e07-0060",
+      "speaker": "SKYFIRE",
+      "en": "Autobots...? You must be destroyed! Destruction to all Autobots!!",
+      "page": 11
+    },
+    {
+      "id": "s1e07-0061",
+      "speaker": "IRONHIDE",
+      "en": "He's a Decepticon!",
+      "page": 11
+    },
+    {
+      "id": "s1e07-0062",
+      "speaker": "SPARKPLUG",
+      "en": "Hit the ice, Spike -- He's gonna fire again!",
+      "page": 11
+    },
+    {
+      "id": "s1e07-0063",
+      "speaker": "SPIKE",
+      "en": "Dad--help!",
+      "page": 11
+    },
+    {
+      "id": "s1e07-0064",
+      "speaker": "SPARKPLUG",
+      "en": "Grab hold, son! Hurry!",
+      "page": 11
+    },
+    {
+      "id": "s1e07-0065",
+      "speaker": "SPIKE",
+      "en": "Look out! We've gotta get back to land!",
+      "page": 11
+    },
+    {
+      "id": "s1e07-0066",
+      "speaker": "SPIKE",
+      "en": "(yelling) Optimus! Hound! Somebody--help us!",
+      "page": 11
+    },
+    {
+      "id": "s1e07-0067",
+      "speaker": "SPARKPLUG",
+      "en": "Hurry!!",
+      "page": 11
+    },
+    {
+      "id": "s1e07-0068",
+      "speaker": "CLIFFJUMPER",
+      "en": "Spike and Sparkplug are in trouble! They need us!",
+      "page": 11,
+      "sourceSpeaker": "CLIFFIJUMPER"
+    },
+    {
+      "id": "s1e07-0069",
+      "speaker": "HOUND",
+      "en": "We can't move while that big guy's got us pinned down!",
+      "page": 11,
+      "sourceEn": "We can't move while that big guy's got us pinned down! SPIKE/ (yelling) Help!"
+    },
+    {
+      "id": "s1e07-0182",
+      "speaker": "SPIKE / SPARKPLUG",
+      "en": "(yelling) Help!",
+      "page": 12
+    },
+    {
+      "id": "s1e07-0070",
+      "speaker": "SKYFIRE",
+      "en": "Strange voices! Must be coming from earth creatures! I will try to communicate with them.",
+      "page": 12
+    },
+    {
+      "id": "s1e07-0071",
+      "speaker": "SPARKPLUG",
+      "en": "Keep your big mitts offa me!",
+      "page": 12
+    },
+    {
+      "id": "s1e07-0072",
+      "speaker": "SPIKE",
+      "en": "Let go fo us---please!",
+      "page": 12
+    },
+    {
+      "id": "s1e07-0073",
+      "speaker": "SPARKPLUG",
+      "en": "(still yelling) Help! Optimus Prime!",
+      "page": 12
+    },
+    {
+      "id": "s1e07-0074",
+      "speaker": "SKYFIRE",
+      "en": "Why are you so frightened? I will not harm you!",
+      "page": 12
+    },
+    {
+      "id": "s1e07-0075",
+      "speaker": "SPIKE",
+      "en": "Then why are you wearing the Decepticon symbol?",
+      "page": 12
+    },
+    {
+      "id": "s1e07-0173",
+      "speaker": "SKYFIRE",
+      "en": "Only the evil Autobots need fear me.",
+      "page": 13
+    },
+    {
+      "id": "s1e07-0174",
+      "speaker": "SPIKE",
+      "en": "The Autobots are not evil—they're good! They're fighting to protect the planet and all of us humans!",
+      "page": 13
+    },
+    {
+      "id": "s1e07-0175",
+      "speaker": "SPARKPLUG",
+      "en": "He's right! You Decepticons are the real monsters!",
+      "page": 13
+    },
+    {
+      "id": "s1e07-0076",
+      "speaker": "SKYFIRE",
+      "en": "(confused) No...no that can't be true (VO) I will prove we are not evil! I will take you to Megatron, my leader He will show you that you have nothing to fear.",
+      "page": 13
+    },
+    {
+      "id": "s1e07-0077",
+      "speaker": "OPTIMUS PRIME",
+      "en": "No You might hit Spike and Sparkplug! We've got to find a safer way to rescue them; If there is one!",
+      "page": 13
+    },
+    {
+      "id": "s1e07-0078",
+      "speaker": "MEGATRON",
+      "en": "(VO) Excellent, Skyfire! These two Autobot sympathizers may prove useful to our cause! Deal with them, Starscream!",
+      "page": 13
+    },
+    {
+      "id": "s1e07-0079",
+      "speaker": "SPARKPLUG",
+      "en": "Ooooof!",
+      "page": 14
+    },
+    {
+      "id": "s1e07-0080",
+      "speaker": "SPARKPLUG",
+      "en": "You won't get away with this, Decepticrumb!",
+      "page": 14
+    },
+    {
+      "id": "s1e07-0081",
+      "speaker": "SPIKE",
+      "en": "Optimus Prime will save us!",
+      "page": 14
+    },
+    {
+      "id": "s1e07-0082",
+      "speaker": "SKYFIRE",
+      "en": "I promised the earth creatures no harm would come to them. This is wrong!",
+      "page": 14
+    },
+    {
+      "id": "s1e07-0083",
+      "speaker": "MEGATRON",
+      "en": "Then you overstepped your authority!",
+      "page": 14
+    },
+    {
+      "id": "s1e07-0084",
+      "speaker": "STARSCREAM",
+      "en": "Who are you to offer safety to our enemies, Skyfire!",
+      "page": 14
+    },
+    {
+      "id": "s1e07-0085",
+      "speaker": "SKYFIRE",
+      "en": "Enemies? But they are my..my friends!",
+      "page": 14
+    },
+    {
+      "id": "s1e07-0086",
+      "speaker": "STARSCREAM",
+      "en": "Do not interfere! The puny flesh creatures are insignificant...Once they cease being useful to us they will be terminated!",
+      "page": 14
+    },
+    {
+      "id": "s1e07-0087",
+      "speaker": "SKYFIRE",
+      "en": "(VO) I don't understand! My function is to further science and learning Not to destroy innocent life forms!",
+      "page": 15
+    },
+    {
+      "id": "s1e07-0088",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(sotto) Autobots transform! Move in quickly and secure your positions.",
+      "page": 15
+    },
+    {
+      "id": "s1e07-0089",
+      "speaker": "HOUND",
+      "en": "What's wrong, Gears? Move it!",
+      "page": 15
+    },
+    {
+      "id": "s1e07-0090",
+      "speaker": "GEARS",
+      "en": "I got a tingle in my sensor links. we might be falling right into a trap!",
+      "page": 15
+    },
+    {
+      "id": "s1e07-0091",
+      "speaker": "RATCHET",
+      "en": "Old Ironhide's carrying too much lead in his caboose!",
+      "page": 15
+    },
+    {
+      "id": "s1e07-0092",
+      "speaker": "GEARS",
+      "en": "This freezing weathers icing my relays!",
+      "page": 15
+    },
+    {
+      "id": "s1e07-0093",
+      "speaker": "HOUND",
+      "en": "My Electro-scanner says that big Deceptigeek took Spike and Sparkplug way! Come on guys!",
+      "page": 15
+    },
+    {
+      "id": "s1e07-0094",
+      "speaker": "BUMBLEBEE",
+      "en": "No sign of Ironhide and the others, Optimus! You suppose they're lost?",
+      "page": 16
+    },
+    {
+      "id": "s1e07-0095",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Possibly there are hundreds of tunnels down here!",
+      "page": 16
+    },
+    {
+      "id": "s1e07-0096",
+      "speaker": "SPARKPLUG",
+      "en": "Please help!",
+      "page": 16
+    },
+    {
+      "id": "s1e07-0097",
+      "speaker": "CLIFFJUMPER",
+      "en": "Spike and Sparkplug!",
+      "page": 16
+    },
+    {
+      "id": "s1e07-0098",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Cliffjumper! Be cautious!",
+      "page": 16
+    },
+    {
+      "id": "s1e07-0099",
+      "speaker": "SPIKE",
+      "en": "Cliffjumper!",
+      "page": 16
+    },
+    {
+      "id": "s1e07-0100",
+      "speaker": "SPARKPLUG",
+      "en": "Are we glad to see you!",
+      "page": 16
+    },
+    {
+      "id": "s1e07-0101",
+      "speaker": "CLIFFJUMPER",
+      "en": "Hang on! I'11 have you out fast! Lucky for you my laser has a \"defrost\" cycle.",
+      "page": 16
+    },
+    {
+      "id": "s1e07-0102",
+      "speaker": "BUMBLEBEE",
+      "en": "Great! Now let's find Ironhide and the rest of the guys!",
+      "page": 16
+    },
+    {
+      "id": "s1e07-0103",
+      "speaker": "IRONHIDE",
+      "en": "(sotto) Well I'll be reprogrammed with a rivet roller",
+      "page": 16
+    },
+    {
+      "id": "s1e07-0104",
+      "speaker": "HOUND",
+      "en": "(vO) Just like Optimus figured! They're draining the heat energy right out of the Earth's core!",
+      "page": 17
+    },
+    {
+      "id": "s1e07-0105",
+      "speaker": "RATCHET",
+      "en": "(VO) (sotto) Look at that stack of energon cubes!",
+      "page": 17
+    },
+    {
+      "id": "s1e07-0106",
+      "speaker": "GEARS",
+      "en": "We'd better find Optimus and the others before the Decepticons find us!",
+      "page": 17
+    },
+    {
+      "id": "s1e07-0107",
+      "speaker": "MEGATRON",
+      "en": "The work goes well! We almost have the energon cubes we need!",
+      "page": 17
+    },
+    {
+      "id": "s1e07-0108",
+      "speaker": "STARSCREAM",
+      "en": "Then we'll soon return to Cybertron and leave this dead planet of ice behind us?",
+      "page": 17
+    },
+    {
+      "id": "s1e07-0109",
+      "speaker": "MEGATRON",
+      "en": "Yes, Strascream. Unless we are foolish enough to be careless! Seize those Autobots! Dispose of them immediately!",
+      "page": 17
+    },
+    {
+      "id": "s1e07-0110",
+      "speaker": "STARSCREAM",
+      "en": "With pleasure, Megatron!",
+      "page": 18
+    },
+    {
+      "id": "s1e07-0111",
+      "speaker": "MEGATRON",
+      "en": "Soundwave! Check for more Autobots in the vicinity at once!",
+      "page": 18
+    },
+    {
+      "id": "s1e07-0112",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage...transform!",
+      "page": 18
+    },
+    {
+      "id": "s1e07-0113",
+      "speaker": "RAVAGE",
+      "en": "(ROAR! !!!)",
+      "page": 18
+    },
+    {
+      "id": "s1e07-0114",
+      "speaker": "JAZZ",
+      "en": "We've been searching these tunnels for astro-minutes and still no Ironhide",
+      "page": 18,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e07-0115",
+      "speaker": "BUMBLEBEE",
+      "en": "Or double back...",
+      "page": 18,
+      "sourceSpeaker": "BUMBLEEBEE"
+    },
+    {
+      "id": "s1e07-0116",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We'll maintain the prearranged search pattern. We don't want to roll around in circles.",
+      "page": 18
+    },
+    {
+      "id": "s1e07-0117",
+      "speaker": "CLIFFJUMPER",
+      "en": "That takes too long, Optimus I got to move!",
+      "page": 18
+    },
+    {
+      "id": "s1e07-0118",
+      "speaker": "RAVAGE",
+      "en": "(ROAR!!!)",
+      "page": 18
+    },
+    {
+      "id": "s1e07-0119",
+      "speaker": "SPIKE",
+      "en": "Ravage!",
+      "page": 18
+    },
+    {
+      "id": "s1e07-0120",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots, transform! I'll deal with him!",
+      "page": 19
+    },
+    {
+      "id": "s1e07-0121",
+      "speaker": "RAVAGE",
+      "en": "(PAINED ROAR)",
+      "page": 19
+    },
+    {
+      "id": "s1e07-0122",
+      "speaker": "CLIFFJUMPER",
+      "en": "Forget Ravage! Roll!",
+      "page": 19
+    },
+    {
+      "id": "s1e07-0123",
+      "speaker": "RAVAGE",
+      "en": "(ANGRY ROAR)",
+      "page": 19
+    },
+    {
+      "id": "s1e07-0124",
+      "speaker": "BUMBLEBEE",
+      "en": "That's what I call stopping him cold.",
+      "page": 19
+    },
+    {
+      "id": "s1e07-0125",
+      "speaker": "JAZZ",
+      "en": "One Decepticon down and a whole mess to go!",
+      "page": 19,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e07-0126",
+      "speaker": "STARSCREAM",
+      "en": "Those years under the ice diminished your loyalty coefficient, Skyfire. But because of our old friendship, I shall be generous! You may have the pleasure of melting down these Autobots!",
+      "page": 19
+    },
+    {
+      "id": "s1e07-0127",
+      "speaker": "SKYFIRE",
+      "en": "But...I'm a scientist, not an executioner!",
+      "page": 19
+    },
+    {
+      "id": "s1e07-0128",
+      "speaker": "STARSCREAM",
+      "en": "I am your superior! I order you to terminate them!",
+      "page": 20
+    },
+    {
+      "id": "s1e07-0129",
+      "speaker": "SKYFIRE",
+      "en": "No! I will not!! They have done no wrong...",
+      "page": 20
+    },
+    {
+      "id": "s1e07-0130",
+      "speaker": "STARSCREAM",
+      "en": "But you have!",
+      "page": 20
+    },
+    {
+      "id": "s1e07-0131",
+      "speaker": "SKYFIRE",
+      "en": "Starscream!",
+      "page": 20
+    },
+    {
+      "id": "s1e07-0132",
+      "speaker": "RATCHET",
+      "en": "Why, you",
+      "page": 20
+    },
+    {
+      "id": "s1e07-0133",
+      "speaker": "HOUND",
+      "en": "You miserable machine!",
+      "page": 20
+    },
+    {
+      "id": "s1e07-0134",
+      "speaker": "STARSCREAM",
+      "en": "I shall enjoy this! (EVIL LAUGH) Farewell, Autobot parts! (HE LAUGHS) As for you, Skyfire—consider yourself fortunate you did not end up like your friends.",
+      "page": 20
+    },
+    {
+      "id": "s1e07-0135",
+      "speaker": "SKYFIRE",
+      "en": "(GROAN) But, I saw him, destroy you..",
+      "page": 20
+    },
+    {
+      "id": "s1e07-0136",
+      "speaker": "RATCHET",
+      "en": "An illusion, Skyfire! You and Starscream saw one of Hound's holograms.",
+      "page": 20
+    },
+    {
+      "id": "s1e07-0137",
+      "speaker": "SKYFIRE",
+      "en": "Then you are...functioning? Good!",
+      "page": 20
+    },
+    {
+      "id": "s1e07-0138",
+      "speaker": "HOUND",
+      "en": "Yeah--we're functioning. I sure hope we'll be able to say the same for you!",
+      "page": 21
+    },
+    {
+      "id": "s1e07-0139",
+      "speaker": "RATCHET",
+      "en": "Let's get him behind some cover and Start working...",
+      "page": 21
+    },
+    {
+      "id": "s1e07-0140",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) How is Skyfire, Ratchet?",
+      "page": 21
+    },
+    {
+      "id": "s1e07-0141",
+      "speaker": "RATCHET",
+      "en": "Not good...He was badly damaged.",
+      "page": 21
+    },
+    {
+      "id": "s1e07-0142",
+      "speaker": "CLIFFJUMPER",
+      "en": "I don't get it! Why repair Decepticon?",
+      "page": 21
+    },
+    {
+      "id": "s1e07-0143",
+      "speaker": "HOUND",
+      "en": "He tried to save us!",
+      "page": 21
+    },
+    {
+      "id": "s1e07-0144",
+      "speaker": "RATCHET",
+      "en": "And Starscream blasted him for it. Well, that's all I can do. Now it's a matter of time and luck!",
+      "page": 21
+    },
+    {
+      "id": "s1e07-0145",
+      "speaker": "LASERBEAK",
+      "en": "(CONDOR SHRIEK! )",
+      "page": 21
+    },
+    {
+      "id": "s1e07-0146",
+      "speaker": "MEGATRON",
+      "en": "You disgust me! You failed to terminate the Autobots...Laserbeak has informed me they are still functional.",
+      "page": 21
+    },
+    {
+      "id": "s1e07-0147",
+      "speaker": "STARSCREAM",
+      "en": "Hound's Holograms! They tricked me!",
+      "page": 22
+    },
+    {
+      "id": "s1e07-0148",
+      "speaker": "MEGATRON",
+      "en": "But we shall not be fooled a second time. Decepticons -- prepare to attack!",
+      "page": 22
+    },
+    {
+      "id": "s1e07-0149",
+      "speaker": "STARSCREAM",
+      "en": "Autobots below",
+      "page": 22
+    },
+    {
+      "id": "s1e07-0150",
+      "speaker": "RATCHET",
+      "en": "You've got to get up! I won't leave you here!",
+      "page": 22
+    },
+    {
+      "id": "s1e07-0151",
+      "speaker": "SKYFIRE",
+      "en": "(GROANS)",
+      "page": 22
+    },
+    {
+      "id": "s1e07-0152",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Time for reinforcements!",
+      "page": 22
+    },
+    {
+      "id": "s1e07-0153",
+      "speaker": "SKYWARP",
+      "en": "(VO) Stabilzer's hit!",
+      "page": 22
+    },
+    {
+      "id": "s1e07-0154",
+      "speaker": "STARSCREAM",
+      "en": "(VO) Can you pull out?",
+      "page": 22
+    },
+    {
+      "id": "s1e07-0155",
+      "speaker": "SKYWARP",
+      "en": "(VO) Negative!",
+      "page": 22
+    },
+    {
+      "id": "s1e07-0176",
+      "speaker": "THUNDERCRACKER",
+      "en": "(VO) No!",
+      "page": 22
+    },
+    {
+      "id": "s1e07-0156",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Bumblebee--your left flank! Hound duck! Not close enough, Megatron!",
+      "page": 22
+    },
+    {
+      "id": "s1e07-0157",
+      "speaker": "MEGATRON",
+      "en": "Interesting choice of weapons, Optimus ! But futile...",
+      "page": 23
+    },
+    {
+      "id": "s1e07-0158",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(GRUNT OF EFFORT!)",
+      "page": 23
+    },
+    {
+      "id": "s1e07-0159",
+      "speaker": "MEGATRON",
+      "en": "Well done, Optimus! What a pity you've (sneering, triumphant) -lost! Skyf ire--Destroy Optimus Prime! Crush him and all the Autobots once and for all!",
+      "page": 23
+    },
+    {
+      "id": "s1e07-0160",
+      "speaker": "SKYFIRE",
+      "en": "I take no orders from you! I am an Autobot now!",
+      "page": 23
+    },
+    {
+      "id": "s1e07-0161",
+      "speaker": "MEGATRON",
+      "en": "(PAINED CRY)",
+      "page": 23
+    },
+    {
+      "id": "s1e07-0177",
+      "speaker": "STARSCREAM",
+      "en": "You're through, Skyfire!",
+      "page": 23
+    },
+    {
+      "id": "s1e07-0178",
+      "speaker": "SKYFIRE",
+      "en": "You forget, Starscream—I can transform, too! Time to even the score, \"friend\".",
+      "page": 23
+    },
+    {
+      "id": "s1e07-0162",
+      "speaker": "SPIKE",
+      "en": "Belt him in the burners, Skyfire!",
+      "page": 23
+    },
+    {
+      "id": "s1e07-0163",
+      "speaker": "SPARKPLUG",
+      "en": "Take him apart!",
+      "page": 24
+    },
+    {
+      "id": "s1e07-0164",
+      "speaker": "STARSCREAM",
+      "en": "(VO) Where are you, traitor?! Show yourself!",
+      "page": 24
+    },
+    {
+      "id": "s1e07-0165",
+      "speaker": "SKYFIRE",
+      "en": "Here I am...",
+      "page": 24
+    },
+    {
+      "id": "s1e07-0166",
+      "speaker": "STARSCREAM",
+      "en": "(VO) You shall pay for your treachery!",
+      "page": 24
+    },
+    {
+      "id": "s1e07-0167",
+      "speaker": "GEARS",
+      "en": "They're gonna crash!",
+      "page": 24
+    },
+    {
+      "id": "s1e07-0168",
+      "speaker": "HUMANS",
+      "en": "(VO) (AD LIB CHEERS OF VICTORY)",
+      "page": 24
+    },
+    {
+      "id": "s1e07-0169",
+      "speaker": "RATCHET",
+      "en": "Skyfire's losing altitude!",
+      "page": 24
+    },
+    {
+      "id": "s1e07-0170",
+      "speaker": "SPARKPLUG",
+      "en": "(VO) What's he doing?!",
+      "page": 24
+    },
+    {
+      "id": "s1e07-0171",
+      "speaker": "SPIKE",
+      "en": "He should try to land...",
+      "page": 24
+    },
+    {
+      "id": "s1e07-0172",
+      "speaker": "SKYFIRE",
+      "en": "(gasping) Just one last blast!",
+      "page": 24
+    }
+  ],
+  "contentReview": {
+    "progressMigrations": [
+      {
+        "tag": "s1e07-dialogue-splits-v1",
+        "mappings": [
+          {
+            "from": "s1e07-0075",
+            "to": "s1e07-0173",
+            "copy": true
+          },
+          {
+            "from": "s1e07-0075",
+            "to": "s1e07-0174",
+            "copy": true
+          },
+          {
+            "from": "s1e07-0075",
+            "to": "s1e07-0175",
+            "copy": true
+          },
+          {
+            "from": "s1e07-0155",
+            "to": "s1e07-0176",
+            "copy": true
+          },
+          {
+            "from": "s1e07-0161",
+            "to": "s1e07-0177",
+            "copy": true
+          },
+          {
+            "from": "s1e07-0161",
+            "to": "s1e07-0178",
+            "copy": true
+          }
+        ]
+      },
+      {
+        "tag": "s1e07-dialogue-splits-v2",
+        "mappings": [
+          { "from": "s1e07-0033", "to": "s1e07-0179", "copy": true },
+          { "from": "s1e07-0038", "to": "s1e07-0180", "copy": true },
+          { "from": "s1e07-0042", "to": "s1e07-0181", "copy": true },
+          { "from": "s1e07-0069", "to": "s1e07-0182", "copy": true }
+        ]
+      }
+    ],
+    "date": "2026-12-10",
+    "version": 1,
+    "status": "partial",
+    "scope": "Targeted PDF-page checks; corrected verified merged turns, speaker labels, and selected translations. Full episode review remains pending."
+  }
+}

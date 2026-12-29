@@ -1,0 +1,797 @@
+{
+  "id": "s1e08",
+  "number": 8,
+  "title": "S.O.S. Dinobots",
+  "lines": 106,
+  "pages": 17,
+  "file": "data/episodes/s1e08.json",
+  "source": "08 S.O.S. Dinobots - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "08 S.O.S. Dinobots - Dialogue script.pdf",
+      "bytes": 707526,
+      "sha256": "b2855b26e2d3c52e0392d055d797364294476cdbd155d5393b5837797f7a5be1",
+      "role": "dialogue"
+    },
+    {
+      "filename": "08 S.O.S. Dinobots - Full Script.pdf",
+      "bytes": 17054979,
+      "sha256": "a6477b84c7c7fee8aa22b647de11072c7a937ba9442e89e9a501df6cbbde1711",
+      "role": "full-script-reference"
+    }
+  ],
+  "extraction": "tesseract-english",
+  "dialogue": [
+    {
+      "id": "s1e08-0001",
+      "speaker": "IRONHIDE",
+      "en": "(VO) If you ask me, the Decepticons are behind these shake-ups, Optimus Prime. You know how that junk-punk, Rumble, likes to make earthquakes.",
+      "page": 2,
+      "sourceEn": "(vO) If you ask me, the Decepticons behind these shake-ups, Optimus Prime. You know how that junk-punk, Rumble, likes to make earthquakes."
+    },
+    {
+      "id": "s1e08-0002",
+      "speaker": "SPIKE",
+      "en": "The tremors are strongest over here, Ironhide.",
+      "page": 2
+    },
+    {
+      "id": "s1e08-0003",
+      "speaker": "IRONHIDE",
+      "en": "Let me check it out, Spike. If Decepticons are burrowing behind that rock, my sonar sensors will sniff 'em out! No Decepti-creeps. But there is something weird in there.",
+      "page": 2,
+      "sourceEn": "Let me check it out, Spike. If Decepticons are burrowing behind that rock, my sondar sensors will sniff 'em out! No Decepti-creeps. But there is something weird in there"
+    },
+    {
+      "id": "s1e08-0004",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Get your pistons pumping, Sideswipe!",
+      "page": 2,
+      "sourceEn": "Get you pistons pumping, Sideswipe!"
+    },
+    {
+      "id": "s1e08-0005",
+      "speaker": "BRAWN",
+      "en": "Let's clean up this mess. Hey, there's a cavern in there--",
+      "page": 2
+    },
+    {
+      "id": "s1e08-0006",
+      "speaker": "SOUNDWAVE",
+      "en": "Data gathering complete, Reflector",
+      "page": 3
+    },
+    {
+      "id": "s1e08-0007",
+      "speaker": "REFLECTOR",
+      "en": "Then let's go, Soundwave. Megatron awaits our report.",
+      "page": 3
+    },
+    {
+      "id": "s1e08-0008",
+      "speaker": "HOUND",
+      "en": "This is exciting, Spike! I've never been to a museum--",
+      "page": 3
+    },
+    {
+      "id": "s1e08-0009",
+      "speaker": "SPIKE",
+      "en": "Careful, Hound -- don't bump your head!",
+      "page": 3
+    },
+    {
+      "id": "s1e08-0010",
+      "speaker": "TEENAGE BOY",
+      "en": "Man! That's what I call heavy metal!",
+      "page": 3
+    },
+    {
+      "id": "s1e08-0011",
+      "speaker": "SPIKE",
+      "en": "There! Why don't you get some holograms of those babies...(VO) The Brontosaurus, then the Triceratops and finally the Tyrannosaurus rex!",
+      "page": 3
+    },
+    {
+      "id": "s1e08-0012",
+      "speaker": "HOUND",
+      "en": "That one's a walking \"fang factory\"!",
+      "page": 3
+    },
+    {
+      "id": "s1e08-0013",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Very impressive!",
+      "page": 4
+    },
+    {
+      "id": "s1e08-0014",
+      "speaker": "SPIKE",
+      "en": "There they are, guys...dinosaurs! Not very intelligent because of their brains. But extremely powerful.",
+      "page": 4,
+      "sourceEn": "There they are, guys...dinjosaurs! Not very intelligent because of their brains. But extremely powerful."
+    },
+    {
+      "id": "s1e08-0015",
+      "speaker": "WHEELJACK",
+      "en": "If only we had some dinosaurs working with us! They'd really shake up the Decepticons! Hmmmmm.",
+      "page": 4
+    },
+    {
+      "id": "s1e08-0016",
+      "speaker": "RATCHET",
+      "en": "I'm with you, Wheeljack! We could build robot versions of those oversized iguanas...(VO) If it's okay with Optimus Prime.",
+      "page": 4
+    },
+    {
+      "id": "s1e08-0017",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Robot dinosaurs might be useful. You have my authorization.",
+      "page": 5
+    },
+    {
+      "id": "s1e08-0018",
+      "speaker": "HUFFER",
+      "en": "It'll never work. Big waste of time",
+      "page": 5
+    },
+    {
+      "id": "s1e08-0019",
+      "speaker": "MEGATRON",
+      "en": "The data collected by Reflector, Soundwave and Laser Beak leads to only one conclusion! A perpetual power source exists which can provide us with enough energy to vanquish the autobots and control the universe forever!",
+      "page": 5
+    },
+    {
+      "id": "s1e08-0020",
+      "speaker": "STARSCREAM",
+      "en": "(sarcastically) I suppose you've devised a brilliant plan for seizing it, eh, leader?",
+      "page": 5
+    },
+    {
+      "id": "s1e08-0021",
+      "speaker": "MEGATRON",
+      "en": "Affirmative, Starscream, We attack the Falls at once! Decepticons prepare for conquest!",
+      "page": 5
+    },
+    {
+      "id": "s1e08-0022",
+      "speaker": "WHEELJACK",
+      "en": "(VO) And now fellow Autobots (and especially Optimus Prime) it gives me great pleasure to present",
+      "page": 5
+    },
+    {
+      "id": "s1e08-0023",
+      "speaker": "WHEELJACK",
+      "en": "(VO) of course, the Dinobots have simple brains...just like real dinosaurs, but nobody's perfect! However, we're working on improving their, huh?",
+      "page": 6
+    },
+    {
+      "id": "s1e08-0024",
+      "speaker": "DINOBOTS",
+      "en": "(savage roars)",
+      "page": 6
+    },
+    {
+      "id": "s1e08-0025",
+      "speaker": "SPARKPLUG",
+      "en": "They've gone haywire!",
+      "page": 6
+    },
+    {
+      "id": "s1e08-0026",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We have to stop these Dinobots before they create a catastrophe!",
+      "page": 6
+    },
+    {
+      "id": "s1e08-0027",
+      "speaker": "SLAG",
+      "en": "(angry flame growl)",
+      "page": 6
+    },
+    {
+      "id": "s1e08-0028",
+      "speaker": "SIDESWIPE / BLUESTREAK / PROWL",
+      "en": "(ad-libbed YELLS)",
+      "page": 6,
+      "sourceSpeaker": "SIDEWIPE"
+    },
+    {
+      "id": "s1e08-0029",
+      "speaker": "BUMBLEBEE",
+      "en": "Watch Grimlock! he's headed for the Control Room! (VO) Maybe I can slow him down!",
+      "page": 6
+    },
+    {
+      "id": "s1e08-0030",
+      "speaker": "SPIKE",
+      "en": "You'll need help!!",
+      "page": 7
+    },
+    {
+      "id": "s1e08-0104",
+      "speaker": "SPARKPLUG",
+      "en": "Spike!!",
+      "page": 7
+    },
+    {
+      "id": "s1e08-0031",
+      "speaker": "SPIKE",
+      "en": "Oh, no! Not Teletraan-I! Roll us out of here, Bumblebee! Teletraan's going to...",
+      "page": 7
+    },
+    {
+      "id": "s1e08-0032",
+      "speaker": "RATCHET",
+      "en": "Oh, no! Poor Teletraan I",
+      "page": 7,
+      "sourceSpeaker": "RATCHETT"
+    },
+    {
+      "id": "s1e08-0033",
+      "speaker": "GRIMLOCK",
+      "en": "(defiant ROAR)",
+      "page": 7
+    },
+    {
+      "id": "s1e08-0034",
+      "speaker": "SPIKE",
+      "en": "(VO) Ratchet -- over here!",
+      "page": 7,
+      "sourceEn": "(VO) Raatchet -- over here!"
+    },
+    {
+      "id": "s1e08-0035",
+      "speaker": "RATCHET",
+      "en": "You okay, little buddy? Any major damage?",
+      "page": 7
+    },
+    {
+      "id": "s1e08-0036",
+      "speaker": "BUMBLEBEE",
+      "en": "Just popped a few gaskets...Ratchet! C’mon, Grimlock! Try stepping on a \"bug\"!",
+      "page": 7
+    },
+    {
+      "id": "s1e08-0037",
+      "speaker": "GRIMLOCK",
+      "en": "(BIG ROAR)",
+      "page": 7
+    },
+    {
+      "id": "s1e08-0038",
+      "speaker": "SPIKE",
+      "en": "There goes an Autobot with guts!",
+      "page": 7
+    },
+    {
+      "id": "s1e08-0039",
+      "speaker": "RATCHET",
+      "en": "Stand back, kid. I got work to do.",
+      "page": 7,
+      "sourceEn": "Stand back, kid. I got work to"
+    },
+    {
+      "id": "s1e08-0040",
+      "speaker": "IRONHIDE",
+      "en": "Ughhh That smarts!",
+      "page": 8
+    },
+    {
+      "id": "s1e08-0041",
+      "speaker": "TRAILBREAKER",
+      "en": "Must be getting old, Ironhide. What you need is a forcefield-",
+      "page": 8
+    },
+    {
+      "id": "s1e08-0042",
+      "speaker": "SUNSTREAKER",
+      "en": "Hey, not the face, okay?! I just had it chromed!",
+      "page": 8
+    },
+    {
+      "id": "s1e08-0043",
+      "speaker": "PROWL",
+      "en": "Doesn't anything get to this guy?",
+      "page": 8
+    },
+    {
+      "id": "s1e08-0044",
+      "speaker": "GRIMLOCK",
+      "en": "(ROARS defiantly)",
+      "page": 8
+    },
+    {
+      "id": "s1e08-0045",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(loud amplified voice) Enough! The Dinobots must be destroyed",
+      "page": 8
+    },
+    {
+      "id": "s1e08-0046",
+      "speaker": "WHEELJACK",
+      "en": "(excitedly) Wait! Maybe my Magnetic Inducer can stop them! There! But, I beg you, Optimus Please don't make me pull the plug on them.",
+      "page": 8
+    },
+    {
+      "id": "s1e08-0047",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'm sorry, Wheeljack, the Dinobots must never be activated again! They're just too dangerous.",
+      "page": 8
+    },
+    {
+      "id": "s1e08-0048",
+      "speaker": "HOUND",
+      "en": "(vO) I enjoy it, Spike! It gives me an excuse to do a little earth style sightseeing! Hold it (VO) I'm picking up electronic signals, Could be Decepticons! zero in on those signals and to hologram their source! (VO) Decepticons, all right! At the Great Falls! Hound calling Optimus Prime!! Enemy sighted!",
+      "page": 9
+    },
+    {
+      "id": "s1e08-0049",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Acknowledged, Hound! We will meet at the Falls in eight thousand astro-seconds! Autobots, transform! You, Bumblebee! Stay here and guard headquarters. (VO) Roll out!",
+      "page": 9
+    },
+    {
+      "id": "s1e08-0050",
+      "speaker": "MEGATRON",
+      "en": "(to Starscream) Endless energy. Starscream!",
+      "page": 9
+    },
+    {
+      "id": "s1e08-0051",
+      "speaker": "STARSCREAM",
+      "en": "--Unless we are interrupted by the Autobots!",
+      "page": 9
+    },
+    {
+      "id": "s1e08-0052",
+      "speaker": "MEGATRON",
+      "en": "As usual, you underestimate me Starscream. I have already devised a warm \"reception\" for our foes, if they should be foolish enough to.. interface!",
+      "page": 10
+    },
+    {
+      "id": "s1e08-0053",
+      "speaker": "SPIKE",
+      "en": "Is it much farther, Hound?",
+      "page": 10
+    },
+    {
+      "id": "s1e08-0054",
+      "speaker": "HOUND",
+      "en": "(VO) Just up ahead, Spike. And It's magni-spectacular",
+      "page": 10
+    },
+    {
+      "id": "s1e08-0055",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I don't detect any Decepticons.",
+      "page": 10
+    },
+    {
+      "id": "s1e08-0056",
+      "speaker": "BLUESTREAK",
+      "en": "(joking) Maybe Hound's got glitch- mice in his data banks again. (laughs).",
+      "page": 10
+    },
+    {
+      "id": "s1e08-0057",
+      "speaker": "HOUND",
+      "en": "No, we're in the right place! Those electronic signals are stronger than ever!",
+      "page": 10,
+      "sourceEn": "No, we're in the right place! Those electronic signals are stonger than ever!"
+    },
+    {
+      "id": "s1e08-0058",
+      "speaker": "MEGATRON",
+      "en": "Right you are, Autobot! Forward, warriors! Take them!",
+      "page": 10
+    },
+    {
+      "id": "s1e08-0059",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots! Fight back!",
+      "page": 10
+    },
+    {
+      "id": "s1e08-0060",
+      "speaker": "STARSCREAM",
+      "en": "(mockingly) You're too slow Rusty-Pants",
+      "page": 11
+    },
+    {
+      "id": "s1e08-0061",
+      "speaker": "IRONHIDE",
+      "en": "Aww, shut up and fight!",
+      "page": 11
+    },
+    {
+      "id": "s1e08-0062",
+      "speaker": "RUMBLE",
+      "en": "(mockingly) Nice shooting! If you were aiming for the sky!",
+      "page": 11,
+      "sourceEn": "(mockingly) Nice shooting! If were aiming for the sky!"
+    },
+    {
+      "id": "s1e08-0063",
+      "speaker": "MEGATRON",
+      "en": "Now you'll witness the power of my fusion cannon! Ready Rumble?",
+      "page": 11
+    },
+    {
+      "id": "s1e08-0064",
+      "speaker": "RUMBLE",
+      "en": "Ready -- to shake, rattle and quake!",
+      "page": 11
+    },
+    {
+      "id": "s1e08-0065",
+      "speaker": "SPIKE",
+      "en": "Bumblebee! Optimus ordered you to stay at headquarters!",
+      "page": 11
+    },
+    {
+      "id": "s1e08-0105",
+      "speaker": "BUMBLEBEE",
+      "en": "(VO) I don't like to disobey. I had to do something. I hope Optimus won't be mad.",
+      "page": 11
+    },
+    {
+      "id": "s1e08-0066",
+      "speaker": "SPIKE",
+      "en": "He won't be anything unless we can get some help -- fast!",
+      "page": 11,
+      "sourceEn": "He won't be anything unless we can some help -- fast!"
+    },
+    {
+      "id": "s1e08-0067",
+      "speaker": "STARSCREAM",
+      "en": "What now, Megatron? Surely a little bath hasn't ended our Autobot problem.",
+      "page": 12
+    },
+    {
+      "id": "s1e08-0068",
+      "speaker": "MEGATRON",
+      "en": "We shall retrieve their short-circuited carcasses...and prepare them for permanent dysfunction!",
+      "page": 12,
+      "sourceEn": "We shall retreive their shortcircuited carcassess...and 116 prepare them for permanent disfunction!"
+    },
+    {
+      "id": "s1e08-0069",
+      "speaker": "RATCHET",
+      "en": "Bumblebee! I can't interface with Optimus Prime.",
+      "page": 12
+    },
+    {
+      "id": "s1e08-0070",
+      "speaker": "BUMBLEBEE",
+      "en": "He may already have been terminated!",
+      "page": 12
+    },
+    {
+      "id": "s1e08-0071",
+      "speaker": "SPIKE",
+      "en": "Or maybe he just can't respond!",
+      "page": 12
+    },
+    {
+      "id": "s1e08-0072",
+      "speaker": "SPIKE",
+      "en": "We've got to try to save him and friends!",
+      "page": 12
+    },
+    {
+      "id": "s1e08-0073",
+      "speaker": "RATCHET",
+      "en": "But we don't have enough Autobots to fight all those Decepti-rats!",
+      "page": 12
+    },
+    {
+      "id": "s1e08-0074",
+      "speaker": "WHEELJACK",
+      "en": "But we do have something else! I've been working on a little research project.",
+      "page": 12
+    },
+    {
+      "id": "s1e08-0075",
+      "speaker": "WHEELJACK",
+      "en": "I designed these new memory components to upgrade the Dinobots' brains. They'll make them smarter and easier to control...I hope!",
+      "page": 13
+    },
+    {
+      "id": "s1e08-0076",
+      "speaker": "BUMBLEBEE",
+      "en": "But Optimus Prime decreed that the Dinobots must never be activated again!",
+      "page": 13,
+      "sourceSpeaker": "BUMBLEEBEE",
+      "sourceEn": "But Optimus Prime decreed that that Dinobots must never be activated again!"
+    },
+    {
+      "id": "s1e08-0077",
+      "speaker": "WHEELJACK",
+      "en": "Any better ideas? We have to do this quickly...before the Decepticons get wind of it!",
+      "page": 13,
+      "sourceEn": "Any better ideas? We have do this quickly...before the Decepticons get wind of it!"
+    },
+    {
+      "id": "s1e08-0078",
+      "speaker": "SPIKE",
+      "en": "Okay, guys -- cross your transistors or something.",
+      "page": 13
+    },
+    {
+      "id": "s1e08-0079",
+      "speaker": "WHEELJACK",
+      "en": "Dinobots -- awaken! Go! Save Autobot friends! Save our leader, Optimus Prime! Do you understand?",
+      "page": 13
+    },
+    {
+      "id": "s1e08-0080",
+      "speaker": "SLAG",
+      "en": "Save...friends?! Hmmmphf!",
+      "page": 13
+    },
+    {
+      "id": "s1e08-0081",
+      "speaker": "GRIMLOCK",
+      "en": "Save leader?!",
+      "page": 13
+    },
+    {
+      "id": "s1e08-0106",
+      "speaker": "SLUDGE",
+      "en": "Uh...Uh, maybe we should?",
+      "page": 13
+    },
+    {
+      "id": "s1e08-0082",
+      "speaker": "GRIMLOCK",
+      "en": "We do as told -- for now!",
+      "page": 14
+    },
+    {
+      "id": "s1e08-0083",
+      "speaker": "MEGATRON",
+      "en": "Don't stress your circuitry you'll never break those energon chains in your weakened condition! Prepare for terminal meltdown. Decepticons! Ready ... aim! What are those?",
+      "page": 14
+    },
+    {
+      "id": "s1e08-0084",
+      "speaker": "SLAG",
+      "en": "Which ones -- \"friends\"?",
+      "page": 14
+    },
+    {
+      "id": "s1e08-0085",
+      "speaker": "SLUDGE",
+      "en": "Ones with face like this...uh I think.",
+      "page": 14
+    },
+    {
+      "id": "s1e08-0086",
+      "speaker": "SLAG",
+      "en": "That good enough for Slag!",
+      "page": 14
+    },
+    {
+      "id": "s1e08-0087",
+      "speaker": "DINOBOTS",
+      "en": "(ANGRY ROARING)",
+      "page": 14
+    },
+    {
+      "id": "s1e08-0088",
+      "speaker": "STARSCREAM",
+      "en": "You're supposed to know everything! What are those?",
+      "page": 14
+    },
+    {
+      "id": "s1e08-0089",
+      "speaker": "MEGATRON",
+      "en": "Scrap metal -- once we finish with them!",
+      "page": 15,
+      "sourceEn": "Scarp metal -- once we finish with them!"
+    },
+    {
+      "id": "s1e08-0090",
+      "speaker": "WHEELJACK",
+      "en": "Speaking of scrap, Megatron! Try this on for size!",
+      "page": 15
+    },
+    {
+      "id": "s1e08-0091",
+      "speaker": "MEGATRON",
+      "en": "Gyro-Inhibitor shells My equilibrium destabilized",
+      "page": 15
+    },
+    {
+      "id": "s1e08-0092",
+      "speaker": "STARSCREAM",
+      "en": "Megatron has fallen! I, Starscream, am now your leader! Decepticons! Follow me.",
+      "page": 15,
+      "sourceEn": "Megatron has fallen! I Starscream an now your leader! Decepticons! Follow me."
+    },
+    {
+      "id": "s1e08-0093",
+      "speaker": "THUNDERCRACKER",
+      "en": "I don't know what you are but I hope this burns you up!",
+      "page": 15
+    },
+    {
+      "id": "s1e08-0094",
+      "speaker": "SLAG",
+      "en": "(ROAR)",
+      "page": 15
+    },
+    {
+      "id": "s1e08-0095",
+      "speaker": "RUMBLE",
+      "en": "If on Decepticon turf you happen to tumble, look out, robot here comes Rumble! Hey, no fair!",
+      "page": 15
+    },
+    {
+      "id": "s1e08-0096",
+      "speaker": "SKYWARP",
+      "en": "Heat-seeking missiles, seek heat!",
+      "page": 15
+    },
+    {
+      "id": "s1e08-0097",
+      "speaker": "MEGATRON",
+      "en": "We must keep fighting at all costs! I will lead us to victory yet!",
+      "page": 16
+    },
+    {
+      "id": "s1e08-0098",
+      "speaker": "WHEELJACK",
+      "en": "What's this? My friends' weapons! Let's see. Sideswipe's Flare-Gun should dry off your circuits, and Bluestreak's bolts will give you all an instant re-charge!",
+      "page": 16,
+      "sourceEn": "What's this? My friends' weapons Let's see. Sidewipe's Flare-Gun Should dry off your circuits. and Bluestreak's bolts will give you all an instant re-charge!"
+    },
+    {
+      "id": "s1e08-0099",
+      "speaker": "MEGATRON",
+      "en": "Enough We must retreat! Retreat!",
+      "page": 16
+    },
+    {
+      "id": "s1e08-0100",
+      "speaker": "BUMBLEBEE",
+      "en": "Okay! Optimus Prime -- we admit we disobeyed your orders.",
+      "page": 16
+    },
+    {
+      "id": "s1e08-0101",
+      "speaker": "WHEELJACK",
+      "en": "And whatever punishment you have in mind we deserve!",
+      "page": 16
+    },
+    {
+      "id": "s1e08-0102",
+      "speaker": "SPIKE",
+      "en": "But face it, Optimus Prime! If they obeyed your orders...you'd all be goners by now!",
+      "page": 16
+    },
+    {
+      "id": "s1e08-0103",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Indeed. Sometimes even the wisest of men and machines can be in error. I have no reprimand for Wheeljack or Bumblebee. As for the Dinobots... ...they have proven their value. The Dinobots shall remain among us!",
+      "page": 16,
+      "sourceEn": "Indeed. Sometimes even the wisest of men and machines can be in error. I have no reprimand for Wheeljack or Bumbleebee. As for the Dinobots... ...they have proven their value. The Dinobots shall remain among us!"
+    }
+  ],
+  "contentReview": {
+    "progressMigrations": [
+      {
+        "tag": "s1e08-dialogue-splits-v1",
+        "mappings": [
+          {
+            "from": "s1e08-0030",
+            "to": "s1e08-0104",
+            "copy": true
+          },
+          {
+            "from": "s1e08-0065",
+            "to": "s1e08-0105",
+            "copy": true
+          },
+          {
+            "from": "s1e08-0081",
+            "to": "s1e08-0106",
+            "copy": true
+          }
+        ]
+      }
+    ],
+    "date": "2026-12-15",
+    "version": 1,
+    "status": "reviewed-reference",
+    "scope": "All Dialogue PDF pages visually checked against English, speaker, scene order and Chinese learning references; ambiguous/missing portions cross-checked with corresponding Full Script. No animation/audio comparison.",
+    "recheck20261215": {
+      "date": "2026-12-15",
+      "changes": [
+        "s1e08-0001",
+        "s1e08-0003",
+        "s1e08-0004",
+        "s1e08-0006",
+        "s1e08-0009",
+        "s1e08-0010",
+        "s1e08-0011",
+        "s1e08-0012",
+        "s1e08-0014",
+        "s1e08-0015",
+        "s1e08-0018",
+        "s1e08-0019",
+        "s1e08-0020",
+        "s1e08-0021",
+        "s1e08-0023",
+        "s1e08-0026",
+        "s1e08-0029",
+        "s1e08-0031",
+        "s1e08-0032",
+        "s1e08-0034",
+        "s1e08-0038",
+        "s1e08-0040",
+        "s1e08-0041",
+        "s1e08-0042",
+        "s1e08-0043",
+        "s1e08-0045",
+        "s1e08-0046",
+        "s1e08-0047",
+        "s1e08-0048",
+        "s1e08-0049",
+        "s1e08-0052",
+        "s1e08-0053",
+        "s1e08-0056",
+        "s1e08-0057",
+        "s1e08-0058",
+        "s1e08-0060",
+        "s1e08-0061",
+        "s1e08-0062",
+        "s1e08-0063",
+        "s1e08-0064",
+        "s1e08-0066",
+        "s1e08-0067",
+        "s1e08-0068",
+        "s1e08-0069",
+        "s1e08-0070",
+        "s1e08-0072",
+        "s1e08-0073",
+        "s1e08-0076",
+        "s1e08-0077",
+        "s1e08-0078",
+        "s1e08-0079",
+        "s1e08-0082",
+        "s1e08-0083",
+        "s1e08-0085",
+        "s1e08-0086",
+        "s1e08-0089",
+        "s1e08-0090",
+        "s1e08-0091",
+        "s1e08-0092",
+        "s1e08-0093",
+        "s1e08-0095",
+        "s1e08-0096",
+        "s1e08-0098",
+        "s1e08-0100",
+        "s1e08-0101",
+        "s1e08-0001",
+        "s1e08-0003",
+        "s1e08-0004",
+        "s1e08-0014",
+        "s1e08-0034",
+        "s1e08-0039",
+        "s1e08-0057",
+        "s1e08-0062",
+        "s1e08-0066",
+        "s1e08-0068",
+        "s1e08-0076",
+        "s1e08-0077",
+        "s1e08-0089",
+        "s1e08-0092",
+        "s1e08-0098",
+        "s1e08-0103"
+      ],
+      "evidence": "review/recheck-20261215-changes.json",
+      "finalized": true
+    }
+  }
+}

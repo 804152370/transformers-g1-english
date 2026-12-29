@@ -1,0 +1,14 @@
+G1 character portrait sources
+
+Selected character-tagged animation screen captures from Unicron.com:
+https://www2.unicron.com/1984-transformers.html
+https://www2.unicron.com/1985-transformers.html
+Original asset URLs, SHA256 and framing coordinates are retained in ../portrait-sources.js.
+Downloaded source images are unmodified, including their original source watermark.
+The interface displays a face/character detail through CSS framing.
+
+Transformers characters, animation, names and insignia belong to their respective
+rights holders (including Hasbro/Takara Tomy and the animation rights holders).
+These assets are not claimed to be original work or available under an open license.
+This is an unofficial, non-commercial English study interface, not an official product.
+Group, unidentified speaker and narrator badges are site UI symbols, not actor portraits.

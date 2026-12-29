@@ -1,0 +1,1202 @@
+{
+  "id": "s1e12",
+  "number": 12,
+  "title": "The Ultimate Doom, part 2 (Search)",
+  "lines": 183,
+  "pages": 25,
+  "file": "data/episodes/s1e12.json",
+  "source": "12 The Ultimate Doom, part 2 (Search) - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "12 The Ultimate Doom, part 2 (Search) - Dialogue script.pdf",
+      "bytes": 1002037,
+      "sha256": "0da011095ca9d37a995a2cb05670ae6e20b76309e0f6d3282f75069ba71720e3",
+      "role": "dialogue"
+    },
+    {
+      "filename": "12 The Ultimate Doom, part 2 (Search) - Full Script.pdf",
+      "bytes": 13914310,
+      "sha256": "e98d6af1dcc7c773c04dadea4993f5b574c006fae8220d5fdd92d117fd3d77a1",
+      "role": "full-script-reference"
+    }
+  ],
+  "extraction": "tesseract-english",
+  "dialogue": [
+    {
+      "id": "s1e12-0001",
+      "speaker": "NARRATOR",
+      "en": "With the help of the evil scientist Dr. Arkeville. The decepticons use hipnochips to control the minds of human beings, and create an army of slaves to produce a vast supply of energon cubes. Spike's father, Sparkplug is captured by the Decepticons and turned into a mindless slave and Megatron succeeds in bringing Cybertron into earths orbit. Causing huge titlewaves and earthquakes, which threghten to rip the planet apart. As we begin the Second episode of the transformers, \"The Ultimate Doom!\"",
+      "page": 2
+    },
+    {
+      "id": "s1e12-0002",
+      "speaker": "IRONHIDE",
+      "en": "(with awe) I never thought I'd be sad to see Cybertron!",
+      "page": 2
+    },
+    {
+      "id": "s1e12-0003",
+      "speaker": "SPARKPLUG",
+      "en": "The Decepticons will triumph me Spike! Join the Conquerers",
+      "page": 2
+    },
+    {
+      "id": "s1e12-0004",
+      "speaker": "SPIKE",
+      "en": "d",
+      "page": 2
+    },
+    {
+      "id": "s1e12-0005",
+      "speaker": "SPARKPLUG",
+      "en": "Look! I told you! Don't call me that!",
+      "page": 3
+    },
+    {
+      "id": "s1e12-0006",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(to Ironhide) My actions may have cost Earth it's future.",
+      "page": 3
+    },
+    {
+      "id": "s1e12-0007",
+      "speaker": "IRONHIDE",
+      "en": "You did what you had to do, Prime! What any of us would have done!",
+      "page": 3
+    },
+    {
+      "id": "s1e12-0008",
+      "speaker": "MEGATRON",
+      "en": "(gloating) Now there will be no power in the universe to resist me! (shouts) Decepticon forever! (evil laugh)",
+      "page": 3
+    },
+    {
+      "id": "s1e12-0009",
+      "speaker": "SPIKE",
+      "en": "\"Forever's\" shorter than you think.",
+      "page": 3
+    },
+    {
+      "id": "s1e12-0010",
+      "speaker": "SPARKPLUG",
+      "en": "Megatron! Look out!",
+      "page": 3
+    },
+    {
+      "id": "s1e12-0011",
+      "speaker": "STARSCREAM",
+      "en": "Pathetic flesh creature! Can't you see we're invincible? Come, Decepticons Follow me to victory!",
+      "page": 4
+    },
+    {
+      "id": "s1e12-0012",
+      "speaker": "RAVAGE",
+      "en": "(attack, leap)",
+      "page": 4
+    },
+    {
+      "id": "s1e12-0013",
+      "speaker": "RAVAGE",
+      "en": "(wrestle)",
+      "page": 4
+    },
+    {
+      "id": "s1e12-0014",
+      "speaker": "STARSCREAM",
+      "en": "Prepare to fire, Thundercracker!",
+      "page": 4
+    },
+    {
+      "id": "s1e12-0015",
+      "speaker": "THUNDERCRACKER",
+      "en": "But, the winds against us!",
+      "page": 4
+    },
+    {
+      "id": "s1e12-0016",
+      "speaker": "STARSCREAM",
+      "en": "Fire, I say!!",
+      "page": 4
+    },
+    {
+      "id": "s1e12-0017",
+      "speaker": "JAZZ",
+      "en": "That'll teach you to play with fire, \"Blunder\" - cracker!",
+      "page": 4,
+      "sourceSpeaker": "JAZ2ZZ"
+    },
+    {
+      "id": "s1e12-0018",
+      "speaker": "TRAILBREAKER",
+      "en": "Yeah, I heard of a hot-foot but that's the first hot-nose I ever saw!",
+      "page": 4
+    },
+    {
+      "id": "s1e12-0019",
+      "speaker": "RUMBLE",
+      "en": "This'll shake up those Auto-Bozos! Hey, I didn't do anything yet!",
+      "page": 4
+    },
+    {
+      "id": "s1e12-0020",
+      "speaker": "MEGATRON",
+      "en": "Soundwave, this area must be cleared to start our work! Begin generating audio-disrupter waves at once!",
+      "page": 5
+    },
+    {
+      "id": "s1e12-0021",
+      "speaker": "SOUNDWAVE",
+      "en": "Yes, Megatron!",
+      "page": 5
+    },
+    {
+      "id": "s1e12-0022",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(shouting) Audio disrupter waves!",
+      "page": 5
+    },
+    {
+      "id": "s1e12-0023",
+      "speaker": "JAZZ",
+      "en": "Talk about \"bad vibes\"...",
+      "page": 5,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e12-0024",
+      "speaker": "HUMANS",
+      "en": "(various screams)",
+      "page": 5
+    },
+    {
+      "id": "s1e12-0025",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(painfully) Autobots...Transform! and retreat!",
+      "page": 5
+    },
+    {
+      "id": "s1e12-0026",
+      "speaker": "SPIKE",
+      "en": "Are you okay, Bumblebee?",
+      "page": 5
+    },
+    {
+      "id": "s1e12-0027",
+      "speaker": "BUMBLEBEE",
+      "en": "Yeah...Except for a buzzing in my battery circuit...How about Spike? Okay?",
+      "page": 5
+    },
+    {
+      "id": "s1e12-0028",
+      "speaker": "WHEELJACK",
+      "en": "What's with them? They look like just woke up in the middle of a bad dream!",
+      "page": 5
+    },
+    {
+      "id": "s1e12-0029",
+      "speaker": "DR. ARKEVILLE",
+      "en": "(VO (to himself) The audio disrupter waves have counteracted effects of my Hypno-Chips! just have to create more Slaves!",
+      "page": 6
+    },
+    {
+      "id": "s1e12-0030",
+      "speaker": "SPIRE",
+      "en": "(distracted What'd you say, Bumblebee? Am I okay? (falsely) yeah! fine, just fline..",
+      "page": 6
+    },
+    {
+      "id": "s1e12-0031",
+      "speaker": "MEGATRON",
+      "en": "Here are your orders, Thundercracker See Ses",
+      "page": 6
+    },
+    {
+      "id": "s1e12-0032",
+      "speaker": "STARSCREAM",
+      "en": "(VO) (angrily What is your excuse Megatron? You let the enemy get away!",
+      "page": 6
+    },
+    {
+      "id": "s1e12-0033",
+      "speaker": "MEGATRON",
+      "en": "Cross me again Starscream and I'll reduce you to Titanium fragments!",
+      "page": 6
+    },
+    {
+      "id": "s1e12-0034",
+      "speaker": "STARSCREAM",
+      "en": "But we had the Autobots disoriented! We could have eliminated them!",
+      "page": 6
+    },
+    {
+      "id": "s1e12-0035",
+      "speaker": "MEGATRON",
+      "en": "We'll do that at our leisure, when more important work is done! You have had the only warning I intend to give!",
+      "page": 7
+    },
+    {
+      "id": "s1e12-0036",
+      "speaker": "DR. ARKEVILLE",
+      "en": "Creating a mindless slave is simplicity itself, thanks to the brilliant complexity of my Hypno-Chip. Rumble...take this slave to the holding chamber. (officiously) You have reached Arkeville!",
+      "page": 7
+    },
+    {
+      "id": "s1e12-0037",
+      "speaker": "MEGATRON",
+      "en": "Spare me your pomposity and report!",
+      "page": 7
+    },
+    {
+      "id": "s1e12-0038",
+      "speaker": "DR. ARKEVILLE",
+      "en": "Yes your captives have been fitted with my Hypno~Chips and are now completely under my control.",
+      "page": 7
+    },
+    {
+      "id": "s1e12-0039",
+      "speaker": "MEGATRON",
+      "en": "Then you will be provided with more \"raw material\" I shall arrive shortly to oversee activities!",
+      "page": 7
+    },
+    {
+      "id": "s1e12-0040",
+      "speaker": "LASERBEAK",
+      "en": "(dives, buzzes)",
+      "page": 7,
+      "sourceSpeaker": "LAZERBEAK"
+    },
+    {
+      "id": "s1e12-0041",
+      "speaker": "GUARD 1",
+      "en": "Help! Help! -7",
+      "page": 7
+    },
+    {
+      "id": "s1e12-0042",
+      "speaker": "LASERBEAK",
+      "en": "(menacing shriek)",
+      "page": 8
+    },
+    {
+      "id": "s1e12-0043",
+      "speaker": "MEGATRON",
+      "en": "More \"raw material\" for you Doctor...Convert them into my Slaves!",
+      "page": 8
+    },
+    {
+      "id": "s1e12-0044",
+      "speaker": "GUARD 1",
+      "en": "Help! Somebody! Get us outta here!",
+      "page": 8
+    },
+    {
+      "id": "s1e12-0045",
+      "speaker": "RUMBLE",
+      "en": "Okay, who's first? How about you? (laughs You humans sure can't take it!",
+      "page": 8
+    },
+    {
+      "id": "s1e12-0046",
+      "speaker": "SOUNDWAVE",
+      "en": "Megatron! Emergency bulletin from Cybertron! Energy level critical.",
+      "page": 8
+    },
+    {
+      "id": "s1e12-0047",
+      "speaker": "MEGATRON",
+      "en": "(almost maniacally) Tell Shockwave he will soon have enough energy to power Cybertron for eternity",
+      "page": 8
+    },
+    {
+      "id": "s1e12-0048",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) Ironhide, where are you?",
+      "page": 8
+    },
+    {
+      "id": "s1e12-0049",
+      "speaker": "IRONHIDE",
+      "en": "(VO) Right on your caboose, Prime, but I can't even see your tail lights!",
+      "page": 9
+    },
+    {
+      "id": "s1e12-0050",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(vo I can't even see the road! I'm going to reverse the polarity of my windshield to repel all rain and hail molecules",
+      "page": 9
+    },
+    {
+      "id": "s1e12-0051",
+      "speaker": "IRONHIDE",
+      "en": "Roger! I'll hang back...",
+      "page": 9
+    },
+    {
+      "id": "s1e12-0052",
+      "speaker": "JAZZ",
+      "en": "Everything's cool with me, Ironhide Long as I got my magnet-beams locked on your bumper I can just lay back and leave the drivin' to you!",
+      "page": 9,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e12-0053",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Poloarity switch...on! Ahh! Much better!",
+      "page": 10
+    },
+    {
+      "id": "s1e12-0054",
+      "speaker": "BUMBLEBEE",
+      "en": "Whoa!! This wind is really pushin' us around. I hope I've got enough energy left to keep Gears in sight. Spike! Blowout!",
+      "page": 10
+    },
+    {
+      "id": "s1e12-0055",
+      "speaker": "SPIKE",
+      "en": "Huh? What?",
+      "page": 10
+    },
+    {
+      "id": "s1e12-0056",
+      "speaker": "BUMBLEBEE",
+      "en": "(VO) I've got a flat! I'll need your help! (yelling over the storm) Just a few astro-seconds more and I'll be fine!",
+      "page": 10
+    },
+    {
+      "id": "s1e12-0057",
+      "speaker": "MEGATRON",
+      "en": "(VO) Show me the progress of my slaves, Doctor. Excellent! The furious powers unleashed by Cybertron's proximity to Earth will soon provide all the energon cubes we need!",
+      "page": 10
+    },
+    {
+      "id": "s1e12-0058",
+      "speaker": "BUMBLEBEE",
+      "en": "(vo Thanks for the hand, Spike Let's roll!",
+      "page": 10
+    },
+    {
+      "id": "s1e12-0059",
+      "speaker": "SPIKE",
+      "en": "It sure is different!",
+      "page": 11
+    },
+    {
+      "id": "s1e12-0060",
+      "speaker": "BUMBLEBEE",
+      "en": "(vo That's funny. To me, its just home.",
+      "page": 11
+    },
+    {
+      "id": "s1e12-0061",
+      "speaker": "WHEELJACK",
+      "en": "I think we could enter Decepticon Headquarters here...",
+      "page": 11
+    },
+    {
+      "id": "s1e12-0062",
+      "speaker": "BUMBLEBEE",
+      "en": "(VO) Spike! That light beam!",
+      "page": 11
+    },
+    {
+      "id": "s1e12-0063",
+      "speaker": "SPIKE",
+      "en": "Whaaa.....!",
+      "page": 11
+    },
+    {
+      "id": "s1e12-0064",
+      "speaker": "BUMBLEBEE",
+      "en": "I'm coming with you!!",
+      "page": 11
+    },
+    {
+      "id": "s1e12-0065",
+      "speaker": "WHEELJACK",
+      "en": "Brawn, follow them! We won't fit!",
+      "page": 11
+    },
+    {
+      "id": "s1e12-0066",
+      "speaker": "BRAWN",
+      "en": "Gotcha, Wheeljack!",
+      "page": 11
+    },
+    {
+      "id": "s1e12-0067",
+      "speaker": "SPIKE",
+      "en": "I blew it, guys! We're sunk now!",
+      "page": 11
+    },
+    {
+      "id": "s1e12-0068",
+      "speaker": "BRAWN",
+      "en": "Not yet we aren't",
+      "page": 11
+    },
+    {
+      "id": "s1e12-0069",
+      "speaker": "BUMBLEBEE",
+      "en": "(VO) What is it? iI",
+      "page": 11
+    },
+    {
+      "id": "s1e12-0070",
+      "speaker": "SPIKE",
+      "en": "Hey! Something's happening! What's that noise?!",
+      "page": 12
+    },
+    {
+      "id": "s1e12-0071",
+      "speaker": "BUMBLEBEE",
+      "en": "(VO) Earthquake!",
+      "page": 12
+    },
+    {
+      "id": "s1e12-0072",
+      "speaker": "SPIKE",
+      "en": "Roll for it!",
+      "page": 12
+    },
+    {
+      "id": "s1e12-0073",
+      "speaker": "BUMBLEBEE",
+      "en": "No! I'll fall in!",
+      "page": 12
+    },
+    {
+      "id": "s1e12-0074",
+      "speaker": "SPIKE",
+      "en": "Can you transform? Hehh!",
+      "page": 12
+    },
+    {
+      "id": "s1e12-0075",
+      "speaker": "BUMBLEBEE",
+      "en": "Oh oh! Company!",
+      "page": 12
+    },
+    {
+      "id": "s1e12-0076",
+      "speaker": "LASERBEAK",
+      "en": "(shrieks)",
+      "page": 12
+    },
+    {
+      "id": "s1e12-0077",
+      "speaker": "BUMBLEBEE",
+      "en": "Hang on, Spike! I think I can make it!",
+      "page": 12
+    },
+    {
+      "id": "s1e12-0078",
+      "speaker": "SPIKE",
+      "en": "Lemme go, you Berylluim buzzard! Bumblebee!",
+      "page": 12
+    },
+    {
+      "id": "s1e12-0079",
+      "speaker": "BUMBLEBEE",
+      "en": "Yeoowww!",
+      "page": 12
+    },
+    {
+      "id": "s1e12-0080",
+      "speaker": "LASERBEAK",
+      "en": "(scream)",
+      "page": 13,
+      "sourceSpeaker": "LAZERBEAK"
+    },
+    {
+      "id": "s1e12-0081",
+      "speaker": "BLUESTREAK",
+      "en": "Take that, birdbrain!",
+      "page": 13
+    },
+    {
+      "id": "s1e12-0082",
+      "speaker": "LASERBEAK",
+      "en": "(painful shrieks)",
+      "page": 13
+    },
+    {
+      "id": "s1e12-0083",
+      "speaker": "LASERBEAK",
+      "en": "(shriek)",
+      "page": 13
+    },
+    {
+      "id": "s1e12-0084",
+      "speaker": "BLUESTREAK",
+      "en": "That oughta' cook that tinfoil turkey",
+      "page": 13
+    },
+    {
+      "id": "s1e12-0085",
+      "speaker": "SPIKE",
+      "en": "Boy! Am I glad to see you guys! I need your help.",
+      "page": 13
+    },
+    {
+      "id": "s1e12-0086",
+      "speaker": "WINDCHARGER",
+      "en": "Optimus Prime sent us back when we lost contact with Bumblebee!",
+      "page": 13
+    },
+    {
+      "id": "s1e12-0087",
+      "speaker": "SPIKE",
+      "en": "Bumblebee fell over the edge!! Come on! he's down there somewhere!",
+      "page": 13
+    },
+    {
+      "id": "s1e12-0088",
+      "speaker": "HOUND",
+      "en": "Don't worry. We'll find the little guy...",
+      "page": 13
+    },
+    {
+      "id": "s1e12-0089",
+      "speaker": "SPIKE",
+      "en": "Anything?",
+      "page": 14
+    },
+    {
+      "id": "s1e12-0090",
+      "speaker": "HOUND",
+      "en": "Nothing! I don't get it!",
+      "page": 14
+    },
+    {
+      "id": "s1e12-0091",
+      "speaker": "WINDCHARGER",
+      "en": "Hurry it up, Hound. That killer wind's pickin' up again!",
+      "page": 14
+    },
+    {
+      "id": "s1e12-0092",
+      "speaker": "HOUND",
+      "en": "Wait It's very faint, but (shouting)",
+      "page": 14
+    },
+    {
+      "id": "s1e12-0093",
+      "speaker": "SPIKE",
+      "en": "(VO He said his energy was running low!",
+      "page": 14
+    },
+    {
+      "id": "s1e12-0094",
+      "speaker": "HOUND",
+      "en": "Bumblebee!",
+      "page": 14
+    },
+    {
+      "id": "s1e12-0095",
+      "speaker": "WINDCHARGER",
+      "en": "If he's down there, my tractor beam will get him out!",
+      "page": 14
+    },
+    {
+      "id": "s1e12-0096",
+      "speaker": "HOUND",
+      "en": "I'm sure this is the spot!",
+      "page": 14
+    },
+    {
+      "id": "s1e12-0097",
+      "speaker": "WINDCHARGER",
+      "en": "I'll increase the pull, but I don't have the power to keep it up for long. (straining) That's it! I'm out of energy! SonBEEBEE (BPdatHPSds)",
+      "page": 14
+    },
+    {
+      "id": "s1e12-0098",
+      "speaker": "SPARKPLUG",
+      "en": "Must...sound...alarm!",
+      "page": 15
+    },
+    {
+      "id": "s1e12-0099",
+      "speaker": "SPIKE",
+      "en": "Nol!",
+      "page": 15
+    },
+    {
+      "id": "s1e12-0100",
+      "speaker": "DR. ARKEVILLE",
+      "en": "Why are you sending one of my slaves to Cybertron?",
+      "page": 16
+    },
+    {
+      "id": "s1e12-0101",
+      "speaker": "MEGATRON",
+      "en": "Because with a human present Autobots will not take aggressive action against Cybertron!",
+      "page": 16
+    },
+    {
+      "id": "s1e12-0102",
+      "speaker": "DR. ARKEVILLE",
+      "en": "But I can only control my slaves from my computer here",
+      "page": 16
+    },
+    {
+      "id": "s1e12-0103",
+      "speaker": "MEGATRON",
+      "en": "We have duplicated your computer on Cybertron. It is no longer just your computer",
+      "page": 16
+    },
+    {
+      "id": "s1e12-0104",
+      "speaker": "DR. ARKEVILLE",
+      "en": "Remember our agreement, Megatron! The Earth is to be mine when are through with it",
+      "page": 16
+    },
+    {
+      "id": "s1e12-0105",
+      "speaker": "MEGATRON",
+      "en": "It will be! What's left of it! (evil laugh)",
+      "page": 16
+    },
+    {
+      "id": "s1e12-0106",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) We can't stand by and watch the destruction of this beautiful planet",
+      "page": 16
+    },
+    {
+      "id": "s1e12-0107",
+      "speaker": "WINDCHARGER",
+      "en": "(various Bumblebee! What a relief!",
+      "page": 17
+    },
+    {
+      "id": "s1e12-0108",
+      "speaker": "SPIKE",
+      "en": "Boy, it's good to see you!",
+      "page": 17
+    },
+    {
+      "id": "s1e12-0109",
+      "speaker": "BLUESTREAK",
+      "en": "You look like somebody mugged your manifold",
+      "page": 17
+    },
+    {
+      "id": "s1e12-0110",
+      "speaker": "WINDCHARGER",
+      "en": "(LAUGH )",
+      "page": 17
+    },
+    {
+      "id": "s1e12-0111",
+      "speaker": "SPIKE",
+      "en": "(VO) You okay, Bumblebee?",
+      "page": 17
+    },
+    {
+      "id": "s1e12-0112",
+      "speaker": "BUMBLEBEE",
+      "en": "(weakly) Outta gas, but not outta luck!",
+      "page": 17
+    },
+    {
+      "id": "s1e12-0113",
+      "speaker": "HOUND",
+      "en": "Then let's roll out for Autobot Headquarters!",
+      "page": 17
+    },
+    {
+      "id": "s1e12-0114",
+      "speaker": "SKYWARP",
+      "en": "(vO) The first shipment of energon cubes to Cybertron is ready",
+      "page": 17
+    },
+    {
+      "id": "s1e12-0115",
+      "speaker": "RATCHET",
+      "en": "But how can we battle the elements. .?",
+      "page": 18
+    },
+    {
+      "id": "s1e12-0116",
+      "speaker": "WHEELJACK",
+      "en": "We can't -~- But I know who can!",
+      "page": 18
+    },
+    {
+      "id": "s1e12-0117",
+      "speaker": "RATCHET",
+      "en": "Who?!",
+      "page": 18
+    },
+    {
+      "id": "s1e12-0118",
+      "speaker": "WHEELJACK",
+      "en": "The Dinobots! They can take more punishment than any of us!",
+      "page": 18
+    },
+    {
+      "id": "s1e12-0119",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Perhaps it's worth a try...",
+      "page": 18
+    },
+    {
+      "id": "s1e12-0120",
+      "speaker": "WHEELJACK",
+      "en": "All right!",
+      "page": 18
+    },
+    {
+      "id": "s1e12-0121",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Look at the monitor...You must help stop these disasters!",
+      "page": 18
+    },
+    {
+      "id": "s1e12-0122",
+      "speaker": "GRIMLOCK",
+      "en": "(VO) Me, Grimlock, not care... Whole planet fall apart, make no difference to me, Grimlock.",
+      "page": 18
+    },
+    {
+      "id": "s1e12-0123",
+      "speaker": "WHEELJACK",
+      "en": "With you on it?",
+      "page": 18
+    },
+    {
+      "id": "s1e12-0124",
+      "speaker": "GRIMLOCK",
+      "en": "Hadn't thought of that Dinobots, transform! SLAG/SLUDGE (dinosaur ROARS)",
+      "page": 18
+    },
+    {
+      "id": "s1e12-0125",
+      "speaker": "GRIMLOCK",
+      "en": "{ROARS )",
+      "page": 19
+    },
+    {
+      "id": "s1e12-0126",
+      "speaker": "STARSCREAM",
+      "en": "Your plan was brilliant, Megatron! We collect millions of energon cubes but they're all worthless because we can't get them to Cybertron!",
+      "page": 19
+    },
+    {
+      "id": "s1e12-0127",
+      "speaker": "SKYWARP",
+      "en": "This is Skywarp! Request clearance to land.",
+      "page": 19
+    },
+    {
+      "id": "s1e12-0128",
+      "speaker": "SOUNDWAVE",
+      "en": "Mayday! Mayday!",
+      "page": 19
+    },
+    {
+      "id": "s1e12-0129",
+      "speaker": "MEGATRON",
+      "en": "Get back!",
+      "page": 19
+    },
+    {
+      "id": "s1e12-0130",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(VO) What's that, Spike?",
+      "page": 19
+    },
+    {
+      "id": "s1e12-0131",
+      "speaker": "SPIKE",
+      "en": "Oh, hi! Just a wrench. (pause) It was my Dad's ... Why are humans working for Megatron? They're supposed to be on our side!",
+      "page": 19
+    },
+    {
+      "id": "s1e12-0132",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's puzzling. And we can't deal with human beings as we do with Decepticons. Report, Wheeljack!",
+      "page": 20
+    },
+    {
+      "id": "s1e12-0133",
+      "speaker": "WHEELJACK",
+      "en": "Amazing! This volcano is becoming active again!",
+      "page": 20
+    },
+    {
+      "id": "s1e12-0134",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots, TRANSFORM!",
+      "page": 20
+    },
+    {
+      "id": "s1e12-0135",
+      "speaker": "SKYFIRE",
+      "en": "Holy Halogen Luminators!! Have no fear -- Skyfire's here!",
+      "page": 20
+    },
+    {
+      "id": "s1e12-0136",
+      "speaker": "IRONHIDE",
+      "en": "That's no problem we don't have to worry about! But somebody's gotta turn off that volcano!",
+      "page": 20
+    },
+    {
+      "id": "s1e12-0137",
+      "speaker": "SPIKE",
+      "en": "Ironhide, come back!",
+      "page": 20
+    },
+    {
+      "id": "s1e12-0138",
+      "speaker": "BUMBLEBEE",
+      "en": "Ironhide will never make it!",
+      "page": 20
+    },
+    {
+      "id": "s1e12-0139",
+      "speaker": "SPIKE",
+      "en": "What good can Ironhide do, in the middle of a volcano?",
+      "page": 21
+    },
+    {
+      "id": "s1e12-0140",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I don't know, I just hope he comes out in operational condition!",
+      "page": 21
+    },
+    {
+      "id": "s1e12-0141",
+      "speaker": "IRONHIDE",
+      "en": "When you got it, use it!",
+      "page": 21
+    },
+    {
+      "id": "s1e12-0142",
+      "speaker": "WHEELJACK",
+      "en": "Now, if only the Dinobots do half as well",
+      "page": 21
+    },
+    {
+      "id": "s1e12-0143",
+      "speaker": "SLUDGE",
+      "en": "(LOUD ROAR!",
+      "page": 21
+    },
+    {
+      "id": "s1e12-0144",
+      "speaker": "DINOBOTS",
+      "en": "(Triumphant ROARS!)",
+      "page": 21
+    },
+    {
+      "id": "s1e12-0145",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'm not certain, But for the moment I feel we must not let the boy find out..",
+      "page": 21
+    },
+    {
+      "id": "s1e12-0146",
+      "speaker": "SPIKE",
+      "en": "Find out what?!",
+      "page": 21
+    },
+    {
+      "id": "s1e12-0147",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Spike, we have information that Sparkplug has been taken to Cybertron...",
+      "page": 21
+    },
+    {
+      "id": "s1e12-0148",
+      "speaker": "SPIKE",
+      "en": "Dad? On Cybertron? Optimus Prime.. let me take Skyfire! We'll get him back! !",
+      "page": 22
+    },
+    {
+      "id": "s1e12-0149",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's too dangerous. I can't let you do that, Spike",
+      "page": 22
+    },
+    {
+      "id": "s1e12-0150",
+      "speaker": "SPIKE",
+      "en": "But if we can save Dad, we may learn what hold Megatron has over him and other Earth people!",
+      "page": 22
+    },
+    {
+      "id": "s1e12-0151",
+      "speaker": "WHEELJACK",
+      "en": "Makes sense to me! I'1l go with Spike!",
+      "page": 22
+    },
+    {
+      "id": "s1e12-0152",
+      "speaker": "BUMBLEBEE",
+      "en": "Me, too!",
+      "page": 22
+    },
+    {
+      "id": "s1e12-0153",
+      "speaker": "SKYFIRE",
+      "en": "You can count me in!",
+      "page": 22
+    },
+    {
+      "id": "s1e12-0154",
+      "speaker": "SPIKE",
+      "en": "Please, Optimus Prime!",
+      "page": 22
+    },
+    {
+      "id": "s1e12-0155",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(quietly Very well!",
+      "page": 22
+    },
+    {
+      "id": "s1e12-0156",
+      "speaker": "ALL",
+      "en": "(VO) Hooray!",
+      "page": 22
+    },
+    {
+      "id": "s1e12-0157",
+      "speaker": "TRAILBREAKER",
+      "en": "Let's see the trajectory map, Skyfire!",
+      "page": 23
+    },
+    {
+      "id": "s1e12-0158",
+      "speaker": "SKYFIRE",
+      "en": "(VO) Roger Coming up!",
+      "page": 23
+    },
+    {
+      "id": "s1e12-0159",
+      "speaker": "TRAILBREAKER",
+      "en": "(VO) There's our position now! When we reach this point...I'll activate a jammer beam to mess up their scanners...",
+      "page": 23
+    },
+    {
+      "id": "s1e12-0160",
+      "speaker": "BUMBLEBEE",
+      "en": "Oh-oh I think it's too late! Look!",
+      "page": 23
+    },
+    {
+      "id": "s1e12-0161",
+      "speaker": "WHEELJACK",
+      "en": "Skyfire, missile shields up!",
+      "page": 23
+    },
+    {
+      "id": "s1e12-0162",
+      "speaker": "SKYFIRE",
+      "en": "(VO) Can't waste the energy! Hang on, we'll outrun 'em!",
+      "page": 23
+    },
+    {
+      "id": "s1e12-0163",
+      "speaker": "WHEELJACK",
+      "en": "Man, that's flying!",
+      "page": 23
+    },
+    {
+      "id": "s1e12-0164",
+      "speaker": "BRAWN",
+      "en": "Hey! Watch it!",
+      "page": 23
+    },
+    {
+      "id": "s1e12-0165",
+      "speaker": "SKYFIRE",
+      "en": "Sorry! Guess I was a little to anxious to get on my feet!",
+      "page": 23
+    },
+    {
+      "id": "s1e12-0166",
+      "speaker": "BRAWN",
+      "en": "(VO) A ventilator shaft. It might be a way out!!",
+      "page": 24
+    },
+    {
+      "id": "s1e12-0167",
+      "speaker": "BRAWN",
+      "en": "(VO) Got any better ideas?",
+      "page": 24
+    },
+    {
+      "id": "s1e12-0168",
+      "speaker": "SPIKE",
+      "en": "Which way?",
+      "page": 24
+    },
+    {
+      "id": "s1e12-0169",
+      "speaker": "BRAWN",
+      "en": "Uhbhh...(grimly) Forward!",
+      "page": 24
+    },
+    {
+      "id": "s1e12-0170",
+      "speaker": "BUMBLEBEE",
+      "en": "You okay, Spike?",
+      "page": 24
+    },
+    {
+      "id": "s1e12-0171",
+      "speaker": "SPIKE",
+      "en": "Fine, Hey, where are we?",
+      "page": 24
+    },
+    {
+      "id": "s1e12-0172",
+      "speaker": "BUMBLEBEE",
+      "en": "(VO) Decepticon Headquarters!",
+      "page": 24
+    },
+    {
+      "id": "s1e12-0173",
+      "speaker": "BRAWN",
+      "en": "(VO) And look at this!",
+      "page": 24
+    },
+    {
+      "id": "s1e12-0174",
+      "speaker": "BUMBLEBEE",
+      "en": "Hypno-Chip control...",
+      "page": 24
+    },
+    {
+      "id": "s1e12-0175",
+      "speaker": "SPIKE",
+      "en": "Hey! That's what they've done to Dad! They're controlling his mind!",
+      "page": 24
+    },
+    {
+      "id": "s1e12-0176",
+      "speaker": "BRAWN",
+      "en": "Gotta get this information to Wheeljack right away! Wheeljack, come in...! (VO) (filtered) Do you read me, Wheeljack?",
+      "page": 25
+    },
+    {
+      "id": "s1e12-0177",
+      "speaker": "WHEELJACK",
+      "en": "This is Wheeljack! Where are you?",
+      "page": 25
+    },
+    {
+      "id": "s1e12-0178",
+      "speaker": "BRAWN",
+      "en": "(vO) In the Decepticon lab! We've found out how the humans are being controlled!",
+      "page": 25
+    },
+    {
+      "id": "s1e12-0179",
+      "speaker": "BUMBLEBEE",
+      "en": "Someone's coming! Hide!",
+      "page": 25
+    },
+    {
+      "id": "s1e12-0180",
+      "speaker": "SPARKPLUG",
+      "en": "...my favorite wrench!",
+      "page": 25
+    },
+    {
+      "id": "s1e12-0181",
+      "speaker": "SPIKE",
+      "en": "Hi, Dad!",
+      "page": 25
+    },
+    {
+      "id": "s1e12-0182",
+      "speaker": "SPARKPLUG",
+      "en": "Spike! What are you? An invader! Decepticons must be alerted!",
+      "page": 25
+    },
+    {
+      "id": "s1e12-0183",
+      "speaker": "SPIKE",
+      "en": "(crying) Dad! Dad, don't!",
+      "page": 25
+    }
+  ],
+  "contentReview": {
+    "date": "2026-12-10",
+    "version": 1,
+    "status": "partial",
+    "scope": "Selected dialogue pages visually compared; full episode review remains pending.",
+    "corrections": [
+      {
+        "id": "s1e12-0056",
+        "before": {
+          "speaker": "BUMBLEBEE",
+          "en": "(vO) I've got a flat! I1'11 need your help! (yelling over the storm) Just a few Astro-seconds more and I'll be fine!"
+        },
+        "after": {
+          "speaker": "BUMBLEBEE",
+          "en": "(VO) I've got a flat! I'll need your help! (yelling over the storm) Just a few astro-seconds more and I'll be fine!"
+        },
+        "pdfPage": 10,
+        "reason": "按对应对白页核正 OCR 错拼、遗漏或错误分词；对白顺序与说话人保持原稿。"
+      },
+      {
+        "id": "s1e12-0104",
+        "before": {
+          "speaker": "DR. ARKEVILLE",
+          "en": "Remember our agreement, Megatron! The Earth is to be mine when are through with it"
+        },
+        "after": {
+          "speaker": "DR. ARKEVILLE",
+          "en": "Remember our agreement, Megatron! The Earth is to be mine when are through with it"
+        },
+        "pdfPage": 16,
+        "reason": "PDF原文自身缺少 when 后的主语，保留其原始英文；中文按上下文表达原意。"
+      },
+      {
+        "id": "s1e12-0176",
+        "before": {
+          "speaker": "BRAWN",
+          "en": "Gotta get this information to Wheeljack right away! Wheeljack, come in...! (vo) (filtered Do you read me Wheel jack?"
+        },
+        "after": {
+          "speaker": "BRAWN",
+          "en": "Gotta get this information to Wheeljack right away! Wheeljack, come in...! (VO) (filtered) Do you read me, Wheeljack?"
+        },
+        "pdfPage": 25,
+        "reason": "按对应对白页核正 OCR 错拼、遗漏或错误分词；对白顺序与说话人保持原稿。"
+      },
+      {
+        "id": "s1e12-0180",
+        "before": {
+          "speaker": "SPARKPLUG",
+          "en": "..emy favorite wrench!"
+        },
+        "after": {
+          "speaker": "SPARKPLUG",
+          "en": "...my favorite wrench!"
+        },
+        "pdfPage": 25,
+        "reason": "按对应对白页核正 OCR 错拼、遗漏或错误分词；对白顺序与说话人保持原稿。"
+      },
+      {
+        "id": "s1e12-0182",
+        "before": {
+          "speaker": "SPARKPLUG",
+          "en": "Spike! What are you? An Invader! Decepticons must be alerted!"
+        },
+        "after": {
+          "speaker": "SPARKPLUG",
+          "en": "Spike! What are you? An invader! Decepticons must be alerted!"
+        },
+        "pdfPage": 25,
+        "reason": "按对应对白页核正 OCR 错拼、遗漏或错误分词；对白顺序与说话人保持原稿。"
+      }
+    ]
+  }
+}

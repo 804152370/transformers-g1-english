@@ -1,0 +1,1038 @@
+{
+  "id": "s1e09",
+  "number": 9,
+  "title": "Fire on the Mountain",
+  "lines": 167,
+  "pages": 21,
+  "file": "data/episodes/s1e09.json",
+  "source": "09 Fire on the Mountain - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "09 Fire on the Mountain - Dialogue script.pdf",
+      "bytes": 979092,
+      "sha256": "482f4584c036695dacc6773c9ccfef53ff7b38457c3b28ff9b59437d9cbbccc4",
+      "role": "dialogue"
+    },
+    {
+      "filename": "09 Fire on the Mountain - Full Script.pdf",
+      "bytes": 15769354,
+      "sha256": "631cd658fd9cd95f49b51095f22e18f8c39a5d386621505fba20dd3c8eca8ca7",
+      "role": "full-script-reference"
+    }
+  ],
+  "extraction": "tesseract-english",
+  "dialogue": [
+    {
+      "id": "s1e09-0001",
+      "speaker": "TRAILBREAKER",
+      "en": "Maybe I'm just spinnin' my flywheels, those jets look sickeningly familiar",
+      "page": 2
+    },
+    {
+      "id": "s1e09-0002",
+      "speaker": "BRAWN",
+      "en": "They're Decepticons, Trailbreaker! recognize their slimy contrails anywhere!",
+      "page": 2
+    },
+    {
+      "id": "s1e09-0003",
+      "speaker": "TRAILBREAKER",
+      "en": "Hey!!...Wait up for me!",
+      "page": 2
+    },
+    {
+      "id": "s1e09-0004",
+      "speaker": "STARSCREAM",
+      "en": "Thundercracker! Attention.. Transform!",
+      "page": 2
+    },
+    {
+      "id": "s1e09-0005",
+      "speaker": "THUNDERCRACKER",
+      "en": "No earth-made steel is gonna be strong enough!!",
+      "page": 2
+    },
+    {
+      "id": "s1e09-0006",
+      "speaker": "STARSCREAM",
+      "en": "I'm in charge here! And if I say it's strong enough,..it is!",
+      "page": 2
+    },
+    {
+      "id": "s1e09-0007",
+      "speaker": "WORKERS",
+      "en": "(Ad-lib cries of fear)",
+      "page": 2
+    },
+    {
+      "id": "s1e09-0008",
+      "speaker": "THUNDERCRACKER",
+      "en": "Great working with you, Starscream!",
+      "page": 2
+    },
+    {
+      "id": "s1e09-0009",
+      "speaker": "BRAWN",
+      "en": "What do you mean, working?!? Looks more like stealing to me... and I'm talking steel!",
+      "page": 2
+    },
+    {
+      "id": "s1e09-0010",
+      "speaker": "STARSCREAM",
+      "en": "Out of my way, you Autobot lackey!",
+      "page": 3
+    },
+    {
+      "id": "s1e09-0011",
+      "speaker": "BRAWN",
+      "en": "What took you so long, Trailbreaker? It's fightin' time",
+      "page": 3
+    },
+    {
+      "id": "s1e09-0012",
+      "speaker": "STARSCREAM",
+      "en": "Correction, Autobot! As far as you're concerned, it's losin' time! That's what I call bringing the house down! (Triumphant laughter)",
+      "page": 3
+    },
+    {
+      "id": "s1e09-0013",
+      "speaker": "BRAWN",
+      "en": "We're too late, Trailbreaker, the steel stealers are long gone!!",
+      "page": 3
+    },
+    {
+      "id": "s1e09-0014",
+      "speaker": "TRAILBREAKER",
+      "en": "Aww hexagonal nuts!!! We'd better roll back to Headquarters and report!",
+      "page": 3
+    },
+    {
+      "id": "s1e09-0015",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's puzzling...why did the Decpticons take those steel beams?!? Any thoughts, Bumblebee?",
+      "page": 3,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e09-0016",
+      "speaker": "BUMBLEBEE",
+      "en": "Just one, Prime!...Spike, launch the satellite.",
+      "page": 3
+    },
+    {
+      "id": "s1e09-0017",
+      "speaker": "SPIKE",
+      "en": "One Sky-Spy coming up! If the Decepticons are cooking something up, we'll zero-in on it soon enough.",
+      "page": 3
+    },
+    {
+      "id": "s1e09-0018",
+      "speaker": "SOUNDWAVE",
+      "en": "The Incan legend is true Megatron. This pyramid rests on a shaft...leading down into the Earth's molten core",
+      "page": 4
+    },
+    {
+      "id": "s1e09-0019",
+      "speaker": "MEGATRON",
+      "en": "Then of the rest of the legend is accurate,...I will soon be master of the Crystal of Power! (Triumphant) Magnificent! (evil laughter) Starscream! Bring me the weapon fram you and Thundercracker made from the stolen steel (taunting) I hope it is stronger than your customary resolve in battle..",
+      "page": 4
+    },
+    {
+      "id": "s1e09-0020",
+      "speaker": "STARSCREAM",
+      "en": "(Enraged Don't question my strength or the strength of this frame, Megatron! It will serve!",
+      "page": 4
+    },
+    {
+      "id": "s1e09-0021",
+      "speaker": "MEGATRON",
+      "en": "(Scornfully) Forgive me Starscream! You have done and excellent job..! For now the power of the Earth's fiery core will serve the Decepticons!",
+      "page": 4
+    },
+    {
+      "id": "s1e09-0022",
+      "speaker": "SPIKE",
+      "en": "The Sky Spy's over the Andes Mountains in Peru. Oh-oh! It's picking up a weird energy reading in those ruins!!!",
+      "page": 4
+    },
+    {
+      "id": "s1e09-0023",
+      "speaker": "LASERBEAK",
+      "en": "Caw!!",
+      "page": 5
+    },
+    {
+      "id": "s1e09-0024",
+      "speaker": "MEGATRON",
+      "en": "Excellent, Laserbeak It seems we an intruder ... But not for long",
+      "page": 5
+    },
+    {
+      "id": "s1e09-0025",
+      "speaker": "SPIKE",
+      "en": "What happened? !",
+      "page": 5
+    },
+    {
+      "id": "s1e09-0026",
+      "speaker": "TOWNSPEOPLE",
+      "en": "(\"Look\" \"What is it?\" \"A star?\")",
+      "page": 5
+    },
+    {
+      "id": "s1e09-0027",
+      "speaker": "INCAN MAN",
+      "en": "The power that destroyed; it came from the ruins!",
+      "page": 5
+    },
+    {
+      "id": "s1e09-0028",
+      "speaker": "OLD WOMAN",
+      "en": "The ancient gods have returned to punish us!",
+      "page": 5
+    },
+    {
+      "id": "s1e09-0029",
+      "speaker": "LUISA",
+      "en": "No, Grandmother The ancient gods are history. But if the Crystal of Power been rediscovered,..we have much to fear",
+      "page": 5
+    },
+    {
+      "id": "s1e09-0030",
+      "speaker": "MEGATRON",
+      "en": "Ha! The crystal is superb! The power of absolute destruction is mine",
+      "page": 5
+    },
+    {
+      "id": "s1e09-0031",
+      "speaker": "STARSCREAM",
+      "en": "You mean ours, don't you, leader?",
+      "page": 5
+    },
+    {
+      "id": "s1e09-0032",
+      "speaker": "MEGATRON",
+      "en": "Yes, of course. I have you to thank for this worthless weapon frame!!",
+      "page": 6
+    },
+    {
+      "id": "s1e09-0033",
+      "speaker": "STARSCREAM",
+      "en": "Don't blame me! Thundercracker swiped defective steel, not I! It was his fault",
+      "page": 6
+    },
+    {
+      "id": "s1e09-0034",
+      "speaker": "THUNDERCRACKER",
+      "en": "You lie, Starscream!",
+      "page": 6
+    },
+    {
+      "id": "s1e09-0035",
+      "speaker": "MEGATRON",
+      "en": "Silence, fool!! You and Starscream remain here to guard the Crystal! Skywarp, watch them! See they do no further damage!",
+      "page": 6
+    },
+    {
+      "id": "s1e09-0036",
+      "speaker": "SKYWARP",
+      "en": "(Contemptuous chuckle)",
+      "page": 6,
+      "sourceSpeaker": "SKY WARP"
+    },
+    {
+      "id": "s1e09-0037",
+      "speaker": "MEGATRON",
+      "en": "There is a mining town near by! We'll find enough metal there to build a workable weapon frame for the crystal. Any who stand in our way will be demolished",
+      "page": 6
+    },
+    {
+      "id": "s1e09-0038",
+      "speaker": "WHEELJACK",
+      "en": "Keep poundin', Sideswipe! - He'll turn up soon,",
+      "page": 6
+    },
+    {
+      "id": "s1e09-0039",
+      "speaker": "SIDESWIPE",
+      "en": "He better!! It's cold enough to freeze the ailerons off a Titanium Moose-bot. Wheel jack Bingo!!",
+      "page": 6
+    },
+    {
+      "id": "s1e09-0040",
+      "speaker": "SIDESWIPE",
+      "en": "It's Skyfire!!",
+      "page": 7
+    },
+    {
+      "id": "s1e09-0041",
+      "speaker": "SKYFIRE",
+      "en": "(Groans)",
+      "page": 7
+    },
+    {
+      "id": "s1e09-0042",
+      "speaker": "WHEELJACK",
+      "en": "Sksfire! Are you warm enough to transform? Wheeljack! I'd just about had it with deep freeze treatment!",
+      "page": 7
+    },
+    {
+      "id": "s1e09-0043",
+      "speaker": "WHEELJACK",
+      "en": "Head back to Autobot headquarters on double. You gotta pick up Brawn and kWindcharger and fly to the Andes mountains",
+      "page": 7
+    },
+    {
+      "id": "s1e09-0044",
+      "speaker": "SKYFIRE",
+      "en": "Brawn, Windcharger, there's a Decepticon formation below!",
+      "page": 7
+    },
+    {
+      "id": "s1e09-0045",
+      "speaker": "MEGATRON",
+      "en": "It's that traitor, Skyfire!",
+      "page": 7
+    },
+    {
+      "id": "s1e09-0046",
+      "speaker": "SKYFIRE",
+      "en": "You sure you two don't need my help?",
+      "page": 7
+    },
+    {
+      "id": "s1e09-0047",
+      "speaker": "BRAWN",
+      "en": "We got it covered, Skyfire..! You check out the mysterious energy readings in those ruins and when you get back...",
+      "page": 7
+    },
+    {
+      "id": "s1e09-0048",
+      "speaker": "WINDCHARGER",
+      "en": "We'll let you play \"kick the can\" with what's left of Megatron and his merry machines. .!",
+      "page": 8
+    },
+    {
+      "id": "s1e09-0049",
+      "speaker": "BRAWN",
+      "en": "Okay Windcharger, let's go!",
+      "page": 8
+    },
+    {
+      "id": "s1e09-0050",
+      "speaker": "SOUNDWAVE",
+      "en": "The Autobot jet's afraid to fight!",
+      "page": 8
+    },
+    {
+      "id": "s1e09-0051",
+      "speaker": "BRAWN",
+      "en": "Wrong again, you dipstick tape deck!!!",
+      "page": 8
+    },
+    {
+      "id": "s1e09-0052",
+      "speaker": "WINDCHARGER",
+      "en": "We jsut didn't want him to spoil our fun!",
+      "page": 8
+    },
+    {
+      "id": "s1e09-0053",
+      "speaker": "REFLECTOR",
+      "en": "(Startled cry)",
+      "page": 8
+    },
+    {
+      "id": "s1e09-0054",
+      "speaker": "BRAWN",
+      "en": "Yahoo!!! Yee haw! You're next, you airborne garbage bucket!!",
+      "page": 8
+    },
+    {
+      "id": "s1e09-0055",
+      "speaker": "MEGATRON",
+      "en": "You must have a blow-out in your logic circuits. There's no way a midget like you can handle the mighty Megatron!",
+      "page": 8
+    },
+    {
+      "id": "s1e09-0056",
+      "speaker": "BRAWN",
+      "en": "Ouf!! !!",
+      "page": 8
+    },
+    {
+      "id": "s1e09-0057",
+      "speaker": "SOUNDWAVE",
+      "en": "Ouf !! !",
+      "page": 8
+    },
+    {
+      "id": "s1e09-0058",
+      "speaker": "WINDCHARGER",
+      "en": "Ouch!!! I think old laser breath may have a point! Let's peel outta here, Brawn!",
+      "page": 9
+    },
+    {
+      "id": "s1e09-0059",
+      "speaker": "BRAWN",
+      "en": "And miss all the fun?!!",
+      "page": 9
+    },
+    {
+      "id": "s1e09-0060",
+      "speaker": "WINDCHARGER",
+      "en": "Remind me to discuss your definition of 'fun' some time! I'm contacting Skyfire! Too close for comfort, come in Skyfire!",
+      "page": 9
+    },
+    {
+      "id": "s1e09-0061",
+      "speaker": "SKYFIRE",
+      "en": "Read you loud and clear, little buddy! I'm switching on lmy afterburners!",
+      "page": 9
+    },
+    {
+      "id": "s1e09-0062",
+      "speaker": "BRAWN",
+      "en": "Ouch! Hey! That's murder on my audio receptors!",
+      "page": 9
+    },
+    {
+      "id": "s1e09-0063",
+      "speaker": "MEGATRON",
+      "en": "You're celebrating too soon, Brawn! Finish him,..Soundwave!",
+      "page": 9
+    },
+    {
+      "id": "s1e09-0064",
+      "speaker": "SOUNDWAVE",
+      "en": "Prepare for oblivion! + WINDCHARGER Brawn, come in!... We've only got one chance, so be ready!",
+      "page": 9
+    },
+    {
+      "id": "s1e09-0065",
+      "speaker": "BRAWN",
+      "en": "Believe me, kWindcharger, I'm the readieast! Looks like Laserbeak's ready, too!!",
+      "page": 10
+    },
+    {
+      "id": "s1e09-0066",
+      "speaker": "MEGATRON",
+      "en": "I'll take care of this personally!",
+      "page": 10
+    },
+    {
+      "id": "s1e09-0067",
+      "speaker": "SKYFIRE",
+      "en": "All right, guys! This is it!. Five! Four, Three Two..!",
+      "page": 10
+    },
+    {
+      "id": "s1e09-0068",
+      "speaker": "WINDCHARGER",
+      "en": "I'm comin', Brawn, baby!",
+      "page": 10
+    },
+    {
+      "id": "s1e09-0069",
+      "speaker": "SKYFIRE",
+      "en": "One..!",
+      "page": 10
+    },
+    {
+      "id": "s1e09-0070",
+      "speaker": "BRAWN",
+      "en": "Blast off!!! r9) Thanks, guys! If either of you'd been one astro-second later, I'd have been a pile of piston dust!",
+      "page": 10
+    },
+    {
+      "id": "s1e09-0071",
+      "speaker": "SKYFIRE",
+      "en": "(Chuckle) What are friends for?...",
+      "page": 11
+    },
+    {
+      "id": "s1e09-0072",
+      "speaker": "WINDCHARGER",
+      "en": "Speakin' of friends, let's go back to headquarters and rustle up a few more!..We've got somethin' big on our hands",
+      "page": 11
+    },
+    {
+      "id": "s1e09-0073",
+      "speaker": "SKYFIRE",
+      "en": "Prime - if my sensors are in sync, Megatron's heading for a mining town up the road..",
+      "page": 11
+    },
+    {
+      "id": "s1e09-0074",
+      "speaker": "SPIKE",
+      "en": "Good luck at the Inca Temple!",
+      "page": 11
+    },
+    {
+      "id": "s1e09-0075",
+      "speaker": "SKYFIRE",
+      "en": "Thanks I'll take all I can get!",
+      "page": 11
+    },
+    {
+      "id": "s1e09-0076",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots...roll",
+      "page": 11,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e09-0077",
+      "speaker": "SKYFIRE",
+      "en": "(Sotto) I'm too darn big to sneak around like this!",
+      "page": 11
+    },
+    {
+      "id": "s1e09-0078",
+      "speaker": "TOWNSPEOPLE",
+      "en": "(Mob panic wussan)",
+      "page": 11
+    },
+    {
+      "id": "s1e09-0079",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'd say Decepticons are in the neighborhood.",
+      "page": 12,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e09-0080",
+      "speaker": "BRAWN",
+      "en": "I sure hope so! Me and Windcharger got a score to settle!",
+      "page": 12
+    },
+    {
+      "id": "s1e09-0081",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Welcome to the club! Let's get them!",
+      "page": 12,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e09-0082",
+      "speaker": "AUTOBOTS",
+      "en": "(enthusiastic battle cries)",
+      "page": 12
+    },
+    {
+      "id": "s1e09-0083",
+      "speaker": "MEGATRON",
+      "en": "(outraged yell)",
+      "page": 12
+    },
+    {
+      "id": "s1e09-0084",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Now, Autobots! Finish them off!",
+      "page": 12,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e09-0085",
+      "speaker": "BRAWN",
+      "en": "Just what I always wanted!! Let's see how Megatron likes a dose of his own medicine! Now that was a kick!",
+      "page": 12
+    },
+    {
+      "id": "s1e09-0086",
+      "speaker": "LASERBEAK",
+      "en": "(Caw)",
+      "page": 12
+    },
+    {
+      "id": "s1e09-0087",
+      "speaker": "BRAWN",
+      "en": "Bring that back you bird brain!",
+      "page": 12
+    },
+    {
+      "id": "s1e09-0088",
+      "speaker": "MEGATRON",
+      "en": "(angry growl) No one does that to me aua continues to function!!!",
+      "page": 12
+    },
+    {
+      "id": "s1e09-0089",
+      "speaker": "LUISA",
+      "en": "Help!",
+      "page": 13
+    },
+    {
+      "id": "s1e09-0090",
+      "speaker": "SPIKE",
+      "en": "Roll for it, Bumblebee!",
+      "page": 13
+    },
+    {
+      "id": "s1e09-0091",
+      "speaker": "LUISA",
+      "en": "You have saved my life! I thank you!",
+      "page": 13
+    },
+    {
+      "id": "s1e09-0092",
+      "speaker": "BUMBLEBEE",
+      "en": "Hang on, kids, it's not over yet!",
+      "page": 13
+    },
+    {
+      "id": "s1e09-0093",
+      "speaker": "LUISA",
+      "en": "These evil creatures! They are the ones who stole the ancient Crystal of Power!",
+      "page": 13
+    },
+    {
+      "id": "s1e09-0094",
+      "speaker": "LASERBEAK",
+      "en": "terrified)",
+      "page": 13
+    },
+    {
+      "id": "s1e09-0095",
+      "speaker": "BLUESTREAK",
+      "en": "Watch the birdie, Laserbeak!",
+      "page": 13
+    },
+    {
+      "id": "s1e09-0096",
+      "speaker": "SPIKE",
+      "en": "What's this Crystal of Power?",
+      "page": 13
+    },
+    {
+      "id": "s1e09-0097",
+      "speaker": "LUISA",
+      "en": "I will take you to",
+      "page": 13
+    },
+    {
+      "id": "s1e09-0098",
+      "speaker": "MEGATRON",
+      "en": "Skywarp! I have created a steel alloy suitable for our weapon frame Leave Starscream and Thundercracker to watch the Crystal and come immediately!",
+      "page": 13
+    },
+    {
+      "id": "s1e09-0099",
+      "speaker": "STARSCREAM",
+      "en": "(furious) How dare you assign me to guard duty, Megatron! I am Starscream the mighty!",
+      "page": 14
+    },
+    {
+      "id": "s1e09-0100",
+      "speaker": "SKYWARP",
+      "en": "(taunting) have a good time playing \"crystal nurse\", Screamer! Byeeee!",
+      "page": 14
+    },
+    {
+      "id": "s1e09-0101",
+      "speaker": "LUISA",
+      "en": "This secret passageway leads to the Inca temple.",
+      "page": 14
+    },
+    {
+      "id": "s1e09-0102",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage! Eject! Operationa elimination!",
+      "page": 14
+    },
+    {
+      "id": "s1e09-0103",
+      "speaker": "SKYFIRE",
+      "en": "(sotto) I must destroy their new weapon.",
+      "page": 14
+    },
+    {
+      "id": "s1e09-0104",
+      "speaker": "THUNDERCRACKER",
+      "en": "Yeah, but even without our new weapon, I can fry you circuits extra crispy! (with wry humor) Megatron would love it! But that geeky Starscream would take all the credit! On the other had, if I let you wreck our new weapon, Megatron might blame Starscream. Which would make me very happy.",
+      "page": 14
+    },
+    {
+      "id": "s1e09-0105",
+      "speaker": "STARSCREAM",
+      "en": "Thundercracker, you putrid traitor! So much for the Autobot intruder...And as for you, traitor, from nowon you will do exactly what this \"geeky\" Decepticon tells you...or I'll report your treachery to Megatron and he'll have you melted into welding rods!",
+      "page": 15
+    },
+    {
+      "id": "s1e09-0106",
+      "speaker": "MEGATRON",
+      "en": "Decepticons, we now have all the steel we need for the weapon frame Onward to victory! For our friends a little going away present!",
+      "page": 15
+    },
+    {
+      "id": "s1e09-0107",
+      "speaker": "TOWNSPEOPLE",
+      "en": "(ad-lib cries of fear. (confused cries of fear)",
+      "page": 15
+    },
+    {
+      "id": "s1e09-0108",
+      "speaker": "TOWNSPEOPLE",
+      "en": "(ad lib cries of fear)",
+      "page": 15
+    },
+    {
+      "id": "s1e09-0109",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots! Weapons ready! Commence. firing!",
+      "page": 15,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e09-0110",
+      "speaker": "SPIKE",
+      "en": "Are you sure this leads to the temple?",
+      "page": 15
+    },
+    {
+      "id": "s1e09-0111",
+      "speaker": "LUISA",
+      "en": "Yes, I have come this way before!",
+      "page": 15
+    },
+    {
+      "id": "s1e09-0112",
+      "speaker": "MEGATRON",
+      "en": "Starscream and Thundercracker! Skyfire is an excellent catch! (ironically) In fact, once we rewire his logic circuits, he may even become one of us! And far more valuable than the two of you!",
+      "page": 16
+    },
+    {
+      "id": "s1e09-0113",
+      "speaker": "SPIKE",
+      "en": "(sotto) Bumblebee, look! It's Skyfire! And he's hurt!",
+      "page": 16
+    },
+    {
+      "id": "s1e09-0114",
+      "speaker": "MEGATRON",
+      "en": "Perfect! Absolute perfection hear",
+      "page": 16
+    },
+    {
+      "id": "s1e09-0115",
+      "speaker": "BUMBLEBEE",
+      "en": "Unbelievable, Spike! There's more energy here than in 10 cybertronic energon smelters!",
+      "page": 16
+    },
+    {
+      "id": "s1e09-0116",
+      "speaker": "LUISA",
+      "en": "The ancient ones knew many things.",
+      "page": 16
+    },
+    {
+      "id": "s1e09-0117",
+      "speaker": "SPIKE",
+      "en": "I wish one of those ancient guys was here now! This circuitry's way beyond me!",
+      "page": 16
+    },
+    {
+      "id": "s1e09-0118",
+      "speaker": "RAVAGE",
+      "en": "(electronic snarl)",
+      "page": 16
+    },
+    {
+      "id": "s1e09-0119",
+      "speaker": "SPIKE",
+      "en": "Just what we need! A visiting Decepticon!",
+      "page": 16
+    },
+    {
+      "id": "s1e09-0120",
+      "speaker": "RAVAGE",
+      "en": "(bigger snarl)",
+      "page": 17
+    },
+    {
+      "id": "s1e09-0121",
+      "speaker": "BUMBLEBEE",
+      "en": "Keep working, Spike! I'll keep him busy.",
+      "page": 17
+    },
+    {
+      "id": "s1e09-0122",
+      "speaker": "RAVAGE",
+      "en": "(snarl! leap)",
+      "page": 17
+    },
+    {
+      "id": "s1e09-0123",
+      "speaker": "LUISA",
+      "en": "Bumblebee, be careful!",
+      "page": 17
+    },
+    {
+      "id": "s1e09-0124",
+      "speaker": "BRAWN",
+      "en": "Windcharger! You see what I see? Our old pal, Laserbeak!",
+      "page": 17
+    },
+    {
+      "id": "s1e09-0125",
+      "speaker": "WINDCHARGER",
+      "en": "(suddenly horrified) Uh, Brawn!!",
+      "page": 17
+    },
+    {
+      "id": "s1e09-0126",
+      "speaker": "LASERBEAK",
+      "en": "(CAW)",
+      "page": 17
+    },
+    {
+      "id": "s1e09-0127",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots! Prepare for battle!",
+      "page": 17,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e09-0128",
+      "speaker": "MEGATRON",
+      "en": "Ha! I'll give you a battle you won't forget! (victorious laugh) Such is the fate of all who oppose me!",
+      "page": 17
+    },
+    {
+      "id": "s1e09-0129",
+      "speaker": "TRAILBREAKER",
+      "en": "Fate, Shmate! It isn't over yet...Megabum!",
+      "page": 17
+    },
+    {
+      "id": "s1e09-0130",
+      "speaker": "MEGATRON",
+      "en": "Decepticons! Melt them down!",
+      "page": 18
+    },
+    {
+      "id": "s1e09-0131",
+      "speaker": "IRONHIDE",
+      "en": "Let 'em have it!",
+      "page": 18
+    },
+    {
+      "id": "s1e09-0132",
+      "speaker": "RAVAGE",
+      "en": "(fight stuff)",
+      "page": 18
+    },
+    {
+      "id": "s1e09-0133",
+      "speaker": "BUMBLEBEE",
+      "en": "Spike! I can't hold out much longer!",
+      "page": 18
+    },
+    {
+      "id": "s1e09-0134",
+      "speaker": "SPIKE",
+      "en": "There! I think I've got it!",
+      "page": 18
+    },
+    {
+      "id": "s1e09-0135",
+      "speaker": "BUMBLEBEE",
+      "en": "I hope so because I'm sure getting it!",
+      "page": 18
+    },
+    {
+      "id": "s1e09-0136",
+      "speaker": "RAVAGE",
+      "en": "(HUGE LEAP INTO CAM)",
+      "page": 18
+    },
+    {
+      "id": "s1e09-0137",
+      "speaker": "SPIKE",
+      "en": "Skyfire! You're okay",
+      "page": 18
+    },
+    {
+      "id": "s1e09-0138",
+      "speaker": "SKYFIRE",
+      "en": "(Throw) ...Never better!",
+      "page": 18
+    },
+    {
+      "id": "s1e09-0139",
+      "speaker": "RAVAGE",
+      "en": "(scared meowing)",
+      "page": 18
+    },
+    {
+      "id": "s1e09-0140",
+      "speaker": "SKYFIRE",
+      "en": "Thanks to you!",
+      "page": 18
+    },
+    {
+      "id": "s1e09-0141",
+      "speaker": "BUMBLEBEE",
+      "en": "C'mon, guys! There's a battle out there! Ig",
+      "page": 18
+    },
+    {
+      "id": "s1e09-0142",
+      "speaker": "SKYFIRE",
+      "en": "Then let's get involved!",
+      "page": 19
+    },
+    {
+      "id": "s1e09-0143",
+      "speaker": "BRAWN",
+      "en": "Skyfire! !!All right!!!",
+      "page": 19
+    },
+    {
+      "id": "s1e09-0144",
+      "speaker": "IRONHIDE",
+      "en": "Optimus, ole buddy, this is what separates the Autobots from the Robot Chickens!",
+      "page": 19
+    },
+    {
+      "id": "s1e09-0145",
+      "speaker": "BRAWN",
+      "en": "Ain't no one calling me a robot chicken!",
+      "page": 19
+    },
+    {
+      "id": "s1e09-0146",
+      "speaker": "WINDCHARGER",
+      "en": "Yiiiiii!",
+      "page": 19
+    },
+    {
+      "id": "s1e09-0147",
+      "speaker": "BRAWN",
+      "en": "No one does that to my buddy!",
+      "page": 19
+    },
+    {
+      "id": "s1e09-0148",
+      "speaker": "MEGATRON",
+      "en": "Watch it, you fool!!! IRONHIDE/ (grunts of efforts)",
+      "page": 19
+    },
+    {
+      "id": "s1e09-0149",
+      "speaker": "BRAWN",
+      "en": "You're washed up, Starscream!",
+      "page": 19
+    },
+    {
+      "id": "s1e09-0150",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(Arrghhh!)",
+      "page": 19,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e09-0151",
+      "speaker": "MEGATRON",
+      "en": "Kiss your magna fuses goodbye, Autobots! You'll pay for this, Skyfire!",
+      "page": 19
+    },
+    {
+      "id": "s1e09-0152",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Guess again, Megatron!",
+      "page": 20,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e09-0153",
+      "speaker": "MEGATRON",
+      "en": "(Terrified cry as he falls) Decepticons! Retreat!",
+      "page": 20
+    },
+    {
+      "id": "s1e09-0154",
+      "speaker": "THUNDERCRACKER",
+      "en": "What's the matter, fearless leader? You and Starscream look real \"geeky\" after all!!",
+      "page": 20
+    },
+    {
+      "id": "s1e09-0155",
+      "speaker": "STARSCREAM",
+      "en": "Does he have to make that awful thunder noise? I've got a headache!",
+      "page": 20
+    },
+    {
+      "id": "s1e09-0156",
+      "speaker": "MEGATRON",
+      "en": "(disgusted) And they call themselves Decepticons! (Looks Back) I shall be avenged, Autobots. I shall return!",
+      "page": 20
+    },
+    {
+      "id": "s1e09-0157",
+      "speaker": "LUISA",
+      "en": "Do you think Wheeljack's invention will work? Without the crystal to regualte the energy, the whole mountain could explode!",
+      "page": 20
+    },
+    {
+      "id": "s1e09-0158",
+      "speaker": "SPIKE",
+      "en": "(shrugging nervously) With Wheeljack's inventions, you never can tell!",
+      "page": 20
+    },
+    {
+      "id": "s1e09-0159",
+      "speaker": "WHEELJACK",
+      "en": "Okay, Skyfire, let's cap this energy gusher!",
+      "page": 21
+    },
+    {
+      "id": "s1e09-0160",
+      "speaker": "SKYFIRE",
+      "en": "Wheeljack, you did it! If I could you, I'd shake your hand.",
+      "page": 21
+    },
+    {
+      "id": "s1e09-0161",
+      "speaker": "BRAWN",
+      "en": "Hey, guys! That's our cue!",
+      "page": 21
+    },
+    {
+      "id": "s1e09-0162",
+      "speaker": "WHEELJACK",
+      "en": "Thanks Auto-buddies! You know, it sure is nice when one of my inventions actually works!",
+      "page": 21
+    },
+    {
+      "id": "s1e09-0163",
+      "speaker": "SPIKE",
+      "en": "Yeah, well....it's not that we had doubts, Wheeljack..",
+      "page": 21
+    },
+    {
+      "id": "s1e09-0164",
+      "speaker": "LUISA",
+      "en": "But you don't suppose we could.",
+      "page": 21
+    },
+    {
+      "id": "s1e09-0165",
+      "speaker": "BUMBLEBEE",
+      "en": "Get a fast ride back to town? We're on our way!",
+      "page": 21
+    },
+    {
+      "id": "s1e09-0166",
+      "speaker": "LUISA",
+      "en": "And when we get back home, I want Bumblebee to meet me brother's convertible! We call her Juanita...And I think the two of them will get along just fine!",
+      "page": 21
+    },
+    {
+      "id": "s1e09-0167",
+      "speaker": "BUMBLEBEE",
+      "en": "Aw, shucks! 2)",
+      "page": 21
+    }
+  ]
+}

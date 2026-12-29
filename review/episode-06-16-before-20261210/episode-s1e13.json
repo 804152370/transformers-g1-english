@@ -1,0 +1,1046 @@
+{
+  "id": "s1e13",
+  "number": 13,
+  "title": "The Ultimate Doom, part 3 (Revival)",
+  "lines": 166,
+  "pages": 15,
+  "file": "data/episodes/s1e13.json",
+  "source": "13 The Ultimate Doom, part 3 (Revival) - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "13 The Ultimate Doom, part 3 (Revival) - Dialogue script.pdf",
+      "bytes": 952399,
+      "sha256": "d4d74cff7739e64a4ae8f085dd7ee832213dd6474592c4845dd8a0d304ca4af4",
+      "role": "dialogue"
+    },
+    {
+      "filename": "13 The Ultimate Doom, part 3 (Revival) - Full Script.pdf",
+      "bytes": 14388394,
+      "sha256": "14b1d54d5615af136d99608596ad5edb142f237bed9d44a165a42175154a7cce",
+      "role": "full-script-reference"
+    }
+  ],
+  "extraction": "tesseract-english",
+  "dialogue": [
+    {
+      "id": "s1e13-0001",
+      "speaker": "SPIKE",
+      "en": "(EMPTY, LIMP) Dad...?",
+      "page": 1
+    },
+    {
+      "id": "s1e13-0002",
+      "speaker": "SPARKPLUG",
+      "en": "(TONELESS) Forgive me...",
+      "page": 1
+    },
+    {
+      "id": "s1e13-0003",
+      "speaker": "BRAWN",
+      "en": "(INTENSE SOTTO) No time to talk, Spike -- let's roll!",
+      "page": 1
+    },
+    {
+      "id": "s1e13-0004",
+      "speaker": "SPIKE",
+      "en": "I'll be back, Dad ~- I'll save you!",
+      "page": 1
+    },
+    {
+      "id": "s1e13-0005",
+      "speaker": "BUMBLEBEE",
+      "en": "(INTENSE) We've got to get out of... oooph!",
+      "page": 1
+    },
+    {
+      "id": "s1e13-0006",
+      "speaker": "SHOCKWAVE",
+      "en": "Destruction to all trespassers!",
+      "page": 1
+    },
+    {
+      "id": "s1e13-0007",
+      "speaker": "BRAWN",
+      "en": "I don't suppose I could interest any of you in a magazine subscription...!?!?",
+      "page": 1
+    },
+    {
+      "id": "s1e13-0008",
+      "speaker": "SOUNDWAVE",
+      "en": "Take them!!!",
+      "page": 1
+    },
+    {
+      "id": "s1e13-0009",
+      "speaker": "BRAWN",
+      "en": "I don't \"take\" so easy...you're out of the picture, guys! Goodbye, tall, dark, and gruesome!",
+      "page": 1
+    },
+    {
+      "id": "s1e13-0010",
+      "speaker": "SHOCKWAVE",
+      "en": "Stop the human!",
+      "page": 1
+    },
+    {
+      "id": "s1e13-0011",
+      "speaker": "SPARKPLUG",
+      "en": "No escape!",
+      "page": 2
+    },
+    {
+      "id": "s1e13-0012",
+      "speaker": "SPIKE",
+      "en": "No, Dad! You can't!",
+      "page": 2
+    },
+    {
+      "id": "s1e13-0013",
+      "speaker": "SHOCKWAVE",
+      "en": "Prepare for termination!",
+      "page": 2
+    },
+    {
+      "id": "s1e13-0014",
+      "speaker": "BRAWN",
+      "en": "Prepare for a very large headache!",
+      "page": 2
+    },
+    {
+      "id": "s1e13-0015",
+      "speaker": "SHOCKWAVE",
+      "en": "Your primitive weapon is useless, Autobot fool!",
+      "page": 2
+    },
+    {
+      "id": "s1e13-0016",
+      "speaker": "BRAWN",
+      "en": "Uh - oh!",
+      "page": 2
+    },
+    {
+      "id": "s1e13-0017",
+      "speaker": "SHOCKWAVE",
+      "en": "Take the boy...and destroy them!",
+      "page": 2
+    },
+    {
+      "id": "s1e13-0018",
+      "speaker": "JETFIRE",
+      "en": "Can anyone join the party or do we need an invitation?!?",
+      "page": 2
+    },
+    {
+      "id": "s1e13-0019",
+      "speaker": "SHOCKWAVE",
+      "en": "(ANGRILY) You will 'not interfere!",
+      "page": 2
+    },
+    {
+      "id": "s1e13-0020",
+      "speaker": "SPIKE",
+      "en": "Am I glad to see you!",
+      "page": 2
+    },
+    {
+      "id": "s1e13-0021",
+      "speaker": "WHEELJACK",
+      "en": "We figured you might be getting lonesome...!",
+      "page": 2
+    },
+    {
+      "id": "s1e13-0022",
+      "speaker": "JETFIRE",
+      "en": "You guys move out. I'11 join you after I do a little housecleaning here!",
+      "page": 2
+    },
+    {
+      "id": "s1e13-0023",
+      "speaker": "WHEELJACK",
+      "en": "Roger, Jetfire -~ Jump in, Spike!",
+      "page": 2
+    },
+    {
+      "id": "s1e13-0024",
+      "speaker": "TRAILBREAKER",
+      "en": "I'm right behind ya!",
+      "page": 2
+    },
+    {
+      "id": "s1e13-0025",
+      "speaker": "SHOCKWAVE",
+      "en": "(SCREAM) Stop them!",
+      "page": 2
+    },
+    {
+      "id": "s1e13-0026",
+      "speaker": "SOUNDWAVE",
+      "en": "(URGENTLY) Alert! Alert! Autobots escaping!",
+      "page": 3
+    },
+    {
+      "id": "s1e13-0027",
+      "speaker": "SHOCKWAVE",
+      "en": "You cannot get out!",
+      "page": 3
+    },
+    {
+      "id": "s1e13-0028",
+      "speaker": "JETFIRE",
+      "en": "I can now!",
+      "page": 3
+    },
+    {
+      "id": "s1e13-0029",
+      "speaker": "SPIKE",
+      "en": "(SHOUT) Wheeljack -- look out!",
+      "page": 3
+    },
+    {
+      "id": "s1e13-0030",
+      "speaker": "WHEELJACK",
+      "en": "Uh-oh! Trouble upstairs!!",
+      "page": 3
+    },
+    {
+      "id": "s1e13-0031",
+      "speaker": "JETFIRE",
+      "en": "That's my specialty! Butt out, Deceptibum!",
+      "page": 3
+    },
+    {
+      "id": "s1e13-0032",
+      "speaker": "SPIKE",
+      "en": "More watchdogs on our tail, Wheeljack!",
+      "page": 3
+    },
+    {
+      "id": "s1e13-0033",
+      "speaker": "WHEELJACK",
+      "en": "We've got to lose 'em!! My workshop's just ahead!",
+      "page": 3
+    },
+    {
+      "id": "s1e13-0034",
+      "speaker": "JETFIRE",
+      "en": "I'll draw off their fire and rendezvous later! Good luck!",
+      "page": 3
+    },
+    {
+      "id": "s1e13-0035",
+      "speaker": "WHEELJACK",
+      "en": "We made it!",
+      "page": 3
+    },
+    {
+      "id": "s1e13-0036",
+      "speaker": "BRAWN",
+      "en": "Neat layout, Wheeljack...!",
+      "page": 3
+    },
+    {
+      "id": "s1e13-0037",
+      "speaker": "WHEELJACK",
+      "en": "All the comforts of home...if you like living in an auto-robotic factory.",
+      "page": 3
+    },
+    {
+      "id": "s1e13-0038",
+      "speaker": "SPIKE",
+      "en": "(AWE) I bet you can work miracles here!",
+      "page": 3
+    },
+    {
+      "id": "s1e13-0039",
+      "speaker": "WHEELJACK",
+      "en": "I'll need to, if I'm going to learn how the Decepticons control your Dad...!",
+      "page": 3
+    },
+    {
+      "id": "s1e13-0040",
+      "speaker": "BUMBLEBEE",
+      "en": "I found this little knick-knack at Decepticon headquarters! A computer disk with their mind-control program!",
+      "page": 4
+    },
+    {
+      "id": "s1e13-0041",
+      "speaker": "WHEELJACK",
+      "en": "Mind-control! Of course! A conductor chip with hypnotic properties! Diabolical!",
+      "page": 4
+    },
+    {
+      "id": "s1e13-0042",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ironhide...I'm picking up something on my early warning scanner.",
+      "page": 4
+    },
+    {
+      "id": "s1e13-0043",
+      "speaker": "IRONHIDE",
+      "en": "So am I, Prime!...It's the size of a mountain!...and it's Moving up behind us!",
+      "page": 4
+    },
+    {
+      "id": "s1e13-0044",
+      "speaker": "BLUESTREAK",
+      "en": "(TO SELF) Uh-oh!.. Gang way!!! Surf's up and I'm talking up!",
+      "page": 4
+    },
+    {
+      "id": "s1e13-0045",
+      "speaker": "OPTIMUS PRIME",
+      "en": "A tidal wave...! If we can stay ahead of its crest that wave could take us where we want to go -- right into Megatron's camp! Autobots -- maintain speed and sail on!",
+      "page": 4,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0046",
+      "speaker": "DR. ARKEVILLE",
+      "en": "The sea funnel is almost complete, Megatron",
+      "page": 4
+    },
+    {
+      "id": "s1e13-0047",
+      "speaker": "RUMBLE",
+      "en": "Clumsy! No lyin' down on the job",
+      "page": 4
+    },
+    {
+      "id": "s1e13-0048",
+      "speaker": "MEGATRON",
+      "en": "(BOASTING) When the tidal waves hit the funnel, the fury of the ocean will turn the generators and fill thousands of energon cubes! (ANGRILY But where's the other generator? It should be in position now!",
+      "page": 4
+    },
+    {
+      "id": "s1e13-0049",
+      "speaker": "DR. ARKEVILLE",
+      "en": "The funnel structure is not strong enough! The tidal wave will snap it like so many matchsticks! My slaves will drown!",
+      "page": 5
+    },
+    {
+      "id": "s1e13-0050",
+      "speaker": "STARSCREAM",
+      "en": "Who cares what happens to \"slaves\", Dr. Arkeville?",
+      "page": 5
+    },
+    {
+      "id": "s1e13-0051",
+      "speaker": "MEGATRON",
+      "en": "Starscream! Install this generator!",
+      "page": 5
+    },
+    {
+      "id": "s1e13-0052",
+      "speaker": "STARSCREAM",
+      "en": "A waste of time, Megatron! Your plan is unworkable! Oooof!",
+      "page": 5
+    },
+    {
+      "id": "s1e13-0053",
+      "speaker": "MEGATRON",
+      "en": "I said, 'Install it!' Now!",
+      "page": 5
+    },
+    {
+      "id": "s1e13-0054",
+      "speaker": "DR. ARKEVILLE",
+      "en": "But my slaves will be caught in the tidal wave!",
+      "page": 5
+    },
+    {
+      "id": "s1e13-0055",
+      "speaker": "MEGATRON",
+      "en": "(SARCASTICALLY I thought humans liked to play in the ocean!...You heard my order, Starscream. You are to avoid contact with him! Do no disobey me, Doctor!",
+      "page": 5
+    },
+    {
+      "id": "s1e13-0056",
+      "speaker": "ARKEVILLE",
+      "en": "(TO HIMSELF) Mmmmm...perhaps Starscream is the ally I've been looking for!",
+      "page": 6
+    },
+    {
+      "id": "s1e13-0057",
+      "speaker": "MEGATRON",
+      "en": "Are tidal waves forming? $8 RUMBLE The first one's approaching now!",
+      "page": 6
+    },
+    {
+      "id": "s1e13-0058",
+      "speaker": "MEGATRON",
+      "en": "Magnificent! Stupendous! Energy by the astroliter! (LAUGHS)",
+      "page": 6
+    },
+    {
+      "id": "s1e13-0059",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We're almost there!",
+      "page": 6,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0060",
+      "speaker": "IRONHIDE",
+      "en": "Where's \"there\" and what is it?!?",
+      "page": 6
+    },
+    {
+      "id": "s1e13-0061",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Megatron's new energy-collector!",
+      "page": 6,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0062",
+      "speaker": "RUMBLE",
+      "en": "The Autobots! They're riding the wave!",
+      "page": 6
+    },
+    {
+      "id": "s1e13-0063",
+      "speaker": "MEGATRON",
+      "en": "Then they're riding to their doom!",
+      "page": 6
+    },
+    {
+      "id": "s1e13-0064",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hang on...this looks bad! Brace for impact! Autobots...report your condition!",
+      "page": 6,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0065",
+      "speaker": "IRONHIDE",
+      "en": "Pooped but operational, Prime. And ready to give Megatron a nickel- knuckle sandwich!",
+      "page": 6,
+      "sourceSpeaker": "TRONHIDE"
+    },
+    {
+      "id": "s1e13-0066",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Too late for that! -- Look!",
+      "page": 6,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0067",
+      "speaker": "IRONHIDE",
+      "en": "Just like him to run from a fight",
+      "page": 6
+    },
+    {
+      "id": "s1e13-0068",
+      "speaker": "RATCHET",
+      "en": "And with a starship full of energon cubes, I'll bet.",
+      "page": 6
+    },
+    {
+      "id": "s1e13-0069",
+      "speaker": "PROWL",
+      "en": "With that much energy at his disposal, I don't see how Megatron can be defeated!",
+      "page": 7
+    },
+    {
+      "id": "s1e13-0070",
+      "speaker": "JAZZ",
+      "en": "Worry later, man! We've got some rescuing to do!",
+      "page": 7,
+      "sourceSpeaker": "JAZZZ"
+    },
+    {
+      "id": "s1e13-0071",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Let's go",
+      "page": 7,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0072",
+      "speaker": "ARKEVILLE",
+      "en": "Help!! Megatron, come back!",
+      "page": 7
+    },
+    {
+      "id": "s1e13-0073",
+      "speaker": "STARSCREAM",
+      "en": "Megatron is through with you! I am not!",
+      "page": 7
+    },
+    {
+      "id": "s1e13-0074",
+      "speaker": "REFLECTOR",
+      "en": "Energon cubes secured, Leader.",
+      "page": 7,
+      "sourceSpeaker": "REPLECTOR"
+    },
+    {
+      "id": "s1e13-0075",
+      "speaker": "MEGATRON",
+      "en": "Excellent. I've left Starscream behind to prepare for the next tidal wave! When its force is harvested, we'll have all the energon cubes we need to revitalize Cybertron completely!",
+      "page": 7
+    },
+    {
+      "id": "s1e13-0076",
+      "speaker": "REFLECTOR",
+      "en": "What about the flesh creature, Arkeville?",
+      "page": 7
+    },
+    {
+      "id": "s1e13-0077",
+      "speaker": "MEGATRON",
+      "en": "He is of no further use to me.",
+      "page": 7
+    },
+    {
+      "id": "s1e13-0078",
+      "speaker": "WHEELJACK",
+      "en": "We had a run-in with Shockwave, Prime and couldn't rescue Sparkplug... But we've learned how the Decepticons ace making Earth people into mind slaves!",
+      "page": 7
+    },
+    {
+      "id": "s1e13-0079",
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's good news! Do you have any plan to counteract their work?",
+      "page": 8,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0080",
+      "speaker": "WHEELJACK",
+      "en": "Let's just say we're onto something that looks like a winner",
+      "page": 8
+    },
+    {
+      "id": "s1e13-0081",
+      "speaker": "BRAWN",
+      "en": "(SOTTO) If it works...!",
+      "page": 8
+    },
+    {
+      "id": "s1e13-0082",
+      "speaker": "WHEELJACK",
+      "en": "We'll field test it when we take another crack at rescuing Sparkplug... in five thousand astro-seconds",
+      "page": 8
+    },
+    {
+      "id": "s1e13-0083",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Good luck. Optimus Prime, out.",
+      "page": 8,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0084",
+      "speaker": "SHOCKWAVE",
+      "en": "Prepare the human known as Sparkplug. His Autobot \"rescuers\" are in for a Surprise,",
+      "page": 8
+    },
+    {
+      "id": "s1e13-0085",
+      "speaker": "SPIKE",
+      "en": "Who!! What?!?",
+      "page": 8
+    },
+    {
+      "id": "s1e13-0086",
+      "speaker": "SHOCKWAVE",
+      "en": "We've been expecting you...where are your Autobot friends?",
+      "page": 8
+    },
+    {
+      "id": "s1e13-0087",
+      "speaker": "SPIKE",
+      "en": "Where is my father?!?",
+      "page": 8
+    },
+    {
+      "id": "s1e13-0088",
+      "speaker": "SPARKPLUG",
+      "en": "Here...tell him what he wants to know, Spike. Be one of us...!",
+      "page": 8
+    },
+    {
+      "id": "s1e13-0089",
+      "speaker": "SHOCKWAVE",
+      "en": "Yes, where are the Autobots?",
+      "page": 8
+    },
+    {
+      "id": "s1e13-0090",
+      "speaker": "SPIKE",
+      "en": "Pind them yourself, laserbreath!!!",
+      "page": 8
+    },
+    {
+      "id": "s1e13-0091",
+      "speaker": "SHOCKWAVE",
+      "en": "Destroy the small human...I command it!! 700-10 pcG9",
+      "page": 8
+    },
+    {
+      "id": "s1e13-0092",
+      "speaker": "SPIKE",
+      "en": "Dad...no!!!",
+      "page": 9
+    },
+    {
+      "id": "s1e13-0093",
+      "speaker": "SHOCKWAVE",
+      "en": "Your last chance! Where are the Autobots?!?!?",
+      "page": 9
+    },
+    {
+      "id": "s1e13-0094",
+      "speaker": "BRAWN",
+      "en": "Right behind you, Shockwave!",
+      "page": 9
+    },
+    {
+      "id": "s1e13-0095",
+      "speaker": "WHEELJACK",
+      "en": "And we brought a \"present\"...",
+      "page": 9
+    },
+    {
+      "id": "s1e13-0096",
+      "speaker": "SPARKPLUG",
+      "en": "(AS IF WAKING UP) Huh? Where...what am I doing?!!",
+      "page": 9
+    },
+    {
+      "id": "s1e13-0097",
+      "speaker": "SPIKE",
+      "en": "Dad!!!",
+      "page": 9
+    },
+    {
+      "id": "s1e13-0098",
+      "speaker": "SHOCKWAVE",
+      "en": "Stay back, human!",
+      "page": 9
+    },
+    {
+      "id": "s1e13-0099",
+      "speaker": "SPARKPLUG",
+      "en": "Spike...son!",
+      "page": 9
+    },
+    {
+      "id": "s1e13-0100",
+      "speaker": "SPIKE",
+      "en": "Dad...everything's all right now!",
+      "page": 9
+    },
+    {
+      "id": "s1e13-0101",
+      "speaker": "TRAILBREAKER",
+      "en": "Not yet it isn't -- run!",
+      "page": 9
+    },
+    {
+      "id": "s1e13-0102",
+      "speaker": "SHOCKWAVE",
+      "en": "After them!",
+      "page": 9
+    },
+    {
+      "id": "s1e13-0103",
+      "speaker": "BRAWN",
+      "en": "I'll get the door!",
+      "page": 9
+    },
+    {
+      "id": "s1e13-0104",
+      "speaker": "TRAILBREAKER",
+      "en": "We made it!",
+      "page": 9
+    },
+    {
+      "id": "s1e13-0105",
+      "speaker": "WHEELJACK",
+      "en": "Jetfire -- Things're getting hot down here!",
+      "page": 9
+    },
+    {
+      "id": "s1e13-0106",
+      "speaker": "JETFIRE",
+      "en": "Then let's cool 'em off! All aboard!",
+      "page": 9
+    },
+    {
+      "id": "s1e13-0107",
+      "speaker": "SPARKPLUG",
+      "en": "Thanks guys for not giving up on me -- especially you, Spike",
+      "page": 10
+    },
+    {
+      "id": "s1e13-0108",
+      "speaker": "SPIKE",
+      "en": "It's like you taught me, Dad -- you never quit on the people you love!",
+      "page": 10
+    },
+    {
+      "id": "s1e13-0109",
+      "speaker": "BRAWN",
+      "en": "Mushy!...But true!",
+      "page": 10
+    },
+    {
+      "id": "s1e13-0110",
+      "speaker": "MEGATRON",
+      "en": "This should be out final shipment to Cybertron!",
+      "page": 10
+    },
+    {
+      "id": "s1e13-0111",
+      "speaker": "CLIFFJUMPER",
+      "en": "(SOTTO) Look at Megatron! I'm going to blast that smile off his face-plate!",
+      "page": 10
+    },
+    {
+      "id": "s1e13-0112",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(LOW) No, Cliffjumper!...That would endanger the humans! We must get Megatron away from his starship before we can attack!",
+      "page": 10,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0113",
+      "speaker": "MIRAGE",
+      "en": "I'll see what I can do.",
+      "page": 10
+    },
+    {
+      "id": "s1e13-0114",
+      "speaker": "JAZZ",
+      "en": "Happy hunting, Mirage, but I wouldn't count on gettin' lucky. O1' Megatron's glued to his ship.",
+      "page": 10,
+      "sourceSpeaker": "JAZ2ZZ"
+    },
+    {
+      "id": "s1e13-0115",
+      "speaker": "MEGATRON",
+      "en": "We must be ready for launch when Cybertron passes over us. I want the slaves to work faster. Where is Dr. Arkeville?!",
+      "page": 10
+    },
+    {
+      "id": "s1e13-0116",
+      "speaker": "STARSCREAM",
+      "en": "(ANGRILY) It's no use, Doctor!... I can't drain enough mind energy from your feeble brain to fill even one cube! Without my own energon source, I shall never be able to take control of the Decepticons!",
+      "page": 10
+    },
+    {
+      "id": "s1e13-0117",
+      "speaker": "MEGATRON",
+      "en": "(SHARPLY That's mutiny, Starscream!",
+      "page": 11
+    },
+    {
+      "id": "s1e13-0118",
+      "speaker": "STARSCREAM",
+      "en": "Megatron!",
+      "page": 11
+    },
+    {
+      "id": "s1e13-0119",
+      "speaker": "MEGATRON",
+      "en": "And the penalty for mutiny is... termination! (INTENSELY) Say farewell, traitor!",
+      "page": 11
+    },
+    {
+      "id": "s1e13-0120",
+      "speaker": "SKYWARP",
+      "en": "(SHOUTING) Megatron -- Emergency!",
+      "page": 11,
+      "sourceSpeaker": "SK YWARP"
+    },
+    {
+      "id": "s1e13-0121",
+      "speaker": "STARSCREAM",
+      "en": "(SCREAMING) I shall return!",
+      "page": 11
+    },
+    {
+      "id": "s1e13-0122",
+      "speaker": "MEGATRON",
+      "en": "What's wrong?",
+      "page": 11
+    },
+    {
+      "id": "s1e13-0123",
+      "speaker": "SKYWARP",
+      "en": "Look! The slaves are malfunctioning",
+      "page": 11
+    },
+    {
+      "id": "s1e13-0124",
+      "speaker": "MEGATRON",
+      "en": "(ASTOUNDED) But it's not possible...! Unless Dr. Arkeville has also betrayed me!",
+      "page": 11
+    },
+    {
+      "id": "s1e13-0125",
+      "speaker": "MIRAGE",
+      "en": "Seems like you've run out of trusty friends, Megatron!",
+      "page": 11
+    },
+    {
+      "id": "s1e13-0126",
+      "speaker": "MEGATRON",
+      "en": "An Autobot?!? Here?",
+      "page": 11
+    },
+    {
+      "id": "s1e13-0127",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Correction, Megatron...Autobots! And now that your former slaves are safely out of the way...we can attack!!",
+      "page": 11,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0128",
+      "speaker": "MEGATRON",
+      "en": "A fool's ploy, Prime! Look above you!",
+      "page": 12
+    },
+    {
+      "id": "s1e13-0129",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You're not pushing slaves around this time!",
+      "page": 12,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0130",
+      "speaker": "CLIFFJUMPER",
+      "en": "I'll mow ya down!",
+      "page": 12
+    },
+    {
+      "id": "s1e13-0131",
+      "speaker": "IRONHIDE",
+      "en": "Easy, kid! Save your ammo---!! The battle's just begun!",
+      "page": 12
+    },
+    {
+      "id": "s1e13-0132",
+      "speaker": "PROWL",
+      "en": "We're outnumbered! I suggest a strategic retreat for regrouping.",
+      "page": 12
+    },
+    {
+      "id": "s1e13-0133",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We've got to fight it out! If we lose now...Cybertron's next orbit will tear the Earth apart!",
+      "page": 12,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0134",
+      "speaker": "IRONHIDE",
+      "en": "We need reinforcements and we need them now!",
+      "page": 12
+    },
+    {
+      "id": "s1e13-0135",
+      "speaker": "PROWL",
+      "en": "Ask and you shall receive...!",
+      "page": 12
+    },
+    {
+      "id": "s1e13-0136",
+      "speaker": "IRONHIDE",
+      "en": "Jetfire!",
+      "page": 12,
+      "sourceSpeaker": "TRONHIDE"
+    },
+    {
+      "id": "s1e13-0137",
+      "speaker": "AUTOBOTS",
+      "en": "(CHEERS",
+      "page": 12
+    },
+    {
+      "id": "s1e13-0138",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(TO SELF) And not an astro-second too soon!",
+      "page": 12,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0139",
+      "speaker": "JETFIRE",
+      "en": "Your slave-control time's over, Megatron!",
+      "page": 12
+    },
+    {
+      "id": "s1e13-0140",
+      "speaker": "WHEELJACK",
+      "en": "It's Independence Day",
+      "page": 13
+    },
+    {
+      "id": "s1e13-0141",
+      "speaker": "BUMBLEBEE",
+      "en": "Hooray! They're free!",
+      "page": 13
+    },
+    {
+      "id": "s1e13-0142",
+      "speaker": "MEGATRON",
+      "en": "You'll pay dearly for this!",
+      "page": 13
+    },
+    {
+      "id": "s1e13-0143",
+      "speaker": "TRAILBREAKER",
+      "en": "Firefight, anyone?",
+      "page": 13
+    },
+    {
+      "id": "s1e13-0144",
+      "speaker": "JETFIRE",
+      "en": "Save Megatron for mel",
+      "page": 13
+    },
+    {
+      "id": "s1e13-0145",
+      "speaker": "BUMBLEBEE",
+      "en": "Not again!!",
+      "page": 13
+    },
+    {
+      "id": "s1e13-0146",
+      "speaker": "RUMBLE",
+      "en": "(TO HIMSELF) He's got to be around here!",
+      "page": 13
+    },
+    {
+      "id": "s1e13-0147",
+      "speaker": "RUMBLE",
+      "en": "Oocff!",
+      "page": 13
+    },
+    {
+      "id": "s1e13-0148",
+      "speaker": "BUMBLEBEE",
+      "en": "He is!!",
+      "page": 13
+    },
+    {
+      "id": "s1e13-0149",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Megatron! It's time for you and me to settle things!",
+      "page": 13,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0150",
+      "speaker": "MEGATRON",
+      "en": "You have a bigger problem to deal with Prime! The earth -- and everything on it -- is about to be destroyed!",
+      "page": 13
+    },
+    {
+      "id": "s1e13-0151",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's your problem too, Megatron!",
+      "page": 13,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0152",
+      "speaker": "MEGATRON",
+      "en": "I won't be here! I'm off to Cybertron with enough energy to rule forever!",
+      "page": 13
+    },
+    {
+      "id": "s1e13-0153",
+      "speaker": "SKYWARP",
+      "en": "Megatron's left without us!",
+      "page": 14
+    },
+    {
+      "id": "s1e13-0154",
+      "speaker": "THUNDERCRACKER",
+      "en": "We're coming, too!!",
+      "page": 14
+    },
+    {
+      "id": "s1e13-0155",
+      "speaker": "OPTIMUS PRIME",
+      "en": "That tidal wave will destroy human life across the face of the globe...",
+      "page": 14,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0156",
+      "speaker": "IRONHIDE",
+      "en": "It won't do us any good, either!",
+      "page": 14
+    },
+    {
+      "id": "s1e13-0157",
+      "speaker": "SPIKE",
+      "en": "We can stop it! We've just got to knock Cybertron out of it's orbit!",
+      "page": 14
+    },
+    {
+      "id": "s1e13-0158",
+      "speaker": "PROWL",
+      "en": "That's impossible! It would take an explosion equivalent to ten billion Astroliters of energy...!",
+      "page": 14
+    },
+    {
+      "id": "s1e13-0159",
+      "speaker": "OPTIMUS PRIME",
+      "en": "(REALIZING) The energon cubes on Megatron's starship!",
+      "page": 14,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0160",
+      "speaker": "MEGATRON",
+      "en": "No...NO!!!",
+      "page": 14
+    },
+    {
+      "id": "s1e13-0161",
+      "speaker": "SPIKE",
+      "en": "It's working! Cybertron is moving out of it's orbit!",
+      "page": 14
+    },
+    {
+      "id": "s1e13-0162",
+      "speaker": "BUMBLEBEE",
+      "en": "The tidal wave! (SHEEPISHLY) Ah, shucks...and I was hoping to try out my Boogie Board!",
+      "page": 14
+    },
+    {
+      "id": "s1e13-0163",
+      "speaker": "BRAWN",
+      "en": "(AFFECTIONATELY) Me, too, little buddy...me, too!",
+      "page": 14
+    },
+    {
+      "id": "s1e13-0164",
+      "speaker": "SPIKE",
+      "en": "Not a bad day's work, was it, Optimus? I got Dad back, Cybertron's gone, the Earth is safe, and Megatron's finished",
+      "page": 14
+    },
+    {
+      "id": "s1e13-0165",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I only wish that were true, Spike.",
+      "page": 15,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e13-0166",
+      "speaker": "MEGATRON",
+      "en": "(WEAKLY) I...will...be...avenged!",
+      "page": 15
+    }
+  ]
+}

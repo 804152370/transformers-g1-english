@@ -1,0 +1,1108 @@
+{
+  "id": "s1e06",
+  "number": 6,
+  "title": "Divide and Conquer",
+  "lines": 172,
+  "pages": 15,
+  "file": "data/episodes/s1e06.json",
+  "source": "06 Divide and Conquer - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "06 Divide and Conquer - Dialogue script.pdf",
+      "bytes": 19101,
+      "sha256": "bd4776db1ab10f04e5a88e0aa117f0029956a783aed1b8ca1d20bfed5d0d708d",
+      "role": "dialogue"
+    },
+    {
+      "filename": "06 Divide and Conquer - Full Script.pdf",
+      "bytes": 19637535,
+      "sha256": "39a9d56b10953fe1dd39922b3f01b0e6f6de702fdbb865dea0f02f88b02e9049",
+      "role": "full-script-reference"
+    }
+  ],
+  "extraction": "native-text",
+  "dialogue": [
+    {
+      "id": "s1e06-0001",
+      "speaker": "NARRATOR",
+      "en": "Factories are busy, manufacturing weapons to be used against the greatest threat the world has ever known. Evil, superpowerful robots: Decepticons.",
+      "page": 2
+    },
+    {
+      "id": "s1e06-0002",
+      "speaker": "FACTORY WORKER",
+      "en": "If you can use your computer skills to step up our efficiency chip we'll be able to double our weapons output.",
+      "page": 2
+    },
+    {
+      "id": "s1e06-0003",
+      "speaker": "CHIP CHASE",
+      "en": "I'll give it a try sir. Decepticons!",
+      "page": 2
+    },
+    {
+      "id": "s1e06-0004",
+      "speaker": "STARSCREAM",
+      "en": "Foolish insects. Heh heh. Humans run funny don't they Starscream? Err, look out behind you!",
+      "page": 2
+    },
+    {
+      "id": "s1e06-0005",
+      "speaker": "STARSCREAM",
+      "en": "Drain this factory of its energy at once! Fill the energon cubes!",
+      "page": 2
+    },
+    {
+      "id": "s1e06-0006",
+      "speaker": "FACTORY WORKER",
+      "en": "There's nothing we can do to stop them.",
+      "page": 2
+    },
+    {
+      "id": "s1e06-0007",
+      "speaker": "CHIP CHASE",
+      "en": "Well, don't cash in your computer chips yet sir. There may still be a few buttons we can push.",
+      "page": 2
+    },
+    {
+      "id": "s1e06-0008",
+      "speaker": "IRONHIDE",
+      "en": "Any luck Optimus Prime? Did you figure out where the Decepticon's space bridge will show up next?",
+      "page": 2
+    },
+    {
+      "id": "s1e06-0009",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'm afraid not Ironhide. I've scanned the area where the bridge first appeared. But my readouts came up zero.",
+      "page": 2,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e06-0010",
+      "speaker": "SPIKE",
+      "en": "We might as well head back to Autobot headquarters, Prime.",
+      "page": 2
+    },
+    {
+      "id": "s1e06-0011",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Wait. A distress signal. From Chip Chase at the munitions plant. Decepticons attacking. Autobots, transform and meet me there.",
+      "page": 3,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e06-0012",
+      "speaker": "WHEELJACK",
+      "en": "You heard the chief, roll out!",
+      "page": 3
+    },
+    {
+      "id": "s1e06-0013",
+      "speaker": "SPARKPLUG",
+      "en": "Shhisss. I wonder if I'll ever get used to that. There it is Starscream. Every last microspark of energy we could ring from the place.",
+      "page": 3
+    },
+    {
+      "id": "s1e06-0014",
+      "speaker": "FACTORY WORKER",
+      "en": "I'm afraid your button pushing was too little, too late.",
+      "page": 3
+    },
+    {
+      "id": "s1e06-0015",
+      "speaker": "STARSCREAM",
+      "en": "Mission leader to Decepticon headquarters. Acknowledge Megatron.",
+      "page": 3
+    },
+    {
+      "id": "s1e06-0016",
+      "speaker": "MEGATRON",
+      "en": "Megatron here. Report mission leader, Starscream.",
+      "page": 3
+    },
+    {
+      "id": "s1e06-0017",
+      "speaker": "STARSCREAM",
+      "en": "I have achieved complete success. All the factory's energy is ours.",
+      "page": 3
+    },
+    {
+      "id": "s1e06-0018",
+      "speaker": "MEGATRON",
+      "en": "Return with the energon cubes. When I receive the new coordinates for the space bridge we will transport them to Cybertron.",
+      "page": 3
+    },
+    {
+      "id": "s1e06-0019",
+      "speaker": "STARSCREAM",
+      "en": "As you command Megatron. But surely you wish to commend me for my efforts, after all I was.. (WHISPERS) Autobots.",
+      "page": 3
+    },
+    {
+      "id": "s1e06-0020",
+      "speaker": "CHIP CHASE",
+      "en": "I knew the Autobots wouldn't let me down.",
+      "page": 3
+    },
+    {
+      "id": "s1e06-0021",
+      "speaker": "STARSCREAM",
+      "en": "Optimus Prime!",
+      "page": 3
+    },
+    {
+      "id": "s1e06-0022",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Very perceptive.",
+      "page": 4,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e06-0023",
+      "speaker": "MEGATRON",
+      "en": "You're outnumbered Prime, three to one. Gang up and destroy him!",
+      "page": 4
+    },
+    {
+      "id": "s1e06-0024",
+      "speaker": "STARSCREAM",
+      "en": "With pleasure! Alter attack angle.",
+      "page": 4
+    },
+    {
+      "id": "s1e06-0025",
+      "speaker": "THUNDERCRACKER",
+      "en": "I'm with you.",
+      "page": 4
+    },
+    {
+      "id": "s1e06-0026",
+      "speaker": "SPIKE",
+      "en": "Optimus, are you alright?",
+      "page": 4
+    },
+    {
+      "id": "s1e06-0027",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Affirmative. But keep back.",
+      "page": 4,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e06-0028",
+      "speaker": "THUNDERCRACKER",
+      "en": "I'd rather bash Prime one on one, but then Megatron says Thundercracker's in the gang.",
+      "page": 4
+    },
+    {
+      "id": "s1e06-0029",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You blew it, Thundercracker.",
+      "page": 4,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e06-0170",
+      "speaker": "SKYWARP",
+      "en": "But I won't.",
+      "page": 4,
+      "sourceSpeaker": "SKYWALK"
+    },
+    {
+      "id": "s1e06-0030",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Wrong as usual, Skywalk.",
+      "page": 4,
+      "sourceSpeaker": "SKYWALK"
+    },
+    {
+      "id": "s1e06-0031",
+      "speaker": "CHIP CHASE",
+      "en": "Optimus, watch out! That's a heat seeking missile.",
+      "page": 4
+    },
+    {
+      "id": "s1e06-0032",
+      "speaker": "SPIKE",
+      "en": "Optimus! The computer! It's going to blow!",
+      "page": 4
+    },
+    {
+      "id": "s1e06-0033",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I will shield you.",
+      "page": 4,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e06-0034",
+      "speaker": "STARSCREAM",
+      "en": "Hit him with everything. Unidentified vehicles approaching.",
+      "page": 4
+    },
+    {
+      "id": "s1e06-0035",
+      "speaker": "STARSCREAM",
+      "en": "Autobots!",
+      "page": 5
+    },
+    {
+      "id": "s1e06-0036",
+      "speaker": "MEGATRON",
+      "en": "Starscream, do not fight them. Escape with the energon cubes.",
+      "page": 5
+    },
+    {
+      "id": "s1e06-0037",
+      "speaker": "IRONHIDE",
+      "en": "Decepticons. We'll run 'em into the ground.",
+      "page": 5
+    },
+    {
+      "id": "s1e06-0038",
+      "speaker": "SPIKE",
+      "en": "You can't, Ironhide. You've gotta help Optimus Prime.",
+      "page": 5
+    },
+    {
+      "id": "s1e06-0039",
+      "speaker": "WHEELJACK",
+      "en": "Wow! What happened to you, Prime?",
+      "page": 5
+    },
+    {
+      "id": "s1e06-0040",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Badly damaged. Losing energy rapidly. Wheeljack, can you repair me?",
+      "page": 5,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e06-0041",
+      "speaker": "WHEELJACK",
+      "en": "I hope so. But not here. Can you still transform?",
+      "page": 5
+    },
+    {
+      "id": "s1e06-0042",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'll try. Power relays are fused. Mobility limited. Part replacement essential.",
+      "page": 5,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e06-0043",
+      "speaker": "CHIP CHASE",
+      "en": "He's gotta make it.",
+      "page": 5
+    },
+    {
+      "id": "s1e06-0044",
+      "speaker": "SPIKE",
+      "en": "I don't know. He got hit real bad.",
+      "page": 5
+    },
+    {
+      "id": "s1e06-0045",
+      "speaker": "BUMBLEBEE",
+      "en": "Hey, lighten up you guys. Optimus is gonna pull through. He's got to.",
+      "page": 5
+    },
+    {
+      "id": "s1e06-0046",
+      "speaker": "MEGATRON",
+      "en": "What is the condition of Optimus Prime?",
+      "page": 5
+    },
+    {
+      "id": "s1e06-0047",
+      "speaker": "STARSCREAM",
+      "en": "He has been permanently de-activited. We saw him fall.",
+      "page": 5
+    },
+    {
+      "id": "s1e06-0048",
+      "speaker": "MEGATRON",
+      "en": "Fallen, yes. But can you guarantee that his laser core was extinguished? I must be certain. Soundwave, activate Laserbeak.",
+      "page": 6
+    },
+    {
+      "id": "s1e06-0049",
+      "speaker": "SOUNDWAVE",
+      "en": "Laserbeak, transform.",
+      "page": 6
+    },
+    {
+      "id": "s1e06-0050",
+      "speaker": "MEGATRON",
+      "en": "Come to me. Fly to Autobot headquarters and learn the true condition of Optimus Prime.",
+      "page": 6
+    },
+    {
+      "id": "s1e06-0051",
+      "speaker": "THUNDERCRACKER",
+      "en": "I think Laserbeak's chicken.",
+      "page": 6
+    },
+    {
+      "id": "s1e06-0052",
+      "speaker": "MEGATRON",
+      "en": "He'll have more to fear if he refuses to obey me. If Optimus Prime's laser core was in fact extinguished, we shall destroy the accursed Autobots, and none shall stand between us and our conquest of the universe.",
+      "page": 6
+    },
+    {
+      "id": "s1e06-0053",
+      "speaker": "RATCHET",
+      "en": "I don't know, fellas. It looks bad.",
+      "page": 6
+    },
+    {
+      "id": "s1e06-0054",
+      "speaker": "MEGATRON",
+      "en": "Excellent (EVIL LAUGH).",
+      "page": 6
+    },
+    {
+      "id": "s1e06-0055",
+      "speaker": "WHEELJACK",
+      "en": "What's your diagnosis, Ratchet.",
+      "page": 6
+    },
+    {
+      "id": "s1e06-0056",
+      "speaker": "RATCHET",
+      "en": "It's a miracle that his hydraulics are still functioning.",
+      "page": 6
+    },
+    {
+      "id": "s1e06-0057",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Weaker.. electro pulse fading.",
+      "page": 6,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e06-0058",
+      "speaker": "HUFFER",
+      "en": "He's doomed, I know it. I can feel it in my databank.",
+      "page": 6
+    },
+    {
+      "id": "s1e06-0059",
+      "speaker": "SPIKE",
+      "en": "Nuts to that. There's gotta be something we can do. Isn't there Dad?",
+      "page": 6
+    },
+    {
+      "id": "s1e06-0060",
+      "speaker": "SPARKPLUG",
+      "en": "I don't know, son.",
+      "page": 6
+    },
+    {
+      "id": "s1e06-0061",
+      "speaker": "MEGATRON",
+      "en": "Now, Laserbeak. Finish him off.",
+      "page": 7
+    },
+    {
+      "id": "s1e06-0062",
+      "speaker": "SPARKPLUG",
+      "en": "What the!",
+      "page": 7
+    },
+    {
+      "id": "s1e06-0063",
+      "speaker": "RATCHET",
+      "en": "It's Laserbeak. Stop him!",
+      "page": 7
+    },
+    {
+      "id": "s1e06-0064",
+      "speaker": "CHIP CHASE",
+      "en": "He's started some kind of chain reaction inside Optimus Prime.",
+      "page": 7
+    },
+    {
+      "id": "s1e06-0065",
+      "speaker": "RATCHET",
+      "en": "Get back everyone! He's going to explode.",
+      "page": 7
+    },
+    {
+      "id": "s1e06-0066",
+      "speaker": "SPARKPLUG",
+      "en": "Everybody OK?",
+      "page": 7
+    },
+    {
+      "id": "s1e06-0067",
+      "speaker": "SPIKE",
+      "en": "We're fine, Dad. What about Optimus Prime?",
+      "page": 7
+    },
+    {
+      "id": "s1e06-0068",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Huh, functioning. But energy draining fast.",
+      "page": 7,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e06-0069",
+      "speaker": "SPARKPLUG",
+      "en": "They sure don't build 'em like that anymore.",
+      "page": 7
+    },
+    {
+      "id": "s1e06-0070",
+      "speaker": "WHEELJACK",
+      "en": "Ratchet, how long do we have before his energy drains away completely?",
+      "page": 7
+    },
+    {
+      "id": "s1e06-0071",
+      "speaker": "RATCHET",
+      "en": "Not long, unless I can replace this.",
+      "page": 7
+    },
+    {
+      "id": "s1e06-0072",
+      "speaker": "WHEELJACK",
+      "en": "Hmmm. A cosmotron. I have an extra one of these, but not here.",
+      "page": 7
+    },
+    {
+      "id": "s1e06-0073",
+      "speaker": "BUMBLEBEE",
+      "en": "Hey talk to me, talk to me. Point me in the right direction.",
+      "page": 7
+    },
+    {
+      "id": "s1e06-0074",
+      "speaker": "WHEELJACK",
+      "en": "It's not that simple, Bumblebee. The cosmotron I'm talking about is in my old workshop, on Cybertron.",
+      "page": 7
+    },
+    {
+      "id": "s1e06-0075",
+      "speaker": "BOY",
+      "en": "Cybertron!",
+      "page": 8
+    },
+    {
+      "id": "s1e06-0076",
+      "speaker": "WHEELJACK",
+      "en": "And, to make matters worse, the Decepticons put a computerised lock on the door.",
+      "page": 8
+    },
+    {
+      "id": "s1e06-0077",
+      "speaker": "HUFFER",
+      "en": "I knew it was hopeless, I just knew",
+      "page": 8
+    },
+    {
+      "id": "s1e06-0078",
+      "speaker": "IRONHIDE",
+      "en": "We got ourselves a computer whizz who might be able to get some of us through that door.",
+      "page": 8
+    },
+    {
+      "id": "s1e06-0079",
+      "speaker": "CHIP CHASE",
+      "en": "Sounds like I've just volunteered to pick a lock. Well, what are we waiting for, I've always wanted to visit another planet.",
+      "page": 8
+    },
+    {
+      "id": "s1e06-0080",
+      "speaker": "MEGATRON",
+      "en": "Without Optimus Prime leading them, the Autobots will be helpless.",
+      "page": 8
+    },
+    {
+      "id": "s1e06-0081",
+      "speaker": "STARSCREAM",
+      "en": "Then why don't we attack them now, leader? It's usually good strategy.",
+      "page": 8
+    },
+    {
+      "id": "s1e06-0082",
+      "speaker": "MEGATRON",
+      "en": "We attack when I so order, Starscream. Come in, Shockwave. Acknowledge.",
+      "page": 8
+    },
+    {
+      "id": "s1e06-0083",
+      "speaker": "SHOCKWAVE",
+      "en": "Hail, Megatron.",
+      "page": 8
+    },
+    {
+      "id": "s1e06-0084",
+      "speaker": "MEGATRON",
+      "en": "When will the space bridge materialise?",
+      "page": 8
+    },
+    {
+      "id": "s1e06-0085",
+      "speaker": "SHOCKWAVE",
+      "en": "In seventy-two billion astroseconds at these coordinates.",
+      "page": 8
+    },
+    {
+      "id": "s1e06-0086",
+      "speaker": "MEGATRON",
+      "en": "Broadcast visual representation. Excellent, Shockwave.",
+      "page": 8
+    },
+    {
+      "id": "s1e06-0087",
+      "speaker": "IRONHIDE",
+      "en": "But how are we going to get to Cybertron in time, kid? Even Prime couldn't find a clue to the whereabouts of the next space bridge.",
+      "page": 9
+    },
+    {
+      "id": "s1e06-0088",
+      "speaker": "CHIP CHASE",
+      "en": "But Optimus Prime didn't use the greatest detective on Earth: Teletran 1. By feeding Teletran 1 all the data we have about the space bridge's last appearance, I might get it to predict where the bridge will appear next.",
+      "page": 9
+    },
+    {
+      "id": "s1e06-0089",
+      "speaker": "SPIKE",
+      "en": "Hey, just like Sherlock Holmes with floppy disks.",
+      "page": 9
+    },
+    {
+      "id": "s1e06-0090",
+      "speaker": "IRONHIDE",
+      "en": "Come on, Teletran. Prime's running out of time.",
+      "page": 9
+    },
+    {
+      "id": "s1e06-0171",
+      "speaker": "STARSCREAM",
+      "en": "Careful with those cubes, Rumble. You clumsy cluncker!",
+      "page": 9,
+      "sourceSpeaker": "STARSCREAMER"
+    },
+    {
+      "id": "s1e06-0091",
+      "speaker": "RUMBLE",
+      "en": "Hey, who you calling clumsy, gasket-breath?",
+      "page": 9
+    },
+    {
+      "id": "s1e06-0092",
+      "speaker": "STARSCREAM",
+      "en": "My talents are wasted on this project. I should be in sole command of everything! Ready Starscream.",
+      "page": 9
+    },
+    {
+      "id": "s1e06-0093",
+      "speaker": "RUMBLE",
+      "en": "Hey, I thought we needed a driver to haul this stuff over the space bridge.",
+      "page": 9
+    },
+    {
+      "id": "s1e06-0094",
+      "speaker": "STARSCREAM",
+      "en": "We do.",
+      "page": 9
+    },
+    {
+      "id": "s1e06-0172",
+      "speaker": "WARRIOR",
+      "en": "No, not me! Please, no!",
+      "page": 9
+    },
+    {
+      "id": "s1e06-0095",
+      "speaker": "STARSCREAM",
+      "en": "Have a nice journey, Warrior.",
+      "page": 9
+    },
+    {
+      "id": "s1e06-0096",
+      "speaker": "RUMBLE",
+      "en": "Say hi to the old gang on Cybertron.",
+      "page": 10
+    },
+    {
+      "id": "s1e06-0097",
+      "speaker": "SHOCKWAVE",
+      "en": "Shockwave to Megatron. Energon cubes received.",
+      "page": 10
+    },
+    {
+      "id": "s1e06-0098",
+      "speaker": "BUMBLEBEE",
+      "en": "Chip, you and Teletran are some hot team. You've found the space bridge.",
+      "page": 10
+    },
+    {
+      "id": "s1e06-0099",
+      "speaker": "STARSCREAM",
+      "en": "Autobots!",
+      "page": 10
+    },
+    {
+      "id": "s1e06-0100",
+      "speaker": "RUMBLE",
+      "en": "Trash them.",
+      "page": 10
+    },
+    {
+      "id": "s1e06-0101",
+      "speaker": "STARSCREAM",
+      "en": "Battle time!",
+      "page": 10
+    },
+    {
+      "id": "s1e06-0102",
+      "speaker": "IRONHIDE",
+      "en": "Uh. No. Can't see. The flash shorted my optic sensors.",
+      "page": 10
+    },
+    {
+      "id": "s1e06-0103",
+      "speaker": "CHIP CHASE",
+      "en": "Bumblebee, look out!",
+      "page": 10
+    },
+    {
+      "id": "s1e06-0104",
+      "speaker": "RUMBLE",
+      "en": "Don't split yet, the party's just started. Ha ha! This ought to shake you up!",
+      "page": 10
+    },
+    {
+      "id": "s1e06-0105",
+      "speaker": "IRONHIDE",
+      "en": "What a sorry sight for sore eyes.",
+      "page": 10
+    },
+    {
+      "id": "s1e06-0106",
+      "speaker": "MEGATRON",
+      "en": "Starscream, wait. The rain has given me an idea. Let the Autobots win. Do as I say. Well done. Return to headquarters immediately for further orders.",
+      "page": 10
+    },
+    {
+      "id": "s1e06-0107",
+      "speaker": "SHOCKWAVE",
+      "en": "Autobots!",
+      "page": 10
+    },
+    {
+      "id": "s1e06-0108",
+      "speaker": "IRONHIDE",
+      "en": "Some liquid nitrogen should cool things off.",
+      "page": 10
+    },
+    {
+      "id": "s1e06-0109",
+      "speaker": "SHOCKWAVE",
+      "en": "Can't move. We're stuck.",
+      "page": 10
+    },
+    {
+      "id": "s1e06-0110",
+      "speaker": "MEGATRON",
+      "en": "Megatron speaks. Security on Cybertron has been breeched. Destroy all intruders with rain, acid rain.",
+      "page": 11
+    },
+    {
+      "id": "s1e06-0111",
+      "speaker": "BUMBLEBEE",
+      "en": "We've gotta get into Wheeljack's old workshop. Don't give up, I know you can do it.",
+      "page": 11
+    },
+    {
+      "id": "s1e06-0112",
+      "speaker": "CHIP CHASE",
+      "en": "There's one last sequence I can try.",
+      "page": 11
+    },
+    {
+      "id": "s1e06-0113",
+      "speaker": "TRAILBREAKER",
+      "en": "You did it Chip!",
+      "page": 11
+    },
+    {
+      "id": "s1e06-0114",
+      "speaker": "IRONHIDE",
+      "en": "Now, if my detectors can only find that cosmowhatdoyoucallit. Was that fast enough? Let's get this gadget back to Optimus. Acid rain. If it hits our circuits, we're goners. And so is Optimus Prime.",
+      "page": 11
+    },
+    {
+      "id": "s1e06-0115",
+      "speaker": "BUMBLEBEE",
+      "en": "We failed, Chip. We failed. It is all over, Chip. All over.",
+      "page": 11
+    },
+    {
+      "id": "s1e06-0116",
+      "speaker": "MEGATRON",
+      "en": "All over for them. For us it is just starting. Everything is going according to my plan. The Autobots are without their mighty leader and four of their number have been vanquished on Cybertron.",
+      "page": 11
+    },
+    {
+      "id": "s1e06-0117",
+      "speaker": "STARSCREAM",
+      "en": "Then I humbly suggest we attack them now while we have the advantage.",
+      "page": 11
+    },
+    {
+      "id": "s1e06-0118",
+      "speaker": "MEGATRON",
+      "en": "For once, Starscream, we agree. And I shall personally lead the assault. The new age of Decepticon supremacy is about to begin.",
+      "page": 11
+    },
+    {
+      "id": "s1e06-0119",
+      "speaker": "SPARKPLUG",
+      "en": "What's the verdict, Wheeljack.",
+      "page": 11
+    },
+    {
+      "id": "s1e06-0120",
+      "speaker": "WHEELJACK",
+      "en": "We've done all we can, Sparkplug. Optimus Prime needs a new cosmotron and if we don't get one soon, all hope is lost.",
+      "page": 12
+    },
+    {
+      "id": "s1e06-0121",
+      "speaker": "MEGATRON",
+      "en": "Onward to victory. Noone can defeat us now.",
+      "page": 12
+    },
+    {
+      "id": "s1e06-0122",
+      "speaker": "CHIP CHASE",
+      "en": "We can’t fail. Optimus Prime, our world, the whole universe depends on us.",
+      "page": 12,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e06-0123",
+      "speaker": "BUMBLEBEE",
+      "en": "Failed, Chip. Acid storm disabled circuitry.",
+      "page": 12
+    },
+    {
+      "id": "s1e06-0124",
+      "speaker": "CHIP CHASE",
+      "en": "Noone's ever really disabled as long as he has courage.",
+      "page": 12,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e06-0125",
+      "speaker": "BUMBLEBEE",
+      "en": "Well, guys. Do we quit, or fight?",
+      "page": 12
+    },
+    {
+      "id": "s1e06-0126",
+      "speaker": "TRAILBREAKER",
+      "en": "Maybe I have enough power left to shield us from this killer rain.",
+      "page": 12
+    },
+    {
+      "id": "s1e06-0127",
+      "speaker": "CHIP CHASE",
+      "en": "Way to go, Trailbreaker. Now your automatic repair systems can put you back in shape. And while they work, I'll take care of our three rainmakers.",
+      "page": 12,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e06-0128",
+      "speaker": "BUMBLEBEE",
+      "en": "Ugh. I never did like rain, acid or otherwise.",
+      "page": 12
+    },
+    {
+      "id": "s1e06-0129",
+      "speaker": "TRAILBREAKER",
+      "en": "I'm really feeling better. Like I just stepped off the assembly line.",
+      "page": 12
+    },
+    {
+      "id": "s1e06-0130",
+      "speaker": "CHIP CHASE",
+      "en": "All right! Let's stop talking and save Optimus. Transform and roll for his life!",
+      "page": 12,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e06-0131",
+      "speaker": "SHOCKWAVE",
+      "en": "Don't strain your linkage. I'll set us free. The fools. They're back. They'll never reach Earth as functional mechanisms.",
+      "page": 12
+    },
+    {
+      "id": "s1e06-0132",
+      "speaker": "CHIP CHASE",
+      "en": "Phew! But we still have to get the cosmotron to Optimus Prime. How fast can you go, Bumblebee?",
+      "page": 13,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e06-0133",
+      "speaker": "BUMBLEBEE",
+      "en": "Hold on to your teeth.",
+      "page": 13
+    },
+    {
+      "id": "s1e06-0134",
+      "speaker": "SPARKPLUG",
+      "en": "I'm sorry Spike. Sometimes nothing you do makes any difference.",
+      "page": 13
+    },
+    {
+      "id": "s1e06-0135",
+      "speaker": "SPIKE",
+      "en": "Optimus Prime. Dead? TELETRAN 1: Teleprint 1 security alarm. We are being attacked.",
+      "page": 13
+    },
+    {
+      "id": "s1e06-0136",
+      "speaker": "WHEELJACK",
+      "en": "Decepticons. Looks like all of 'em.",
+      "page": 13
+    },
+    {
+      "id": "s1e06-0137",
+      "speaker": "HUFFER",
+      "en": "We're doomed! Without Optimus Prime, we're no match for the Decepticons.",
+      "page": 13
+    },
+    {
+      "id": "s1e06-0138",
+      "speaker": "SPIKE",
+      "en": "We can’t go down without trying. Prime would want us to go for it, no matter what the odds. Well, are you with me or do I fight this battle alone?",
+      "page": 13
+    },
+    {
+      "id": "s1e06-0139",
+      "speaker": "SPARKPLUG",
+      "en": "Son, you can't.",
+      "page": 13
+    },
+    {
+      "id": "s1e06-0140",
+      "speaker": "HUFFER",
+      "en": "But we can! We got your message, Spike. Autobots, transform!",
+      "page": 13
+    },
+    {
+      "id": "s1e06-0141",
+      "speaker": "RATCHET",
+      "en": "Wheeljack and I will stay here to guard Optimus Prime.",
+      "page": 13
+    },
+    {
+      "id": "s1e06-0142",
+      "speaker": "HUFFER",
+      "en": "Roll for it! Can you get a fix on the enemy's location, Hound?",
+      "page": 13
+    },
+    {
+      "id": "s1e06-0143",
+      "speaker": "HOUND",
+      "en": "Radarscope detects Decepticons in close proximity, Huffer.",
+      "page": 14
+    },
+    {
+      "id": "s1e06-0144",
+      "speaker": "SPIKE",
+      "en": "Forget the radar. Here they come! Alright, guys. Let 'em have it.",
+      "page": 14
+    },
+    {
+      "id": "s1e06-0145",
+      "speaker": "MEGATRON",
+      "en": "Take no prisoners!",
+      "page": 14
+    },
+    {
+      "id": "s1e06-0146",
+      "speaker": "REFLECTOR",
+      "en": "You can't hit all of us at once, Earth germ.",
+      "page": 14
+    },
+    {
+      "id": "s1e06-0147",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage, eject.",
+      "page": 14
+    },
+    {
+      "id": "s1e06-0148",
+      "speaker": "SPIKE",
+      "en": "Ravage, bad kitty. Help!",
+      "page": 14
+    },
+    {
+      "id": "s1e06-0149",
+      "speaker": "RUMBLE",
+      "en": "So, you want to rumble with Rumble, eh?",
+      "page": 14
+    },
+    {
+      "id": "s1e06-0150",
+      "speaker": "STARSCREAM",
+      "en": "We're expending too much energy. We must conserve.",
+      "page": 14
+    },
+    {
+      "id": "s1e06-0151",
+      "speaker": "MEGATRON",
+      "en": "Then I will end this right now.",
+      "page": 14
+    },
+    {
+      "id": "s1e06-0152",
+      "speaker": "SPIKE",
+      "en": "Chip, did you get the cosmotron.",
+      "page": 14
+    },
+    {
+      "id": "s1e06-0153",
+      "speaker": "CHIP CHASE",
+      "en": "Yeah, I just hope its not too late.",
+      "page": 14,
+      "sourceSpeaker": "CHIP"
+    },
+    {
+      "id": "s1e06-0154",
+      "speaker": "IRONHIDE",
+      "en": "There's still time for us to see some action.",
+      "page": 14
+    },
+    {
+      "id": "s1e06-0155",
+      "speaker": "STARSCREAM",
+      "en": "But not for long.",
+      "page": 14
+    },
+    {
+      "id": "s1e06-0156",
+      "speaker": "RATCHET",
+      "en": "Where's the gizmo?",
+      "page": 14
+    },
+    {
+      "id": "s1e06-0157",
+      "speaker": "MEGATRON",
+      "en": "Ha ha! We are victorious. Is there anyone in the universe who will challenge the might of Megatron?",
+      "page": 14
+    },
+    {
+      "id": "s1e06-0158",
+      "speaker": "OPTIMUS PRIME",
+      "en": "There is one, Megatron. I, Optimus Prime challenge you.",
+      "page": 15,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e06-0159",
+      "speaker": "TRAILBREAKER",
+      "en": "Optimus Prime? He lives?",
+      "page": 15
+    },
+    {
+      "id": "s1e06-0160",
+      "speaker": "HOUND",
+      "en": "Our leader is back.",
+      "page": 15
+    },
+    {
+      "id": "s1e06-0161",
+      "speaker": "STARSCREAM",
+      "en": "He accepted your challenge, leader. The battle code requires you to engage him in combat. Alone.",
+      "page": 15
+    },
+    {
+      "id": "s1e06-0162",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then its just the two of us, Megatron.",
+      "page": 15,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e06-0163",
+      "speaker": "MEGATRON",
+      "en": "I used too much power against the Autobots. I need assistance.",
+      "page": 15
+    },
+    {
+      "id": "s1e06-0164",
+      "speaker": "STARSCREAM",
+      "en": "How unfortunate. If you cannot fight your opponent yourself, you are not fit to be our leader. I am the only suitable leader anyway.",
+      "page": 15
+    },
+    {
+      "id": "s1e06-0165",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Megatron, do you yield?",
+      "page": 15,
+      "sourceSpeaker": "PRIME"
+    },
+    {
+      "id": "s1e06-0166",
+      "speaker": "MEGATRON",
+      "en": "Yield, for now. Only for now.",
+      "page": 15
+    },
+    {
+      "id": "s1e06-0167",
+      "speaker": "STARSCREAM",
+      "en": "Retreat. And take our leader back for repairs.",
+      "page": 15
+    },
+    {
+      "id": "s1e06-0168",
+      "speaker": "SPARKPLUG",
+      "en": "I guess that takes care of the Decepticons.",
+      "page": 15
+    },
+    {
+      "id": "s1e06-0169",
+      "speaker": "SPIKE",
+      "en": "Uh-uh. They'll be back. I just know it. They'll be back.",
+      "page": 15
+    }
+  ],
+  "contentReview": {
+    "progressMigrations": [
+      {
+        "tag": "s1e06-dialogue-splits-v1",
+        "mappings": [
+          {
+            "from": "s1e06-0029",
+            "to": "s1e06-0170",
+            "copy": true
+          },
+          {
+            "from": "s1e06-0090",
+            "to": "s1e06-0171",
+            "copy": true
+          },
+          {
+            "from": "s1e06-0094",
+            "to": "s1e06-0172",
+            "copy": true
+          }
+        ]
+      }
+    ],
+    "date": "2026-12-10",
+    "version": 1,
+    "status": "partial",
+    "scope": "Targeted PDF-page checks; corrected verified merged turns, speaker labels, and selected translations. Full episode review remains pending."
+  }
+}
