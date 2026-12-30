@@ -236,6 +236,15 @@
       "lines": 140,
       "pages": 25,
       "file": "data/episodes/s2e28.json"
+    },
+    {
+      "id": "s2e29",
+      "number": 29,
+      "season": 2,
+      "title": "The Insecticon Syndrome",
+      "lines": 169,
+      "pages": 19,
+      "file": "data/episodes/s2e29.json"
     }
   ]
 }

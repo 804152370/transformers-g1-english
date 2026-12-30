@@ -1,0 +1,1038 @@
+{
+  "id": "s2e29",
+  "number": 29,
+  "season": 2,
+  "title": "The Insecticon Syndrome",
+  "lines": 169,
+  "pages": 19,
+  "file": "data/episodes/s2e29.json",
+  "source": "29 The Insecticon Syndrome - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "29 The Insecticon Syndrome - Dialogue script.pdf",
+      "bytes": 1092793,
+      "sha256": "00195629f91adf32b286a417b2215a4c60b3d46ba9b9ab771186243904956a96",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference"
+  },
+  "dialogue": [
+    {
+      "id": "s2e29-0001",
+      "speaker": "HOUND",
+      "en": "What's wrong, Bumblebee? The road too rough for you?",
+      "page": 1
+    },
+    {
+      "id": "s2e29-0002",
+      "speaker": "BUMBLEBEE",
+      "en": "No way... smooth as selenium steel Ouf! When I get back I'm having Ratchet convert me to four-wheel drive.",
+      "page": 1
+    },
+    {
+      "id": "s2e29-0003",
+      "speaker": "JEFF",
+      "en": "There are the trees I was talking about. Looks like they were chewed up.",
+      "page": 1
+    },
+    {
+      "id": "s2e29-0004",
+      "speaker": "BEACHCOMBER",
+      "en": "They were, and I'm not talking termites. I am talking big creatures... real big!",
+      "page": 1
+    },
+    {
+      "id": "s2e29-0005",
+      "speaker": "JEFF",
+      "en": "But that's ridiculous. What kind of animals can devour trees this size?",
+      "page": 1
+    },
+    {
+      "id": "s2e29-0006",
+      "speaker": "BEACHCOMBER",
+      "en": "Not \"animals\"... insecticons!",
+      "page": 1
+    },
+    {
+      "id": "s2e29-0007",
+      "speaker": "KICKBACK",
+      "en": "Hey! What's that noise?",
+      "page": 1
+    },
+    {
+      "id": "s2e29-0008",
+      "speaker": "SHRAPNEL",
+      "en": "Don't scram your ram, Kickback... it's just Bombshell's stomach rumbling! Rumbling!",
+      "page": 2
+    },
+    {
+      "id": "s2e29-0009",
+      "speaker": "BOMBSHELL",
+      "en": "Yeah, that's the problem with pines. You eat a forest of 'em and an hour later you're out of energy again. Hey, snack time anyone?",
+      "page": 2
+    },
+    {
+      "id": "s2e29-0010",
+      "speaker": "SHRAPNEL",
+      "en": "Sure! Let's try the redwoods for a change. Change. They look delicious! Delicious.",
+      "page": 2
+    },
+    {
+      "id": "s2e29-0011",
+      "speaker": "JEFF",
+      "en": "Gigantic robot insects that eat trees? You've got to be kidding!",
+      "page": 2
+    },
+    {
+      "id": "s2e29-0012",
+      "speaker": "MIKE",
+      "en": "Impossible! I'm not seeing this! It must be a figment of my imagination! Jeff? This is Mike. Meet me at the redwood slope right away!",
+      "page": 2
+    },
+    {
+      "id": "s2e29-0013",
+      "speaker": "JEFF",
+      "en": "Okay. What's...",
+      "page": 2
+    },
+    {
+      "id": "s2e29-0014",
+      "speaker": "MIKE",
+      "en": "Some giant figments are eating the trees...",
+      "page": 2
+    },
+    {
+      "id": "s2e29-0015",
+      "speaker": "JEFF",
+      "en": "Giant figments...",
+      "page": 3
+    },
+    {
+      "id": "s2e29-0016",
+      "speaker": "BEACHCOMBER",
+      "en": "Don't let it get to you, ranger. Insecticons probably think humans are figments, too. Let's go!",
+      "page": 3
+    },
+    {
+      "id": "s2e29-0017",
+      "speaker": "MEGATRON",
+      "en": "Keep searching for our Insecticon allies",
+      "page": 3
+    },
+    {
+      "id": "s2e29-0018",
+      "speaker": "STARSCREAM",
+      "en": "Allies? Humph. I don't trust them!",
+      "page": 3
+    },
+    {
+      "id": "s2e29-0019",
+      "speaker": "MEGATRON",
+      "en": "Nor do I... once they've served their purpose, I shall exterminate them!",
+      "page": 3
+    },
+    {
+      "id": "s2e29-0020",
+      "speaker": "SOUNDWAVE",
+      "en": "Autobots approaching, Megatron. Insecticons located!",
+      "page": 3
+    },
+    {
+      "id": "s2e29-0021",
+      "speaker": "MEGATRON",
+      "en": "Ah, we can observe our six-legged allies in action!",
+      "page": 3
+    },
+    {
+      "id": "s2e29-0022",
+      "speaker": "MIKE",
+      "en": "Hah! I don't see anything. Guess I was just imagining things. Yiiiiill!",
+      "page": 3
+    },
+    {
+      "id": "s2e29-0023",
+      "speaker": "BOMBSHELL",
+      "en": "Cheeese... Human drivers!",
+      "page": 3
+    },
+    {
+      "id": "s2e29-0024",
+      "speaker": "SHRAPNEL",
+      "en": "Now, how about these redwoods? Tasty, huh? Full of electrons! Electrons!",
+      "page": 4
+    },
+    {
+      "id": "s2e29-0025",
+      "speaker": "MIKE",
+      "en": "Back! There are monsters in there!",
+      "page": 4
+    },
+    {
+      "id": "s2e29-0026",
+      "speaker": "HOUND",
+      "en": "And, one of 'em got a grenade launcher... scatter!",
+      "page": 4
+    },
+    {
+      "id": "s2e29-0027",
+      "speaker": "BOMBSHELL",
+      "en": "Great shot, Shrapnel! A good meal always puts me in the mood for mayhem!",
+      "page": 4
+    },
+    {
+      "id": "s2e29-0028",
+      "speaker": "BEACHCOMBER",
+      "en": "This way!",
+      "page": 4
+    },
+    {
+      "id": "s2e29-0029",
+      "speaker": "KICKBACK",
+      "en": "They're getting away, away!",
+      "page": 4
+    },
+    {
+      "id": "s2e29-0030",
+      "speaker": "BUMBLEBEE",
+      "en": "Faster!",
+      "page": 4
+    },
+    {
+      "id": "s2e29-0031",
+      "speaker": "SPIKE",
+      "en": "Bumblebee... look out! It's a dead end!",
+      "page": 4
+    },
+    {
+      "id": "s2e29-0032",
+      "speaker": "SHRAPNEL",
+      "en": "We did it! Our enemies are falling to their doom! Doom! Insecticons always triumph! Triumph!",
+      "page": 4
+    },
+    {
+      "id": "s2e29-0033",
+      "speaker": "BOMBSHELL",
+      "en": "I'm hungry!",
+      "page": 4
+    },
+    {
+      "id": "s2e29-0034",
+      "speaker": "MEGATRON",
+      "en": "The Insecticons have done well.",
+      "page": 5
+    },
+    {
+      "id": "s2e29-0035",
+      "speaker": "STARSCREAM",
+      "en": "Yes, perhaps they should lead us!",
+      "page": 5
+    },
+    {
+      "id": "s2e29-0036",
+      "speaker": "MEGATRON",
+      "en": "You test my patience, Starscream!",
+      "page": 5
+    },
+    {
+      "id": "s2e29-0037",
+      "speaker": "BOMBSHELL",
+      "en": "Why, if it isn't Megatron and his merry mechanical men!",
+      "page": 5
+    },
+    {
+      "id": "s2e29-0038",
+      "speaker": "STARSCREAM",
+      "en": "Why, you rust-encrusted cockroach, I'll—",
+      "page": 5
+    },
+    {
+      "id": "s2e29-0039",
+      "speaker": "MEGATRON",
+      "en": "No! Starscream! We've come to talk business, not trade insults.",
+      "page": 5
+    },
+    {
+      "id": "s2e29-0040",
+      "speaker": "BUMBLEBEE",
+      "en": "You can turn off your hologram projector now!",
+      "page": 5
+    },
+    {
+      "id": "s2e29-0041",
+      "speaker": "HOUND",
+      "en": "Whew! Sure glad it isn't really us down there!",
+      "page": 5
+    },
+    {
+      "id": "s2e29-0042",
+      "speaker": "JEFF",
+      "en": "Where'd Spike and Bumblebee go?",
+      "page": 5
+    },
+    {
+      "id": "s2e29-0043",
+      "speaker": "MEGATRON",
+      "en": "Insecticon, I will treat you to a feast of energy that will gorge your circuits.",
+      "page": 5
+    },
+    {
+      "id": "s2e29-0044",
+      "speaker": "BOMBSHELL",
+      "en": "Where? When?",
+      "page": 6
+    },
+    {
+      "id": "s2e29-0045",
+      "speaker": "MEGATRON",
+      "en": "At the Nova Power Plant. And after your meal, you will be powerful enough to carry out a small task for me.",
+      "page": 6
+    },
+    {
+      "id": "s2e29-0046",
+      "speaker": "SHRAPNEL",
+      "en": "What task? Task?",
+      "page": 6
+    },
+    {
+      "id": "s2e29-0047",
+      "speaker": "BOMBSHELL",
+      "en": "Who cares -if there's energy in it!",
+      "page": 6
+    },
+    {
+      "id": "s2e29-0048",
+      "speaker": "MEGATRON",
+      "en": "You will help me seize the defense computer at Iron Mountain!",
+      "page": 6
+    },
+    {
+      "id": "s2e29-0049",
+      "speaker": "SPIKE",
+      "en": "We better radio Prime!",
+      "page": 6
+    },
+    {
+      "id": "s2e29-0050",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Attention Autobots! The facts are clear. If the Insecticons make lunch of the Nova Power Plant.",
+      "page": 6
+    },
+    {
+      "id": "s2e29-0051",
+      "speaker": "IRONHIDE",
+      "en": "They'll get strong enough to have us for breakfast!",
+      "page": 6
+    },
+    {
+      "id": "s2e29-0052",
+      "speaker": "JAZZ",
+      "en": "Ya, over easy and sunny side up!",
+      "page": 6
+    },
+    {
+      "id": "s2e29-0053",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots, transform! Roll out!",
+      "page": 6
+    },
+    {
+      "id": "s2e29-0054",
+      "speaker": "SHRAPNEL",
+      "en": "Your choice of appetizers is impeccable, Megatron... That Nova Power Plant is a fit tidbit for a ravenous Insecticon!",
+      "page": 7
+    },
+    {
+      "id": "s2e29-0055",
+      "speaker": "GUARD #1",
+      "en": "Look! Decepticons! We're under attack!",
+      "page": 7
+    },
+    {
+      "id": "s2e29-0056",
+      "speaker": "MEGATRON",
+      "en": "Starscream, Skywarp, Thundercracker... dispense with those primitive devices. Soundwave and I will decimate Optimus Prime!",
+      "page": 7
+    },
+    {
+      "id": "s2e29-0057",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Okay, Autobots! Let 'em have it!",
+      "page": 7
+    },
+    {
+      "id": "s2e29-0058",
+      "speaker": "INFERNO",
+      "en": "Oh boy! A robotoid turkey shoot!",
+      "page": 7
+    },
+    {
+      "id": "s2e29-0059",
+      "speaker": "JAZZ",
+      "en": "Outta sight, Inferno! You burned the little buzzard's caboose!",
+      "page": 7
+    },
+    {
+      "id": "s2e29-0060",
+      "speaker": "INFERNO",
+      "en": "The choppers are in trouble!",
+      "page": 7
+    },
+    {
+      "id": "s2e29-0061",
+      "speaker": "JAZZ",
+      "en": "Then what're we waitin' on? You better stop savin' us, Inferno. We're starting to foam at the mouth!",
+      "page": 7
+    },
+    {
+      "id": "s2e29-0062",
+      "speaker": "KICKBACK",
+      "en": "Watching them fight is making me hungry.",
+      "page": 8
+    },
+    {
+      "id": "s2e29-0063",
+      "speaker": "BOMBSHELL",
+      "en": "Then let's grab the grub. Aah... that divine aroma.",
+      "page": 8
+    },
+    {
+      "id": "s2e29-0064",
+      "speaker": "SHRAPNEL",
+      "en": "Aaah... the tantalizing smell of power! Power!!!!",
+      "page": 8
+    },
+    {
+      "id": "s2e29-0065",
+      "speaker": "TECHNICIANS",
+      "en": "Let's get outta here!",
+      "page": 8
+    },
+    {
+      "id": "s2e29-0066",
+      "speaker": "BOMBSHELL",
+      "en": "A little heavy on the neutrons!",
+      "page": 8
+    },
+    {
+      "id": "s2e29-0067",
+      "speaker": "KICKBACK",
+      "en": "Yeah! But the protons are making me, making me grow!",
+      "page": 8
+    },
+    {
+      "id": "s2e29-0068",
+      "speaker": "SHRAPNEL",
+      "en": "Then eat more and we'll show Megatron who's really in control! Control!",
+      "page": 8
+    },
+    {
+      "id": "s2e29-0069",
+      "speaker": "SOUNDWAVE",
+      "en": "The Insecticons plot treason!",
+      "page": 8
+    },
+    {
+      "id": "s2e29-0070",
+      "speaker": "BOMBSHELL",
+      "en": "Aha! A spy!",
+      "page": 8
+    },
+    {
+      "id": "s2e29-0071",
+      "speaker": "KICKBACK",
+      "en": "In that case, let's make him our spy!",
+      "page": 8
+    },
+    {
+      "id": "s2e29-0072",
+      "speaker": "SHRAPNEL",
+      "en": "An excellent idea! Implant the cerebro shell!",
+      "page": 8
+    },
+    {
+      "id": "s2e29-0073",
+      "speaker": "SOUNDWAVE",
+      "en": "I am yours to command, Insecticon master",
+      "page": 9
+    },
+    {
+      "id": "s2e29-0074",
+      "speaker": "SPIKE",
+      "en": "Optimus, we got here as fast as we could.",
+      "page": 9
+    },
+    {
+      "id": "s2e29-0075",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hit the dirt!",
+      "page": 9
+    },
+    {
+      "id": "s2e29-0076",
+      "speaker": "SPIKE",
+      "en": "Did you stop the Insecticons?",
+      "page": 9
+    },
+    {
+      "id": "s2e29-0077",
+      "speaker": "OPTIMUS PRIME",
+      "en": "No such luck... it's up to Wheeljack and Ironhide now. I just hope they're not too late!",
+      "page": 9
+    },
+    {
+      "id": "s2e29-0078",
+      "speaker": "IRONHIDE",
+      "en": "See anything, Wheeljack?",
+      "page": 9
+    },
+    {
+      "id": "s2e29-0079",
+      "speaker": "WHEELJACK",
+      "en": "It's what I don't see that worries me! Uh oh!",
+      "page": 9
+    },
+    {
+      "id": "s2e29-0080",
+      "speaker": "BOMBSHELL",
+      "en": "Look, Shrapnel, visitors!",
+      "page": 9
+    },
+    {
+      "id": "s2e29-0081",
+      "speaker": "SHRAPNEL",
+      "en": "Transform and destroy! Destroy!",
+      "page": 9
+    },
+    {
+      "id": "s2e29-0082",
+      "speaker": "IRONHIDE",
+      "en": "Yeowl!",
+      "page": 9
+    },
+    {
+      "id": "s2e29-0083",
+      "speaker": "WHEELJACK",
+      "en": "Whoaaa",
+      "page": 10
+    },
+    {
+      "id": "s2e29-0084",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Inferno, Jazz, Beachcomber, Hound, come with me! Bumblebee, Spike cover us!!",
+      "page": 10
+    },
+    {
+      "id": "s2e29-0085",
+      "speaker": "JAZZ",
+      "en": "Give me your hand, Wheeljack!",
+      "page": 10
+    },
+    {
+      "id": "s2e29-0086",
+      "speaker": "INFERNO",
+      "en": "All right, buddy, we'll get you out of here!",
+      "page": 10
+    },
+    {
+      "id": "s2e29-0087",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Okay, guys, load 'em in!",
+      "page": 10
+    },
+    {
+      "id": "s2e29-0088",
+      "speaker": "JAZZ",
+      "en": "All set, Prime!",
+      "page": 10
+    },
+    {
+      "id": "s2e29-0089",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then let's go!",
+      "page": 10
+    },
+    {
+      "id": "s2e29-0090",
+      "speaker": "STARSCREAM",
+      "en": "Ha! The Autobots are retreating!",
+      "page": 10
+    },
+    {
+      "id": "s2e29-0091",
+      "speaker": "BUMBLEBEE",
+      "en": "I hate fighting in reverse!",
+      "page": 10
+    },
+    {
+      "id": "s2e29-0092",
+      "speaker": "MEGATRON",
+      "en": "A great victory.",
+      "page": 10
+    },
+    {
+      "id": "s2e29-0093",
+      "speaker": "STARSCREAM",
+      "en": "Power has made the Insecticons obnoxious!",
+      "page": 11
+    },
+    {
+      "id": "s2e29-0094",
+      "speaker": "MEGATRON",
+      "en": "And invincible.",
+      "page": 11
+    },
+    {
+      "id": "s2e29-0095",
+      "speaker": "STARSCREAM",
+      "en": "Which will enable us to capture the defense computer at Iron Mountain.",
+      "page": 11
+    },
+    {
+      "id": "s2e29-0096",
+      "speaker": "MEGATRON",
+      "en": "And then I will hold this world in the palm of my hand!",
+      "page": 11
+    },
+    {
+      "id": "s2e29-0097",
+      "speaker": "SPIKE",
+      "en": "Optimus! According to this, the Nova Power Core is incompatible with their trilithium stomachs.",
+      "page": 11
+    },
+    {
+      "id": "s2e29-0098",
+      "speaker": "JAZZ",
+      "en": "Hey what?! You mean they're gonna get electro-chemical indigestion?",
+      "page": 11
+    },
+    {
+      "id": "s2e29-0099",
+      "speaker": "SPIKE",
+      "en": "Worse... It's gonna blow them to smithereens if we don't find an antidote.",
+      "page": 11
+    },
+    {
+      "id": "s2e29-0100",
+      "speaker": "GUARD",
+      "en": "Command control alert! Defense perimeter has been breached.",
+      "page": 11
+    },
+    {
+      "id": "s2e29-0101",
+      "speaker": "MEGATRON",
+      "en": "Soundwave, when you have assimilated all data in the master defense computer, we'll terminate our alliance with those insufferable Insecticons!",
+      "page": 12
+    },
+    {
+      "id": "s2e29-0102",
+      "speaker": "DEFENSE POST",
+      "en": "Optimus Prime! Help!",
+      "page": 12
+    },
+    {
+      "id": "s2e29-0103",
+      "speaker": "TELETRAAN-I",
+      "en": "Iron Mountain is under attack!",
+      "page": 12
+    },
+    {
+      "id": "s2e29-0104",
+      "speaker": "JAZZ",
+      "en": "The Insecticons are flying time bombs, Prime!",
+      "page": 12
+    },
+    {
+      "id": "s2e29-0105",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Yes, if they explode inside Iron Mountain...",
+      "page": 12
+    },
+    {
+      "id": "s2e29-0106",
+      "speaker": "SPIKE",
+      "en": "They'll blow it sky high!",
+      "page": 12
+    },
+    {
+      "id": "s2e29-0107",
+      "speaker": "MEGATRON",
+      "en": "Give up, humans!",
+      "page": 12
+    },
+    {
+      "id": "s2e29-0108",
+      "speaker": "MILITARY GUARD",
+      "en": "Lower the shields! Activate the master defense sequence.",
+      "page": 12
+    },
+    {
+      "id": "s2e29-0109",
+      "speaker": "SHRAPNEL",
+      "en": "What's the matter, Megatron? Weakling humans too tough for you? For you?",
+      "page": 12
+    },
+    {
+      "id": "s2e29-0110",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ratchet! Wheeljack! We're gonna need that antidote fast",
+      "page": 13
+    },
+    {
+      "id": "s2e29-0111",
+      "speaker": "WHEELJACK",
+      "en": "Doin' our best, Optimus! We don't want the Insecticons to blow up in your face plates any more than you do!",
+      "page": 13
+    },
+    {
+      "id": "s2e29-0112",
+      "speaker": "BOMBSHELL",
+      "en": "That Nova Power Core's givin' me heartburn --that is, if I have a heart!",
+      "page": 13
+    },
+    {
+      "id": "s2e29-0113",
+      "speaker": "MEGATRON",
+      "en": "If you have a brain, you'll realize we've a battle to fight!",
+      "page": 13
+    },
+    {
+      "id": "s2e29-0114",
+      "speaker": "COMPUTER OPERATOR",
+      "en": "Oh, no! The defense computer's lost control of the lasers!",
+      "page": 13
+    },
+    {
+      "id": "s2e29-0115",
+      "speaker": "SHRAPNEL",
+      "en": "Why waste our power when we can use the human's power against them!",
+      "page": 13
+    },
+    {
+      "id": "s2e29-0116",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Now, Autobots... transform and attack!",
+      "page": 13
+    },
+    {
+      "id": "s2e29-0117",
+      "speaker": "MEGATRON",
+      "en": "Insecticons, you keep the Autobots busy while we steal the secrets of the defense computer!",
+      "page": 14
+    },
+    {
+      "id": "s2e29-0118",
+      "speaker": "SHRAPNEL",
+      "en": "With pleasure!! Pleasure!",
+      "page": 14
+    },
+    {
+      "id": "s2e29-0119",
+      "speaker": "SPIKE",
+      "en": "Guys, you all right?",
+      "page": 14
+    },
+    {
+      "id": "s2e29-0120",
+      "speaker": "HOUND",
+      "en": "Just great... if you don't mind two tons of Inferno sitting on your head plates.",
+      "page": 14
+    },
+    {
+      "id": "s2e29-0121",
+      "speaker": "INFERNO",
+      "en": "Look, you get ten tons of boulders off my shoulder struts and I'll get off your noggin.",
+      "page": 14
+    },
+    {
+      "id": "s2e29-0122",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hold still we'll be out of here fast enough!",
+      "page": 14
+    },
+    {
+      "id": "s2e29-0123",
+      "speaker": "SPIKE",
+      "en": "I hope so!",
+      "page": 14
+    },
+    {
+      "id": "s2e29-0124",
+      "speaker": "MEGATRON",
+      "en": "Good, now that Soundwave's cracked the computer code, it's time we cracked some Insecticon body shells! Hear me, Decepticons! Soundwave has gathered the data he came for which means the Insecticons are no longer any use to us. Destroy them!",
+      "page": 14
+    },
+    {
+      "id": "s2e29-0125",
+      "speaker": "BOMBSHELL",
+      "en": "I think your dear Decepticons would rather follow my commands!",
+      "page": 15
+    },
+    {
+      "id": "s2e29-0126",
+      "speaker": "STARSCREAM",
+      "en": "He must have bugged our forces with cerebro-shells!",
+      "page": 15
+    },
+    {
+      "id": "s2e29-0127",
+      "speaker": "BOMBSHELL",
+      "en": "Yeah, like this!",
+      "page": 15
+    },
+    {
+      "id": "s2e29-0128",
+      "speaker": "MEGATRON",
+      "en": "No one gets into my cranial chamber!",
+      "page": 15
+    },
+    {
+      "id": "s2e29-0129",
+      "speaker": "BOMBSHELL",
+      "en": "Oww! My cerebro-shell! precious shell!",
+      "page": 15
+    },
+    {
+      "id": "s2e29-0130",
+      "speaker": "MEGATRON",
+      "en": "And now I'm going to stomp you!!",
+      "page": 15
+    },
+    {
+      "id": "s2e29-0131",
+      "speaker": "OPTIMUS PRIME",
+      "en": "No, Megatron. Get away from them!",
+      "page": 15
+    },
+    {
+      "id": "s2e29-0132",
+      "speaker": "SHRAPNEL",
+      "en": "What a treat! Even the Autobots fight to save us! Into Iron Mountain. We'll help ourselves to the data Soundwave took from the computer, computer.",
+      "page": 15
+    },
+    {
+      "id": "s2e29-0133",
+      "speaker": "BOMBSHELL",
+      "en": "Slaves! Blast away!",
+      "page": 15
+    },
+    {
+      "id": "s2e29-0134",
+      "speaker": "SLAVES",
+      "en": "Yes, Master Insecticon.",
+      "page": 16
+    },
+    {
+      "id": "s2e29-0135",
+      "speaker": "MEGATRON",
+      "en": "Prime, why did you stop me from destroying those six-leg disabilities?",
+      "page": 16
+    },
+    {
+      "id": "s2e29-0136",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Your fusion cannon would have detonated the Nova Power \"lunch\" inside the Insecticons and destroyed us as well.",
+      "page": 16
+    },
+    {
+      "id": "s2e29-0137",
+      "speaker": "MEGATRON",
+      "en": "Fools! You've flip-flopped your circuits!",
+      "page": 16
+    },
+    {
+      "id": "s2e29-0138",
+      "speaker": "RATCHET",
+      "en": "Here, Prime --the antidote.",
+      "page": 16
+    },
+    {
+      "id": "s2e29-0139",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Well, Megatron, are you with us or not?",
+      "page": 16
+    },
+    {
+      "id": "s2e29-0140",
+      "speaker": "MEGATRON",
+      "en": "Anything to destroy those revolting robotic roaches!",
+      "page": 16
+    },
+    {
+      "id": "s2e29-0141",
+      "speaker": "SOUNDWAVE",
+      "en": "The data transfer is nearly complete.",
+      "page": 16
+    },
+    {
+      "id": "s2e29-0142",
+      "speaker": "SHRAPNEL",
+      "en": "And when it is, we'll be able to \"bite\" into the energy reserves of the world. World.",
+      "page": 16
+    },
+    {
+      "id": "s2e29-0143",
+      "speaker": "MEGATRON",
+      "en": "A bold concept, Insecta-clowns! But your game's over!",
+      "page": 17
+    },
+    {
+      "id": "s2e29-0144",
+      "speaker": "SPIKE",
+      "en": "No! He'll set off the nova-power explosion!",
+      "page": 17
+    },
+    {
+      "id": "s2e29-0145",
+      "speaker": "BOMBSHELL",
+      "en": "Owww! My stomach! It hurts!",
+      "page": 17
+    },
+    {
+      "id": "s2e29-0146",
+      "speaker": "SHRAPNEL",
+      "en": "Mine too! But there's no time for bellyaching! Aching!",
+      "page": 17
+    },
+    {
+      "id": "s2e29-0147",
+      "speaker": "SPIKE",
+      "en": "Optimus! Thirty seconds and the Insecticons go off!",
+      "page": 17
+    },
+    {
+      "id": "s2e29-0148",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Megatron... you've gotta transform!",
+      "page": 17
+    },
+    {
+      "id": "s2e29-0149",
+      "speaker": "BOMBSHELL",
+      "en": "I'll transform you all... to molecules of melted metal!",
+      "page": 17
+    },
+    {
+      "id": "s2e29-0150",
+      "speaker": "BOMBSHELL",
+      "en": "I'm shrinking!",
+      "page": 17
+    },
+    {
+      "id": "s2e29-0151",
+      "speaker": "KICKBACK",
+      "en": "Let's get outta here with Soundwave!",
+      "page": 17
+    },
+    {
+      "id": "s2e29-0152",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Not a chance, Kickback!",
+      "page": 17
+    },
+    {
+      "id": "s2e29-0153",
+      "speaker": "HOUND",
+      "en": "Uuooff!!",
+      "page": 18
+    },
+    {
+      "id": "s2e29-0154",
+      "speaker": "SPIKE",
+      "en": "No! Shrapnel! In 10 seconds the Nova Power Core you ate is going to explode!",
+      "page": 18
+    },
+    {
+      "id": "s2e29-0155",
+      "speaker": "SHRAPNEL",
+      "en": "Something's gonna explode? But it's not gonna be yours truly! Now you'll learn what happens to those who stand in the way of Insecticons. You first, Prime.",
+      "page": 18
+    },
+    {
+      "id": "s2e29-0156",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Oof!",
+      "page": 18
+    },
+    {
+      "id": "s2e29-0157",
+      "speaker": "SPIKE",
+      "en": "Optimus, no!",
+      "page": 18
+    },
+    {
+      "id": "s2e29-0158",
+      "speaker": "JAZZ",
+      "en": "Get away, Spike! He's gonna blow!",
+      "page": 18
+    },
+    {
+      "id": "s2e29-0159",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Spike!",
+      "page": 18
+    },
+    {
+      "id": "s2e29-0160",
+      "speaker": "SOUNDWAVE",
+      "en": "No... my memory circuits! All erased!",
+      "page": 18
+    },
+    {
+      "id": "s2e29-0161",
+      "speaker": "BOMBSHELL",
+      "en": "Ugh! I've lost my hold on the Decepticons!",
+      "page": 19
+    },
+    {
+      "id": "s2e29-0162",
+      "speaker": "SPIKE",
+      "en": "The antidote worked... I think.",
+      "page": 19
+    },
+    {
+      "id": "s2e29-0163",
+      "speaker": "MEGATRON",
+      "en": "But not for Shrapnel! I'm only sorry I didn't squash the stupid bug myself!",
+      "page": 19
+    },
+    {
+      "id": "s2e29-0164",
+      "speaker": "BOMBSHELL",
+      "en": "We're not that easy to squash, Megatron! We Insecticons know how to get it together!",
+      "page": 19
+    },
+    {
+      "id": "s2e29-0165",
+      "speaker": "STARSCREAM",
+      "en": "What's going on? What happened?",
+      "page": 19
+    },
+    {
+      "id": "s2e29-0166",
+      "speaker": "KICKBACK",
+      "en": "Megatron'll tell ya, Starskunk...",
+      "page": 19
+    },
+    {
+      "id": "s2e29-0167",
+      "speaker": "MEGATRON",
+      "en": "After the traitors! They defied me! Those pests must not escape!",
+      "page": 19
+    },
+    {
+      "id": "s2e29-0168",
+      "speaker": "SPIKE",
+      "en": "Gee... the Insecticons gave us a lot of trouble, didn't they? But...",
+      "page": 19
+    },
+    {
+      "id": "s2e29-0169",
+      "speaker": "SPIKE / OPTIMUS PRIME / BUMBLEBEE",
+      "en": "They seem to bug Megatron even more!",
+      "page": 19
+    }
+  ]
+}
