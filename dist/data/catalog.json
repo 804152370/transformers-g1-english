@@ -227,6 +227,15 @@
       "lines": 164,
       "pages": 18,
       "file": "data/episodes/s2e27.json"
+    },
+    {
+      "id": "s2e28",
+      "number": 28,
+      "season": 2,
+      "title": "The Core",
+      "lines": 140,
+      "pages": 25,
+      "file": "data/episodes/s2e28.json"
     }
   ]
 }

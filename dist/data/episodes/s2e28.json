@@ -1,0 +1,864 @@
+{
+  "id": "s2e28",
+  "number": 28,
+  "season": 2,
+  "title": "The Core",
+  "lines": 140,
+  "pages": 25,
+  "file": "data/episodes/s2e28.json",
+  "source": "28 The Core - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "28 The Core - Dialogue script.pdf",
+      "bytes": 1121047,
+      "sha256": "afbd3c225ee9459cd6f0b9cff5db3a47f3a30748c7f46d20cc53552df04fa3c4",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference"
+  },
+  "dialogue": [
+    {
+      "id": "s2e28-0001",
+      "speaker": "SCRAPPER",
+      "en": "The rock has fractured... stop the drill before everything explodes!",
+      "page": 1
+    },
+    {
+      "id": "s2e28-0002",
+      "speaker": "HOOK",
+      "en": "Fool! I warned you this site was unstable!",
+      "page": 1
+    },
+    {
+      "id": "s2e28-0003",
+      "speaker": "SCAVENGER",
+      "en": "I was only trying to... Emergency! Emergency! Decepticons... transform! We must seal that crack!",
+      "page": 1
+    },
+    {
+      "id": "s2e28-0004",
+      "speaker": "MIXMASTER",
+      "en": "I'll glue it shut with quick-set silicone! Long Haul, load those chemicals into my mixing drum!",
+      "page": 1
+    },
+    {
+      "id": "s2e28-0005",
+      "speaker": "LONG HAUL",
+      "en": "Load and unload! That's the story of my life, Mixmaster!",
+      "page": 2
+    },
+    {
+      "id": "s2e28-0006",
+      "speaker": "MIXMASTER",
+      "en": "Lucky for us you're on the job... and luckier still that I'm a genius of a chemist! Watch!",
+      "page": 2
+    },
+    {
+      "id": "s2e28-0007",
+      "speaker": "MEGATRON",
+      "en": "Well, it's about time! Scavenger, your sensors should have detected a potential fissure in that rock before drilling began! We could have been blown to oblivion!",
+      "page": 2
+    },
+    {
+      "id": "s2e28-0008",
+      "speaker": "MIXMASTER",
+      "en": "Take Scavenger to the surface and check out his geologic analyzer circuits!",
+      "page": 2
+    },
+    {
+      "id": "s2e28-0009",
+      "speaker": "STARSCREAM",
+      "en": "We were fortunate this time, Megatron. Next time, your wild scheme to tap the earth's core could destroy us all!",
+      "page": 2
+    },
+    {
+      "id": "s2e28-0010",
+      "speaker": "MEGATRON",
+      "en": "But if I succeed, Starscream... and I will... we Decepticons will possess an energy source richer than any in the galaxy. The molten might of this planet itself!",
+      "page": 2
+    },
+    {
+      "id": "s2e28-0011",
+      "speaker": "STARSCREAM",
+      "en": "It's too dangerous! The earth is a sphere like this boulder... and it, too will shatter... eradicating everything including us!",
+      "page": 3
+    },
+    {
+      "id": "s2e28-0012",
+      "speaker": "MEGATRON",
+      "en": "You underestimate me, Starscream. Come. Follow me.",
+      "page": 3
+    },
+    {
+      "id": "s2e28-0013",
+      "speaker": "STARSCREAM",
+      "en": "Sure, right through that solid rock, I suppose.",
+      "page": 3
+    },
+    {
+      "id": "s2e28-0014",
+      "speaker": "MEGATRON",
+      "en": "That's the general idea.",
+      "page": 3
+    },
+    {
+      "id": "s2e28-0015",
+      "speaker": "STARSCREAM",
+      "en": "What?! The rock wall is a hologram! A projected image!",
+      "page": 3
+    },
+    {
+      "id": "s2e28-0016",
+      "speaker": "MEGATRON",
+      "en": "Designed to hide this secret from prying optical sensors. A space bridge to Cybertron! It is our emergency escape route!",
+      "page": 3
+    },
+    {
+      "id": "s2e28-0017",
+      "speaker": "STARSCREAM",
+      "en": "Then if the drill does shatter the earth...",
+      "page": 4
+    },
+    {
+      "id": "s2e28-0018",
+      "speaker": "MEGATRON",
+      "en": "So be it! We will be safe... each and every last one of us!",
+      "page": 4
+    },
+    {
+      "id": "s2e28-0019",
+      "speaker": "GEARS",
+      "en": "Hey, Jazz! What's with the mud massage?",
+      "page": 4
+    },
+    {
+      "id": "s2e28-0020",
+      "speaker": "JAZZ",
+      "en": "Chill out, Gears... It'll do wonders for all the chrome in your complexion!",
+      "page": 4
+    },
+    {
+      "id": "s2e28-0021",
+      "speaker": "SUNSTREAKER",
+      "en": "Hold on... There's supposed to be a river here",
+      "page": 4
+    },
+    {
+      "id": "s2e28-0022",
+      "speaker": "PROWL",
+      "en": "Are you sure about that, Sunstreaker?",
+      "page": 4
+    },
+    {
+      "id": "s2e28-0023",
+      "speaker": "SUNSTREAKER",
+      "en": "I could hardly be mistaken about anything as big and wet as a river! Let's backtrack! There! What did I tell...",
+      "page": 4
+    },
+    {
+      "id": "s2e28-0024",
+      "speaker": "MIRAGE",
+      "en": "It's a river, all right, but it's been diverted into that canyon",
+      "page": 5
+    },
+    {
+      "id": "s2e28-0025",
+      "speaker": "PROWL",
+      "en": "And look who's enjoying the view!",
+      "page": 5
+    },
+    {
+      "id": "s2e28-0026",
+      "speaker": "SUNSTREAKER/JAZZ",
+      "en": "Constructicons!",
+      "page": 5
+    },
+    {
+      "id": "s2e28-0027",
+      "speaker": "MIXMASTER",
+      "en": "Okay, Scavenger, your geologic analyzer circuits are better now than the day you were assembled! Let's transform and return to base!",
+      "page": 5
+    },
+    {
+      "id": "s2e28-0028",
+      "speaker": "SUNSTREAKER",
+      "en": "Okay, Autobots, move out! Transform!",
+      "page": 5
+    },
+    {
+      "id": "s2e28-0029",
+      "speaker": "GEARS",
+      "en": "Hey! Where'd the Constructicons go?",
+      "page": 5
+    },
+    {
+      "id": "s2e28-0030",
+      "speaker": "JAZZ",
+      "en": "To nowhere city!",
+      "page": 5
+    },
+    {
+      "id": "s2e28-0031",
+      "speaker": "SOUNDWAVE",
+      "en": "Attention, Megatron! Aerial reconnaissance report from Laserbeak.",
+      "page": 6
+    },
+    {
+      "id": "s2e28-0032",
+      "speaker": "MIRAGE",
+      "en": "The river's been diverted to that canyon..",
+      "page": 6
+    },
+    {
+      "id": "s2e28-0033",
+      "speaker": "MEGATRON",
+      "en": "Autobots!",
+      "page": 6
+    },
+    {
+      "id": "s2e28-0034",
+      "speaker": "PROWL",
+      "en": "And look who's enjoying the view.",
+      "page": 6
+    },
+    {
+      "id": "s2e28-0035",
+      "speaker": "JAZZ/SUNSTREAKER",
+      "en": "Constructicons!",
+      "page": 6
+    },
+    {
+      "id": "s2e28-0036",
+      "speaker": "MEGATRON",
+      "en": "You iridium-plated idiots! You were spotted by an Autobot patrol! All Constructicons to the surface at once! Those Autobots must be annihilated before they can transmit our location!",
+      "page": 6
+    },
+    {
+      "id": "s2e28-0037",
+      "speaker": "MEGATRON",
+      "en": "Constructicons... transform, and merge into...",
+      "page": 6
+    },
+    {
+      "id": "s2e28-0038",
+      "speaker": "CONSTRUCTICONS",
+      "en": "Devastator!",
+      "page": 7
+    },
+    {
+      "id": "s2e28-0039",
+      "speaker": "MEGATRON",
+      "en": "Superb! Now, go! Attack without mercy!",
+      "page": 7
+    },
+    {
+      "id": "s2e28-0040",
+      "speaker": "PROWL",
+      "en": "Prowl calling headquarters...",
+      "page": 7
+    },
+    {
+      "id": "s2e28-0041",
+      "speaker": "MIRAGE",
+      "en": "I... may splatter when I hit, but the Decepticons will never find my pieces!",
+      "page": 7
+    },
+    {
+      "id": "s2e28-0042",
+      "speaker": "DEVASTATOR",
+      "en": "Squash Autobots like Mechano-Ants!",
+      "page": 7
+    },
+    {
+      "id": "s2e28-0043",
+      "speaker": "STARSCREAM",
+      "en": "Keep drilling! We must reach the earth's core on schedule!",
+      "page": 7
+    },
+    {
+      "id": "s2e28-0044",
+      "speaker": "MIRAGE",
+      "en": "Unbelievable! Got to get word of this to headquarters or bye-bye planet earth!",
+      "page": 8
+    },
+    {
+      "id": "s2e28-0045",
+      "speaker": "MIRAGE",
+      "en": "Catch, hotshot!",
+      "page": 8
+    },
+    {
+      "id": "s2e28-0046",
+      "speaker": "SUNSTREAKER",
+      "en": "Dazzle that big freak with a light show while we demonstrate a little fancy footwork!!",
+      "page": 8
+    },
+    {
+      "id": "s2e28-0047",
+      "speaker": "JAZZ",
+      "en": "Ya, you got it, Sunstreaker!",
+      "page": 8
+    },
+    {
+      "id": "s2e28-0048",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'm afraid Teletraan I confirms our worst fears! The Decepticon drilling operation will shatter the earth! We've got to stop it!",
+      "page": 8
+    },
+    {
+      "id": "s2e28-0049",
+      "speaker": "PROWL",
+      "en": "I hate to say this Optimus, but Devastator tips the odds in Megatron's favor!",
+      "page": 9
+    },
+    {
+      "id": "s2e28-0050",
+      "speaker": "CHIP",
+      "en": "Maybe Wheeljack and I have an answer for that, Optimus Prime.. A dominator disk to override Devastator's circuits!",
+      "page": 9
+    },
+    {
+      "id": "s2e28-0051",
+      "speaker": "WHEELJACK",
+      "en": "And bring him under our control",
+      "page": 9
+    },
+    {
+      "id": "s2e28-0052",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Devastator... under Autobot control?",
+      "page": 9
+    },
+    {
+      "id": "s2e28-0053",
+      "speaker": "CHIP",
+      "en": "Sure! We secretly place one of these on each of the Constructicons! When they all join together...",
+      "page": 9
+    },
+    {
+      "id": "s2e28-0054",
+      "speaker": "WHEELJACK",
+      "en": "Zap! Our Dominator disks'll make Devastator ours!",
+      "page": 9
+    },
+    {
+      "id": "s2e28-0055",
+      "speaker": "CHIP",
+      "en": "Probably... We have!",
+      "page": 10
+    },
+    {
+      "id": "s2e28-0056",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We'll find out tonight, Chip! Assemble a commando raiding party!",
+      "page": 10
+    },
+    {
+      "id": "s2e28-0057",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ok, Ironhide! Freeze the falls!",
+      "page": 10
+    },
+    {
+      "id": "s2e28-0058",
+      "speaker": "SCRAPPER",
+      "en": "The water cooling system for the drill has stopped. Cease drilling and get to the surface! To the surface... fast!",
+      "page": 10
+    },
+    {
+      "id": "s2e28-0059",
+      "speaker": "STARSCREAM",
+      "en": "It's like shooting dynametal ducks in a beryllium barrel... and I mean dead ducks!",
+      "page": 10
+    },
+    {
+      "id": "s2e28-0060",
+      "speaker": "STARSCREAM",
+      "en": "Perfect Vengeance at last!",
+      "page": 11
+    },
+    {
+      "id": "s2e28-0061",
+      "speaker": "MEGATRON",
+      "en": "Let them go!",
+      "page": 11
+    },
+    {
+      "id": "s2e28-0062",
+      "speaker": "STARSCREAM",
+      "en": "What? Traitor",
+      "page": 11
+    },
+    {
+      "id": "s2e28-0063",
+      "speaker": "MEGATRON",
+      "en": "Nonsense! Why destroy a paltry six Autobots when we can eliminate them all! Forever They think they're going to gain control over Devastator, but I have other plans",
+      "page": 11
+    },
+    {
+      "id": "s2e28-0064",
+      "speaker": "STARSCREAM",
+      "en": "Yes? Tell me, please!",
+      "page": 11
+    },
+    {
+      "id": "s2e28-0065",
+      "speaker": "MEGATRON",
+      "en": "In due time, Starscream. Our moment of glory is almost at hand! When the Autobots attack, we shall be ready!",
+      "page": 11
+    },
+    {
+      "id": "s2e28-0066",
+      "speaker": "STARSCREAM",
+      "en": "Some strategy! Can't we do something more clever than to stand here and wait?",
+      "page": 12
+    },
+    {
+      "id": "s2e28-0067",
+      "speaker": "MEGATRON",
+      "en": "Silence... stand by... and... fire!",
+      "page": 12
+    },
+    {
+      "id": "s2e28-0068",
+      "speaker": "MEGATRON",
+      "en": "Now strike their main force! Starscream, Thundercracker, Skywarp... take off! Constructicons... transform! Quickly!",
+      "page": 12
+    },
+    {
+      "id": "s2e28-0069",
+      "speaker": "CHIP",
+      "en": "Here we go, Wheeljack! Good luck!",
+      "page": 12
+    },
+    {
+      "id": "s2e28-0070",
+      "speaker": "WHEELJACK",
+      "en": "My digital units are crossed, Chip!",
+      "page": 12
+    },
+    {
+      "id": "s2e28-0071",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Put me down, Devastator! And attack the Decepticons.",
+      "page": 12
+    },
+    {
+      "id": "s2e28-0072",
+      "speaker": "DEVASTATOR",
+      "en": "Yes, Optimus Prime. I obey!",
+      "page": 12
+    },
+    {
+      "id": "s2e28-0073",
+      "speaker": "STARSCREAM",
+      "en": "Whaaaaaat?",
+      "page": 13
+    },
+    {
+      "id": "s2e28-0074",
+      "speaker": "MEGATRON",
+      "en": "Retreat! Retreat!",
+      "page": 13
+    },
+    {
+      "id": "s2e28-0075",
+      "speaker": "SPIKE",
+      "en": "It works, Wheeljack! We did it! We did it!",
+      "page": 13
+    },
+    {
+      "id": "s2e28-0076",
+      "speaker": "IRONHIDE",
+      "en": "Come on, Chief! Let's finish 'em off!",
+      "page": 13
+    },
+    {
+      "id": "s2e28-0077",
+      "speaker": "OPTIMUS PRIME",
+      "en": "There's no need. They're trapped! And they have no water. So they can't drill. Let's head back for repairs and mop up later.",
+      "page": 13
+    },
+    {
+      "id": "s2e28-0078",
+      "speaker": "STARSCREAM",
+      "en": "Your \"strategy\" eludes me, Megatron. We're prisoners and we've lost our most valuable asset.",
+      "page": 13
+    },
+    {
+      "id": "s2e28-0079",
+      "speaker": "MEGATRON",
+      "en": "We've lost nothing! I allowed the Autobots to believe Devastator was in their power. But with this electronic disruptor, I can nullify their control and bring Devastator back under my command! And... at the moment they least expect it...",
+      "page": 14
+    },
+    {
+      "id": "s2e28-0080",
+      "speaker": "STARSCREAM",
+      "en": "Devastator will turn on them... and destroy them all! Why didn't you tell me?",
+      "page": 14
+    },
+    {
+      "id": "s2e28-0081",
+      "speaker": "MEGATRON",
+      "en": "I wanted you to believe the battle was real. You're such a rotten actor, you couldn't fool a Saturnian simpleton! I've stored enough water to cool the drill for its final thrust to the earth's core. Begin drilling at once!",
+      "page": 14
+    },
+    {
+      "id": "s2e28-0082",
+      "speaker": "STARSCREAM",
+      "en": "I... I still think it's too dangerous!",
+      "page": 14
+    },
+    {
+      "id": "s2e28-0083",
+      "speaker": "MEGATRON",
+      "en": "Simpering coward! I've been right about everything so far... haven't I?",
+      "page": 14
+    },
+    {
+      "id": "s2e28-0084",
+      "speaker": "STARSCREAM",
+      "en": "Y--yes. And I forgot if anything goes wrong, we can always escape through the space bridge... You've thought of everything, Megatron.",
+      "page": 15
+    },
+    {
+      "id": "s2e28-0085",
+      "speaker": "MEGATRON",
+      "en": "I always do!",
+      "page": 15
+    },
+    {
+      "id": "s2e28-0086",
+      "speaker": "WHEELJACK",
+      "en": "He did it! He welded the perimeter of your micro-circuit!",
+      "page": 15
+    },
+    {
+      "id": "s2e28-0087",
+      "speaker": "HOOK",
+      "en": "Of course I did it! I can perform flawlessly to within one five hundred thousandth of a cybertronic mini-inch!",
+      "page": 15
+    },
+    {
+      "id": "s2e28-0088",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The Decepticons have somehow resumed drilling! Let's move out! We've got to stop that drill, now!",
+      "page": 15
+    },
+    {
+      "id": "s2e28-0089",
+      "speaker": "MEGATRON",
+      "en": "There's nothing like watching the enemy through Devastator's eyes, eh, Starscream? Battle stations! The Autobots are in for a memorable catastrophe!",
+      "page": 16
+    },
+    {
+      "id": "s2e28-0090",
+      "speaker": "WHEELJACK",
+      "en": "There's the drill! Destroy it, Devastator!",
+      "page": 16
+    },
+    {
+      "id": "s2e28-0091",
+      "speaker": "MEGATRON",
+      "en": "No, Devastator... you will destroy the Autobots instead!",
+      "page": 16
+    },
+    {
+      "id": "s2e28-0092",
+      "speaker": "DEVASTATOR",
+      "en": "Yes! I am a Decepticon!",
+      "page": 16
+    },
+    {
+      "id": "s2e28-0093",
+      "speaker": "CHIP",
+      "en": "The Dominator disks aren't working! Devastator's free of our control!",
+      "page": 16
+    },
+    {
+      "id": "s2e28-0094",
+      "speaker": "WHEELJACK",
+      "en": "Chip!!",
+      "page": 17
+    },
+    {
+      "id": "s2e28-0095",
+      "speaker": "MEGATRON",
+      "en": "You're finished!!",
+      "page": 17
+    },
+    {
+      "id": "s2e28-0096",
+      "speaker": "MEGATRON",
+      "en": "Now, Devastator! Exterminate the lot of them!",
+      "page": 18
+    },
+    {
+      "id": "s2e28-0097",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Earthquake! The drill's nearing the earth's core!",
+      "page": 18
+    },
+    {
+      "id": "s2e28-0098",
+      "speaker": "WHEELJACK",
+      "en": "Got to get Devastator back under our control... it's our only chance out of here!",
+      "page": 18
+    },
+    {
+      "id": "s2e28-0099",
+      "speaker": "CHIP",
+      "en": "Careful, Wheeljack! If you overload his circuits, it could fry his logic chips!",
+      "page": 18
+    },
+    {
+      "id": "s2e28-0100",
+      "speaker": "DEVASTATOR",
+      "en": "Aaaaaarrrrghhh!",
+      "page": 18
+    },
+    {
+      "id": "s2e28-0101",
+      "speaker": "WHEELJACK",
+      "en": "You were right! He's out of control!",
+      "page": 18
+    },
+    {
+      "id": "s2e28-0102",
+      "speaker": "STARSCREAM",
+      "en": "No! No! Stop! You're one of us!",
+      "page": 19
+    },
+    {
+      "id": "s2e28-0103",
+      "speaker": "MEGATRON",
+      "en": "The drill's gone berserk! Emergency!",
+      "page": 19
+    },
+    {
+      "id": "s2e28-0104",
+      "speaker": "STARSCREAM",
+      "en": "You and your stupid plans! Everything's out of control! Devastator! The drill! Our future!",
+      "page": 19
+    },
+    {
+      "id": "s2e28-0105",
+      "speaker": "MEGATRON",
+      "en": "But I am totally in control! To the space bridge quickly! All Decepticons to the space bridge! No! No!",
+      "page": 19
+    },
+    {
+      "id": "s2e28-0106",
+      "speaker": "STARSCREAM",
+      "en": "The space bridge is ruined! We're doomed, just like this whole worthless planet!",
+      "page": 20
+    },
+    {
+      "id": "s2e28-0107",
+      "speaker": "MEGATRON",
+      "en": "No! Not if we can stop the drill before it penetrates the earth's core!",
+      "page": 20
+    },
+    {
+      "id": "s2e28-0108",
+      "speaker": "WHEELJACK",
+      "en": "Funny... we just came to the same conclusion.",
+      "page": 20
+    },
+    {
+      "id": "s2e28-0109",
+      "speaker": "MEGATRON",
+      "en": "No. Starscream! We're all in this together now! What's your plan, Prime?",
+      "page": 20
+    },
+    {
+      "id": "s2e28-0110",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Here's our dominator disk control box... give Chip and Wheeljack your nullifier and they'll try combining frequencies to bring Devastator back under control.",
+      "page": 20
+    },
+    {
+      "id": "s2e28-0111",
+      "speaker": "MEGATRON",
+      "en": "Yes! Then we'll use him to stop the drill!",
+      "page": 20
+    },
+    {
+      "id": "s2e28-0112",
+      "speaker": "STARSCREAM",
+      "en": "Don't do it! It's a trick! Devastator! Devastator! Help!",
+      "page": 20
+    },
+    {
+      "id": "s2e28-0113",
+      "speaker": "MEGATRON",
+      "en": "I do this only for the benefit of Decepticons only. It grieves me that you may also profit!",
+      "page": 21
+    },
+    {
+      "id": "s2e28-0114",
+      "speaker": "LONG HAUL",
+      "en": "Uh, what hit me?",
+      "page": 21
+    },
+    {
+      "id": "s2e28-0115",
+      "speaker": "BONECRUSHER",
+      "en": "Look, Autobots! Lemme at 'em!",
+      "page": 21
+    },
+    {
+      "id": "s2e28-0116",
+      "speaker": "MEGATRON",
+      "en": "Follow me... you've got work to do! And fast!",
+      "page": 21
+    },
+    {
+      "id": "s2e28-0117",
+      "speaker": "SCAVENGER",
+      "en": "Whoa, am I dizzy! What's with the ground?",
+      "page": 21
+    },
+    {
+      "id": "s2e28-0118",
+      "speaker": "SCRAPPER",
+      "en": "It's moving, Scavenger. We're in the middle of an earthquake that could shatter this world!!",
+      "page": 21
+    },
+    {
+      "id": "s2e28-0119",
+      "speaker": "MIXMASTER",
+      "en": "Terrific, terrific! I love destruction on a grand scale! I love it!",
+      "page": 21
+    },
+    {
+      "id": "s2e28-0120",
+      "speaker": "BONECRUSHER",
+      "en": "Ya, I can't wait to clean it up!",
+      "page": 22
+    },
+    {
+      "id": "s2e28-0121",
+      "speaker": "SCRAPPER",
+      "en": "Stand back everybody. This is my kind of party!",
+      "page": 22
+    },
+    {
+      "id": "s2e28-0122",
+      "speaker": "MIXMASTER",
+      "en": "Scavenger! Long Haul, I'll clear the drill with my acid! Boil, boil, toil and trouble... acid eat and rocks go bubble!",
+      "page": 22
+    },
+    {
+      "id": "s2e28-0123",
+      "speaker": "MEGATRON",
+      "en": "Only two minutes 'til the Earth dies!",
+      "page": 22
+    },
+    {
+      "id": "s2e28-0124",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Two minutes for the earth to live!",
+      "page": 22
+    },
+    {
+      "id": "s2e28-0125",
+      "speaker": "MEGATRON",
+      "en": "Constructicons! Transform to Devastator! And stop that drill!",
+      "page": 22
+    },
+    {
+      "id": "s2e28-0126",
+      "speaker": "SCRAPPER",
+      "en": "Okay! Let's show 'em what we were built for",
+      "page": 23
+    },
+    {
+      "id": "s2e28-0127",
+      "speaker": "SCAVENGER",
+      "en": "Look, guys. If we don't make it... it's been great being part of the team!",
+      "page": 23
+    },
+    {
+      "id": "s2e28-0128",
+      "speaker": "BONECRUSHER",
+      "en": "Hey, We're not scrap iron yet! So don't get drippy... Now let's transform!",
+      "page": 23
+    },
+    {
+      "id": "s2e28-0129",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ten seconds!",
+      "page": 23
+    },
+    {
+      "id": "s2e28-0130",
+      "speaker": "MEGATRON",
+      "en": "One second!",
+      "page": 23
+    },
+    {
+      "id": "s2e28-0131",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You all right, Chip?",
+      "page": 23
+    },
+    {
+      "id": "s2e28-0132",
+      "speaker": "CHIP",
+      "en": "Yeah, I think so",
+      "page": 23
+    },
+    {
+      "id": "s2e28-0133",
+      "speaker": "WHEELJACK",
+      "en": "The drill's stopped",
+      "page": 23
+    },
+    {
+      "id": "s2e28-0134",
+      "speaker": "CHIP",
+      "en": "It's Devastator!",
+      "page": 24
+    },
+    {
+      "id": "s2e28-0135",
+      "speaker": "DEVASTATOR",
+      "en": "Well, what have you done with noble Megatron?",
+      "page": 24
+    },
+    {
+      "id": "s2e28-0136",
+      "speaker": "CHIP",
+      "en": "I'm afraid Mr. Nobility is busy saving his own neck!",
+      "page": 24
+    },
+    {
+      "id": "s2e28-0137",
+      "speaker": "DEVASTATOR",
+      "en": "Wrong! He withdrew to fight Autobots another day! You haven't heard the last of Megatron!",
+      "page": 24
+    },
+    {
+      "id": "s2e28-0138",
+      "speaker": "OPTIMUS PRIME",
+      "en": "What's the matter, Chip?",
+      "page": 24
+    },
+    {
+      "id": "s2e28-0139",
+      "speaker": "CHIP",
+      "en": "I guess I was hoping Devastator might join the Autobots for good. But... that's probably just a dumb old dream",
+      "page": 24
+    },
+    {
+      "id": "s2e28-0140",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hang onto your dreams, Chip. The future is built on dreams. Hang on!",
+      "page": 24
+    }
+  ]
+}
