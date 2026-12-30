@@ -164,6 +164,15 @@
       "lines": 157,
       "pages": 20,
       "file": "data/episodes/s2e20.json"
+    },
+    {
+      "id": "s2e21",
+      "number": 21,
+      "season": 2,
+      "title": "Traitor",
+      "lines": 154,
+      "pages": 15,
+      "file": "data/episodes/s2e21.json"
     }
   ]
 }

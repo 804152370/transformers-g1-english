@@ -1,0 +1,948 @@
+{
+  "id": "s2e21",
+  "number": 21,
+  "season": 2,
+  "title": "Traitor",
+  "lines": 154,
+  "pages": 15,
+  "file": "data/episodes/s2e21.json",
+  "source": "21 Traitor - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "21 Traitor - Dialogue script.pdf",
+      "bytes": 1061478,
+      "sha256": "48e002d021064b5f27f93436600b05eba8f52c343f10b76d4e252a1d5633875d",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference"
+  },
+  "dialogue": [
+    {
+      "id": "s2e21-0001",
+      "speaker": "SCIENTIST #1",
+      "en": "What a triumph for modern science! These electro cells will solve all of earth's energy problems!",
+      "page": 1
+    },
+    {
+      "id": "s2e21-0002",
+      "speaker": "SCIENTIST #2",
+      "en": "But until we can stabilize them they could explode at any moment! What the!",
+      "page": 1
+    },
+    {
+      "id": "s2e21-0003",
+      "speaker": "SCIENTIST #1",
+      "en": "Decepticons!",
+      "page": 1
+    },
+    {
+      "id": "s2e21-0004",
+      "speaker": "SKYWARP",
+      "en": "I just \"love\" opening presents!",
+      "page": 1
+    },
+    {
+      "id": "s2e21-0005",
+      "speaker": "STARSCREAM",
+      "en": "And those electro cells will make a wonderful gift for Megatron!",
+      "page": 1
+    },
+    {
+      "id": "s2e21-0006",
+      "speaker": "SCIENTIST #1",
+      "en": "No...stop! They can detonate without warning!",
+      "page": 1
+    },
+    {
+      "id": "s2e21-0007",
+      "speaker": "MEGATRON",
+      "en": "Stand back at once, Starscream!",
+      "page": 1
+    },
+    {
+      "id": "s2e21-0008",
+      "speaker": "STARSCREAM",
+      "en": "Megatron!",
+      "page": 1
+    },
+    {
+      "id": "s2e21-0009",
+      "speaker": "MEGATRON",
+      "en": "The electro cells are too ticklish to withstand your heavy-handed mauling. I want to preserve these objects until I choose to use them to destroy the Autobots...",
+      "page": 1
+    },
+    {
+      "id": "s2e21-0010",
+      "speaker": "SCIENTIST #2",
+      "en": "But you don't understand the danger! Aggghhh!",
+      "page": 1
+    },
+    {
+      "id": "s2e21-0011",
+      "speaker": "SCIENTIST #1",
+      "en": "Argh!",
+      "page": 1
+    },
+    {
+      "id": "s2e21-0012",
+      "speaker": "SCIENTIST #2",
+      "en": "If one of those cells explodes it could set off a chain reaction that could devastate the earth!",
+      "page": 1
+    },
+    {
+      "id": "s2e21-0013",
+      "speaker": "MEGATRON",
+      "en": "You heard the human! Exercise extreme caution! Now to insure no more electro-cells can be created... Starscream, demolish this installation!",
+      "page": 2
+    },
+    {
+      "id": "s2e21-0014",
+      "speaker": "STARSCREAM",
+      "en": "It is as you ordered, mighty Megatron!",
+      "page": 2
+    },
+    {
+      "id": "s2e21-0015",
+      "speaker": "MEGATRON",
+      "en": "Then let us return to headquarters and begin the first chapter in the book of Decepticon supremacy!",
+      "page": 2
+    },
+    {
+      "id": "s2e21-0016",
+      "speaker": "CLIFFJUMPER",
+      "en": "Good news, Prime! I've located the missing electro-cells!",
+      "page": 2
+    },
+    {
+      "id": "s2e21-0017",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Good work, Cliffjumper! Where?",
+      "page": 2
+    },
+    {
+      "id": "s2e21-0018",
+      "speaker": "CLIFFJUMPER",
+      "en": "In the same area Mirage patrolled yesterday!",
+      "page": 2
+    },
+    {
+      "id": "s2e21-0019",
+      "speaker": "MIRAGE",
+      "en": "Impossible! I'd have picked up a reading on them for sure!",
+      "page": 2
+    },
+    {
+      "id": "s2e21-0020",
+      "speaker": "CLIFFJUMPER",
+      "en": "Maybe you did, but decided to keep it quiet!",
+      "page": 2
+    },
+    {
+      "id": "s2e21-0021",
+      "speaker": "OPTIMUS PRIME",
+      "en": "That'll do, Cliffjumper. We don't want bad feelings -- just the electro-cells! Autobots...transform!",
+      "page": 2
+    },
+    {
+      "id": "s2e21-0022",
+      "speaker": "STARSCREAM",
+      "en": "Why do you delay, Megatron? The power in these cells would be transferred to the energon cubes by now and the Autobots destroyed if I were in charge!",
+      "page": 3
+    },
+    {
+      "id": "s2e21-0023",
+      "speaker": "MEGATRON",
+      "en": "But I am in charge, Starscream and until I am sure that this fail-safe monitor device works, I will not risk the electro-cells exploding!",
+      "page": 3
+    },
+    {
+      "id": "s2e21-0024",
+      "speaker": "STARSCREAM",
+      "en": "Where is the courage your leadership demands, Megatron? To discover if something works...you must dare to...test it!",
+      "page": 3
+    },
+    {
+      "id": "s2e21-0025",
+      "speaker": "MEGATRON",
+      "en": "You fool! You'll destroy us all!",
+      "page": 3
+    },
+    {
+      "id": "s2e21-0026",
+      "speaker": "STARSCREAM",
+      "en": "Destroy us all, oh \"brave\" Megatron? Perhaps it's time the Decepticons looked elsewhere for direction... to someone prepared to make command decisions! The transfer worked perfectly!",
+      "page": 3
+    },
+    {
+      "id": "s2e21-0027",
+      "speaker": "MEGATRON",
+      "en": "Perfectly you say, look again!",
+      "page": 3
+    },
+    {
+      "id": "s2e21-0028",
+      "speaker": "MEGATRON",
+      "en": "This time you have dared too much Starscream! You must pay the price for your insolence!!",
+      "page": 3
+    },
+    {
+      "id": "s2e21-0029",
+      "speaker": "CLIFFJUMPER",
+      "en": "There, Prime...in that valley! Where Mirage found nothing!",
+      "page": 3
+    },
+    {
+      "id": "s2e21-0030",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots, transform!",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0031",
+      "speaker": "CLIFFJUMPER",
+      "en": "Decepticon at twelve o'clock!",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0032",
+      "speaker": "OPTIMUS PRIME",
+      "en": "All right Autobots...retrieve the electro cells!",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0033",
+      "speaker": "SOUNDWAVE",
+      "en": "Autobots attacking...Prepare to counter attack!",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0034",
+      "speaker": "MEGATRON",
+      "en": "Excellent! I shall rid myself of those nuisances once and for all!",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0035",
+      "speaker": "MEGATRON",
+      "en": "The Insecticons are nearby -- order them to action!",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0036",
+      "speaker": "SOUNDWAVE",
+      "en": "Yes, Megatron!",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0037",
+      "speaker": "MEGATRON",
+      "en": "And Soundwave...Tell them there'll be a special reward in it for them!",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0038",
+      "speaker": "OPTIMUS PRIME",
+      "en": "This way, Autobots. Move in!",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0039",
+      "speaker": "CLIFFJUMPER",
+      "en": "Try and remember which side you're on, Mirage!",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0040",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Keep your mind on the Decepticons, Cliffjumper!",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0041",
+      "speaker": "CLIFFJUMPER",
+      "en": "That's just what I'm doing!",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0042",
+      "speaker": "CLIFFJUMPER",
+      "en": "An electro cell! Come to papa!",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0043",
+      "speaker": "STARSCREAM",
+      "en": "Not so fast \"papa\"!",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0044",
+      "speaker": "STARSCREAM",
+      "en": "Didn't you ever learn not to touch things that don't belong to you?",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0045",
+      "speaker": "CLIFFJUMPER",
+      "en": "Okay, Optimus, jump him...now!",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0046",
+      "speaker": "STARSCREAM",
+      "en": "Optimus Prime? Where? Ooooof!",
+      "page": 4
+    },
+    {
+      "id": "s2e21-0047",
+      "speaker": "CLIFFJUMPER",
+      "en": "Poor Starscream...the oldest tricks only work on the biggest jerks!",
+      "page": 5
+    },
+    {
+      "id": "s2e21-0048",
+      "speaker": "THUNDERCRACKER",
+      "en": "I didn't feel a thing!",
+      "page": 5
+    },
+    {
+      "id": "s2e21-0049",
+      "speaker": "MIRAGE",
+      "en": "Then let's try again!",
+      "page": 5
+    },
+    {
+      "id": "s2e21-0050",
+      "speaker": "SKYWARP",
+      "en": "Too fast for you, huh, Autobum!",
+      "page": 5
+    },
+    {
+      "id": "s2e21-0051",
+      "speaker": "SHRAPNEL",
+      "en": "May I be of some assistance!?",
+      "page": 5
+    },
+    {
+      "id": "s2e21-0052",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Release the electro-cells, Megatron! They don't belong to you!",
+      "page": 5
+    },
+    {
+      "id": "s2e21-0053",
+      "speaker": "MEGATRON",
+      "en": "I possess them -- therefore I own them! You've lost, Optimus Prime...your destruction is at hand! Neither you nor your Autobot simpletons can prevent me from ruling the universe!",
+      "page": 5
+    },
+    {
+      "id": "s2e21-0054",
+      "speaker": "CLIFFJUMPER",
+      "en": "Missed, beetle breath!",
+      "page": 5
+    },
+    {
+      "id": "s2e21-0055",
+      "speaker": "MEGATRON",
+      "en": "The cells!! They'll all explode!!",
+      "page": 5
+    },
+    {
+      "id": "s2e21-0056",
+      "speaker": "MEGATRON",
+      "en": "The electro cells! Forget the Autobots and save them! Stand back, you fools! Nitrogen will smother the flames!",
+      "page": 6
+    },
+    {
+      "id": "s2e21-0057",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Can you still transform?",
+      "page": 6
+    },
+    {
+      "id": "s2e21-0058",
+      "speaker": "MIRAGE",
+      "en": "I think so!",
+      "page": 6
+    },
+    {
+      "id": "s2e21-0059",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We can't risk further combat so close to the electro cells...retreat to headquarters! Autobots...transform! And roll out! We'll be back, Megatron...bank on that!",
+      "page": 6
+    },
+    {
+      "id": "s2e21-0060",
+      "speaker": "MEGATRON",
+      "en": "We'll be waiting!",
+      "page": 6
+    },
+    {
+      "id": "s2e21-0061",
+      "speaker": "RATCHET",
+      "en": "Just a couple of twists of the boltcapper...and you'll be as good as new, Mirage!",
+      "page": 6
+    },
+    {
+      "id": "s2e21-0062",
+      "speaker": "CLIFFJUMPER",
+      "en": "We'd have had those cells yesterday if Mirage had reported them in the first place!",
+      "page": 6
+    },
+    {
+      "id": "s2e21-0063",
+      "speaker": "MIRAGE",
+      "en": "I already told you, they weren't there!",
+      "page": 6
+    },
+    {
+      "id": "s2e21-0064",
+      "speaker": "CLIFFJUMPER",
+      "en": "I say they were... and you didn't report it!",
+      "page": 6
+    },
+    {
+      "id": "s2e21-0065",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hold on, Cliffjumper! Until you can back your remarks with proof, I'll take Mirage's word! Now, I want you to go to the ridge and maintain surveillance of those electro-cells. If the Decepticons try to move them...I want to know about it at once!",
+      "page": 6
+    },
+    {
+      "id": "s2e21-0066",
+      "speaker": "CLIFFJUMPER",
+      "en": "You can depend on me, Prime!",
+      "page": 7
+    },
+    {
+      "id": "s2e21-0067",
+      "speaker": "RATCHET",
+      "en": "Put your axle up and rest awhile, Mirage. I'll look in on you later!",
+      "page": 7
+    },
+    {
+      "id": "s2e21-0068",
+      "speaker": "MIRAGE",
+      "en": "I don't need rest.",
+      "page": 7
+    },
+    {
+      "id": "s2e21-0069",
+      "speaker": "BOMBSHELL",
+      "en": "Two measly energon cubes? Is that Megatron's idea of a reward?",
+      "page": 7
+    },
+    {
+      "id": "s2e21-0070",
+      "speaker": "KICKBACK",
+      "en": "I'd say that's pretty good!",
+      "page": 7
+    },
+    {
+      "id": "s2e21-0071",
+      "speaker": "SHRAPNEL",
+      "en": "Not when Megatron has so many more!",
+      "page": 7
+    },
+    {
+      "id": "s2e21-0072",
+      "speaker": "CLIFFJUMPER",
+      "en": "Just what I suspected! Mirage is helping the Decepticons! I could never fire on a fellow Autobot...But Mirage is no longer one of us!!",
+      "page": 7
+    },
+    {
+      "id": "s2e21-0073",
+      "speaker": "MIRAGE",
+      "en": "Perfect! My plan is working already!",
+      "page": 7
+    },
+    {
+      "id": "s2e21-0074",
+      "speaker": "BOMBSHELL",
+      "en": "First the Decepticons reward us, then they rob us!",
+      "page": 7
+    },
+    {
+      "id": "s2e21-0075",
+      "speaker": "SHRAPNEL",
+      "en": "We'll take back our Energon Cubes and more!",
+      "page": 7
+    },
+    {
+      "id": "s2e21-0076",
+      "speaker": "MIRAGE",
+      "en": "Time for me to reposition myself!!",
+      "page": 7
+    },
+    {
+      "id": "s2e21-0077",
+      "speaker": "CLIFFJUMPER",
+      "en": "I'll report the Insecticon activity to Prime as soon as I take care of that traitor Mirage! But where did he go?! Uh oh! Sounds like I'm not alone!",
+      "page": 8
+    },
+    {
+      "id": "s2e21-0078",
+      "speaker": "STARSCREAM",
+      "en": "You're not! And this is one of those times when you really need a friend! Wha...?",
+      "page": 8
+    },
+    {
+      "id": "s2e21-0079",
+      "speaker": "MEGATRON",
+      "en": "What were you firing at, Starscream?",
+      "page": 8
+    },
+    {
+      "id": "s2e21-0080",
+      "speaker": "STARSCREAM",
+      "en": "An Autobot spy!",
+      "page": 8
+    },
+    {
+      "id": "s2e21-0081",
+      "speaker": "MEGATRON",
+      "en": "Obviously you missed!",
+      "page": 8
+    },
+    {
+      "id": "s2e21-0082",
+      "speaker": "STARSCREAM",
+      "en": "Well, I won't miss him!",
+      "page": 8
+    },
+    {
+      "id": "s2e21-0083",
+      "speaker": "SHRAPNEL",
+      "en": "They're firing on us. It's a Decepticon ambush.",
+      "page": 8
+    },
+    {
+      "id": "s2e21-0084",
+      "speaker": "INSECTICONS",
+      "en": "Attack! Attack! Fight back!",
+      "page": 8
+    },
+    {
+      "id": "s2e21-0085",
+      "speaker": "MIRAGE",
+      "en": "Time for me to disappear!",
+      "page": 8
+    },
+    {
+      "id": "s2e21-0086",
+      "speaker": "MEGATRON",
+      "en": "You missed again!",
+      "page": 8
+    },
+    {
+      "id": "s2e21-0087",
+      "speaker": "STARSCREAM",
+      "en": "We both missed! Don't worry about the Autobots... Worry about them!",
+      "page": 8
+    },
+    {
+      "id": "s2e21-0088",
+      "speaker": "MEGATRON",
+      "en": "Those greedy little Insecticons are trying to steal my electro-cells! I will squash them like the bugs they are! Decepticons attack!",
+      "page": 8
+    },
+    {
+      "id": "s2e21-0089",
+      "speaker": "KICKBACK",
+      "en": "Ahhee-yah!! One Decepticon down!",
+      "page": 8
+    },
+    {
+      "id": "s2e21-0090",
+      "speaker": "SKYWARP",
+      "en": "But not out!",
+      "page": 8
+    },
+    {
+      "id": "s2e21-0091",
+      "speaker": "SHRAPNEL",
+      "en": "Where did this one come from? I'll finish him off.",
+      "page": 9
+    },
+    {
+      "id": "s2e21-0092",
+      "speaker": "BOMBSHELL",
+      "en": "No. We can make use of him! I've planted a cerebro-shell. It will compel him to obey only us! Stand up, Autobot slave! Select a target! Now fire! I think this is going to be quite enjoyable!",
+      "page": 9
+    },
+    {
+      "id": "s2e21-0093",
+      "speaker": "RATCHET",
+      "en": "And when I got back to the repair bay, Mirage was gone!",
+      "page": 9
+    },
+    {
+      "id": "s2e21-0094",
+      "speaker": "CLIFFJUMPER",
+      "en": "I can tell you all about Mirage! He's at the storage area helping his friends the Decepticons!!",
+      "page": 9
+    },
+    {
+      "id": "s2e21-0095",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I've warned you about making unfounded allegations before, Cliffjumper.",
+      "page": 9
+    },
+    {
+      "id": "s2e21-0096",
+      "speaker": "CLIFFJUMPER",
+      "en": "I saw him with my own optics... He delivered two energon cubes to their storage area!",
+      "page": 9
+    },
+    {
+      "id": "s2e21-0097",
+      "speaker": "RATCHET",
+      "en": "But where would Mirage get energon cubes?",
+      "page": 9
+    },
+    {
+      "id": "s2e21-0098",
+      "speaker": "CLIFFJUMPER",
+      "en": "I don't know. But it's clear he's a traitor and we've got to put him out of commission fast!",
+      "page": 9
+    },
+    {
+      "id": "s2e21-0099",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The only thing clear is that our first order of business is to go to the storage area and get those electro-cells!",
+      "page": 10
+    },
+    {
+      "id": "s2e21-0100",
+      "speaker": "CLIFFJUMPER",
+      "en": "And then!!",
+      "page": 10
+    },
+    {
+      "id": "s2e21-0101",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then we will find Mirage and hear his side of the story! Autobots, transform...and roll for it!",
+      "page": 10
+    },
+    {
+      "id": "s2e21-0102",
+      "speaker": "BOMBSHELL",
+      "en": "Fire, slave!",
+      "page": 10
+    },
+    {
+      "id": "s2e21-0103",
+      "speaker": "BOMBSHELL",
+      "en": "Good shot!",
+      "page": 10
+    },
+    {
+      "id": "s2e21-0104",
+      "speaker": "MEGATRON",
+      "en": "A new toy, Bombshell? Too bad you're not going to have long to play with it! So, two energon cubes weren't enough for you. Now you want to steal our electro-cells!",
+      "page": 10
+    },
+    {
+      "id": "s2e21-0105",
+      "speaker": "BOMBSHELL",
+      "en": "The cubes were enough...but you stole them from us!",
+      "page": 10
+    },
+    {
+      "id": "s2e21-0106",
+      "speaker": "MEGATRON",
+      "en": "What gives you that absurd idea?",
+      "page": 10
+    },
+    {
+      "id": "s2e21-0107",
+      "speaker": "BOMBSHELL",
+      "en": "A Decepticon insignia lying right where our energon cubes had been!",
+      "page": 10
+    },
+    {
+      "id": "s2e21-0108",
+      "speaker": "MEGATRON",
+      "en": "So that's what happened to... This Autobot ripped it off during the battle! I know this will be difficult for you, Bombshell, but think! Put two and two together and it will equal an Autobot trick!",
+      "page": 11
+    },
+    {
+      "id": "s2e21-0109",
+      "speaker": "BOMBSHELL",
+      "en": "You wouldn't cheat us...you need us to get rid of the Autobots. Maybe, after that you'd rob us blind -- but not now!",
+      "page": 11
+    },
+    {
+      "id": "s2e21-0110",
+      "speaker": "MEGATRON",
+      "en": "Decepticons, put down your weapons!",
+      "page": 11
+    },
+    {
+      "id": "s2e21-0111",
+      "speaker": "BOMBSHELL",
+      "en": "Insecticons, cease combat! We were deceived by this walking garbage can! You shall pay for it, Autobot!",
+      "page": 11
+    },
+    {
+      "id": "s2e21-0112",
+      "speaker": "MEGATRON",
+      "en": "No, Bombshell! Why destroy a perfectly good slave? When I have a plan to use him to finish all the Autobots? Hear me out.",
+      "page": 11
+    },
+    {
+      "id": "s2e21-0113",
+      "speaker": "OPTIMUS PRIME",
+      "en": "This is very strange, Cliffjumper! You said the Insecticons were here with the Decepticons...but I see no one!",
+      "page": 11
+    },
+    {
+      "id": "s2e21-0114",
+      "speaker": "CLIFFJUMPER",
+      "en": "They were here, Prime, I'd swear to it!",
+      "page": 11
+    },
+    {
+      "id": "s2e21-0115",
+      "speaker": "MIRAGE",
+      "en": "He is right... I got rid of them! Then their friends retreated!",
+      "page": 11
+    },
+    {
+      "id": "s2e21-0116",
+      "speaker": "CLIFFJUMPER",
+      "en": "More lies, Traitor!",
+      "page": 11
+    },
+    {
+      "id": "s2e21-0117",
+      "speaker": "OPTIMUS PRIME",
+      "en": "No, I want to hear him out, Mirage. Cliffjumper claims you took energon cubes to the Decepticons...did you?",
+      "page": 12
+    },
+    {
+      "id": "s2e21-0118",
+      "speaker": "MIRAGE",
+      "en": "Yes! I took them. Then brought them here so the Insecticons would think the Decepticons had stolen them.",
+      "page": 12
+    },
+    {
+      "id": "s2e21-0119",
+      "speaker": "OPTIMUS PRIME",
+      "en": "And then...?",
+      "page": 12
+    },
+    {
+      "id": "s2e21-0120",
+      "speaker": "MIRAGE",
+      "en": "They began to fight each other. The Insecticons fled and the Decepticons chased them. Now we can get the electro-cells, Prime.",
+      "page": 12
+    },
+    {
+      "id": "s2e21-0121",
+      "speaker": "CLIFFJUMPER",
+      "en": "Don't trust him, Prime! My cybro-polygraph is screaming trap!",
+      "page": 12
+    },
+    {
+      "id": "s2e21-0122",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Perhaps -- but we've got to check it out! Autobots, transform! Let's get the electro-cells!",
+      "page": 12
+    },
+    {
+      "id": "s2e21-0123",
+      "speaker": "MIRAGE",
+      "en": "Follow me!",
+      "page": 12
+    },
+    {
+      "id": "s2e21-0124",
+      "speaker": "CLIFFJUMPER",
+      "en": "I knew it was a trap!",
+      "page": 12
+    },
+    {
+      "id": "s2e21-0125",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Take cover! Take cover!",
+      "page": 12
+    },
+    {
+      "id": "s2e21-0126",
+      "speaker": "CLIFFJUMPER",
+      "en": "You traitor! I've been waiting for this!",
+      "page": 12
+    },
+    {
+      "id": "s2e21-0127",
+      "speaker": "BOMBSHELL",
+      "en": "Stand up, Autobot and destroy your comrade! Stand up! Stand up! I command it! Very well, I'll do it myself...after I blast you to pieces! You've served your purpose!",
+      "page": 12
+    },
+    {
+      "id": "s2e21-0128",
+      "speaker": "RATCHET",
+      "en": "I can't believe any Autobot would turn against his own kind willingly! What's this?",
+      "page": 13
+    },
+    {
+      "id": "s2e21-0129",
+      "speaker": "OPTIMUS PRIME",
+      "en": "No wonder Mirage set us up!",
+      "page": 13
+    },
+    {
+      "id": "s2e21-0130",
+      "speaker": "RATCHET",
+      "en": "Right, Prime! This was controlling him. By one of Bombshell's cerebro-shells!",
+      "page": 13
+    },
+    {
+      "id": "s2e21-0131",
+      "speaker": "CLIFFJUMPER",
+      "en": "Then Mirage isn't a traitor!",
+      "page": 13
+    },
+    {
+      "id": "s2e21-0132",
+      "speaker": "MIRAGE",
+      "en": "I never wanted to do anything against my fellow Autobots... it was because we know...all of us!",
+      "page": 13
+    },
+    {
+      "id": "s2e21-0133",
+      "speaker": "RATCHET",
+      "en": "We know.... All of us!",
+      "page": 13
+    },
+    {
+      "id": "s2e21-0134",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's over, Mirage, forget it! Get him back on his feet, Ratchet! It looks like Megatron's ready for his final assault! I'm going to make a run for the electro-cells. Join the others and cover me.",
+      "page": 13
+    },
+    {
+      "id": "s2e21-0135",
+      "speaker": "RATCHET",
+      "en": "But Mirage's wound...",
+      "page": 13
+    },
+    {
+      "id": "s2e21-0136",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We'll care for it later. Let's go!",
+      "page": 13
+    },
+    {
+      "id": "s2e21-0137",
+      "speaker": "MEGATRON",
+      "en": "Don't move or you're vaporized!",
+      "page": 14
+    },
+    {
+      "id": "s2e21-0138",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You've lost, Megatron!",
+      "page": 14
+    },
+    {
+      "id": "s2e21-0139",
+      "speaker": "MEGATRON",
+      "en": "So it appears this time. But if I can't have the electro-cells no one can!",
+      "page": 14
+    },
+    {
+      "id": "s2e21-0140",
+      "speaker": "SHRAPNEL",
+      "en": "Retreat! Retreat!",
+      "page": 14
+    },
+    {
+      "id": "s2e21-0141",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots...transform! And roll out!",
+      "page": 14
+    },
+    {
+      "id": "s2e21-0142",
+      "speaker": "MEGATRON",
+      "en": "My...My electro-cells...they, they were meant for me... They were...",
+      "page": 14
+    },
+    {
+      "id": "s2e21-0143",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We're sorry. We know the loss of the electro-cells was a serious blow to your research!",
+      "page": 14
+    },
+    {
+      "id": "s2e21-0144",
+      "speaker": "SCIENTIST #1",
+      "en": "You did what had to be done. At least the chain reaction did not harm the earth!",
+      "page": 14
+    },
+    {
+      "id": "s2e21-0145",
+      "speaker": "SCIENTIST #2",
+      "en": "And thanks to you and the other Autobots, the Decepticons failed to harvest the energy from the cells.",
+      "page": 14
+    },
+    {
+      "id": "s2e21-0146",
+      "speaker": "RATCHET",
+      "en": "There, that should take care of that hole from the Decepticons cerebro-shell.",
+      "page": 14
+    },
+    {
+      "id": "s2e21-0147",
+      "speaker": "SCIENTIST #2",
+      "en": "The energy from the cells!",
+      "page": 14
+    },
+    {
+      "id": "s2e21-0148",
+      "speaker": "CLIFFJUMPER",
+      "en": "Hey, Mirage...I have just one thing to say to you...",
+      "page": 14
+    },
+    {
+      "id": "s2e21-0149",
+      "speaker": "MIRAGE",
+      "en": "Yeah, what, Cliffjumper?",
+      "page": 14
+    },
+    {
+      "id": "s2e21-0150",
+      "speaker": "CLIFFJUMPER",
+      "en": "Move over!",
+      "page": 14
+    },
+    {
+      "id": "s2e21-0151",
+      "speaker": "MIRAGE",
+      "en": "Hey, what's up?",
+      "page": 15
+    },
+    {
+      "id": "s2e21-0152",
+      "speaker": "CLIFFJUMPER",
+      "en": "I think I have a hole in my head that needs repairing, too!",
+      "page": 15
+    },
+    {
+      "id": "s2e21-0153",
+      "speaker": "MIRAGE",
+      "en": "You what?!",
+      "page": 15
+    },
+    {
+      "id": "s2e21-0154",
+      "speaker": "CLIFFJUMPER",
+      "en": "I... I... I...",
+      "page": 15
+    }
+  ]
+}
