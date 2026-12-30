@@ -200,6 +200,15 @@
       "lines": 150,
       "pages": 15,
       "file": "data/episodes/s2e24.json"
+    },
+    {
+      "id": "s2e25",
+      "number": 25,
+      "season": 2,
+      "title": "Day of the Machines",
+      "lines": 168,
+      "pages": 16,
+      "file": "data/episodes/s2e25.json"
     }
   ]
 }

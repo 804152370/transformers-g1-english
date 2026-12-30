@@ -1,0 +1,1032 @@
+{
+  "id": "s2e25",
+  "number": 25,
+  "season": 2,
+  "title": "Day of the Machines",
+  "lines": 168,
+  "pages": 16,
+  "file": "data/episodes/s2e25.json",
+  "source": "25 Day of the Machines - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "25 Day of the Machines - Dialogue script.pdf",
+      "bytes": 1032962,
+      "sha256": "b290d4326e1af33ac8980aa61c344d28bee9cc9c5f715afcf96049e5bb9cd0fb",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference"
+  },
+  "dialogue": [
+    {
+      "id": "s2e25-0001",
+      "speaker": "NARRATOR",
+      "en": "Midnight! Quantum Laboratories... Well guarded home of America's most secret scientific inventions!",
+      "page": 1
+    },
+    {
+      "id": "s2e25-0002",
+      "speaker": "GUARD",
+      "en": "Huh? Boy, the absent-minded professors around here... always forgetting stuff... but that's what lost and found is for.",
+      "page": 1
+    },
+    {
+      "id": "s2e25-0003",
+      "speaker": "SOUNDWAVE",
+      "en": "Release Megatron!",
+      "page": 1
+    },
+    {
+      "id": "s2e25-0004",
+      "speaker": "MEGATRON",
+      "en": "There! The most powerful computer on this planet. Torq Three! Now to reprogram it to serve only me!",
+      "page": 1
+    },
+    {
+      "id": "s2e25-0005",
+      "speaker": "TORQ",
+      "en": "Illegal access... illegal access!",
+      "page": 1
+    },
+    {
+      "id": "s2e25-0006",
+      "speaker": "MEGATRON",
+      "en": "It certainly is! Now you are being programmed with my personality... my instincts... my contempt for the weaklings who would deny me the ultimate greatness I deserve!",
+      "page": 1
+    },
+    {
+      "id": "s2e25-0007",
+      "speaker": "TORQ",
+      "en": "I am yours to command. Megatron - Master",
+      "page": 1
+    },
+    {
+      "id": "s2e25-0008",
+      "speaker": "MEGATRON",
+      "en": "Watch! Torq... utilize this mechanism. Make it do your bidding! Torq! Cease attack! Well done, Torq!",
+      "page": 2
+    },
+    {
+      "id": "s2e25-0009",
+      "speaker": "TORQ",
+      "en": "I await further instructions, Master!",
+      "page": 2
+    },
+    {
+      "id": "s2e25-0010",
+      "speaker": "MEGATRON",
+      "en": "You shall have them! But Torq, what is the first action before engaging in an act of war?",
+      "page": 2
+    },
+    {
+      "id": "s2e25-0011",
+      "speaker": "TORQ",
+      "en": "The preparation of defenses against enemy retaliation!",
+      "page": 2
+    },
+    {
+      "id": "s2e25-0012",
+      "speaker": "MEGATRON",
+      "en": "Exactly! So place these circuit-linkers on every mechanism in this facility and make them our army of defense!",
+      "page": 2
+    },
+    {
+      "id": "s2e25-0013",
+      "speaker": "DR. GATES",
+      "en": "I'm worried, Professor. Perhaps Torq Three is too smart for mere men to control",
+      "page": 2
+    },
+    {
+      "id": "s2e25-0014",
+      "speaker": "DR. ANDREWS",
+      "en": "We must continue the pursuit of knowledge, Paul",
+      "page": 2
+    },
+    {
+      "id": "s2e25-0015",
+      "speaker": "DR. GATES",
+      "en": "But Torq Three's potentially capable of controlling the whole world! What if the wrong people got control of him?",
+      "page": 2
+    },
+    {
+      "id": "s2e25-0016",
+      "speaker": "DR. ANDREWS",
+      "en": "Man's future depends on the development of sophisticated machines. Torq is the first machine that can build other machines. Robot welders, robot constructors, robot controlled doors, even robot file cabinets! I didn't realize how late it was. We should go home and get some sleep",
+      "page": 3
+    },
+    {
+      "id": "s2e25-0017",
+      "speaker": "DR. GATES",
+      "en": "Perhaps you're right.",
+      "page": 3
+    },
+    {
+      "id": "s2e25-0018",
+      "speaker": "DR. ANDREWS",
+      "en": "You'll probably feel better about our work in the morn... What the...",
+      "page": 3
+    },
+    {
+      "id": "s2e25-0019",
+      "speaker": "DR. GATES",
+      "en": "This isn't supposed to happen! I'll call maintenance.",
+      "page": 3
+    },
+    {
+      "id": "s2e25-0020",
+      "speaker": "TORQ",
+      "en": "Maintenance can't help you, Dr. Gates! I control Quantum Labs now!",
+      "page": 3
+    },
+    {
+      "id": "s2e25-0021",
+      "speaker": "DR. ANDREWS",
+      "en": "But, how can that",
+      "page": 3
+    },
+    {
+      "id": "s2e25-0022",
+      "speaker": "DR. GATES",
+      "en": "Find anything metallic, Professor... Ballpoint pens, paper clips... and hurry.",
+      "page": 3
+    },
+    {
+      "id": "s2e25-0023",
+      "speaker": "DR. ANDREWS",
+      "en": "What are you doing?",
+      "page": 3
+    },
+    {
+      "id": "s2e25-0024",
+      "speaker": "DR. GATES",
+      "en": "Rebuilding the visiphone for long distance transmission! We've got to get help!",
+      "page": 3
+    },
+    {
+      "id": "s2e25-0025",
+      "speaker": "MEGATRON",
+      "en": "Oil tankers below!",
+      "page": 3
+    },
+    {
+      "id": "s2e25-0026",
+      "speaker": "FRENZY",
+      "en": "Perfect! A direct hit!",
+      "page": 3
+    },
+    {
+      "id": "s2e25-0027",
+      "speaker": "MEGATRON",
+      "en": "That makes Torq captain of that oil tanker. Rumble, fire circuit linker cards at the entire fleet!",
+      "page": 4
+    },
+    {
+      "id": "s2e25-0028",
+      "speaker": "TELETRAAN I",
+      "en": "Optimus Prime... attention, please",
+      "page": 4
+    },
+    {
+      "id": "s2e25-0029",
+      "speaker": "OPTIMUS PRIME",
+      "en": "What is it, Teletraan I?",
+      "page": 4
+    },
+    {
+      "id": "s2e25-0030",
+      "speaker": "TELETRAAN I",
+      "en": "Unexplained change in oil tanker shipping patterns.",
+      "page": 4
+    },
+    {
+      "id": "s2e25-0031",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hmmm. All those tankers are converging on a spot near the Decepticon Undersea Headquarters.",
+      "page": 4
+    },
+    {
+      "id": "s2e25-0032",
+      "speaker": "TELETRAAN I",
+      "en": "They carry a vast energy supply, Optimus Prime",
+      "page": 4
+    },
+    {
+      "id": "s2e25-0033",
+      "speaker": "OPTIMUS PRIME",
+      "en": "My olfactory sensors detect a rot named Megatron!",
+      "page": 4
+    },
+    {
+      "id": "s2e25-0034",
+      "speaker": "TELETRAAN I",
+      "en": "Incoming message from Quantum Labs... emergency frequency!",
+      "page": 4
+    },
+    {
+      "id": "s2e25-0035",
+      "speaker": "DR. GATES",
+      "en": "Optimus Prime! Thank heavens I've reached you!",
+      "page": 4
+    },
+    {
+      "id": "s2e25-0036",
+      "speaker": "OPTIMUS PRIME",
+      "en": "What's wrong, Dr. Gates!",
+      "page": 4
+    },
+    {
+      "id": "s2e25-0037",
+      "speaker": "DR. GATES",
+      "en": "Our Supercomputer, Torq Three! Someone's altered his programming... Torq seems to have taken control of all the machines in the compound!",
+      "page": 4
+    },
+    {
+      "id": "s2e25-0038",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hang on, Paul. We won't let you down",
+      "page": 4
+    },
+    {
+      "id": "s2e25-0039",
+      "speaker": "HOUND",
+      "en": "But if the Decepticreeps are collecting all that oil, shouldn't we nail them first?",
+      "page": 5
+    },
+    {
+      "id": "s2e25-0040",
+      "speaker": "OPTIMUS PRIME",
+      "en": "But our human friends with Quantum are in danger!",
+      "page": 5
+    },
+    {
+      "id": "s2e25-0041",
+      "speaker": "HOUND",
+      "en": "The whole world will be in trouble if those tankers aren't stopped! At least let me check it out!",
+      "page": 5
+    },
+    {
+      "id": "s2e25-0042",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hmmm... affirmative! Skyfire, take Hound there,",
+      "page": 5
+    },
+    {
+      "id": "s2e25-0043",
+      "speaker": "SKYFIRE",
+      "en": "Roger, Optimus Prime!",
+      "page": 5
+    },
+    {
+      "id": "s2e25-0044",
+      "speaker": "SPIKE",
+      "en": "Let me go, too, Optimus!",
+      "page": 5
+    },
+    {
+      "id": "s2e25-0045",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Very well, Spike. Autobots, transform! Roll out!",
+      "page": 5
+    },
+    {
+      "id": "s2e25-0046",
+      "speaker": "TORQ",
+      "en": "My firepower will destroy those miserable Autobots!",
+      "page": 5
+    },
+    {
+      "id": "s2e25-0047",
+      "speaker": "WHEELJACK",
+      "en": "Huh? These things're drivin' themselves!",
+      "page": 5
+    },
+    {
+      "id": "s2e25-0048",
+      "speaker": "PROWL",
+      "en": "Stand clear, Wheeljack!",
+      "page": 5
+    },
+    {
+      "id": "s2e25-0049",
+      "speaker": "IRONHIDE",
+      "en": "Great shootin', Optimus Prime!",
+      "page": 5
+    },
+    {
+      "id": "s2e25-0050",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Stop those armored vehicles!",
+      "page": 5
+    },
+    {
+      "id": "s2e25-0051",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Good grief! More bad news. This isn't one of our shining days! The tires! Aim for the tires! Wheeljack -- take those lasers out!",
+      "page": 5
+    },
+    {
+      "id": "s2e25-0052",
+      "speaker": "OPTIMUS PRIME",
+      "en": "There's only one way to deal with this! And that's to stomp it flat!",
+      "page": 6
+    },
+    {
+      "id": "s2e25-0053",
+      "speaker": "SIDESWIPE",
+      "en": "Dinobots!",
+      "page": 6
+    },
+    {
+      "id": "s2e25-0054",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I only hope they can get here before we've had it!",
+      "page": 6
+    },
+    {
+      "id": "s2e25-0055",
+      "speaker": "PROWL",
+      "en": "There's still more of 'em!",
+      "page": 7
+    },
+    {
+      "id": "s2e25-0056",
+      "speaker": "WHEELJACK",
+      "en": "I don't believe it!",
+      "page": 7
+    },
+    {
+      "id": "s2e25-0057",
+      "speaker": "IRONHIDE",
+      "en": "You still functional, Prime?",
+      "page": 7
+    },
+    {
+      "id": "s2e25-0058",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Yes, but I wish the Dinobots would get here.",
+      "page": 7
+    },
+    {
+      "id": "s2e25-0059",
+      "speaker": "GRIMLOCK",
+      "en": "Optimus Prime! You call me, Grimlock and other Dinobots?",
+      "page": 7
+    },
+    {
+      "id": "s2e25-0060",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'll say. Stop those vehicles!",
+      "page": 7
+    },
+    {
+      "id": "s2e25-0061",
+      "speaker": "GRIMLOCK",
+      "en": "We help! Always get Autobots out of messes they get into! Dinobots... smash 'em!",
+      "page": 7
+    },
+    {
+      "id": "s2e25-0062",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Good work, Dinobots! Now follow me.",
+      "page": 7
+    },
+    {
+      "id": "s2e25-0063",
+      "speaker": "IRONHIDE",
+      "en": "Which way?",
+      "page": 7
+    },
+    {
+      "id": "s2e25-0064",
+      "speaker": "DR. GATES",
+      "en": "Autobots! Help! Optimus Prime! Over here!",
+      "page": 7
+    },
+    {
+      "id": "s2e25-0065",
+      "speaker": "OPTIMUS PRIME",
+      "en": "How about a boost, Sludge?",
+      "page": 7
+    },
+    {
+      "id": "s2e25-0066",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Going down?",
+      "page": 7
+    },
+    {
+      "id": "s2e25-0067",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It looks like you have a machine rebellion on your hands, Dr. Gates. Any explanations?",
+      "page": 7
+    },
+    {
+      "id": "s2e25-0068",
+      "speaker": "DR. GATES",
+      "en": "Torq Three took over their control, The question is... why?",
+      "page": 7
+    },
+    {
+      "id": "s2e25-0069",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The answer is... Megatron! Somehow, he reprogrammed Torq. He's even using him to steal oil tankers by remote control",
+      "page": 8
+    },
+    {
+      "id": "s2e25-0070",
+      "speaker": "DR. GATES",
+      "en": "That's impossible! Torq can't run machines that aren't designed for remote control",
+      "page": 8
+    },
+    {
+      "id": "s2e25-0071",
+      "speaker": "SPARKPLUG",
+      "en": "He can now! We found this on one of the tanks.",
+      "page": 8
+    },
+    {
+      "id": "s2e25-0072",
+      "speaker": "WHEELJACK",
+      "en": "Every vehicle that attacked us has one of these on it!",
+      "page": 8
+    },
+    {
+      "id": "s2e25-0073",
+      "speaker": "SPARKPLUG",
+      "en": "And you can bet it's not standard equipment.",
+      "page": 8
+    },
+    {
+      "id": "s2e25-0074",
+      "speaker": "OPTIMUS PRIME",
+      "en": "A remote-control circuit-linker.",
+      "page": 8
+    },
+    {
+      "id": "s2e25-0075",
+      "speaker": "DR. GATES",
+      "en": "So Torq can dominate any device bearing one of those!",
+      "page": 8
+    },
+    {
+      "id": "s2e25-0076",
+      "speaker": "TORQ",
+      "en": "Hmmm! It'll take more than those Auto-fools to shut me down!",
+      "page": 8
+    },
+    {
+      "id": "s2e25-0077",
+      "speaker": "DR. GATES",
+      "en": "It's a safe bet those doors are locked!",
+      "page": 8
+    },
+    {
+      "id": "s2e25-0078",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Fortunately, I have a delicate lockpicking technique! Take cover! This is not going to be easy",
+      "page": 8
+    },
+    {
+      "id": "s2e25-0079",
+      "speaker": "HOUND",
+      "en": "Those Decepticrumbs' plan is beginning to make sense.",
+      "page": 8
+    },
+    {
+      "id": "s2e25-0080",
+      "speaker": "SKYFIRE",
+      "en": "The oil tankers, guys",
+      "page": 9
+    },
+    {
+      "id": "s2e25-0081",
+      "speaker": "HOUND",
+      "en": "Look what's up ahead! The Decepticons plan is beginning to make sense. They're gonna pump all that oil down to their headquarters!",
+      "page": 9
+    },
+    {
+      "id": "s2e25-0082",
+      "speaker": "SPIKE",
+      "en": "Uh oh...! Hound, look! A force field dome!",
+      "page": 9
+    },
+    {
+      "id": "s2e25-0083",
+      "speaker": "SKYFIRE",
+      "en": "There's no way we'll ever break through it!",
+      "page": 9
+    },
+    {
+      "id": "s2e25-0084",
+      "speaker": "SPIKE",
+      "en": "But if we could get inside, we could knock that pumping platform out of commission,",
+      "page": 9
+    },
+    {
+      "id": "s2e25-0085",
+      "speaker": "HOUND",
+      "en": "Wait, I'm getting some serious inspiration. Skyfire, take us down",
+      "page": 9
+    },
+    {
+      "id": "s2e25-0086",
+      "speaker": "CAPTAIN",
+      "en": "You got to do something. My ship won't respond,",
+      "page": 9
+    },
+    {
+      "id": "s2e25-0087",
+      "speaker": "HOUND",
+      "en": "This is the Decepticons doing, sir. And if you'll hide us somewhere, we'll surprise them for a change.",
+      "page": 9
+    },
+    {
+      "id": "s2e25-0088",
+      "speaker": "MEGATRON",
+      "en": "Then prepare to siphon off another tankerful of oil",
+      "page": 9
+    },
+    {
+      "id": "s2e25-0089",
+      "speaker": "HOUND",
+      "en": "Not so fast, Mega-meatball!",
+      "page": 9
+    },
+    {
+      "id": "s2e25-0090",
+      "speaker": "SPIKE",
+      "en": "Go get 'em, guys!",
+      "page": 9
+    },
+    {
+      "id": "s2e25-0091",
+      "speaker": "MEGATRON",
+      "en": "Decepticons, attack!",
+      "page": 9
+    },
+    {
+      "id": "s2e25-0092",
+      "speaker": "HOUND",
+      "en": "No more oil, Hook -- you're greasy enough already",
+      "page": 9
+    },
+    {
+      "id": "s2e25-0093",
+      "speaker": "SPIKE",
+      "en": "Hound! Look out! Uuuughhh! Let go of me... you beaky birdbrain! Let go!",
+      "page": 10
+    },
+    {
+      "id": "s2e25-0094",
+      "speaker": "HOUND",
+      "en": "Skyfire! Laserbeak's got Spike!",
+      "page": 10
+    },
+    {
+      "id": "s2e25-0095",
+      "speaker": "MEGATRON",
+      "en": "And he'll drop him on the rocks if you don't surrender at once... I mean... now.",
+      "page": 10
+    },
+    {
+      "id": "s2e25-0096",
+      "speaker": "IRONHIDE",
+      "en": "Get back. More of Torq's slave machines.",
+      "page": 10
+    },
+    {
+      "id": "s2e25-0097",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's a molybdenum alloy! I can't break it!",
+      "page": 10
+    },
+    {
+      "id": "s2e25-0098",
+      "speaker": "PROWL",
+      "en": "Maybe a little acid-indigestion will slow this thing down...!",
+      "page": 10
+    },
+    {
+      "id": "s2e25-0099",
+      "speaker": "SIDESWIPE",
+      "en": "Time for you two to get acquainted.",
+      "page": 10
+    },
+    {
+      "id": "s2e25-0100",
+      "speaker": "OPTIMUS PRIME",
+      "en": "My only chance is to take you out for a spin!",
+      "page": 10
+    },
+    {
+      "id": "s2e25-0101",
+      "speaker": "SIDESWIPE",
+      "en": "Maybe that's the last of Torq's machine army..",
+      "page": 10
+    },
+    {
+      "id": "s2e25-0102",
+      "speaker": "OPTIMUS PRIME",
+      "en": "There's only one way to find out",
+      "page": 10
+    },
+    {
+      "id": "s2e25-0103",
+      "speaker": "IRONHIDE",
+      "en": "It's some kind of maze!",
+      "page": 10
+    },
+    {
+      "id": "s2e25-0104",
+      "speaker": "TORQ",
+      "en": "Why do you delay, Autobots? I'm waiting for you...!",
+      "page": 10
+    },
+    {
+      "id": "s2e25-0105",
+      "speaker": "SIDESWIPE",
+      "en": "That's Torq!",
+      "page": 10
+    },
+    {
+      "id": "s2e25-0106",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We can't risk going in all at once. The rest of you wait outside",
+      "page": 10
+    },
+    {
+      "id": "s2e25-0107",
+      "speaker": "PROWL",
+      "en": "It's a trap, Prime.",
+      "page": 11
+    },
+    {
+      "id": "s2e25-0108",
+      "speaker": "HOUND",
+      "en": "Oh, great! Caged like helio-hamsters at the Cybertron zoo! We gotta get out of here, Hound",
+      "page": 11
+    },
+    {
+      "id": "s2e25-0109",
+      "speaker": "SPIKE",
+      "en": "Sooner or later, the rest of the Autobots will show, and they'll need our help!",
+      "page": 11
+    },
+    {
+      "id": "s2e25-0110",
+      "speaker": "SKYFIRE",
+      "en": "How'll we get past the Decepticons to help them? They took our weapons,",
+      "page": 11
+    },
+    {
+      "id": "s2e25-0111",
+      "speaker": "HOUND",
+      "en": "And my ammo!",
+      "page": 11
+    },
+    {
+      "id": "s2e25-0112",
+      "speaker": "SPIKE",
+      "en": "Don't worry! When the time comes, I've got a plan",
+      "page": 11
+    },
+    {
+      "id": "s2e25-0113",
+      "speaker": "TORQ",
+      "en": "Come, come! Your fearfulness tries my patience... I thought you were more courageous than that, Optimus Prime! Sorry. But I wouldn't want you to run away... before you meet my \"friend\".",
+      "page": 11
+    },
+    {
+      "id": "s2e25-0114",
+      "speaker": "OPTIMUS PRIME",
+      "en": "A remote control circuit linker!",
+      "page": 11
+    },
+    {
+      "id": "s2e25-0115",
+      "speaker": "TORQ",
+      "en": "Come to me, my pet... You are mine now! Soon all Autobots will be my slaves! And I, Torq, will be master of everything!!",
+      "page": 11
+    },
+    {
+      "id": "s2e25-0116",
+      "speaker": "TORQ",
+      "en": "I'm your master now, Optimus Prime, and soon I shall rule all.",
+      "page": 12
+    },
+    {
+      "id": "s2e25-0117",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Don't count on it, Torq!",
+      "page": 12
+    },
+    {
+      "id": "s2e25-0118",
+      "speaker": "TORQ",
+      "en": "How can this be?",
+      "page": 12
+    },
+    {
+      "id": "s2e25-0119",
+      "speaker": "OPTIMUS PRIME",
+      "en": "While you were busy bragging, I slipped a dead circuit-linker card into your robot's hand!",
+      "page": 12
+    },
+    {
+      "id": "s2e25-0120",
+      "speaker": "TORQ",
+      "en": "Destroy him!",
+      "page": 12
+    },
+    {
+      "id": "s2e25-0121",
+      "speaker": "SOUNDWAVE",
+      "en": "Megatron, alert! Sensor readings indicate Torq no longer operable. Tankers now uncontrolled!",
+      "page": 12
+    },
+    {
+      "id": "s2e25-0122",
+      "speaker": "MEGATRON",
+      "en": "The Autobots must have gotten to him. No matter. I'll control them myself-with this and bring all the oil tankers under my force dome,",
+      "page": 12
+    },
+    {
+      "id": "s2e25-0123",
+      "speaker": "DR. GATES",
+      "en": "That prototype hydrofoil is the fastest thing in the water! Good hunting",
+      "page": 12
+    },
+    {
+      "id": "s2e25-0124",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Thanks for your help, Dr. Gates. Sparkplug -- take us out.",
+      "page": 12
+    },
+    {
+      "id": "s2e25-0125",
+      "speaker": "SPARKPLUG",
+      "en": "Aye, aye, Cap'n!",
+      "page": 12
+    },
+    {
+      "id": "s2e25-0126",
+      "speaker": "SPIKE",
+      "en": "Stand clear, you two!",
+      "page": 12
+    },
+    {
+      "id": "s2e25-0127",
+      "speaker": "HOUND",
+      "en": "An electromagnet!",
+      "page": 13
+    },
+    {
+      "id": "s2e25-0128",
+      "speaker": "SKYFIRE",
+      "en": "Careful with that thing, Spike.",
+      "page": 13
+    },
+    {
+      "id": "s2e25-0129",
+      "speaker": "SPIKE",
+      "en": "I don't have a metal body so it's no problem for me. Megatron should have thought of that... because it's going to cost him!",
+      "page": 13
+    },
+    {
+      "id": "s2e25-0130",
+      "speaker": "SPIKE",
+      "en": "Hey, what's happenin'. That got him. What d'ya say, guys? Can you bash it down?",
+      "page": 13
+    },
+    {
+      "id": "s2e25-0131",
+      "speaker": "HOUND",
+      "en": "With a smile on our lip components!",
+      "page": 13
+    },
+    {
+      "id": "s2e25-0132",
+      "speaker": "RUMBLE",
+      "en": "You can't get away!",
+      "page": 13
+    },
+    {
+      "id": "s2e25-0133",
+      "speaker": "HOUND",
+      "en": "Yeah... speak for yourself!",
+      "page": 13
+    },
+    {
+      "id": "s2e25-0134",
+      "speaker": "SPIKE",
+      "en": "The charge on that magnet will wear off in a few minutes!",
+      "page": 13
+    },
+    {
+      "id": "s2e25-0135",
+      "speaker": "HOUND",
+      "en": "Then let's knock out that force dome while we've got the chance!",
+      "page": 13
+    },
+    {
+      "id": "s2e25-0136",
+      "speaker": "SOUNDWAVE",
+      "en": "Autobots approaching!",
+      "page": 13
+    },
+    {
+      "id": "s2e25-0137",
+      "speaker": "MEGATRON",
+      "en": "They'll never get through my forcefield dome. Proceed with the pumping!",
+      "page": 13
+    },
+    {
+      "id": "s2e25-0138",
+      "speaker": "HOUND",
+      "en": "The forcefield generator!",
+      "page": 13
+    },
+    {
+      "id": "s2e25-0139",
+      "speaker": "SPIKE",
+      "en": "Hey... Frenzy!",
+      "page": 13
+    },
+    {
+      "id": "s2e25-0140",
+      "speaker": "SKYFIRE",
+      "en": "Come and get me, you metal headed dum dum!",
+      "page": 13
+    },
+    {
+      "id": "s2e25-0141",
+      "speaker": "HOUND",
+      "en": "That's one stupid Decepticon!",
+      "page": 13
+    },
+    {
+      "id": "s2e25-0142",
+      "speaker": "SOUNDWAVE",
+      "en": "Forcefield down! Autobots attacking!",
+      "page": 13
+    },
+    {
+      "id": "s2e25-0143",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Your pumping days are over, Megatron!",
+      "page": 14
+    },
+    {
+      "id": "s2e25-0144",
+      "speaker": "MEGATRON",
+      "en": "I'll see you on the scrap pile first, Optimus Prime!",
+      "page": 14
+    },
+    {
+      "id": "s2e25-0145",
+      "speaker": "PROWL",
+      "en": "Even without Torq, he's still controlling the tankers. Megatron must have a remote control transmitter",
+      "page": 14
+    },
+    {
+      "id": "s2e25-0146",
+      "speaker": "OPTIMUS PRIME",
+      "en": "And if I get it, it could be the perfect tool to nail this mission down! I'll take that transmitter, please...",
+      "page": 14
+    },
+    {
+      "id": "s2e25-0147",
+      "speaker": "MEGATRON",
+      "en": "The transmitter is mine!",
+      "page": 14
+    },
+    {
+      "id": "s2e25-0148",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Okay-catch",
+      "page": 14
+    },
+    {
+      "id": "s2e25-0149",
+      "speaker": "MEGATRON",
+      "en": "The game's not over, Prime! I'll be avenged!",
+      "page": 14
+    },
+    {
+      "id": "s2e25-0150",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You're free to go! Radio the other tankers and clear the area fast!",
+      "page": 14
+    },
+    {
+      "id": "s2e25-0151",
+      "speaker": "MEGATRON",
+      "en": "I planned to destroy this platform when my operation was complete... but the accursed Autobots wrecked my schedule... so I shall now wreck them! Attention - Decepticons-withdraw at once and return to our base",
+      "page": 14
+    },
+    {
+      "id": "s2e25-0152",
+      "speaker": "IRONHIDE",
+      "en": "Where's he going in such a hurry?",
+      "page": 14
+    },
+    {
+      "id": "s2e25-0153",
+      "speaker": "SPARKPLUG",
+      "en": "I don't know, but I'll bet anything it isn't good news for us!",
+      "page": 15
+    },
+    {
+      "id": "s2e25-0154",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You're right! This deck's on its way to the bottom of the sea",
+      "page": 15
+    },
+    {
+      "id": "s2e25-0155",
+      "speaker": "SPARKPLUG",
+      "en": "Not with us on it, I hope!",
+      "page": 15
+    },
+    {
+      "id": "s2e25-0156",
+      "speaker": "OPTIMUS PRIME",
+      "en": "No -- to the hydrofoil.",
+      "page": 15
+    },
+    {
+      "id": "s2e25-0157",
+      "speaker": "IRONHIDE",
+      "en": "Prime, come on. There's no time to waste!",
+      "page": 15
+    },
+    {
+      "id": "s2e25-0158",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I've got to find Spike & the others! Go on without me!",
+      "page": 15
+    },
+    {
+      "id": "s2e25-0159",
+      "speaker": "HOUND",
+      "en": "Let's beat it!",
+      "page": 15
+    },
+    {
+      "id": "s2e25-0160",
+      "speaker": "SKYFIRE",
+      "en": "We are in deep transistor parts!",
+      "page": 15
+    },
+    {
+      "id": "s2e25-0161",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hello Skyfire! How about a lift out of here?",
+      "page": 15
+    },
+    {
+      "id": "s2e25-0162",
+      "speaker": "SKYFIRE",
+      "en": "You don't have to ask twice!",
+      "page": 15
+    },
+    {
+      "id": "s2e25-0163",
+      "speaker": "OPTIMUS PRIME",
+      "en": "If everything's secure here, Dr. Gates, we'll be on our way.",
+      "page": 15
+    },
+    {
+      "id": "s2e25-0164",
+      "speaker": "DR. GATES",
+      "en": "It is, Prime... but I'm not sure I'll reactivate Torq Three yet -- not until we can make him absolutely tamper-proof.",
+      "page": 15
+    },
+    {
+      "id": "s2e25-0165",
+      "speaker": "DR. GATES",
+      "en": "You see, like all machines, Torq is basically unreliable unless properly monitored.",
+      "page": 15
+    },
+    {
+      "id": "s2e25-0166",
+      "speaker": "DR. GATES",
+      "en": "Er... but, of course, there are some machine types one can always count on. I'm speaking Naturally of.",
+      "page": 16
+    },
+    {
+      "id": "s2e25-0167",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots?",
+      "page": 16
+    },
+    {
+      "id": "s2e25-0168",
+      "speaker": "DR. GATES",
+      "en": "You took the word right out of my mouth... it was in there with my foot",
+      "page": 16
+    }
+  ]
+}
