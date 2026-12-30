@@ -173,6 +173,15 @@
       "lines": 154,
       "pages": 15,
       "file": "data/episodes/s2e21.json"
+    },
+    {
+      "id": "s2e22",
+      "number": 22,
+      "season": 2,
+      "title": "The Immobilizer",
+      "lines": 194,
+      "pages": 20,
+      "file": "data/episodes/s2e22.json"
     }
   ]
 }

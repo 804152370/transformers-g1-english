@@ -1,0 +1,1188 @@
+{
+  "id": "s2e22",
+  "number": 22,
+  "season": 2,
+  "title": "The Immobilizer",
+  "lines": 194,
+  "pages": 20,
+  "file": "data/episodes/s2e22.json",
+  "source": "22 The Immobilizer - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "22 The Immobilizer - Dialogue script.pdf",
+      "bytes": 1377423,
+      "sha256": "39e54352e527d353a3a208c81b97d8eb0960259fecf0ac6b871137fd4b07c5ac",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference"
+  },
+  "dialogue": [
+    {
+      "id": "s2e22-0001",
+      "speaker": "WHEELJACK",
+      "en": "Move in closer, guys! I want you all to get a look at my new invention.",
+      "page": 2
+    },
+    {
+      "id": "s2e22-0002",
+      "speaker": "OPTIMUS PRIME",
+      "en": "What is it, Wheeljack?",
+      "page": 2
+    },
+    {
+      "id": "s2e22-0003",
+      "speaker": "WHEELJACK",
+      "en": "A clever little creation I call the \"Wheeljack Instant Immobilizer\".",
+      "page": 2
+    },
+    {
+      "id": "s2e22-0004",
+      "speaker": "AUTOBOT #1",
+      "en": "What does it instantly immobilize?",
+      "page": 2
+    },
+    {
+      "id": "s2e22-0005",
+      "speaker": "WHEELJACK",
+      "en": "Excellent question! Now, the demonstration if you please.",
+      "page": 2
+    },
+    {
+      "id": "s2e22-0006",
+      "speaker": "SPIKE",
+      "en": "Man! That hologram sure looks like that Decepticon dirty bird Laserbeak",
+      "page": 2
+    },
+    {
+      "id": "s2e22-0007",
+      "speaker": "WHEELJACK",
+      "en": "It's supposed to, Spike. Hound, let's say you're on patrol one day... and all of a sudden old Laserbeak shows up. Well sir, you...",
+      "page": 3
+    },
+    {
+      "id": "s2e22-0008",
+      "speaker": "IRONHIDE",
+      "en": "Take cover!! What happened? Did I nail Laserbeak?",
+      "page": 3
+    },
+    {
+      "id": "s2e22-0009",
+      "speaker": "SPIKE",
+      "en": "Ironhide, he wasn't for real. He was one of Hound's holograms.",
+      "page": 3
+    },
+    {
+      "id": "s2e22-0010",
+      "speaker": "IRONHIDE",
+      "en": "Ah, sorry guys. You okay, Wheeljack?",
+      "page": 3
+    },
+    {
+      "id": "s2e22-0011",
+      "speaker": "WHEELJACK",
+      "en": "Probably. But this polarizer is pooped out.",
+      "page": 3
+    },
+    {
+      "id": "s2e22-0012",
+      "speaker": "IRONHIDE",
+      "en": "Oh, wing nuts. I can't believe I mistook a hologram for the real article. My scanners must be glitched.",
+      "page": 3
+    },
+    {
+      "id": "s2e22-0013",
+      "speaker": "WHEELJACK",
+      "en": "Hey, none of us is perfect, Ironhide. My immobilizer demonstration will just have to wait a bit. Bumblebee, run into town and pickup a new polarizer, will ya?",
+      "page": 3
+    },
+    {
+      "id": "s2e22-0014",
+      "speaker": "BUMBLEBEE",
+      "en": "Gotcha, Wheeljack! Come on, Spike!",
+      "page": 3
+    },
+    {
+      "id": "s2e22-0015",
+      "speaker": "KID",
+      "en": "Wow!",
+      "page": 3
+    },
+    {
+      "id": "s2e22-0016",
+      "speaker": "KID #2",
+      "en": "Unbelievable!",
+      "page": 3
+    },
+    {
+      "id": "s2e22-0017",
+      "speaker": "KID",
+      "en": "He got double bonus points on the first go!",
+      "page": 3
+    },
+    {
+      "id": "s2e22-0018",
+      "speaker": "CARLY",
+      "en": "Excuse me, may I cut in?",
+      "page": 3
+    },
+    {
+      "id": "s2e22-0019",
+      "speaker": "SPIKE",
+      "en": "Uh, you'll have to wait your turn. I... I",
+      "page": 4
+    },
+    {
+      "id": "s2e22-0020",
+      "speaker": "CARLY",
+      "en": "I saw you come in with the cute autobot. Could you introduce me to him?",
+      "page": 4
+    },
+    {
+      "id": "s2e22-0021",
+      "speaker": "SPIKE",
+      "en": "You want to meet him? Oh yeah, sure.",
+      "page": 4
+    },
+    {
+      "id": "s2e22-0022",
+      "speaker": "SPIKE",
+      "en": "Bumblebee, this is, uh... somebody named...",
+      "page": 4
+    },
+    {
+      "id": "s2e22-0023",
+      "speaker": "CARLY",
+      "en": "Carly. It's a pleasure to meet you, Bumblebee.",
+      "page": 4
+    },
+    {
+      "id": "s2e22-0024",
+      "speaker": "SPIKE",
+      "en": "Uh, Bumblebee? Remember Wheeljack's polarizer? We should have been back with it hours ago.",
+      "page": 4
+    },
+    {
+      "id": "s2e22-0025",
+      "speaker": "BUMBLEBEE",
+      "en": "Well, I hope to see you again, Carly.",
+      "page": 4
+    },
+    {
+      "id": "s2e22-0026",
+      "speaker": "SPIKE",
+      "en": "Uh oh, we've got a problem",
+      "page": 4
+    },
+    {
+      "id": "s2e22-0027",
+      "speaker": "SPIKE",
+      "en": "What's wrong, Officer?",
+      "page": 4
+    },
+    {
+      "id": "s2e22-0028",
+      "speaker": "OFFICER",
+      "en": "Your age, son. Are you old enough to drive?",
+      "page": 4
+    },
+    {
+      "id": "s2e22-0029",
+      "speaker": "SPIKE",
+      "en": "Oh, is that all? It's okay. I wasn't driving.",
+      "page": 4
+    },
+    {
+      "id": "s2e22-0030",
+      "speaker": "OFFICER",
+      "en": "You're the only one in the car and you weren't driving?",
+      "page": 4
+    },
+    {
+      "id": "s2e22-0031",
+      "speaker": "SPIKE",
+      "en": "Oh, but sir, this isn't a car. This is Bumblebee",
+      "page": 5
+    },
+    {
+      "id": "s2e22-0032",
+      "speaker": "OFFICER",
+      "en": "Yeah? Now let's see it buzz and make honey.",
+      "page": 5
+    },
+    {
+      "id": "s2e22-0033",
+      "speaker": "BUMBLEBEE",
+      "en": "Uh, maybe I can explain without exactly buzzing.",
+      "page": 5
+    },
+    {
+      "id": "s2e22-0034",
+      "speaker": "OFFICER",
+      "en": "What?",
+      "page": 5
+    },
+    {
+      "id": "s2e22-0035",
+      "speaker": "BUMBLEBEE",
+      "en": "We autobots can transform into cars and other vehicles. It's really very.",
+      "page": 5
+    },
+    {
+      "id": "s2e22-0036",
+      "speaker": "SPIKE",
+      "en": "Ravage! Where did he come from? Quick, Officer! Have you got jumper cables?",
+      "page": 5
+    },
+    {
+      "id": "s2e22-0037",
+      "speaker": "OFFICER",
+      "en": "Yeah, but uh.",
+      "page": 5
+    },
+    {
+      "id": "s2e22-0038",
+      "speaker": "SPIKE",
+      "en": "Great! May I",
+      "page": 5
+    },
+    {
+      "id": "s2e22-0039",
+      "speaker": "BUMBLEBEE",
+      "en": "Fast thinkin', Spike. Wooo! I owe you one.",
+      "page": 5
+    },
+    {
+      "id": "s2e22-0040",
+      "speaker": "OFFICER",
+      "en": "Sorry. I didn't know you were an autobot. But the speeding laws apply to you, too. Okay?",
+      "page": 5
+    },
+    {
+      "id": "s2e22-0041",
+      "speaker": "BUMBLEBEE",
+      "en": "Oh, sure thing, Officer. It won't happen again.",
+      "page": 5
+    },
+    {
+      "id": "s2e22-0042",
+      "speaker": "SPIKE",
+      "en": "Wheeljack! We got your polarizer",
+      "page": 5
+    },
+    {
+      "id": "s2e22-0043",
+      "speaker": "WHEELJACK",
+      "en": "It's about time!",
+      "page": 5
+    },
+    {
+      "id": "s2e22-0044",
+      "speaker": "SPIKE",
+      "en": "Well, uh, we met somebody. A girl.",
+      "page": 5
+    },
+    {
+      "id": "s2e22-0045",
+      "speaker": "WHEELJACK",
+      "en": "Okay, it's demonstration time again!",
+      "page": 6
+    },
+    {
+      "id": "s2e22-0046",
+      "speaker": "HOUND",
+      "en": "Right. Your instant immobile something",
+      "page": 6
+    },
+    {
+      "id": "s2e22-0047",
+      "speaker": "WHEELJACK",
+      "en": "Immobilizer! It can stop any moving object in its tracks! Once I get a larger model, boot it up to max power, it'll deactivate the Decepticons permanently.",
+      "page": 6
+    },
+    {
+      "id": "s2e22-0048",
+      "speaker": "MEGATRON",
+      "en": "Deactivate us, aye? We should vaporize those autobot fools and fuse their carcasses into slag!",
+      "page": 6
+    },
+    {
+      "id": "s2e22-0049",
+      "speaker": "DECEPTICON #2",
+      "en": "We will! And we'll use our own immobilizer against them! Since Ravage planted a micro bug on Bumblebee, we know right where to find it whenever we want.",
+      "page": 6
+    },
+    {
+      "id": "s2e22-0050",
+      "speaker": "WHEELJACK",
+      "en": "I'm still not sure of its full potential, Optimus Prime.",
+      "page": 6
+    },
+    {
+      "id": "s2e22-0051",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then we'd better test it under safety conditions. Autobots... transform. Roll out!",
+      "page": 6
+    },
+    {
+      "id": "s2e22-0052",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Take the first watch, Ironhide. We don't want any surprise Decepticon visits.",
+      "page": 6
+    },
+    {
+      "id": "s2e22-0053",
+      "speaker": "WHEELJACK",
+      "en": "Okay everybody, here goes the immobilizer! It works! The molecules in the water were stopped in mid-motion!",
+      "page": 7
+    },
+    {
+      "id": "s2e22-0054",
+      "speaker": "IRONHIDE",
+      "en": "I don't know, man! It still looks like the same old aqua pura to me.",
+      "page": 7
+    },
+    {
+      "id": "s2e22-0055",
+      "speaker": "WHEELJACK",
+      "en": "Right now that water is harder than any substance we know.",
+      "page": 7
+    },
+    {
+      "id": "s2e22-0056",
+      "speaker": "AUTOBOT #1",
+      "en": "Not harder than my hydraulic knuckles I take that back.",
+      "page": 7
+    },
+    {
+      "id": "s2e22-0057",
+      "speaker": "SPIKE",
+      "en": "Whoa! I hope I didn't break this.",
+      "page": 7
+    },
+    {
+      "id": "s2e22-0058",
+      "speaker": "WHEELJACK",
+      "en": "Spike! Get out of...",
+      "page": 7
+    },
+    {
+      "id": "s2e22-0059",
+      "speaker": "SPIKE",
+      "en": "Wheeljack's been immobilized!",
+      "page": 7
+    },
+    {
+      "id": "s2e22-0060",
+      "speaker": "AUTOBOT #2",
+      "en": "He's frozen solid. And we don't know how to reverse the effect! What are we gonna do?",
+      "page": 7
+    },
+    {
+      "id": "s2e22-0061",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I don't know. But we must make certain a weapon as powerful as this never falls into Decepticon hands. It would be catastrophic.",
+      "page": 7
+    },
+    {
+      "id": "s2e22-0062",
+      "speaker": "IRONHIDE",
+      "en": "A Decepticon spy! What are you doin here? This area is off limits to civilians!",
+      "page": 7
+    },
+    {
+      "id": "s2e22-0063",
+      "speaker": "CARLY",
+      "en": "I... I just wanted to watch. I think you Autobots are totally incredible!",
+      "page": 7
+    },
+    {
+      "id": "s2e22-0064",
+      "speaker": "IRONHIDE",
+      "en": "Trouble brewin'. Excuse me.",
+      "page": 7
+    },
+    {
+      "id": "s2e22-0065",
+      "speaker": "MEGATRON",
+      "en": "Very well, Prime! We'll take the immobilizer now, if you please!",
+      "page": 7
+    },
+    {
+      "id": "s2e22-0066",
+      "speaker": "IRONHIDE",
+      "en": "You Decepticons took Optimus by surprise because I wasn't at my post! This is all my fault!",
+      "page": 8
+    },
+    {
+      "id": "s2e22-0067",
+      "speaker": "MEGATRON",
+      "en": "Give me the device now, Optimus Prime!",
+      "page": 9
+    },
+    {
+      "id": "s2e22-0068",
+      "speaker": "HOUND",
+      "en": "Try and take it, Mega Turkey!",
+      "page": 9
+    },
+    {
+      "id": "s2e22-0069",
+      "speaker": "MEGATRON",
+      "en": "So be it! Fire!",
+      "page": 9
+    },
+    {
+      "id": "s2e22-0070",
+      "speaker": "HOUND",
+      "en": "There's nothing like a force field to take the sting out of laser fire!",
+      "page": 9
+    },
+    {
+      "id": "s2e22-0071",
+      "speaker": "STARSCREAM",
+      "en": "Fool! We could have wiped them out! But you had to have this ridiculous immobilizer!",
+      "page": 9
+    },
+    {
+      "id": "s2e22-0072",
+      "speaker": "BUMBLEBEE",
+      "en": "Starscream's gonna penetrate our force field from above!",
+      "page": 9
+    },
+    {
+      "id": "s2e22-0073",
+      "speaker": "HOUND",
+      "en": "Wanna bet!",
+      "page": 9
+    },
+    {
+      "id": "s2e22-0074",
+      "speaker": "STARSCREAM",
+      "en": "Power is terror, Autobots! I've got you now!",
+      "page": 9
+    },
+    {
+      "id": "s2e22-0075",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots ready... now!",
+      "page": 9
+    },
+    {
+      "id": "s2e22-0076",
+      "speaker": "MEGATRON",
+      "en": "Try my phaser on for size!",
+      "page": 9
+    },
+    {
+      "id": "s2e22-0077",
+      "speaker": "IRONHIDE",
+      "en": "Spike, look who's here",
+      "page": 9
+    },
+    {
+      "id": "s2e22-0078",
+      "speaker": "SPIKE",
+      "en": "Carly! What do you think you're doing?",
+      "page": 10
+    },
+    {
+      "id": "s2e22-0079",
+      "speaker": "CARLY",
+      "en": "Running for cover",
+      "page": 10
+    },
+    {
+      "id": "s2e22-0080",
+      "speaker": "DECEPTICON #2",
+      "en": "Missile out of control! Look out",
+      "page": 10
+    },
+    {
+      "id": "s2e22-0081",
+      "speaker": "MEGATRON",
+      "en": "I'll put a stop to this!",
+      "page": 10
+    },
+    {
+      "id": "s2e22-0082",
+      "speaker": "BUMBLEBEE",
+      "en": "Hound, look out",
+      "page": 10
+    },
+    {
+      "id": "s2e22-0083",
+      "speaker": "IRONHIDE",
+      "en": "Got to keep the immobilizer away from Megatron!",
+      "page": 10
+    },
+    {
+      "id": "s2e22-0084",
+      "speaker": "CARLY",
+      "en": "This is all my fault",
+      "page": 10
+    },
+    {
+      "id": "s2e22-0085",
+      "speaker": "MEGATRON",
+      "en": "Ah! A worthy addition to the Decepticon Arsenal.",
+      "page": 10
+    },
+    {
+      "id": "s2e22-0086",
+      "speaker": "MEGATRON",
+      "en": "Retreat!",
+      "page": 10
+    },
+    {
+      "id": "s2e22-0087",
+      "speaker": "DECEPTICON #2",
+      "en": "A Decepticon never retreats!",
+      "page": 10
+    },
+    {
+      "id": "s2e22-0088",
+      "speaker": "MEGATRON",
+      "en": "At last!",
+      "page": 10
+    },
+    {
+      "id": "s2e22-0089",
+      "speaker": "DECEPTICON #2",
+      "en": "My telemeter has, been damaged! I can't steer!",
+      "page": 10
+    },
+    {
+      "id": "s2e22-0090",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You're losing your warriors, Megatron!",
+      "page": 10
+    },
+    {
+      "id": "s2e22-0091",
+      "speaker": "MEGATRON",
+      "en": "Warriors are expendable! The most important thing is that I get what I deserve! And I always do!",
+      "page": 10
+    },
+    {
+      "id": "s2e22-0092",
+      "speaker": "IRONHIDE",
+      "en": "You deserve that all right, Mega Jerk! Rust in peace!",
+      "page": 11
+    },
+    {
+      "id": "s2e22-0093",
+      "speaker": "DECEPTICON #2",
+      "en": "Let's go back and liquefy that slime Prime. I want revenge!",
+      "page": 11
+    },
+    {
+      "id": "s2e22-0094",
+      "speaker": "MEGATRON",
+      "en": "The Autobots shall pay for this humiliation soon enough! I, Megatron, swear it!!",
+      "page": 11
+    },
+    {
+      "id": "s2e22-0095",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We can deal with the Decepticons later. We've got to take Wheeljack back to headquarters. And let's hope the immobilization effect on him is as temporary as it was on the water.",
+      "page": 11
+    },
+    {
+      "id": "s2e22-0096",
+      "speaker": "BUMBLEBEE",
+      "en": "We've got to get back to headquarters!",
+      "page": 11
+    },
+    {
+      "id": "s2e22-0097",
+      "speaker": "CARLY",
+      "en": "Can I come with you?",
+      "page": 11
+    },
+    {
+      "id": "s2e22-0098",
+      "speaker": "SPIKE",
+      "en": "Sure! Follow us!",
+      "page": 11
+    },
+    {
+      "id": "s2e22-0099",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots... transform! Roll out!",
+      "page": 11
+    },
+    {
+      "id": "s2e22-0100",
+      "speaker": "IRONHIDE",
+      "en": "The Decepticon attack was my fault. I was away from my post when I should have been soundin' the alarm.",
+      "page": 11
+    },
+    {
+      "id": "s2e22-0101",
+      "speaker": "AUTOBOT #2",
+      "en": "Ah, knock that off, or I'll disconnect your synthesizer. You're a great warrior.",
+      "page": 11
+    },
+    {
+      "id": "s2e22-0102",
+      "speaker": "IRONHIDE",
+      "en": "Nah. I'm too old to be useful anymore.",
+      "page": 11
+    },
+    {
+      "id": "s2e22-0103",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I don't believe that, Ironhide.",
+      "page": 11
+    },
+    {
+      "id": "s2e22-0104",
+      "speaker": "IRONHIDE",
+      "en": "But I do. I'm retirin' from active service, Prime.",
+      "page": 12
+    },
+    {
+      "id": "s2e22-0105",
+      "speaker": "OPTIMUS PRIME",
+      "en": "very well. If you feel that strongly about it. But we shall miss you, Ironhide, old friend. I miss you already.",
+      "page": 12
+    },
+    {
+      "id": "s2e22-0106",
+      "speaker": "CARLY",
+      "en": "If I hadn't been sneaking around, Ironhide wouldn't have left his post. Ironhide? Ironhide, please! I want to talk to you. What happened in the forest wasn't your fault. It was mine.",
+      "page": 12
+    },
+    {
+      "id": "s2e22-0107",
+      "speaker": "IRONHIDE",
+      "en": "Maybe. But I can't let my failings put my friends in danger.",
+      "page": 12
+    },
+    {
+      "id": "s2e22-0108",
+      "speaker": "CARLY",
+      "en": "Promise me you'll think it over, Ironhide? And while you are, could you show me around the Autobot headquarters, please?",
+      "page": 12
+    },
+    {
+      "id": "s2e22-0109",
+      "speaker": "IRONHIDE",
+      "en": "Well, sure. I guess I can at least do that much.",
+      "page": 12
+    },
+    {
+      "id": "s2e22-0110",
+      "speaker": "IRONHIDE",
+      "en": "This is where we store our ammo. Of course, uh, we'd rather not have any of this stuff around. But until the Decepticons change or we pacify them once and for all...",
+      "page": 12
+    },
+    {
+      "id": "s2e22-0111",
+      "speaker": "CARLY",
+      "en": "Someone should pacify those Decepticons. And their underwater headquarters.",
+      "page": 12
+    },
+    {
+      "id": "s2e22-0112",
+      "speaker": "WHEELJACK",
+      "en": "Where am I?",
+      "page": 13
+    },
+    {
+      "id": "s2e22-0113",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Back at headquarters. And evidently back to normal, as well.",
+      "page": 13
+    },
+    {
+      "id": "s2e22-0114",
+      "speaker": "WHEELJACK",
+      "en": "Spike? Is he all right?",
+      "page": 13
+    },
+    {
+      "id": "s2e22-0115",
+      "speaker": "IRONHIDE",
+      "en": "He's fine. But Megatron got the immobilizer and I'm afraid I was responsible.",
+      "page": 13
+    },
+    {
+      "id": "s2e22-0116",
+      "speaker": "WHEELJACK",
+      "en": "I don't know about that, but I do know if the Decepticons can make the immobilizer effect permanent, we're sunk.",
+      "page": 13
+    },
+    {
+      "id": "s2e22-0117",
+      "speaker": "SPIKE",
+      "en": "Bumblebee, have you seen Carly?",
+      "page": 13
+    },
+    {
+      "id": "s2e22-0118",
+      "speaker": "BUMBLEBEE",
+      "en": "Uh, I thought she was with Ironhide",
+      "page": 13
+    },
+    {
+      "id": "s2e22-0119",
+      "speaker": "SPIKE",
+      "en": "She was. But Ironhide's over there and she isn't.",
+      "page": 13
+    },
+    {
+      "id": "s2e22-0120",
+      "speaker": "BUMBLEBEE",
+      "en": "Hey, Spike, wait!",
+      "page": 13
+    },
+    {
+      "id": "s2e22-0121",
+      "speaker": "SPIKE",
+      "en": "Her car is gone! Hey, we got to look for her! She was very upset about Ironhide and all. There's no telling what she might do!",
+      "page": 13
+    },
+    {
+      "id": "s2e22-0122",
+      "speaker": "IRONHIDE",
+      "en": "We've got to recover the immobilizer before Megatron turns it against us. Autobots... transform. And roll!!",
+      "page": 13
+    },
+    {
+      "id": "s2e22-0123",
+      "speaker": "CARLY",
+      "en": "I've got to make up for the danger I've caused Ironhide and the Autobots. And I will!",
+      "page": 14
+    },
+    {
+      "id": "s2e22-0124",
+      "speaker": "MEGATRON",
+      "en": "Soundwave. Report.",
+      "page": 14
+    },
+    {
+      "id": "s2e22-0125",
+      "speaker": "SOUNDWAVE",
+      "en": "Human intruder outside headquarters. Laserbeak... eject!",
+      "page": 14
+    },
+    {
+      "id": "s2e22-0126",
+      "speaker": "CARLY",
+      "en": "Help!!!",
+      "page": 14
+    },
+    {
+      "id": "s2e22-0127",
+      "speaker": "LITTLE MAN",
+      "en": "Ironhide! Quick!",
+      "page": 15
+    },
+    {
+      "id": "s2e22-0128",
+      "speaker": "IRONHIDE",
+      "en": "What is it?",
+      "page": 15
+    },
+    {
+      "id": "s2e22-0129",
+      "speaker": "LITTLE MAN",
+      "en": "Teletraan One picked up a transmission from the Sky Spy! Look!",
+      "page": 15
+    },
+    {
+      "id": "s2e22-0130",
+      "speaker": "IRONHIDE",
+      "en": "Carly! Laserbeak Decepticon Headquarters!",
+      "page": 15
+    },
+    {
+      "id": "s2e22-0131",
+      "speaker": "LITTLE MAN",
+      "en": "We've got to do something.",
+      "page": 15
+    },
+    {
+      "id": "s2e22-0132",
+      "speaker": "IRONHIDE",
+      "en": "I'll have Spike go find her",
+      "page": 15
+    },
+    {
+      "id": "s2e22-0133",
+      "speaker": "LITTLE MAN",
+      "en": "But Spike can't handle the Decepticons alone. Please, Ironhide, you're Carly's only hope!",
+      "page": 15
+    },
+    {
+      "id": "s2e22-0134",
+      "speaker": "MEGATRON",
+      "en": "And who, pray tell, is this creature?",
+      "page": 15
+    },
+    {
+      "id": "s2e22-0135",
+      "speaker": "DECEPTICON #1",
+      "en": "I saw her in the forest with the Autobots!",
+      "page": 15
+    },
+    {
+      "id": "s2e22-0136",
+      "speaker": "MEGATRON",
+      "en": "Then she must be their friend! Now they will most certainly come to rescue her. And we shall be waiting!",
+      "page": 15
+    },
+    {
+      "id": "s2e22-0137",
+      "speaker": "BUMBLEBEE",
+      "en": "How are we gonna find Carly, Spike?",
+      "page": 16
+    },
+    {
+      "id": "s2e22-0138",
+      "speaker": "SPIKE",
+      "en": "Look, it's Skyfire!",
+      "page": 16
+    },
+    {
+      "id": "s2e22-0139",
+      "speaker": "IRONHIDE",
+      "en": "Skyfire, let me out here!",
+      "page": 16
+    },
+    {
+      "id": "s2e22-0140",
+      "speaker": "IRONHIDE",
+      "en": "She's been captured by the Decepticons.",
+      "page": 16
+    },
+    {
+      "id": "s2e22-0141",
+      "speaker": "SPIKE",
+      "en": "Carly! I knew she was headed for trouble.",
+      "page": 16
+    },
+    {
+      "id": "s2e22-0142",
+      "speaker": "MEGATRON",
+      "en": "Damage report",
+      "page": 16
+    },
+    {
+      "id": "s2e22-0143",
+      "speaker": "DECEPTICON #2",
+      "en": "Damage sustained in North Quadrant only.",
+      "page": 16
+    },
+    {
+      "id": "s2e22-0144",
+      "speaker": "DECEPTICON #3",
+      "en": "Water flow halted. Except in that chamber occupied by the female prisoner.",
+      "page": 16
+    },
+    {
+      "id": "s2e22-0145",
+      "speaker": "MEGATRON",
+      "en": "This will be most interesting",
+      "page": 16
+    },
+    {
+      "id": "s2e22-0146",
+      "speaker": "MEGATRON",
+      "en": "The show is over. Back to work",
+      "page": 16
+    },
+    {
+      "id": "s2e22-0147",
+      "speaker": "CARLY",
+      "en": "And you say you're too old to make a difference?",
+      "page": 16
+    },
+    {
+      "id": "s2e22-0148",
+      "speaker": "IRONHIDE",
+      "en": "Ahhhhh.",
+      "page": 17
+    },
+    {
+      "id": "s2e22-0149",
+      "speaker": "SPIKE",
+      "en": "Are you all right, Carly?",
+      "page": 17
+    },
+    {
+      "id": "s2e22-0150",
+      "speaker": "CARLY",
+      "en": "Yes, thanks to Ironhide.",
+      "page": 17
+    },
+    {
+      "id": "s2e22-0151",
+      "speaker": "BUMBLEBEE",
+      "en": "Ironhide! Great to see you back in action!",
+      "page": 17
+    },
+    {
+      "id": "s2e22-0152",
+      "speaker": "SPIKE",
+      "en": "Come on, Carly Hop in!",
+      "page": 17
+    },
+    {
+      "id": "s2e22-0153",
+      "speaker": "BUMBLEBEE",
+      "en": "Now, let's get out of here!",
+      "page": 17
+    },
+    {
+      "id": "s2e22-0154",
+      "speaker": "CARLY",
+      "en": "Wait! Where's Ironhide? Come on, Ironhide",
+      "page": 17
+    },
+    {
+      "id": "s2e22-0155",
+      "speaker": "BUMBLEBEE",
+      "en": "What's going on here? Ah, no! Ironhide's immobilized!",
+      "page": 17
+    },
+    {
+      "id": "s2e22-0156",
+      "speaker": "MEGATRON",
+      "en": "As you can see, we've perfected your little toy. The effect is now permanent. Soon, I shall immobilize the worthless population of this planet. The Earth will be mine! And you and your friends will be the first to go!",
+      "page": 17
+    },
+    {
+      "id": "s2e22-0157",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Not if I have anything to say about it!",
+      "page": 17
+    },
+    {
+      "id": "s2e22-0158",
+      "speaker": "MEGATRON",
+      "en": "What?",
+      "page": 17
+    },
+    {
+      "id": "s2e22-0159",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Surrender, Decepticons!",
+      "page": 17
+    },
+    {
+      "id": "s2e22-0160",
+      "speaker": "STARSCREAM",
+      "en": "Never! Now, I, Starscream, lead And I say attack!",
+      "page": 17
+    },
+    {
+      "id": "s2e22-0161",
+      "speaker": "AUTOBOT #1",
+      "en": "Look out",
+      "page": 17
+    },
+    {
+      "id": "s2e22-0162",
+      "speaker": "SPIKE",
+      "en": "We've got to do something",
+      "page": 17
+    },
+    {
+      "id": "s2e22-0163",
+      "speaker": "BUMBLEBEE",
+      "en": "What can we do?",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0164",
+      "speaker": "CARLY",
+      "en": "I've got an idea. I just need to get close to that immobilizer.",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0165",
+      "speaker": "SIDESWIPE",
+      "en": "I'm gonna cream that creep!",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0166",
+      "speaker": "CARLY",
+      "en": "Now they've frozen Sideswipe! Brawn, can we tunnel under and come up right beside the immobilizer?",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0167",
+      "speaker": "BRAWN",
+      "en": "No sweat.",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0168",
+      "speaker": "STARSCREAM",
+      "en": "Destroy Optimus Prime!",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0169",
+      "speaker": "SPIKE",
+      "en": "Hurry!",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0170",
+      "speaker": "CARLY",
+      "en": "Faster, Brawn!",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0171",
+      "speaker": "BRAWN",
+      "en": "Almost there!",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0172",
+      "speaker": "CARLY",
+      "en": "Signal Jazz to begin.",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0173",
+      "speaker": "BUMBLEBEE",
+      "en": "That's your cue, Jazz! Give me your best performance.",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0174",
+      "speaker": "JAZZ",
+      "en": "Wish me luck!",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0175",
+      "speaker": "STARSCREAM",
+      "en": "The immobilizer has zeroed in on Prime.",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0176",
+      "speaker": "MEGATRON",
+      "en": "Now, Rumble! Now!",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0177",
+      "speaker": "JAZZ",
+      "en": "Okay, folks! It's showtime!",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0178",
+      "speaker": "STARSCREAM",
+      "en": "Where is that coming from? It's disrupting our motor controls!",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0179",
+      "speaker": "CARLY",
+      "en": "I sure hope this works.",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0180",
+      "speaker": "MEGATRON",
+      "en": "Quick, Rumble! Immobilize Optimus Prime! He's over there!",
+      "page": 18
+    },
+    {
+      "id": "s2e22-0181",
+      "speaker": "RUMBLE",
+      "en": "Something's wrong! I can't control this thing anymore!",
+      "page": 19
+    },
+    {
+      "id": "s2e22-0182",
+      "speaker": "SOUNDWAVE",
+      "en": "Laserbeak, eject. Recover immobilizer!",
+      "page": 19
+    },
+    {
+      "id": "s2e22-0183",
+      "speaker": "IRONHIDE",
+      "en": "Gotcha",
+      "page": 19
+    },
+    {
+      "id": "s2e22-0184",
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's everyone, Ironhide! I think the immobilizer is ours!",
+      "page": 19
+    },
+    {
+      "id": "s2e22-0185",
+      "speaker": "MEGATRON",
+      "en": "The immobilizer is mine! Mine! No!! Savor your victory, Optimus Prime! It's only temporary!!",
+      "page": 19
+    },
+    {
+      "id": "s2e22-0186",
+      "speaker": "IRONHIDE",
+      "en": "Request permission to return to active duty, Optimus Prime.",
+      "page": 19
+    },
+    {
+      "id": "s2e22-0187",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I think you're already on active duty, Ironhide.",
+      "page": 19
+    },
+    {
+      "id": "s2e22-0188",
+      "speaker": "CARLY",
+      "en": "Oh, great! Now I don't feel so bad about the trouble I caused.",
+      "page": 19
+    },
+    {
+      "id": "s2e22-0189",
+      "speaker": "WHEELJACK",
+      "en": "I don't get it, Carly! How did you know how to reverse the effect of the immobilizer?",
+      "page": 19
+    },
+    {
+      "id": "s2e22-0190",
+      "speaker": "CARLY",
+      "en": "Well, when I saw the Decepticons working on it, I realized the ion flow could be redirected by a simple wire crossing. Of course, I wasn't sure it would work, but it's a theory I've had ever since I accepted my science scholarship at M.I.T.",
+      "page": 19
+    },
+    {
+      "id": "s2e22-0191",
+      "speaker": "SPIKE",
+      "en": "Oh, uh, Carly? How would you like to go out for an emulsified CO-two with lactic acid?",
+      "page": 20
+    },
+    {
+      "id": "s2e22-0192",
+      "speaker": "CARLY",
+      "en": "What's that?",
+      "page": 20
+    },
+    {
+      "id": "s2e22-0193",
+      "speaker": "SPIKE",
+      "en": "A chocolate soda?",
+      "page": 20
+    },
+    {
+      "id": "s2e22-0194",
+      "speaker": "CARLY",
+      "en": "You're on.",
+      "page": 20
+    }
+  ]
+}
