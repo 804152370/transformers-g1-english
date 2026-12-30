@@ -209,6 +209,15 @@
       "lines": 168,
       "pages": 16,
       "file": "data/episodes/s2e25.json"
+    },
+    {
+      "id": "s2e26",
+      "number": 26,
+      "season": 2,
+      "title": "Enter the Nightbird",
+      "lines": 161,
+      "pages": 16,
+      "file": "data/episodes/s2e26.json"
     }
   ]
 }

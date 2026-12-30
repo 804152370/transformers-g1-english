@@ -1,0 +1,990 @@
+{
+  "id": "s2e26",
+  "number": 26,
+  "season": 2,
+  "title": "Enter the Nightbird",
+  "lines": 161,
+  "pages": 16,
+  "file": "data/episodes/s2e26.json",
+  "source": "26 Enter the Nightbird (Enter The Ninja) - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "26 Enter the Nightbird (Enter The Ninja) - Dialogue script.pdf",
+      "bytes": 1079357,
+      "sha256": "210276a5877515bf253c171db1b28167f0aa0d31d736a605d9c44558d04b302e",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference"
+  },
+  "dialogue": [
+    {
+      "id": "s2e26-0001",
+      "speaker": "WHEELJACK",
+      "en": "These detection panels are just what we need to keep us safe. Watch how the sensors react to metal. Not bad, huh?",
+      "page": 1
+    },
+    {
+      "id": "s2e26-0002",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Excellent, Wheeljack. The Decepticons won't find it easy to slip by that!",
+      "page": 1
+    },
+    {
+      "id": "s2e26-0003",
+      "speaker": "CLIFFJUMPER",
+      "en": "Optimus Prime! Come quickly! It's Doctor Fujiama, the famous scientist!",
+      "page": 1
+    },
+    {
+      "id": "s2e26-0004",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Yes, Doctor Fujiama?",
+      "page": 1
+    },
+    {
+      "id": "s2e26-0005",
+      "speaker": "DR. FUJIAMA",
+      "en": "Sorry to intrude, Mister Optimus Prime, but I am in need of the services of you and your Autobots.",
+      "page": 1
+    },
+    {
+      "id": "s2e26-0006",
+      "speaker": "OPTIMUS PRIME",
+      "en": "For what reason, Doctor?",
+      "page": 1
+    },
+    {
+      "id": "s2e26-0007",
+      "speaker": "DR. FUJIAMA",
+      "en": "To guard my latest invention when I present it to the world.",
+      "page": 1
+    },
+    {
+      "id": "s2e26-0008",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Exactly what is it that you've come up with?",
+      "page": 1
+    },
+    {
+      "id": "s2e26-0009",
+      "speaker": "DR. FUJIAMA",
+      "en": "Could the Decepticons eavesdrop on us?",
+      "page": 1
+    },
+    {
+      "id": "s2e26-0010",
+      "speaker": "IRONHIDE",
+      "en": "Ah, it's not too likely",
+      "page": 1
+    },
+    {
+      "id": "s2e26-0011",
+      "speaker": "DR. FUJIAMA",
+      "en": "None-the-less... I fear to speak! My invention is... a special robot!",
+      "page": 2
+    },
+    {
+      "id": "s2e26-0012",
+      "speaker": "OPTIMUS PRIME",
+      "en": "What?!",
+      "page": 2
+    },
+    {
+      "id": "s2e26-0013",
+      "speaker": "DR. FUJIAMA",
+      "en": "At the risk of seeming boastful... it is the greatest robot ever created by man. Which means it is primitive by Autobot standards.",
+      "page": 2
+    },
+    {
+      "id": "s2e26-0014",
+      "speaker": "OPTIMUS PRIME",
+      "en": "My curiosity is aroused... we will come, Doctor!",
+      "page": 2
+    },
+    {
+      "id": "s2e26-0015",
+      "speaker": "DR. FUJIAMA",
+      "en": "Oh, splendid, splendid! All the top scientists of the world will be on hand for the unveiling.",
+      "page": 2
+    },
+    {
+      "id": "s2e26-0016",
+      "speaker": "WHEELJACK",
+      "en": "Imagine Autobots playing nursemaid to an earth robot! It's probably just a glorified wind-up toy!",
+      "page": 2
+    },
+    {
+      "id": "s2e26-0017",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Nevertheless, we'll go if only to make sure the Decepticons don't get their hands on it! Let's roll",
+      "page": 2
+    },
+    {
+      "id": "s2e26-0018",
+      "speaker": "RATCHET",
+      "en": "Doctor Fujiama's doo-hickey's under that drape.",
+      "page": 2
+    },
+    {
+      "id": "s2e26-0019",
+      "speaker": "WHEELJACK",
+      "en": "If it walks, it probably needs a long extension cord!",
+      "page": 2
+    },
+    {
+      "id": "s2e26-0020",
+      "speaker": "RATCHET",
+      "en": "I wonder if batteries are included?!",
+      "page": 2
+    },
+    {
+      "id": "s2e26-0021",
+      "speaker": "WHEELJACK",
+      "en": "When they turn it on, it'll probably blow the lights!",
+      "page": 3
+    },
+    {
+      "id": "s2e26-0022",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We're here to guard the robot... not make jokes at its expense!",
+      "page": 3
+    },
+    {
+      "id": "s2e26-0023",
+      "speaker": "DR. FUJIAMA",
+      "en": "Gentlemen, what you are about to see is state-of-the-art robotics",
+      "page": 3
+    },
+    {
+      "id": "s2e26-0024",
+      "speaker": "DR. FUJIAMA",
+      "en": "This, gentlemen, is the first female ninja robot... I have named her Nightbird!!",
+      "page": 3
+    },
+    {
+      "id": "s2e26-0025",
+      "speaker": "AUDIENCE",
+      "en": "Magnificent! Tremendous! Unbelievable! Very impressive! Bravo!",
+      "page": 3
+    },
+    {
+      "id": "s2e26-0026",
+      "speaker": "OPTIMUS PRIME",
+      "en": "What is a ninja?",
+      "page": 3
+    },
+    {
+      "id": "s2e26-0027",
+      "speaker": "SPIKE",
+      "en": "An ancient Japanese warrior capable of amazing feats of skill and daring.",
+      "page": 3
+    },
+    {
+      "id": "s2e26-0028",
+      "speaker": "JAZZ",
+      "en": "Yeah, I read about them. Ninjas were deadly assassins!",
+      "page": 3
+    },
+    {
+      "id": "s2e26-0029",
+      "speaker": "SCIENTIST",
+      "en": "Why build a robot ninja, Doctor? Isn't that rather dangerous?",
+      "page": 3
+    },
+    {
+      "id": "s2e26-0030",
+      "speaker": "DR. FUJIAMA",
+      "en": "Nightbird has been constructed to demonstrate to the world the limitless capabilities of technology. She will expand the horizons of robotic research to assist mankind and not to harm him! I assure you, gentlemen, she is not meant for battle or assassinations and I have limited her powers accordingly. Now, gentlemen... if I may.",
+      "page": 4
+    },
+    {
+      "id": "s2e26-0031",
+      "speaker": "PROWL",
+      "en": "It's that dynametal delinquent, Rumble!",
+      "page": 4
+    },
+    {
+      "id": "s2e26-0032",
+      "speaker": "MIRAGE",
+      "en": "And his punk pal, Frenzy!",
+      "page": 4
+    },
+    {
+      "id": "s2e26-0033",
+      "speaker": "JAZZ",
+      "en": "Let's send them directly to scrap... iron city!",
+      "page": 4
+    },
+    {
+      "id": "s2e26-0034",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Wait! We can't risk hurting the humans!",
+      "page": 4
+    },
+    {
+      "id": "s2e26-0035",
+      "speaker": "RUMBLE",
+      "en": "Your theories seem shaky to me, Doc!",
+      "page": 4
+    },
+    {
+      "id": "s2e26-0036",
+      "speaker": "AUDIENCE",
+      "en": "Look out! They're destroying the building! Run for it!",
+      "page": 4
+    },
+    {
+      "id": "s2e26-0037",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The humans have evacuated! Autobots, Atta-a-a-ack",
+      "page": 4
+    },
+    {
+      "id": "s2e26-0038",
+      "speaker": "MEGATRON",
+      "en": "I bring you greetings, Optimus Prime... lethal greetings!",
+      "page": 5
+    },
+    {
+      "id": "s2e26-0039",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Bluestreak!",
+      "page": 5
+    },
+    {
+      "id": "s2e26-0040",
+      "speaker": "MEGATRON",
+      "en": "Mirage, prepare to disappear permanently.",
+      "page": 5
+    },
+    {
+      "id": "s2e26-0041",
+      "speaker": "IRONHIDE",
+      "en": "Help! The girders have got me pinned!",
+      "page": 5
+    },
+    {
+      "id": "s2e26-0042",
+      "speaker": "SPIKE",
+      "en": "Optimus, look out!",
+      "page": 5
+    },
+    {
+      "id": "s2e26-0043",
+      "speaker": "MEGATRON",
+      "en": "Prepare for oblivion, Prime!",
+      "page": 5
+    },
+    {
+      "id": "s2e26-0044",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Not yet, Megatron! Not... just... yet!",
+      "page": 5
+    },
+    {
+      "id": "s2e26-0045",
+      "speaker": "BRAWN",
+      "en": "Prime! Over your head!",
+      "page": 5
+    },
+    {
+      "id": "s2e26-0046",
+      "speaker": "BRAWN",
+      "en": "Thundercracker!",
+      "page": 5
+    },
+    {
+      "id": "s2e26-0047",
+      "speaker": "CLIFFJUMPER",
+      "en": "And Starscream!",
+      "page": 5
+    },
+    {
+      "id": "s2e26-0048",
+      "speaker": "STARSCREAM",
+      "en": "We're not staying long, Auto-boobs! We just came to pick up a friend",
+      "page": 5
+    },
+    {
+      "id": "s2e26-0049",
+      "speaker": "MEGATRON",
+      "en": "Soundwave! Activate the passageway!",
+      "page": 5
+    },
+    {
+      "id": "s2e26-0050",
+      "speaker": "SOUNDWAVE",
+      "en": "As you command, Megatron.",
+      "page": 5
+    },
+    {
+      "id": "s2e26-0051",
+      "speaker": "MEGATRON",
+      "en": "This new base is only temporary, but it will do nicely for the game I intend to play with those accursed Autobots!",
+      "page": 5
+    },
+    {
+      "id": "s2e26-0052",
+      "speaker": "BOMBSHELL",
+      "en": "This is child's play compared to Decepticon transform circuits.",
+      "page": 5
+    },
+    {
+      "id": "s2e26-0053",
+      "speaker": "MEGATRON",
+      "en": "Spare me your critique! Can you do...?",
+      "page": 5
+    },
+    {
+      "id": "s2e26-0054",
+      "speaker": "BOMBSHELL",
+      "en": "With a little rewiring, some additional microchips and a triple power booster perhaps. Report progress on optic interface, Soundwave!",
+      "page": 6
+    },
+    {
+      "id": "s2e26-0055",
+      "speaker": "SOUNDWAVE",
+      "en": "Almost completed.",
+      "page": 6
+    },
+    {
+      "id": "s2e26-0056",
+      "speaker": "BOMBSHELL",
+      "en": "Good! I love warping minds for you, Megatron... heh, heh, heh... love it!",
+      "page": 6
+    },
+    {
+      "id": "s2e26-0057",
+      "speaker": "STARSCREAM",
+      "en": "She looks like some Earthling play puppet!",
+      "page": 6
+    },
+    {
+      "id": "s2e26-0058",
+      "speaker": "MEGATRON",
+      "en": "Yes, but this puppet has a punch! She is not meant to be your sparring partner, Starscream!",
+      "page": 6
+    },
+    {
+      "id": "s2e26-0059",
+      "speaker": "MEGATRON",
+      "en": "Her adversaries will be Autobots!",
+      "page": 6
+    },
+    {
+      "id": "s2e26-0060",
+      "speaker": "MEGATRON",
+      "en": "Is she fully programmed, Soundwave?",
+      "page": 6
+    },
+    {
+      "id": "s2e26-0061",
+      "speaker": "SOUNDWAVE",
+      "en": "Affirmative!",
+      "page": 6
+    },
+    {
+      "id": "s2e26-0062",
+      "speaker": "MEGATRON",
+      "en": "And what are her orders?",
+      "page": 6
+    },
+    {
+      "id": "s2e26-0063",
+      "speaker": "SOUNDWAVE",
+      "en": "To steal the world energy chip from the Autobots and then exterminate them!",
+      "page": 6
+    },
+    {
+      "id": "s2e26-0064",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'm sorry that we failed you and the university, Dr. Fujiama.",
+      "page": 6
+    },
+    {
+      "id": "s2e26-0065",
+      "speaker": "DR. FUJIAMA",
+      "en": "It could not have been foreseen, Mr Prime.",
+      "page": 6
+    },
+    {
+      "id": "s2e26-0066",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Nevertheless, I vow that we will return the robot ninja to you as quickly as possible.",
+      "page": 6
+    },
+    {
+      "id": "s2e26-0067",
+      "speaker": "DR. FUJIAMA",
+      "en": "I only beg that she will be returned unharmed. The technical components are irreplaceable and are needed for research.",
+      "page": 7
+    },
+    {
+      "id": "s2e26-0068",
+      "speaker": "JAZZ",
+      "en": "Don't worry, Dr. Fujiama. We'll bring the little lady back in perfect condition... I hope.",
+      "page": 7
+    },
+    {
+      "id": "s2e26-0069",
+      "speaker": "DR. FUJIAMA",
+      "en": "Oh, thank you, thank you. I trust that you will.",
+      "page": 7
+    },
+    {
+      "id": "s2e26-0070",
+      "speaker": "MIRAGE",
+      "en": "The damage report's not too good, Prime.",
+      "page": 7
+    },
+    {
+      "id": "s2e26-0071",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then let's get our wounded back to base, Autobots -- transform!",
+      "page": 7
+    },
+    {
+      "id": "s2e26-0072",
+      "speaker": "RATCHET",
+      "en": "Come on Brawn, I'll give you a lift",
+      "page": 7
+    },
+    {
+      "id": "s2e26-0073",
+      "speaker": "BRAWN",
+      "en": "I may not be able to transform, but I can still walk",
+      "page": 7
+    },
+    {
+      "id": "s2e26-0074",
+      "speaker": "MIRAGE",
+      "en": "Pal, remember... Ratchet's the Doc",
+      "page": 7
+    },
+    {
+      "id": "s2e26-0075",
+      "speaker": "RATCHET",
+      "en": "And Doctor's orders are to stay off your feet.",
+      "page": 7
+    },
+    {
+      "id": "s2e26-0076",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots! Roll out!",
+      "page": 7
+    },
+    {
+      "id": "s2e26-0077",
+      "speaker": "SPIKE",
+      "en": "I don't understand it, Prowl. Why would the Decepticons steal the Ninja robot? They already have a formidable fighting force.",
+      "page": 7
+    },
+    {
+      "id": "s2e26-0078",
+      "speaker": "PROWL",
+      "en": "I don't understand anything the Decepticons do.",
+      "page": 7
+    },
+    {
+      "id": "s2e26-0079",
+      "speaker": "SPIKE",
+      "en": "yeah, it's over my head too. But, if we're gonna find her for Dr. Fujiama we have to get a fix on what the Decepticons have done with her.",
+      "page": 8
+    },
+    {
+      "id": "s2e26-0080",
+      "speaker": "PROWL",
+      "en": "Well, we can't expect her to come to us... we'll have to find her!",
+      "page": 8
+    },
+    {
+      "id": "s2e26-0081",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hang in there, Brawn... your transforming relay's almost A-OK.",
+      "page": 8
+    },
+    {
+      "id": "s2e26-0082",
+      "speaker": "RATCHET",
+      "en": "What the...",
+      "page": 8
+    },
+    {
+      "id": "s2e26-0083",
+      "speaker": "OPTIMUS PRIME",
+      "en": "This could mean only one thing... an intruder!",
+      "page": 8
+    },
+    {
+      "id": "s2e26-0084",
+      "speaker": "MIRAGE",
+      "en": "Hey! Why, you're..",
+      "page": 8
+    },
+    {
+      "id": "s2e26-0085",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Mirage! What happened!",
+      "page": 8
+    },
+    {
+      "id": "s2e26-0086",
+      "speaker": "CLIFFJUMPER",
+      "en": "Over there!",
+      "page": 8
+    },
+    {
+      "id": "s2e26-0087",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Whoever you are -- STOP!",
+      "page": 8
+    },
+    {
+      "id": "s2e26-0088",
+      "speaker": "BLUESTREAK",
+      "en": "It's the Ninja!",
+      "page": 8
+    },
+    {
+      "id": "s2e26-0089",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Don't harm her!",
+      "page": 9
+    },
+    {
+      "id": "s2e26-0090",
+      "speaker": "JAZZ",
+      "en": "And definitely don't shake hands!",
+      "page": 9
+    },
+    {
+      "id": "s2e26-0091",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Look out!",
+      "page": 9
+    },
+    {
+      "id": "s2e26-0092",
+      "speaker": "JAZZ",
+      "en": "I think we've got her now!",
+      "page": 9
+    },
+    {
+      "id": "s2e26-0093",
+      "speaker": "CLIFFJUMPER",
+      "en": "What is she doing?",
+      "page": 9
+    },
+    {
+      "id": "s2e26-0094",
+      "speaker": "JAZZ",
+      "en": "She's making me dizzy!",
+      "page": 9
+    },
+    {
+      "id": "s2e26-0095",
+      "speaker": "BLUESTREAK",
+      "en": "How'd she do that?",
+      "page": 9
+    },
+    {
+      "id": "s2e26-0096",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I wish I knew, Bluestreak. I'd say we're lucky Dr. Fujiama's Nightbird didn't do any permanent damage.",
+      "page": 9
+    },
+    {
+      "id": "s2e26-0097",
+      "speaker": "IRONHIDE",
+      "en": "Yeah, Prime... the little shebot's sure no demo model when it comes to action.",
+      "page": 9
+    },
+    {
+      "id": "s2e26-0098",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Well, we'll find her and bring her in before she really causes trouble... Autobots, transform!",
+      "page": 9
+    },
+    {
+      "id": "s2e26-0099",
+      "speaker": "RATCHET",
+      "en": "I'll have the rest of the Autobots and Teletraan I operating in no time. Good luck!",
+      "page": 9
+    },
+    {
+      "id": "s2e26-0100",
+      "speaker": "MIRAGE",
+      "en": "There she is! On the bluff!",
+      "page": 9
+    },
+    {
+      "id": "s2e26-0101",
+      "speaker": "OPTIMUS PRIME",
+      "en": "A simple stun ray should take care of her. Now we can take her back to Dr. Fujiama where she belongs.",
+      "page": 10
+    },
+    {
+      "id": "s2e26-0102",
+      "speaker": "OPTIMUS PRIME",
+      "en": "She was playing roboto-possum! Look out!",
+      "page": 10
+    },
+    {
+      "id": "s2e26-0103",
+      "speaker": "CLIFFJUMPER",
+      "en": "That's it... I'm gonna cool her collators once and for all",
+      "page": 10
+    },
+    {
+      "id": "s2e26-0104",
+      "speaker": "OPTIMUS PRIME",
+      "en": "No! We promised not to harm her! Nightbird -- we've come to help. Don't force us to fight you. No. Don't damage her",
+      "page": 10
+    },
+    {
+      "id": "s2e26-0105",
+      "speaker": "BRAWN",
+      "en": "Grab her... we've got to stop her!",
+      "page": 10
+    },
+    {
+      "id": "s2e26-0106",
+      "speaker": "MIRAGE",
+      "en": "No sign of her, Prime.",
+      "page": 10
+    },
+    {
+      "id": "s2e26-0107",
+      "speaker": "MIRAGE",
+      "en": "Perhaps she has the same power of invisibility that I have.",
+      "page": 10
+    },
+    {
+      "id": "s2e26-0108",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Perhaps...",
+      "page": 10
+    },
+    {
+      "id": "s2e26-0109",
+      "speaker": "JAZZ",
+      "en": "But with all the weapons, she has... why would she steal your laser rifle?",
+      "page": 10
+    },
+    {
+      "id": "s2e26-0110",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's said the Ninja always takes a part of an enemy with her. Thank goodness it was only my weapon",
+      "page": 10
+    },
+    {
+      "id": "s2e26-0111",
+      "speaker": "CLIFFJUMPER",
+      "en": "And she left her sword behind. But why is she attacking us in the first place?!",
+      "page": 10
+    },
+    {
+      "id": "s2e26-0112",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I suspect Megatron could answer that question.",
+      "page": 10
+    },
+    {
+      "id": "s2e26-0113",
+      "speaker": "MEGATRON",
+      "en": "So... poor Optimus Prime has lost his laser rifle to little Nightbird... He will lose much more before we're finished",
+      "page": 11
+    },
+    {
+      "id": "s2e26-0114",
+      "speaker": "BOMBSHELL",
+      "en": "We should have looked into Dr Fujiama's toy chest sooner. His ninja robot is magnificent!",
+      "page": 11
+    },
+    {
+      "id": "s2e26-0115",
+      "speaker": "STARSCREAM",
+      "en": "Bah! She'll burn out fast! After the way Bombshell over-torqued her circuits!",
+      "page": 11
+    },
+    {
+      "id": "s2e26-0116",
+      "speaker": "BOMBSHELL",
+      "en": "Who asked you... nitronose?",
+      "page": 11
+    },
+    {
+      "id": "s2e26-0117",
+      "speaker": "MEGATRON",
+      "en": "Nightbird won't burn out until she returns with the computer chip we need! It's all been programmed.",
+      "page": 11
+    },
+    {
+      "id": "s2e26-0118",
+      "speaker": "STARSCREAM",
+      "en": "If she returns, you mean! She's not so hot!",
+      "page": 11
+    },
+    {
+      "id": "s2e26-0119",
+      "speaker": "MEGATRON",
+      "en": "She's hot enough to replace you whenever I choose!",
+      "page": 11
+    },
+    {
+      "id": "s2e26-0120",
+      "speaker": "RATCHET",
+      "en": "It's much worse than I thought Ironhide. They've stolen the chip which itemizes the world's energy supplies!",
+      "page": 11
+    },
+    {
+      "id": "s2e26-0121",
+      "speaker": "IRONHIDE",
+      "en": "It's got to be Megatron!",
+      "page": 11
+    },
+    {
+      "id": "s2e26-0122",
+      "speaker": "RATCHET",
+      "en": "More likely that Ninja shebot! The only thing I can do now is get Teletraan I temporarily operational. We've got to notify Prime immediately. We can't let the Ninja deliver that world energy chip to the Decepticons. Optimus Prime -- come in!",
+      "page": 11
+    },
+    {
+      "id": "s2e26-0123",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Yes, Ratchet?",
+      "page": 12
+    },
+    {
+      "id": "s2e26-0124",
+      "speaker": "RATCHET",
+      "en": "Teletraan's info-chip on world energy sources was stolen!",
+      "page": 12
+    },
+    {
+      "id": "s2e26-0125",
+      "speaker": "OPTIMUS PRIME",
+      "en": "So that's the reason for Nightbird's visit... whoever has that chip can tap into all the power supplies on earth! Finding her is now more important than ever! Hound activate your infrared! Autobots transform! Follow Hound! Why aren't we getting any signals?",
+      "page": 12
+    },
+    {
+      "id": "s2e26-0126",
+      "speaker": "HOUND",
+      "en": "Wait! I have something! The signal's coming from the North! She's very close now! Bingo!",
+      "page": 12
+    },
+    {
+      "id": "s2e26-0127",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots... transform!",
+      "page": 12
+    },
+    {
+      "id": "s2e26-0128",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We have got the Ninja trapped... I want to capture her unharmed. It's your sword! Come and get it! Not one of my better ideas! Follow me",
+      "page": 12
+    },
+    {
+      "id": "s2e26-0129",
+      "speaker": "CLIFFJUMPER",
+      "en": "No more Mr. Nice Guy -- the shebot's bought it!",
+      "page": 13
+    },
+    {
+      "id": "s2e26-0130",
+      "speaker": "MIRAGE",
+      "en": "She'll pick us all off... unless.",
+      "page": 13
+    },
+    {
+      "id": "s2e26-0131",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I swore not to damage you, Nightbird, but you're leaving me no option!",
+      "page": 13
+    },
+    {
+      "id": "s2e26-0132",
+      "speaker": "MIRAGE",
+      "en": "Prime! Your rifle!",
+      "page": 13
+    },
+    {
+      "id": "s2e26-0133",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I truly regret this. At least now we know you're not invulnerable!",
+      "page": 13
+    },
+    {
+      "id": "s2e26-0134",
+      "speaker": "CLIFFJUMPER",
+      "en": "We've got to find a way to stop her!",
+      "page": 13
+    },
+    {
+      "id": "s2e26-0135",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'm open to suggestions and you don't need to raise your hands before you speak.",
+      "page": 13
+    },
+    {
+      "id": "s2e26-0136",
+      "speaker": "JAZZ",
+      "en": "Cliffjumper, try your glass gas!",
+      "page": 13
+    },
+    {
+      "id": "s2e26-0137",
+      "speaker": "CLIFFJUMPER",
+      "en": "She jammed it!",
+      "page": 13
+    },
+    {
+      "id": "s2e26-0138",
+      "speaker": "MEGATRON",
+      "en": "Terrific! Yes, you're definitely on my replacement list, Starscream. She's everything I've always wanted!",
+      "page": 13
+    },
+    {
+      "id": "s2e26-0139",
+      "speaker": "STARSCREAM",
+      "en": "Replace me? Never!!",
+      "page": 13
+    },
+    {
+      "id": "s2e26-0140",
+      "speaker": "MEGATRON",
+      "en": "Skywarp! Thundercracker! Grab him! Soundwave! Bombshell! Activate the cage!",
+      "page": 13
+    },
+    {
+      "id": "s2e26-0141",
+      "speaker": "STARSCREAM",
+      "en": "You can't keep me in here, Megatron",
+      "page": 14
+    },
+    {
+      "id": "s2e26-0142",
+      "speaker": "MEGATRON",
+      "en": "Well, I don't see why not, that little cage was something I rigged up for the Autobots. But I'd like you to have it. Think of it as a farewell gift! Now, what did I miss? Impressive! I didn't know the Autobots could build an electromesh prison so powerful, No! They finally got her. We must rescue her and retrieve the world energy chip at once! It will give us total control of this planet's energy supplies... we must not fail! Decepticons! Prepare for battle!!",
+      "page": 14
+    },
+    {
+      "id": "s2e26-0143",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Well done, Autobots! Nightbird is contained and unharmed.",
+      "page": 14
+    },
+    {
+      "id": "s2e26-0144",
+      "speaker": "CLIFFJUMPER",
+      "en": "It's the energy chip she swiped from Teletraan! Who...?!",
+      "page": 14
+    },
+    {
+      "id": "s2e26-0145",
+      "speaker": "MEGATRON",
+      "en": "Keep your hands off my property, Auto-clod!",
+      "page": 14
+    },
+    {
+      "id": "s2e26-0146",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Megatron! I knew it! Take him... Autobots.",
+      "page": 14
+    },
+    {
+      "id": "s2e26-0147",
+      "speaker": "BOMBSHELL",
+      "en": "You won't be needing this!",
+      "page": 15
+    },
+    {
+      "id": "s2e26-0148",
+      "speaker": "BRAWN",
+      "en": "You're startin' to bug me, Bombshell!",
+      "page": 15
+    },
+    {
+      "id": "s2e26-0149",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Got it!",
+      "page": 15
+    },
+    {
+      "id": "s2e26-0150",
+      "speaker": "MEGATRON",
+      "en": "Watch how my anti-matter blaster eats up energy.",
+      "page": 15
+    },
+    {
+      "id": "s2e26-0151",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Megatron -- you fiend!",
+      "page": 15
+    },
+    {
+      "id": "s2e26-0152",
+      "speaker": "STARSCREAM",
+      "en": "Mmummmm. I've got to get out there! I'll show that Megatron what his precious Ninja is really like. Looks like I'm just in time!",
+      "page": 15
+    },
+    {
+      "id": "s2e26-0153",
+      "speaker": "BRAWN",
+      "en": "Oooof!",
+      "page": 15
+    },
+    {
+      "id": "s2e26-0154",
+      "speaker": "STARSCREAM",
+      "en": "Megatron's new assistant... ehh? My null-ray will put her out of commission!",
+      "page": 15
+    },
+    {
+      "id": "s2e26-0155",
+      "speaker": "MEGATRON",
+      "en": "Nightbird! No!",
+      "page": 15
+    },
+    {
+      "id": "s2e26-0156",
+      "speaker": "STARSCREAM",
+      "en": "Hey! Say goodnight to your Megatron!",
+      "page": 15
+    },
+    {
+      "id": "s2e26-0157",
+      "speaker": "MEGATRON",
+      "en": "Decepticons! After him! I want that traitor's steel hide!",
+      "page": 15
+    },
+    {
+      "id": "s2e26-0158",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It seems Megatron's schemes have backfired... once again!",
+      "page": 15
+    },
+    {
+      "id": "s2e26-0159",
+      "speaker": "DR. FUJIAMA",
+      "en": "Oh, Mr. Optimus Prime. I'm so glad you have returned Nightbird. And not a scratch on her chassis!",
+      "page": 15
+    },
+    {
+      "id": "s2e26-0160",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Well, I'm glad she's back in your possession, Doctor... deprogrammed and neutralized!",
+      "page": 16
+    },
+    {
+      "id": "s2e26-0161",
+      "speaker": "DR. FUJIAMA",
+      "en": "And safely locked up forever!",
+      "page": 16
+    }
+  ]
+}
