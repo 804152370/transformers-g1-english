@@ -245,6 +245,15 @@
       "lines": 169,
       "pages": 19,
       "file": "data/episodes/s2e29.json"
+    },
+    {
+      "id": "s2e30",
+      "number": 30,
+      "season": 2,
+      "title": "Dinobot Island, part 1",
+      "lines": 141,
+      "pages": 20,
+      "file": "data/episodes/s2e30.json"
     }
   ]
 }

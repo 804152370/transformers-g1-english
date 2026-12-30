@@ -1,0 +1,870 @@
+{
+  "id": "s2e30",
+  "number": 30,
+  "season": 2,
+  "title": "Dinobot Island, part 1",
+  "lines": 141,
+  "pages": 20,
+  "file": "data/episodes/s2e30.json",
+  "source": "30 Dinobot Island, part 1 - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "30 Dinobot Island, part 1 - Dialogue script.pdf",
+      "bytes": 1055084,
+      "sha256": "409afb5a0cb4697f4701b213c0ea3205d3d960bb2fe49690812fb8c60aac403e",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference"
+  },
+  "dialogue": [
+    {
+      "id": "s2e30-0001",
+      "speaker": "BUMBLEBEE",
+      "en": "Bumblebee to Optimus Prime. Are we getting close?",
+      "page": 1
+    },
+    {
+      "id": "s2e30-0002",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Affirmative. You and Powerglide are heading directly toward the strange energy waves Teletraan detected... Your report will be of extreme importance!",
+      "page": 1
+    },
+    {
+      "id": "s2e30-0003",
+      "speaker": "BUMBLEBEE",
+      "en": "I'll do my best, Optimus Prime... Bumblebee out! Wow! I didn't know the big guy thought that much of me!",
+      "page": 1
+    },
+    {
+      "id": "s2e30-0004",
+      "speaker": "POWERGLIDE",
+      "en": "Hey, you must be hot stuff, pal! Or you wouldn't be sharin' the sky with ol' Powerglide!",
+      "page": 1
+    },
+    {
+      "id": "s2e30-0005",
+      "speaker": "BUMBLEBEE",
+      "en": "Where you goin'?!",
+      "page": 1
+    },
+    {
+      "id": "s2e30-0006",
+      "speaker": "POWERGLIDE",
+      "en": "Joy ridin', little Bee-Buddy! I'm in a cloud climbin' mood. Watch me!",
+      "page": 2
+    },
+    {
+      "id": "s2e30-0007",
+      "speaker": "BUMBLEBEE",
+      "en": "Pull out... you're gonna hit the energy waves!",
+      "page": 2
+    },
+    {
+      "id": "s2e30-0008",
+      "speaker": "POWERGLIDE",
+      "en": "They don't bother me. I got too much pizzazz for 'em!",
+      "page": 2
+    },
+    {
+      "id": "s2e30-0009",
+      "speaker": "BUMBLEBEE",
+      "en": "Well, they're giving me dizzy diodes!",
+      "page": 2
+    },
+    {
+      "id": "s2e30-0010",
+      "speaker": "POWERGLIDE",
+      "en": "Nothin' to it when you got the zap!",
+      "page": 2
+    },
+    {
+      "id": "s2e30-0011",
+      "speaker": "BUMBLEBEE",
+      "en": "My jet pack wasn't built for stunt flying. There's not supposed to be an island down there!",
+      "page": 2
+    },
+    {
+      "id": "s2e30-0012",
+      "speaker": "POWERGLIDE",
+      "en": "Great! ol' Powerglide loves mystery!",
+      "page": 2
+    },
+    {
+      "id": "s2e30-0013",
+      "speaker": "BUMBLEBEE",
+      "en": "What's that? Looks kinda like that dinobot, Swoop... Oh, nawww!!",
+      "page": 2
+    },
+    {
+      "id": "s2e30-0014",
+      "speaker": "POWERGLIDE",
+      "en": "Hang in there, Bumblebee! Prepare for a daring rescue maneuver!",
+      "page": 3
+    },
+    {
+      "id": "s2e30-0015",
+      "speaker": "BUMBLEBEE",
+      "en": "Can't he just save a guy without doing a commercial?",
+      "page": 3
+    },
+    {
+      "id": "s2e30-0016",
+      "speaker": "POWERGLIDE",
+      "en": "Let's see how big, green 'n gruesome likes the ol' Powerglide \"Pow\"!",
+      "page": 3
+    },
+    {
+      "id": "s2e30-0017",
+      "speaker": "BUMBLEBEE",
+      "en": "Whooaaaaa",
+      "page": 3
+    },
+    {
+      "id": "s2e30-0018",
+      "speaker": "POWERGLIDE",
+      "en": "See ya downstairs as soon as I lay a little sizzle on our flyin' friend",
+      "page": 3
+    },
+    {
+      "id": "s2e30-0019",
+      "speaker": "BUMBLEBEE",
+      "en": "Come on, Jetpack... You can do it!",
+      "page": 3
+    },
+    {
+      "id": "s2e30-0020",
+      "speaker": "POWERGLIDE",
+      "en": "You okay, lil' Bug Buddy?",
+      "page": 3
+    },
+    {
+      "id": "s2e30-0021",
+      "speaker": "BUMBLEBEE",
+      "en": "Yeah, except for a ding in the caboose... You keep to the sky, Powerglide, I'd better stick to the road. My jetpack's shot.",
+      "page": 3
+    },
+    {
+      "id": "s2e30-0022",
+      "speaker": "POWERGLIDE",
+      "en": "Not with Ol' Pack Doctor Powerglide on the case.",
+      "page": 3
+    },
+    {
+      "id": "s2e30-0023",
+      "speaker": "BUMBLEBEE",
+      "en": "Wow, what a wild looking area.",
+      "page": 3
+    },
+    {
+      "id": "s2e30-0024",
+      "speaker": "POWERGLIDE",
+      "en": "Yeah, I never saw a place like this before.",
+      "page": 4
+    },
+    {
+      "id": "s2e30-0025",
+      "speaker": "BUMBLEBEE",
+      "en": "Well, I have... in pictures... when the Dinobots were being constructed. This is how the planet Earth looked during the dinosaur age... about a hundred million years ago! That flying trouble-maker was a Pteranodon... the model for Swoop, and --Yiiiiii!",
+      "page": 4
+    },
+    {
+      "id": "s2e30-0026",
+      "speaker": "POWERGLIDE",
+      "en": "Fixin' can wait. Flyin' can't... hop on! And hang onto your transistooooors!",
+      "page": 4
+    },
+    {
+      "id": "s2e30-0027",
+      "speaker": "BUMBLEBEE",
+      "en": "Amazing? And all we went to investigate was some weird energy waves!",
+      "page": 4
+    },
+    {
+      "id": "s2e30-0028",
+      "speaker": "SPIKE",
+      "en": "Wow! Live dinosaurs! I'd sure like to visit that island!",
+      "page": 4
+    },
+    {
+      "id": "s2e30-0029",
+      "speaker": "CLIFFJUMPER",
+      "en": "We have enough headaches with Dinobots... the last thing we need is Dinosaurs, too!",
+      "page": 4
+    },
+    {
+      "id": "s2e30-0030",
+      "speaker": "WHEELJACK",
+      "en": "Listen, the Dinobots have a lot of good qualities... I'll admit they're kind of clumsy. But lately I've been teaching them to use their finesse.",
+      "page": 5
+    },
+    {
+      "id": "s2e30-0031",
+      "speaker": "HUFFER",
+      "en": "Beryllium Baloney, Wheeljack! Once a Dino-Klutz, always a Dino-Klutz! But go ahead with your demonstration... It'll only prove my point.",
+      "page": 5
+    },
+    {
+      "id": "s2e30-0032",
+      "speaker": "WHEELJACK",
+      "en": "I think you're going to eat those words on a silicon wafer! Let's show him, Grimlock!",
+      "page": 5
+    },
+    {
+      "id": "s2e30-0033",
+      "speaker": "WHEELJACK",
+      "en": "Transform!",
+      "page": 5
+    },
+    {
+      "id": "s2e30-0034",
+      "speaker": "GRIMLOCK",
+      "en": "Yes! Me, Grimlock, transform!",
+      "page": 5
+    },
+    {
+      "id": "s2e30-0035",
+      "speaker": "WHEELJACK",
+      "en": "Good! Now help me out, Blaster. Transform... and play something, uh \"nice\".",
+      "page": 5
+    },
+    {
+      "id": "s2e30-0036",
+      "speaker": "BLASTBOX",
+      "en": "And now a \"nice\" and nifty musical selection for easy listenin'... hold onto your dancin' shoes and go, man, go!!!",
+      "page": 6
+    },
+    {
+      "id": "s2e30-0037",
+      "speaker": "WHEELJACK",
+      "en": "Alright, Grimlock... demonstrate your fine-tuned laser-breath!",
+      "page": 6
+    },
+    {
+      "id": "s2e30-0038",
+      "speaker": "BLASTBOX",
+      "en": "Get down and truly hop to town! Yeah!",
+      "page": 6
+    },
+    {
+      "id": "s2e30-0039",
+      "speaker": "IRONHIDE",
+      "en": "Cut that racket! You're fusing my audio-sensors!!",
+      "page": 6
+    },
+    {
+      "id": "s2e30-0040",
+      "speaker": "SLAG",
+      "en": "What that is, Sludge?",
+      "page": 6
+    },
+    {
+      "id": "s2e30-0041",
+      "speaker": "SLUDGE",
+      "en": "Hungh, Sludge not know. Maybe time to \"do our thing\"!",
+      "page": 6
+    },
+    {
+      "id": "s2e30-0042",
+      "speaker": "SPIKE",
+      "en": "Hey, Wheeljack did it!",
+      "page": 6
+    },
+    {
+      "id": "s2e30-0043",
+      "speaker": "SPARKPLUG",
+      "en": "He actually \"civilized\" a Dinobot, sort of...",
+      "page": 6
+    },
+    {
+      "id": "s2e30-0044",
+      "speaker": "WHEELJACK",
+      "en": "Your verdict, Optimus?",
+      "page": 6
+    },
+    {
+      "id": "s2e30-0045",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Very impressive, Wheeljack. But what about the other Dinobots?",
+      "page": 7
+    },
+    {
+      "id": "s2e30-0046",
+      "speaker": "WHEELJACK",
+      "en": "Slag! Sludge! Be careful! Too late!",
+      "page": 7
+    },
+    {
+      "id": "s2e30-0047",
+      "speaker": "CLIFFJUMPER",
+      "en": "Whoa! That hotfoot could melt your shoes!",
+      "page": 7
+    },
+    {
+      "id": "s2e30-0048",
+      "speaker": "GRIMLOCK",
+      "en": "Slag, Sludge, go away! Me, Grimlock, demonstrating \"finesse\", whatever that mean!",
+      "page": 7
+    },
+    {
+      "id": "s2e30-0049",
+      "speaker": "WHEELJACK",
+      "en": "Duck... or it's barbecue city!",
+      "page": 7
+    },
+    {
+      "id": "s2e30-0050",
+      "speaker": "SNARL",
+      "en": "Want to see what commotion is, Swoop?",
+      "page": 7
+    },
+    {
+      "id": "s2e30-0051",
+      "speaker": "SWOOP",
+      "en": "Yes, Snarl, me want!",
+      "page": 7
+    },
+    {
+      "id": "s2e30-0052",
+      "speaker": "HUFFER",
+      "en": "I told you it wouldn't work, Wheeljack! And it's gonna get worse! Look out!",
+      "page": 7
+    },
+    {
+      "id": "s2e30-0053",
+      "speaker": "SNARL",
+      "en": "What commotion is, Slag and Sludge?",
+      "page": 7
+    },
+    {
+      "id": "s2e30-0054",
+      "speaker": "SPIKE",
+      "en": "Oh, no! They're heading toward Teletraan I",
+      "page": 7
+    },
+    {
+      "id": "s2e30-0055",
+      "speaker": "BUMBLEBEE",
+      "en": "We gotta stop 'em before they total everything!",
+      "page": 8
+    },
+    {
+      "id": "s2e30-0056",
+      "speaker": "SPIKE",
+      "en": "Teletraan I!",
+      "page": 8
+    },
+    {
+      "id": "s2e30-0057",
+      "speaker": "TRAILBREAKER",
+      "en": "Uh, uh! The Dinobot demolition derby is now closed!",
+      "page": 8
+    },
+    {
+      "id": "s2e30-0058",
+      "speaker": "RED ALERT",
+      "en": "Are you ready, Inferno?",
+      "page": 8
+    },
+    {
+      "id": "s2e30-0059",
+      "speaker": "INFERNO",
+      "en": "Ready, ready, Red Alert! I'm always ready for action!!",
+      "page": 8
+    },
+    {
+      "id": "s2e30-0060",
+      "speaker": "RED ALERT",
+      "en": "Gangway! Don't interfere!",
+      "page": 8
+    },
+    {
+      "id": "s2e30-0061",
+      "speaker": "RATCHET",
+      "en": "Time for repairs, I guess.",
+      "page": 8
+    },
+    {
+      "id": "s2e30-0062",
+      "speaker": "SPARKPLUG",
+      "en": "I'll help, Ratchet!",
+      "page": 8
+    },
+    {
+      "id": "s2e30-0063",
+      "speaker": "RATCHET",
+      "en": "Hey! We were trying to fix that",
+      "page": 8
+    },
+    {
+      "id": "s2e30-0064",
+      "speaker": "CLIFFJUMPER",
+      "en": "Clumsy oafs!",
+      "page": 8
+    },
+    {
+      "id": "s2e30-0065",
+      "speaker": "SIDESWIPE",
+      "en": "Come on, we better fight 'em to a standstill!",
+      "page": 9
+    },
+    {
+      "id": "s2e30-0066",
+      "speaker": "OPTIMUS PRIME",
+      "en": "That won't be necessary, Sideswipe.",
+      "page": 9
+    },
+    {
+      "id": "s2e30-0067",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Grimlock will bring the other Dinobots under control",
+      "page": 9
+    },
+    {
+      "id": "s2e30-0068",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Grimlock... Stop stumbling around and end this chaos. Transform!",
+      "page": 9
+    },
+    {
+      "id": "s2e30-0069",
+      "speaker": "GRIMLOCK",
+      "en": "Yes. Me, Grimlock, stop stumbling. Dinobots, transform, and end chaos. Grimlock, command you! Dinobots not want to make mess, Optimus Prime!",
+      "page": 9
+    },
+    {
+      "id": "s2e30-0070",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I know, Grimlock.",
+      "page": 9
+    },
+    {
+      "id": "s2e30-0071",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's just that you Dinobots are too big to train here. You need more room for...",
+      "page": 9
+    },
+    {
+      "id": "s2e30-0072",
+      "speaker": "BUMBLEBEE",
+      "en": "Optimus Prime! What about that prehistoric island Powerglide and I found?",
+      "page": 9
+    },
+    {
+      "id": "s2e30-0073",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Good suggestion, Bumblebee! Let's give it a try!",
+      "page": 9
+    },
+    {
+      "id": "s2e30-0074",
+      "speaker": "SPIKE",
+      "en": "Fan-tastic! Real live dinosaurs!",
+      "page": 10
+    },
+    {
+      "id": "s2e30-0075",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Remember... you will remain on the island until you have truly mastered your powers.",
+      "page": 10
+    },
+    {
+      "id": "s2e30-0076",
+      "speaker": "GRIMLOCK",
+      "en": "Me, Grimlock, understand.",
+      "page": 10
+    },
+    {
+      "id": "s2e30-0077",
+      "speaker": "SLAG",
+      "en": "More room to stomp!",
+      "page": 10
+    },
+    {
+      "id": "s2e30-0078",
+      "speaker": "SLUDGE",
+      "en": "Ungh... room good for Big Sludge!",
+      "page": 10
+    },
+    {
+      "id": "s2e30-0079",
+      "speaker": "SWOOP",
+      "en": "Swoop say, \"Whoopee, go!\"",
+      "page": 10
+    },
+    {
+      "id": "s2e30-0080",
+      "speaker": "WHEELJACK",
+      "en": "You'll all be back soon. I bet on it",
+      "page": 10
+    },
+    {
+      "id": "s2e30-0081",
+      "speaker": "RATCHET",
+      "en": "Good luck, fellas.",
+      "page": 10
+    },
+    {
+      "id": "s2e30-0082",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ready to lead the way, Powerglide?",
+      "page": 10
+    },
+    {
+      "id": "s2e30-0083",
+      "speaker": "POWERGLIDE",
+      "en": "Hey... ol' Powerglide loves guiding tourists! Climb aboard, Spike. Today you're flyin' first class!",
+      "page": 11
+    },
+    {
+      "id": "s2e30-0084",
+      "speaker": "BUMBLEBEE",
+      "en": "Hope you have more fun on that island than I did, Spike",
+      "page": 11
+    },
+    {
+      "id": "s2e30-0085",
+      "speaker": "WHEELJACK",
+      "en": "Good luck --all of you.",
+      "page": 11
+    },
+    {
+      "id": "s2e30-0086",
+      "speaker": "POWERGLIDE",
+      "en": "It's a jet, it's a rocket... No! It's Powergliiiiiide!",
+      "page": 11
+    },
+    {
+      "id": "s2e30-0087",
+      "speaker": "GRIMLOCK",
+      "en": "Dinobots follow Powergliiiiiiide!",
+      "page": 11
+    },
+    {
+      "id": "s2e30-0088",
+      "speaker": "SOUNDWAVE",
+      "en": "Soundwave to Megatron. Did you copy?",
+      "page": 11
+    },
+    {
+      "id": "s2e30-0089",
+      "speaker": "MEGATRON",
+      "en": "Affirmative, Soundwave! At least some Decepticons do not disappoint me!",
+      "page": 11
+    },
+    {
+      "id": "s2e30-0090",
+      "speaker": "SOUNDWAVE",
+      "en": "Shall I return to base?",
+      "page": 11
+    },
+    {
+      "id": "s2e30-0091",
+      "speaker": "MEGATRON",
+      "en": "Not yet. This \"mysterious\" island intrigues me. Dispatch Laserbeak to investigate.",
+      "page": 12
+    },
+    {
+      "id": "s2e30-0092",
+      "speaker": "SOUNDWAVE",
+      "en": "As you command, Megatron!",
+      "page": 12
+    },
+    {
+      "id": "s2e30-0093",
+      "speaker": "POWERGLIDE",
+      "en": "Almost there, Spike. Now, let's pull out the stops and try a little aerial terpsichore!",
+      "page": 12
+    },
+    {
+      "id": "s2e30-0094",
+      "speaker": "SPIKE",
+      "en": "A little what? Hey! Oh, noooooo... That was really... unbelievable.",
+      "page": 12
+    },
+    {
+      "id": "s2e30-0095",
+      "speaker": "POWERGLIDE",
+      "en": "It was, wasn't it? Uh oh! Fun's over! End of the line, Spike! \"Fasten your safety belt and return your chair to the fully upright position.\"",
+      "page": 12
+    },
+    {
+      "id": "s2e30-0096",
+      "speaker": "SPIKE",
+      "en": "Oh, wow! I think I'll call it \"Dinobot Island!\"",
+      "page": 12
+    },
+    {
+      "id": "s2e30-0097",
+      "speaker": "GRIMLOCK",
+      "en": "Me, Grimlock, love Dinobot Island",
+      "page": 12
+    },
+    {
+      "id": "s2e30-0098",
+      "speaker": "SLAG",
+      "en": "Room to move... room to fight... room to stumble!",
+      "page": 13
+    },
+    {
+      "id": "s2e30-0099",
+      "speaker": "GRIMLOCK",
+      "en": "Feel like home to me, Grimlock, but don't know why.",
+      "page": 13
+    },
+    {
+      "id": "s2e30-0100",
+      "speaker": "POWERGLIDE",
+      "en": "How 'bout this place, Spike? Talk about nutsy scenery, huh?",
+      "page": 13
+    },
+    {
+      "id": "s2e30-0101",
+      "speaker": "SPIKE",
+      "en": "It's like an encyclopedia come to life! A lost world where time stands still! It's perfect for the Dinobots! And this island is loaded with energy sources. Active volcanoes, oil pools, steaming geysers... Dinobot Island's got everything!",
+      "page": 13
+    },
+    {
+      "id": "s2e30-0102",
+      "speaker": "POWERGLIDE",
+      "en": "Good thing those Decepti-coo-coos don't know about it!",
+      "page": 13
+    },
+    {
+      "id": "s2e30-0103",
+      "speaker": "SLUDGE",
+      "en": "Ahhh, Sludge like!",
+      "page": 13
+    },
+    {
+      "id": "s2e30-0104",
+      "speaker": "SNARL",
+      "en": "Snarl like, too, Sludge! Like, like, like whole bunch!",
+      "page": 13
+    },
+    {
+      "id": "s2e30-0105",
+      "speaker": "POWERGLIDE",
+      "en": "Well, it's a little boondockish for a sophisticate like ol' Powerglide, but it's just right for you Dinos. Don't you agree with me, Spike? Spike? Spike! Hey, kid? Where'd you go?!",
+      "page": 14
+    },
+    {
+      "id": "s2e30-0106",
+      "speaker": "SPIKE",
+      "en": "Wow, Dinobot Island is too much! I could stay here forever! Man, everywhere you look, it's... it's unreal! Ahhh No! Let go! Helllllppppp...!",
+      "page": 14
+    },
+    {
+      "id": "s2e30-0107",
+      "speaker": "SPIKE",
+      "en": "Hellllp! Dinobots Powerglide! Hellllppp!!",
+      "page": 15
+    },
+    {
+      "id": "s2e30-0108",
+      "speaker": "POWERGLIDE",
+      "en": "Spike! He's got trouble! Hang on, Pal! The tops in air rescue talent is heading your waaaaaay!",
+      "page": 15
+    },
+    {
+      "id": "s2e30-0109",
+      "speaker": "GRIMLOCK",
+      "en": "Me, Grimlock, must help friend Spike!",
+      "page": 15
+    },
+    {
+      "id": "s2e30-0110",
+      "speaker": "POWERGLIDE",
+      "en": "Whoa! Talk about ugly... Unfortunately, I'm not really designed for rough-housing with reptiles...",
+      "page": 15
+    },
+    {
+      "id": "s2e30-0111",
+      "speaker": "SWOOP",
+      "en": "But Dinobot is!",
+      "page": 15
+    },
+    {
+      "id": "s2e30-0112",
+      "speaker": "SPIKE",
+      "en": "Hurry, guys! This monster thinks I'm a meatloaf! Thanks, guys! Dinobot Island's all yours!",
+      "page": 15
+    },
+    {
+      "id": "s2e30-0113",
+      "speaker": "GRIMLOCK",
+      "en": "Goodbye, friends! Good bye.",
+      "page": 15
+    },
+    {
+      "id": "s2e30-0114",
+      "speaker": "SPIKE",
+      "en": "Bye, Grimlock. Bye, guys. I'd write but... you can't read!",
+      "page": 16
+    },
+    {
+      "id": "s2e30-0115",
+      "speaker": "MEGATRON",
+      "en": "Now, Soundwave! Show us what Laserbeak found on that island.",
+      "page": 16
+    },
+    {
+      "id": "s2e30-0116",
+      "speaker": "SOUNDWAVE",
+      "en": "As you order, Megatron!",
+      "page": 16
+    },
+    {
+      "id": "s2e30-0117",
+      "speaker": "MEGATRON",
+      "en": "Hmmm. A raw and primitive place. And an Energy Paradise, ripe for plundering!",
+      "page": 16
+    },
+    {
+      "id": "s2e30-0118",
+      "speaker": "STARSCREAM",
+      "en": "But what about the strange waves Laserbeak reported? They might be dangerous!",
+      "page": 16
+    },
+    {
+      "id": "s2e30-0119",
+      "speaker": "MEGATRON",
+      "en": "Silence!! We leave immediately for Dinobot Island!",
+      "page": 16
+    },
+    {
+      "id": "s2e30-0120",
+      "speaker": "GRIMLOCK",
+      "en": "Good place for Dinobot tests!",
+      "page": 16
+    },
+    {
+      "id": "s2e30-0121",
+      "speaker": "SNARL",
+      "en": "You, Grimlock, leader.",
+      "page": 16
+    },
+    {
+      "id": "s2e30-0122",
+      "speaker": "GRIMLOCK",
+      "en": "First, target practice! Hit big rocks! Me, Grimlock, say... rotten shooting! But, getting better! Now harder tests Dinobots... Transform! Swoop do flying stuff... Slag do fire stuff... Snarl do tail stuff... Getting better! But still not more better enough!",
+      "page": 17
+    },
+    {
+      "id": "s2e30-0123",
+      "speaker": "MEGATRON",
+      "en": "It is beyond the calculations of a Cybertronic Electropod! Behold, Starscream... energy sources rich enough for us to control the destiny of this entire solar system!",
+      "page": 17
+    },
+    {
+      "id": "s2e30-0124",
+      "speaker": "STARSCREAM",
+      "en": "Those bizarre energy waves, Megatron. They still worry me.",
+      "page": 17
+    },
+    {
+      "id": "s2e30-0125",
+      "speaker": "MEGATRON",
+      "en": "Stop quibbling! Begin production of energon cubes at once! And do not stop until we have drained this island dry!",
+      "page": 18
+    },
+    {
+      "id": "s2e30-0126",
+      "speaker": "STARSCREAM",
+      "en": "Lightning, Megatron... a bad omen",
+      "page": 18
+    },
+    {
+      "id": "s2e30-0127",
+      "speaker": "MEGATRON",
+      "en": "Continue the energy collection!",
+      "page": 18
+    },
+    {
+      "id": "s2e30-0128",
+      "speaker": "GRIMLOCK",
+      "en": "Much gooder, Swoop! Much more gooder!",
+      "page": 18
+    },
+    {
+      "id": "s2e30-0129",
+      "speaker": "SWOOP",
+      "en": "Grimlock... Swoop see Decepticons on Dinobot Island!",
+      "page": 18
+    },
+    {
+      "id": "s2e30-0130",
+      "speaker": "GRIMLOCK",
+      "en": "Decepticons not belong here! Me, Grimlock, say get rid of Decepticons!",
+      "page": 18
+    },
+    {
+      "id": "s2e30-0131",
+      "speaker": "SPIKE",
+      "en": "From now on, I'll do my Dinosaur watching in books... where it's safe!",
+      "page": 18
+    },
+    {
+      "id": "s2e30-0132",
+      "speaker": "BUMBLEBEE",
+      "en": "Am I seeing things?",
+      "page": 19
+    },
+    {
+      "id": "s2e30-0133",
+      "speaker": "SPIKE",
+      "en": "You're not \"seeing things,\" Bumblebee... You're seeing... that!!",
+      "page": 19
+    },
+    {
+      "id": "s2e30-0134",
+      "speaker": "SPIKE",
+      "en": "It's some kinda barbarian on a woolly mammoth. But that hasn't existed for fifty thousand years...",
+      "page": 19
+    },
+    {
+      "id": "s2e30-0135",
+      "speaker": "BUMBLEBEE",
+      "en": "They must have come through a time warp! But how...?",
+      "page": 19
+    },
+    {
+      "id": "s2e30-0136",
+      "speaker": "SPIKE",
+      "en": "Figure it out later! He's coming this way!",
+      "page": 19
+    },
+    {
+      "id": "s2e30-0137",
+      "speaker": "BUMBLEBEE",
+      "en": "Look out, Spike!",
+      "page": 19
+    },
+    {
+      "id": "s2e30-0138",
+      "speaker": "STARSCREAM",
+      "en": "Dinobots!",
+      "page": 19
+    },
+    {
+      "id": "s2e30-0139",
+      "speaker": "SKYWARP",
+      "en": "Let's attack at once!",
+      "page": 20
+    },
+    {
+      "id": "s2e30-0140",
+      "speaker": "MEGATRON",
+      "en": "Negative, Skywarp. Guard the Energon Cubes. Others shall deal with the Dinobots! Out of my way, Dino-dolt! That's it! Look up, you brainless oafs! You are about to enter my service! Move! You scaly cretins! Move!! That's it, you overgrown lizards! Drive the Dinobots back! Even they can't fight all of you!",
+      "page": 20
+    },
+    {
+      "id": "s2e30-0141",
+      "speaker": "MEGATRON",
+      "en": "Force them into the tar pit! Farewell, Dinobots... farewell!",
+      "page": 20
+    }
+  ]
+}
