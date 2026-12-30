@@ -191,6 +191,15 @@
       "lines": 182,
       "pages": 26,
       "file": "data/episodes/s2e23.json"
+    },
+    {
+      "id": "s2e24",
+      "number": 24,
+      "season": 2,
+      "title": "Atlantis, Arise!",
+      "lines": 150,
+      "pages": 15,
+      "file": "data/episodes/s2e24.json"
     }
   ]
 }

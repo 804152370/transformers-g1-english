@@ -1,0 +1,924 @@
+{
+  "id": "s2e24",
+  "number": 24,
+  "season": 2,
+  "title": "Atlantis, Arise!",
+  "lines": 150,
+  "pages": 15,
+  "file": "data/episodes/s2e24.json",
+  "source": "24 Atlantis, Arise! - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "24 Atlantis, Arise! - Dialogue script.pdf",
+      "bytes": 972760,
+      "sha256": "4b60664cd79d7c0dc85492501db8fe631520e3cf2c58d302417a32f3d7c557a1",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference"
+  },
+  "dialogue": [
+    {
+      "id": "s2e24-0001",
+      "speaker": "NARRATOR",
+      "en": "In their relentless pursuit of more energy, the Decepticons make an ominous discovery",
+      "page": 1
+    },
+    {
+      "id": "s2e24-0002",
+      "speaker": "MEGATRON",
+      "en": "How dare you disturb me to watch a travelogue, Soundwave! Recall Laserbeak and Buzzsaw at once.",
+      "page": 1
+    },
+    {
+      "id": "s2e24-0003",
+      "speaker": "SOUNDWAVE",
+      "en": "Wait Megatron, and observe! Are you interested now?",
+      "page": 1
+    },
+    {
+      "id": "s2e24-0004",
+      "speaker": "MEGATRON",
+      "en": "Yes! An underwater city of such size must generate enormous energy... energy that shall soon be ours!",
+      "page": 1
+    },
+    {
+      "id": "s2e24-0005",
+      "speaker": "MEGATRON",
+      "en": "Your cassette vultures have done well, Soundwave. Now to evaluate their discovery! Ah... intriguing! Starscream, wait!",
+      "page": 1
+    },
+    {
+      "id": "s2e24-0006",
+      "speaker": "STARSCREAM",
+      "en": "Waiting's for timid zap-mice!",
+      "page": 1
+    },
+    {
+      "id": "s2e24-0007",
+      "speaker": "MEGATRON",
+      "en": "And rushing forward blindly... is for dolts!",
+      "page": 1
+    },
+    {
+      "id": "s2e24-0008",
+      "speaker": "NERGILL",
+      "en": "You speak wisely, land stranger. I am Nergill, King of Sub-Atlantica. Welcome to my domain",
+      "page": 2
+    },
+    {
+      "id": "s2e24-0009",
+      "speaker": "SOUNDWAVE",
+      "en": "He communicates telepathically. His mental power is great.",
+      "page": 2
+    },
+    {
+      "id": "s2e24-0010",
+      "speaker": "STARSCREAM",
+      "en": "But not as great as my fire power! Ouf",
+      "page": 2
+    },
+    {
+      "id": "s2e24-0011",
+      "speaker": "NERGILL",
+      "en": "I had hoped you were different from other land creatures, but I see you are not. Hold or I shall destroy you!",
+      "page": 2
+    },
+    {
+      "id": "s2e24-0012",
+      "speaker": "MEGATRON",
+      "en": "Boastful Man-fish! You are foolish but I admire your war-like spirit! I believe we have much to offer one another.",
+      "page": 2
+    },
+    {
+      "id": "s2e24-0013",
+      "speaker": "SOUNDWAVE",
+      "en": "He's scrambled the message, Starscream.",
+      "page": 2
+    },
+    {
+      "id": "s2e24-0014",
+      "speaker": "STARSCREAM",
+      "en": "Then unscramble it! I don't trust that humanoid anchovy!",
+      "page": 2
+    },
+    {
+      "id": "s2e24-0015",
+      "speaker": "NERGILL",
+      "en": "Perhaps we may be allies, land dweller.",
+      "page": 2
+    },
+    {
+      "id": "s2e24-0016",
+      "speaker": "NERGILL",
+      "en": "I've told my guards not to harm you. Follow me. As you can see, my kingdom abounds in energy... But to use it, my people must remain deep beneath the sea.",
+      "page": 3
+    },
+    {
+      "id": "s2e24-0017",
+      "speaker": "MEGATRON",
+      "en": "Then we will remain here too... long enough to take it from you! You no longer need be imprisoned in these depths, Nergill... Thanks to Decepticon technology and our energon cubes... Sub-Atlantica will soon arise from its water isolation to join us in conquest!",
+      "page": 3
+    },
+    {
+      "id": "s2e24-0018",
+      "speaker": "SPIKE",
+      "en": "Hut one, hut two, hike!",
+      "page": 3
+    },
+    {
+      "id": "s2e24-0019",
+      "speaker": "BUMBLEBEE",
+      "en": "Spike, I can't block him much longer",
+      "page": 3
+    },
+    {
+      "id": "s2e24-0020",
+      "speaker": "GRIMLOCK",
+      "en": "Grrri! Here come me, Grimlock!",
+      "page": 3
+    },
+    {
+      "id": "s2e24-0021",
+      "speaker": "HOUND",
+      "en": "I'm clear! Pass it!",
+      "page": 3
+    },
+    {
+      "id": "s2e24-0022",
+      "speaker": "HOUND",
+      "en": "Got it! I'm heading for touchdown city! yiiiil!",
+      "page": 3
+    },
+    {
+      "id": "s2e24-0023",
+      "speaker": "WHEELJACK",
+      "en": "Hey guys! Optimus Prime wants us on the double.",
+      "page": 3
+    },
+    {
+      "id": "s2e24-0024",
+      "speaker": "HOUND",
+      "en": "Are you sure humans do this for fun?",
+      "page": 4
+    },
+    {
+      "id": "s2e24-0025",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We're getting a mysterious energy flare from the deepest part of the Atlantic... I need volunteers to check it out.",
+      "page": 4
+    },
+    {
+      "id": "s2e24-0026",
+      "speaker": "HOUND",
+      "en": "It's got to be safer'n playin' football with Dinobots!",
+      "page": 4
+    },
+    {
+      "id": "s2e24-0027",
+      "speaker": "BUMBLEBEE",
+      "en": "Tell me about it.",
+      "page": 4
+    },
+    {
+      "id": "s2e24-0028",
+      "speaker": "WHEELJACK",
+      "en": "I'll go too, Prime.",
+      "page": 4
+    },
+    {
+      "id": "s2e24-0029",
+      "speaker": "BRAWN",
+      "en": "And you can count me in as well.",
+      "page": 4
+    },
+    {
+      "id": "s2e24-0030",
+      "speaker": "SPIKE",
+      "en": "Hey! Wait for me!",
+      "page": 4
+    },
+    {
+      "id": "s2e24-0031",
+      "speaker": "WHEELJACK",
+      "en": "Okay; guys... going under.",
+      "page": 4
+    },
+    {
+      "id": "s2e24-0032",
+      "speaker": "BRAWN",
+      "en": "And what do we see. Decepticons!",
+      "page": 4
+    },
+    {
+      "id": "s2e24-0033",
+      "speaker": "BUMBLEBEE",
+      "en": "Wow! What is this place, anyway?",
+      "page": 4
+    },
+    {
+      "id": "s2e24-0034",
+      "speaker": "SPIKE",
+      "en": "There are legends of a sunken city called Atlantis... I 'never believed them until now..",
+      "page": 4
+    },
+    {
+      "id": "s2e24-0035",
+      "speaker": "WARRIOR CAPTAIN",
+      "en": "Welcome to Sub-Atlantica, Land slug... Enjoy our hospitality",
+      "page": 4
+    },
+    {
+      "id": "s2e24-0036",
+      "speaker": "WHEELJACK",
+      "en": "Brawn Get up here! And watch that blast!",
+      "page": 4
+    },
+    {
+      "id": "s2e24-0037",
+      "speaker": "SOUNDWAVE",
+      "en": "Danger! Autobots detected.",
+      "page": 4
+    },
+    {
+      "id": "s2e24-0038",
+      "speaker": "STARSCREAM",
+      "en": "And quickly ejected!",
+      "page": 4
+    },
+    {
+      "id": "s2e24-0039",
+      "speaker": "BUMBLEBEE",
+      "en": "Look out! We got underwater air pollution!",
+      "page": 5
+    },
+    {
+      "id": "s2e24-0040",
+      "speaker": "SPIKE",
+      "en": "We've gotta get out of here and report back to Prime!",
+      "page": 5
+    },
+    {
+      "id": "s2e24-0041",
+      "speaker": "WHEELJACK",
+      "en": "I'll hold 'em while you cut out!",
+      "page": 5
+    },
+    {
+      "id": "s2e24-0042",
+      "speaker": "SOUNDWAVE",
+      "en": "Buzzsaw, Laserbeak, attack!!!",
+      "page": 5
+    },
+    {
+      "id": "s2e24-0043",
+      "speaker": "BRAWN",
+      "en": "This way, quick!",
+      "page": 5
+    },
+    {
+      "id": "s2e24-0044",
+      "speaker": "STARSCREAM",
+      "en": "Yiiiiil!",
+      "page": 5
+    },
+    {
+      "id": "s2e24-0045",
+      "speaker": "BRAWN",
+      "en": "Follow me, Wheeljack! Move!",
+      "page": 5
+    },
+    {
+      "id": "s2e24-0046",
+      "speaker": "WHEELJACK",
+      "en": "It's too late for me...",
+      "page": 5
+    },
+    {
+      "id": "s2e24-0047",
+      "speaker": "WHEELJACK",
+      "en": "But nobody else is going to follow either!",
+      "page": 5
+    },
+    {
+      "id": "s2e24-0048",
+      "speaker": "MEGATRON",
+      "en": "Foolishly gallant, Wheeljack... Your selfless action will cost you function cycle",
+      "page": 5
+    },
+    {
+      "id": "s2e24-0049",
+      "speaker": "NERGILL",
+      "en": "With your permission, Megatron... I want him as my prisoner.",
+      "page": 5
+    },
+    {
+      "id": "s2e24-0050",
+      "speaker": "MEGATRON",
+      "en": "What was that communique?",
+      "page": 5
+    },
+    {
+      "id": "s2e24-0051",
+      "speaker": "NERGILL",
+      "en": "A warning to my guards to watch the prisoner, nothing more!",
+      "page": 5
+    },
+    {
+      "id": "s2e24-0052",
+      "speaker": "STARSCREAM",
+      "en": "\"Nothing more\", eh? The truth, Soundwave!",
+      "page": 6
+    },
+    {
+      "id": "s2e24-0053",
+      "speaker": "NERGILL",
+      "en": "Take the Autobot to my laboratory. We'll use him to develop weapons against his comrades... and against our Decepticon \"allies!\" Fire the Hydro-thrusters! Sub-Atlantica shall rise again!",
+      "page": 6
+    },
+    {
+      "id": "s2e24-0054",
+      "speaker": "WARRIOR CAPTAIN",
+      "en": "There they are! Blast them!",
+      "page": 6
+    },
+    {
+      "id": "s2e24-0055",
+      "speaker": "BRAWN",
+      "en": "Like they say... surf's up!",
+      "page": 7
+    },
+    {
+      "id": "s2e24-0056",
+      "speaker": "BUMBLEBEE",
+      "en": "We've gotta contact Prime, right away... 'cause it looks like Megatron and a whole undersea city are heading for Washington D.C.!",
+      "page": 7
+    },
+    {
+      "id": "s2e24-0057",
+      "speaker": "MEGATRON",
+      "en": "Onward to Washington D.C., the first step in our conquest... of the world.",
+      "page": 7
+    },
+    {
+      "id": "s2e24-0058",
+      "speaker": "NERGILL",
+      "en": "Onward, Decepticon \"Comrades\"... once you have helped my people conquer the surface humans I shall conquer you!",
+      "page": 7
+    },
+    {
+      "id": "s2e24-0059",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We're almost there! Just remember, we've got to handle Decepticons and Sub-Atlanticans, too!",
+      "page": 7
+    },
+    {
+      "id": "s2e24-0060",
+      "speaker": "HOUND",
+      "en": "Double the danger... double the dimwits!",
+      "page": 7
+    },
+    {
+      "id": "s2e24-0061",
+      "speaker": "SPIKE",
+      "en": "And don't forget Wheeljack, Optimus! The Sub-Atlanticans have him.",
+      "page": 7
+    },
+    {
+      "id": "s2e24-0062",
+      "speaker": "OPTIMUS PRIME",
+      "en": "But not for long. I want you and Bumblebee to free him,",
+      "page": 7
+    },
+    {
+      "id": "s2e24-0063",
+      "speaker": "BUMBLEBEE",
+      "en": "Thanks, Prime! I've been waiting for a chance to help!",
+      "page": 8
+    },
+    {
+      "id": "s2e24-0064",
+      "speaker": "BRAWN",
+      "en": "Just be sure you both get back with your chassis in one piece!",
+      "page": 8
+    },
+    {
+      "id": "s2e24-0065",
+      "speaker": "MEGATRON",
+      "en": "Cover the city with the Dome of Invulnerability.",
+      "page": 8
+    },
+    {
+      "id": "s2e24-0066",
+      "speaker": "WARRIOR CAPTAIN",
+      "en": "I take orders only from King Nergill!",
+      "page": 8
+    },
+    {
+      "id": "s2e24-0067",
+      "speaker": "MEGATRON",
+      "en": "He is not here, but I am! Obey me!",
+      "page": 8
+    },
+    {
+      "id": "s2e24-0068",
+      "speaker": "CAPTAIN",
+      "en": "As you command",
+      "page": 8
+    },
+    {
+      "id": "s2e24-0069",
+      "speaker": "MEGATRON",
+      "en": "Washington, D.C. is mine!",
+      "page": 8
+    },
+    {
+      "id": "s2e24-0070",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Not if I can help it, Megatron!",
+      "page": 8
+    },
+    {
+      "id": "s2e24-0071",
+      "speaker": "MEGATRON",
+      "en": "Blast them to mini-micorns!",
+      "page": 8
+    },
+    {
+      "id": "s2e24-0072",
+      "speaker": "THUNDERCRACKER",
+      "en": "You Autobots are through!",
+      "page": 8
+    },
+    {
+      "id": "s2e24-0073",
+      "speaker": "HOUND",
+      "en": "Watch your aim, guys... we don't want to blow away any history!",
+      "page": 8
+    },
+    {
+      "id": "s2e24-0074",
+      "speaker": "BLUESTREAK",
+      "en": "And now Laserbeak is history, too!",
+      "page": 8
+    },
+    {
+      "id": "s2e24-0075",
+      "speaker": "SPIKE",
+      "en": "We can't get through the dome, Bumblebee...",
+      "page": 8
+    },
+    {
+      "id": "s2e24-0076",
+      "speaker": "BUMBLEBEE",
+      "en": "So, forget \"through\" and go for...",
+      "page": 8
+    },
+    {
+      "id": "s2e24-0077",
+      "speaker": "SPIKE",
+      "en": "We did it!",
+      "page": 8
+    },
+    {
+      "id": "s2e24-0078",
+      "speaker": "BUMBLEBEE",
+      "en": "Let's hope we can spring Wheeljack as easily.",
+      "page": 8
+    },
+    {
+      "id": "s2e24-0079",
+      "speaker": "NERGILL",
+      "en": "Ha, ha! My magnetic disfunction ray works perfectly! The Autobot is immobilized!",
+      "page": 9
+    },
+    {
+      "id": "s2e24-0080",
+      "speaker": "STARSCREAM",
+      "en": "Hand it over. I have a better use for it.",
+      "page": 9
+    },
+    {
+      "id": "s2e24-0081",
+      "speaker": "NERGILL",
+      "en": "Not as good as mine!",
+      "page": 9
+    },
+    {
+      "id": "s2e24-0082",
+      "speaker": "STARSCREAM",
+      "en": "Traitorous electro-toad. You shall pay.",
+      "page": 9
+    },
+    {
+      "id": "s2e24-0083",
+      "speaker": "NERGILL",
+      "en": "Hmmm... not quite as effective against Decepticons as Autobots. but it will do!",
+      "page": 9
+    },
+    {
+      "id": "s2e24-0084",
+      "speaker": "SPIKE",
+      "en": "I hope Wheeljack's okay.",
+      "page": 9
+    },
+    {
+      "id": "s2e24-0085",
+      "speaker": "BUMBLEBEE",
+      "en": "No! That could ruin Wheeljack's function circuitry.",
+      "page": 9
+    },
+    {
+      "id": "s2e24-0086",
+      "speaker": "STARSCREAM",
+      "en": "So what? Ruining Autobots is my life!",
+      "page": 9
+    },
+    {
+      "id": "s2e24-0087",
+      "speaker": "BUMBLEBEE",
+      "en": "Did I do that?",
+      "page": 9
+    },
+    {
+      "id": "s2e24-0088",
+      "speaker": "SPIKE",
+      "en": "You sure did, and it was fantastic! Now help me reset Wheeljack's control interfaces... they're all glitched up!",
+      "page": 9
+    },
+    {
+      "id": "s2e24-0089",
+      "speaker": "WHEELJACK",
+      "en": "Hurry... must stop. Nergill... before it's... too late.",
+      "page": 9
+    },
+    {
+      "id": "s2e24-0090",
+      "speaker": "HOUND",
+      "en": "Brawn, get outta here!",
+      "page": 9
+    },
+    {
+      "id": "s2e24-0091",
+      "speaker": "BRAWN",
+      "en": "Not until I get me a Decepti-jet! Ringer!",
+      "page": 10
+    },
+    {
+      "id": "s2e24-0092",
+      "speaker": "NERGILL",
+      "en": "Don't worry, Thundercracker. Anything a Decepticon can start... I, Nergill, can finish!",
+      "page": 10
+    },
+    {
+      "id": "s2e24-0093",
+      "speaker": "OPTIMUS PRIME",
+      "en": "What?",
+      "page": 10
+    },
+    {
+      "id": "s2e24-0094",
+      "speaker": "MEGATRON",
+      "en": "That pompous sub-atlantican may be good for something after all!",
+      "page": 10
+    },
+    {
+      "id": "s2e24-0095",
+      "speaker": "NERGILL",
+      "en": "Today Washington, D.C., tomorrow, the entire planet earth!",
+      "page": 10
+    },
+    {
+      "id": "s2e24-0096",
+      "speaker": "WHEELJACK",
+      "en": "We'd better warn Prime about Nergill's disfunction ray. Beware, Optimus. There is a great danger!",
+      "page": 10
+    },
+    {
+      "id": "s2e24-0097",
+      "speaker": "WHEELJACK",
+      "en": "Nergill must be stopped or he will destroy us all!",
+      "page": 10
+    },
+    {
+      "id": "s2e24-0098",
+      "speaker": "WHEELJACK",
+      "en": "Come in, Dinobots! Come in, Dinobots We need your help! Megatron and his allies have taken over Washington D.C. This is an S.O.S.",
+      "page": 11
+    },
+    {
+      "id": "s2e24-0099",
+      "speaker": "GRIMLOCK",
+      "en": "Autobots bite off more than they can chew, then send for Dinobots! Come Snarl, Sludge... we go!",
+      "page": 11
+    },
+    {
+      "id": "s2e24-0100",
+      "speaker": "WARRIOR CAPTAIN",
+      "en": "Why must we tolerate these overbearing Decepticons, your Majesty?",
+      "page": 11
+    },
+    {
+      "id": "s2e24-0101",
+      "speaker": "NERGILL",
+      "en": "Patience, Captain. We shall soon give them their just desserts!",
+      "page": 11
+    },
+    {
+      "id": "s2e24-0102",
+      "speaker": "MEGATRON",
+      "en": "There! This \"throne\" was made for me!",
+      "page": 11
+    },
+    {
+      "id": "s2e24-0103",
+      "speaker": "THUNDERCRACKER",
+      "en": "Why must we share our power with those obnoxious Sub-Atlanticans Megatron?",
+      "page": 11
+    },
+    {
+      "id": "s2e24-0104",
+      "speaker": "MEGATRON",
+      "en": "Patience, Thundercracker! We will soon put them in their proper place... the bottom of the sea!",
+      "page": 11
+    },
+    {
+      "id": "s2e24-0105",
+      "speaker": "GRIMLOCK",
+      "en": "Uh... we are here!",
+      "page": 11
+    },
+    {
+      "id": "s2e24-0106",
+      "speaker": "GRIMLOCK",
+      "en": "Dinobots... transform and destroy!",
+      "page": 12
+    },
+    {
+      "id": "s2e24-0107",
+      "speaker": "SLUDGE",
+      "en": "All right!!",
+      "page": 12
+    },
+    {
+      "id": "s2e24-0108",
+      "speaker": "GRIMLOCK",
+      "en": "Me, Grimlock, here again, Optimus Prime, to pull your diodes out of laser-fire!",
+      "page": 12
+    },
+    {
+      "id": "s2e24-0109",
+      "speaker": "MEGATRON",
+      "en": "I'd concentrate on saving yourself, Grimlock... Goodbye, Dino-Goon!",
+      "page": 12
+    },
+    {
+      "id": "s2e24-0110",
+      "speaker": "GRIMLOCK",
+      "en": "Not goodbye, good riddance!",
+      "page": 12
+    },
+    {
+      "id": "s2e24-0111",
+      "speaker": "WARRIOR CAPTAIN",
+      "en": "My lord, fire!",
+      "page": 12
+    },
+    {
+      "id": "s2e24-0112",
+      "speaker": "NERGILL",
+      "en": "I don't have a clear shot... I'd better zap them both.",
+      "page": 12
+    },
+    {
+      "id": "s2e24-0113",
+      "speaker": "STARSCREAM",
+      "en": "You treacherous hydroweasel! Megatron, Nergill is now our enemy!",
+      "page": 12
+    },
+    {
+      "id": "s2e24-0114",
+      "speaker": "SPIKE",
+      "en": "Okay, Bumblebee... Now!!!",
+      "page": 12
+    },
+    {
+      "id": "s2e24-0115",
+      "speaker": "GRIMLOCK",
+      "en": "Not bad for Autobots. Now watch Grimlock! Whoaa!!",
+      "page": 12
+    },
+    {
+      "id": "s2e24-0116",
+      "speaker": "MEGATRON",
+      "en": "Starscream, see what you've done, you driveling dirt bucket!",
+      "page": 12
+    },
+    {
+      "id": "s2e24-0117",
+      "speaker": "NERGILL",
+      "en": "Back to Sub-Atlantica!",
+      "page": 12
+    },
+    {
+      "id": "s2e24-0118",
+      "speaker": "MEGATRON",
+      "en": "You heard him, Decepticons! Clear out! But before we go, I'll leave... a souvenir!",
+      "page": 12
+    },
+    {
+      "id": "s2e24-0119",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The Washington Monument!",
+      "page": 13
+    },
+    {
+      "id": "s2e24-0120",
+      "speaker": "GRIMLOCK",
+      "en": "Good catch for an Autobot.",
+      "page": 13
+    },
+    {
+      "id": "s2e24-0121",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You Dinobots did pretty well yourselves! Now, let's pull the plug on Sub-Atlantica once and for all! Autobots! Transform... Roll out!",
+      "page": 13
+    },
+    {
+      "id": "s2e24-0122",
+      "speaker": "MEGATRON",
+      "en": "Now that we're safely out to sea, Nergill... I demand you answer Starscream's charge of treachery.",
+      "page": 13
+    },
+    {
+      "id": "s2e24-0123",
+      "speaker": "NERGILL",
+      "en": "My response must wait Megatron! We have more pressing matters before us.",
+      "page": 13
+    },
+    {
+      "id": "s2e24-0124",
+      "speaker": "WARRIOR CAPTAIN",
+      "en": "Battle stations! Take your weapons!",
+      "page": 13
+    },
+    {
+      "id": "s2e24-0125",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Okay, Grimlock, time for you and the Dinobots to... act prehistoric!",
+      "page": 13
+    },
+    {
+      "id": "s2e24-0126",
+      "speaker": "GRIMLOCK",
+      "en": "Dinobots, transform and destroy!",
+      "page": 13
+    },
+    {
+      "id": "s2e24-0127",
+      "speaker": "MEGATRON",
+      "en": "You don't frighten me, you mechanico-throw backs!",
+      "page": 13
+    },
+    {
+      "id": "s2e24-0128",
+      "speaker": "GRIMLOCK",
+      "en": "Good, Megatron... We love stupid enemies!",
+      "page": 13
+    },
+    {
+      "id": "s2e24-0129",
+      "speaker": "NERGILL",
+      "en": "Before I let those monsters destroy my city, I'll use the energy stockpiles and blow Sub-Atlantica and everyone on it to nothingness!",
+      "page": 14
+    },
+    {
+      "id": "s2e24-0130",
+      "speaker": "SPIKE",
+      "en": "We've got to stop him!",
+      "page": 14
+    },
+    {
+      "id": "s2e24-0131",
+      "speaker": "SOUNDWAVE",
+      "en": "The Autobots and their human friend must not return!",
+      "page": 14
+    },
+    {
+      "id": "s2e24-0132",
+      "speaker": "SPIKE",
+      "en": "Where's King Nergill?",
+      "page": 14
+    },
+    {
+      "id": "s2e24-0133",
+      "speaker": "NERGILL",
+      "en": "Here, land creatures. And look well, because once I throw this switch, there will be nothing more to see!",
+      "page": 14
+    },
+    {
+      "id": "s2e24-0134",
+      "speaker": "RUMBLE",
+      "en": "Starscream's right. Nergill is crazy. If he wants to blow himself up, he'll have to do it somewhere else!",
+      "page": 14
+    },
+    {
+      "id": "s2e24-0135",
+      "speaker": "NERGILL",
+      "en": "Fool! No one can stop me!",
+      "page": 14
+    },
+    {
+      "id": "s2e24-0136",
+      "speaker": "SPIKE",
+      "en": "Come on, Wheeljack! We've got to try",
+      "page": 14
+    },
+    {
+      "id": "s2e24-0137",
+      "speaker": "NERGILL",
+      "en": "Back, Autobot... you're too late! We are all doomed together!",
+      "page": 14
+    },
+    {
+      "id": "s2e24-0138",
+      "speaker": "BUMBLEBEE",
+      "en": "Optimus! Nergill detonated his energy stockpiles... they're going to blow any astro-second!",
+      "page": 14
+    },
+    {
+      "id": "s2e24-0139",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Evacuate at once! Sub-Atlantica is going to explode!",
+      "page": 14
+    },
+    {
+      "id": "s2e24-0140",
+      "speaker": "MEGATRON",
+      "en": "Decepticons! Move out!",
+      "page": 15
+    },
+    {
+      "id": "s2e24-0141",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Spike, Bumblebee, Wheeljack! Where are you?",
+      "page": 15
+    },
+    {
+      "id": "s2e24-0142",
+      "speaker": "SPIKE",
+      "en": "We're here!",
+      "page": 15
+    },
+    {
+      "id": "s2e24-0143",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Grimlock! I never thought I'd see you here!",
+      "page": 15
+    },
+    {
+      "id": "s2e24-0144",
+      "speaker": "GRIMLOCK",
+      "en": "You joke! Who always saves Autobot hide?",
+      "page": 15
+    },
+    {
+      "id": "s2e24-0145",
+      "speaker": "WHEELJACK",
+      "en": "Then let's finish the job and roll out!",
+      "page": 15
+    },
+    {
+      "id": "s2e24-0146",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Follow me!",
+      "page": 15
+    },
+    {
+      "id": "s2e24-0147",
+      "speaker": "WHEELJACK",
+      "en": "Sub-Atlantica now joins Atlantis in the mist of legend.",
+      "page": 15
+    },
+    {
+      "id": "s2e24-0148",
+      "speaker": "SPIKE",
+      "en": "Hey! Nergill's gone!",
+      "page": 15
+    },
+    {
+      "id": "s2e24-0149",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Never fear, Spike. I don't think we'll be hearing from him for a long time!",
+      "page": 15
+    },
+    {
+      "id": "s2e24-0150",
+      "speaker": "SPIKE",
+      "en": "I only wish we could say the same thing about the Decepticons!",
+      "page": 15
+    }
+  ]
+}
