@@ -218,6 +218,15 @@
       "lines": 161,
       "pages": 16,
       "file": "data/episodes/s2e26.json"
+    },
+    {
+      "id": "s2e27",
+      "number": 27,
+      "season": 2,
+      "title": "A Prime Problem",
+      "lines": 164,
+      "pages": 18,
+      "file": "data/episodes/s2e27.json"
     }
   ]
 }

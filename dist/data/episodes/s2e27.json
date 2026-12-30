@@ -1,0 +1,1008 @@
+{
+  "id": "s2e27",
+  "number": 27,
+  "season": 2,
+  "title": "A Prime Problem",
+  "lines": 164,
+  "pages": 18,
+  "file": "data/episodes/s2e27.json",
+  "source": "27 A Prime Problem - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "27 A Prime Problem - Dialogue script.pdf",
+      "bytes": 1242979,
+      "sha256": "16fe41dbb7f6275c361928b0b83caa46398ac094bf6d3d221993de87d76585b3",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference"
+  },
+  "dialogue": [
+    {
+      "id": "s2e27-0001",
+      "speaker": "SOUNDWAVE",
+      "en": "Success, Megatron!",
+      "page": 1
+    },
+    {
+      "id": "s2e27-0002",
+      "speaker": "MEGATRON",
+      "en": "Yes, Soundwave--that must be the source of the rare energy detected by our earth scanners.",
+      "page": 1
+    },
+    {
+      "id": "s2e27-0003",
+      "speaker": "STARSCREAM",
+      "en": "Then let's get to its core and drink its power dry!",
+      "page": 1
+    },
+    {
+      "id": "s2e27-0004",
+      "speaker": "MEGATRON",
+      "en": "I give the orders here, Starscream. The energy could be dangerously unstable. Soundwave... send an auto-scout into the crevice!",
+      "page": 1
+    },
+    {
+      "id": "s2e27-0005",
+      "speaker": "SOUNDWAVE",
+      "en": "Auto-scout activated.",
+      "page": 1
+    },
+    {
+      "id": "s2e27-0006",
+      "speaker": "MEGATRON",
+      "en": "It is programmed to analyze and report. Well, Soundwave?",
+      "page": 1
+    },
+    {
+      "id": "s2e27-0007",
+      "speaker": "SOUNDWAVE",
+      "en": "Energy emanates from crystalline structures.",
+      "page": 1
+    },
+    {
+      "id": "s2e27-0008",
+      "speaker": "MEGATRON",
+      "en": "Describe more fully.",
+      "page": 1
+    },
+    {
+      "id": "s2e27-0009",
+      "speaker": "SOUNDWAVE",
+      "en": "Crystalline structures are quartz-like and packed with layers of multi-colored rods.",
+      "page": 1
+    },
+    {
+      "id": "s2e27-0010",
+      "speaker": "MEGATRON",
+      "en": "Korlonium Crystals! The most rare and dangerous form of raw energy in this solar system! Do not permit the autoscout to make contact... those crystals are... deadly!",
+      "page": 1
+    },
+    {
+      "id": "s2e27-0011",
+      "speaker": "STARSCREAM",
+      "en": "I've never heard of Korlonium Crystals!",
+      "page": 2
+    },
+    {
+      "id": "s2e27-0012",
+      "speaker": "MEGATRON",
+      "en": "It's just such ignorance which forever relegates you to the ranks of underling, Starscream... I warn you... Stay well back! Korlonium crystals destroy electronic circuitry on the slightest contact.",
+      "page": 2
+    },
+    {
+      "id": "s2e27-0013",
+      "speaker": "STARSCREAM",
+      "en": "Then let’s trick Optimus Prime into leading his Autobots into this crevice!",
+      "page": 2
+    },
+    {
+      "id": "s2e27-0014",
+      "speaker": "MEGATRON",
+      "en": "Optimus Prime would never do anything so foolish... at least, not the real Optimus Prime!",
+      "page": 2
+    },
+    {
+      "id": "s2e27-0015",
+      "speaker": "STARSCREAM",
+      "en": "The real Optimus Prime! What do you mean?",
+      "page": 2
+    },
+    {
+      "id": "s2e27-0016",
+      "speaker": "MEGATRON",
+      "en": "You shall see... The Autobots will soon detect the crystal energy and come to investigate. And I shall be waiting for them... in my temporary base of operations.",
+      "page": 2
+    },
+    {
+      "id": "s2e27-0017",
+      "speaker": "SPIKE",
+      "en": "Those weird lights are coming from that crevice, Optimus Prime. It doesn't make any sense.",
+      "page": 2
+    },
+    {
+      "id": "s2e27-0018",
+      "speaker": "IRONHIDE",
+      "en": "Wow! Those lights are hottern' a cybertronic laser flare!",
+      "page": 3
+    },
+    {
+      "id": "s2e27-0019",
+      "speaker": "JAZZ",
+      "en": "Man, if I could put on a light show that cool, I'd dazzle multitudes of music lovers!",
+      "page": 3
+    },
+    {
+      "id": "s2e27-0020",
+      "speaker": "CLIFFJUMPER",
+      "en": "Hot, cool, whatever! While you motorized mumblers talk, I'm going to check out those lights!",
+      "page": 3
+    },
+    {
+      "id": "s2e27-0021",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Take some readings first, Cliffjumper. The source of those lights could be dangerous",
+      "page": 3
+    },
+    {
+      "id": "s2e27-0022",
+      "speaker": "STARSCREAM",
+      "en": "All the danger you can handle is already here, Floptimus Prime!",
+      "page": 3
+    },
+    {
+      "id": "s2e27-0023",
+      "speaker": "IRONHIDE",
+      "en": "Starscream! It's a trap!",
+      "page": 3
+    },
+    {
+      "id": "s2e27-0024",
+      "speaker": "STARSCREAM",
+      "en": "Brilliant deduction! Decepticons... FIRE!",
+      "page": 3
+    },
+    {
+      "id": "s2e27-0025",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'm sorry there're only three of you... clobbering less than four Decepticons at a time is boring!",
+      "page": 3
+    },
+    {
+      "id": "s2e27-0026",
+      "speaker": "MEGATRON",
+      "en": "You won't be bored for long, Optimus Prime! Soundwave... eject Laserbeak! Target... Optimus Prime!",
+      "page": 3
+    },
+    {
+      "id": "s2e27-0027",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Laserbeak! You tin-foil turkey!",
+      "page": 3
+    },
+    {
+      "id": "s2e27-0028",
+      "speaker": "MEGATRON",
+      "en": "Laserbeak... hold your fire! I want holographic views of Optimus Prime from every angle but do not harm him! The Autobots, themselves, will punish him for us, when the time is right! Excellent! The fallen gladiator is very photogenic. Transmit holograms! Perfect! Now to begin the cloning process.",
+      "page": 4
+    },
+    {
+      "id": "s2e27-0029",
+      "speaker": "SOUNDWAVE",
+      "en": "It is Optimus Prime!",
+      "page": 4
+    },
+    {
+      "id": "s2e27-0030",
+      "speaker": "MEGATRON",
+      "en": "Nonsense! This is a clone of our enemy — a perfect replica down to the last transistor! But there is one important difference. I control this Optimus Prime!",
+      "page": 4
+    },
+    {
+      "id": "s2e27-0031",
+      "speaker": "PRIME DOUBLE",
+      "en": "I am Optimus Prime, leader of the Autobots, and... at Megatron's command",
+      "page": 4
+    },
+    {
+      "id": "s2e27-0032",
+      "speaker": "PRIME DOUBLE",
+      "en": "... I will lead them to their doom!",
+      "page": 4
+    },
+    {
+      "id": "s2e27-0033",
+      "speaker": "JAZZ",
+      "en": "Optimus, you okay?",
+      "page": 4
+    },
+    {
+      "id": "s2e27-0034",
+      "speaker": "PRIME DOUBLE",
+      "en": "I will be. Must have jarred my equilibrium chips in the fall",
+      "page": 4
+    },
+    {
+      "id": "s2e27-0035",
+      "speaker": "MEGATRON",
+      "en": "But they'll stabilize... Now...",
+      "page": 5
+    },
+    {
+      "id": "s2e27-0036",
+      "speaker": "PRIME DOUBLE",
+      "en": "... let's finish these Decepticons!",
+      "page": 5
+    },
+    {
+      "id": "s2e27-0037",
+      "speaker": "TRAILBREAKER",
+      "en": "Hey, perfect timing! The creeps are retreating",
+      "page": 5
+    },
+    {
+      "id": "s2e27-0038",
+      "speaker": "PRIME DOUBLE",
+      "en": "Autobots... transform! And return to headquarters!",
+      "page": 5
+    },
+    {
+      "id": "s2e27-0039",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I must have blacked out! Where is everybody?!",
+      "page": 5
+    },
+    {
+      "id": "s2e27-0040",
+      "speaker": "PRIME DOUBLE",
+      "en": "Bumblebee, come over here. The computer's not responding to my input. Bumblebee! I'm speaking to you.",
+      "page": 5
+    },
+    {
+      "id": "s2e27-0041",
+      "speaker": "IRONHIDE",
+      "en": "you're talking to me?",
+      "page": 5
+    },
+    {
+      "id": "s2e27-0042",
+      "speaker": "PRIME DOUBLE",
+      "en": "Of course!",
+      "page": 5
+    },
+    {
+      "id": "s2e27-0043",
+      "speaker": "IRONHIDE",
+      "en": "But I'm not Bumblebee... I'm Ironhide, Prime!",
+      "page": 5
+    },
+    {
+      "id": "s2e27-0044",
+      "speaker": "PRIME DOUBLE",
+      "en": "I meant Ironhide... naturally. Tell me... when was Teletraan I checked out? It isn't working properly.",
+      "page": 5
+    },
+    {
+      "id": "s2e27-0045",
+      "speaker": "JAZZ",
+      "en": "You did that yourself this morning, Optimus... and you're punching the wrong controls!",
+      "page": 5
+    },
+    {
+      "id": "s2e27-0046",
+      "speaker": "SPIKE",
+      "en": "Something's very wrong with Optimus Prime.",
+      "page": 5
+    },
+    {
+      "id": "s2e27-0047",
+      "speaker": "WINDCHARGER",
+      "en": "You're telling me! Prime... what's wrong with you? You're acting like you don't know any of us! Like you don't even know your way around",
+      "page": 6
+    },
+    {
+      "id": "s2e27-0048",
+      "speaker": "PRIME DOUBLE",
+      "en": "What! It was the fall!! I... I told you it rattled my circuitry..",
+      "page": 6
+    },
+    {
+      "id": "s2e27-0049",
+      "speaker": "SPIKE",
+      "en": "The outer perimeter alarm!",
+      "page": 6
+    },
+    {
+      "id": "s2e27-0050",
+      "speaker": "WINDCHARGER",
+      "en": "But all Autobots are already inside!",
+      "page": 6
+    },
+    {
+      "id": "s2e27-0051",
+      "speaker": "JAZZ",
+      "en": "Let's punch up the entry scanner so we can see who...",
+      "page": 6
+    },
+    {
+      "id": "s2e27-0052",
+      "speaker": "JAZZ",
+      "en": "What the...?? It's Optimus Prime?",
+      "page": 6
+    },
+    {
+      "id": "s2e27-0053",
+      "speaker": "PRIME DOUBLE",
+      "en": "Amazing! He looks exactly like me! Let him in.",
+      "page": 6
+    },
+    {
+      "id": "s2e27-0054",
+      "speaker": "SPIKE",
+      "en": "But...?!",
+      "page": 6
+    },
+    {
+      "id": "s2e27-0055",
+      "speaker": "PRIME DOUBLE",
+      "en": "He's obviously a Decepticon imposter! As soon as he's within range... shoot him down!",
+      "page": 6
+    },
+    {
+      "id": "s2e27-0056",
+      "speaker": "PRIME DOUBLE",
+      "en": "Now, Autobots... destroy the imposter!",
+      "page": 7
+    },
+    {
+      "id": "s2e27-0057",
+      "speaker": "IRONHIDE",
+      "en": "No! Hold your fire! No shooting until we're sure who's real and who isn't!",
+      "page": 7
+    },
+    {
+      "id": "s2e27-0058",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Well, it looks like you all made it back safely. I'm relieved.",
+      "page": 7
+    },
+    {
+      "id": "s2e27-0059",
+      "speaker": "RATCHET",
+      "en": "And where've you been all this time, Prime?",
+      "page": 7
+    },
+    {
+      "id": "s2e27-0060",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Laserbeak attacked, and I fell into a ravine and... What's going on? Is this some kind of game?",
+      "page": 7
+    },
+    {
+      "id": "s2e27-0061",
+      "speaker": "SPIKE",
+      "en": "I'm afraid it's no game. He says he's Optimus Prime!",
+      "page": 7
+    },
+    {
+      "id": "s2e27-0062",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Which would mean that I'm an imposter!",
+      "page": 7
+    },
+    {
+      "id": "s2e27-0063",
+      "speaker": "PRIME DOUBLE",
+      "en": "You can't talk your way out of this one. Every Autobot knows I am the genuine Optimus Prime!",
+      "page": 7
+    },
+    {
+      "id": "s2e27-0064",
+      "speaker": "BUMBLEBEE",
+      "en": "Teletraan... you're the only one who can tell us which Optimus Prime is Optimus Prime!",
+      "page": 7
+    },
+    {
+      "id": "s2e27-0065",
+      "speaker": "TELETRAAN I",
+      "en": "Detailed comparison forthcoming... Both subjects identical. Therefore, both are Optimus Prime!",
+      "page": 8
+    },
+    {
+      "id": "s2e27-0066",
+      "speaker": "SPIKE",
+      "en": "But there can only be one real Prime! We've got to set up some tests of our own!",
+      "page": 8
+    },
+    {
+      "id": "s2e27-0067",
+      "speaker": "PRIME DOUBLE",
+      "en": "I welcome challenge!",
+      "page": 8
+    },
+    {
+      "id": "s2e27-0068",
+      "speaker": "IRONHIDE",
+      "en": "This'll be a test of laser rifle sharpshooting.",
+      "page": 8
+    },
+    {
+      "id": "s2e27-0069",
+      "speaker": "SPIKE",
+      "en": "Hit that stone slab at the top of the cliff. Then make it ricochet to that exact spot marked \"x\"... then ricochet back up again to that same stone!",
+      "page": 8
+    },
+    {
+      "id": "s2e27-0070",
+      "speaker": "TRAILBREAKER",
+      "en": "piece of chrome-alloy cake, huh?",
+      "page": 8
+    },
+    {
+      "id": "s2e27-0071",
+      "speaker": "WHEELJACK",
+      "en": "Take your positions...",
+      "page": 8
+    },
+    {
+      "id": "s2e27-0072",
+      "speaker": "IRONHIDE",
+      "en": "... and fire when ready!",
+      "page": 8
+    },
+    {
+      "id": "s2e27-0073",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You may go first.",
+      "page": 8
+    },
+    {
+      "id": "s2e27-0074",
+      "speaker": "WHEELJACK",
+      "en": "Perfect. Now it's your...",
+      "page": 8
+    },
+    {
+      "id": "s2e27-0075",
+      "speaker": "PRIME DOUBLE",
+      "en": "Well, it seems this contest is already over.",
+      "page": 8
+    },
+    {
+      "id": "s2e27-0076",
+      "speaker": "OPTIMUS PRIME",
+      "en": "They just don't make rocky overhangs like they used to!",
+      "page": 8
+    },
+    {
+      "id": "s2e27-0077",
+      "speaker": "CLIFFJUMPER",
+      "en": "Okay, we'll settle this with a race! Ready... transform!",
+      "page": 8
+    },
+    {
+      "id": "s2e27-0078",
+      "speaker": "SPIKE",
+      "en": "Gee! Even their transforms are the same!",
+      "page": 8
+    },
+    {
+      "id": "s2e27-0079",
+      "speaker": "CLIFFJUMPER",
+      "en": "Now... First one to the other side of the flats and back is the winner! On your marks... GO!!",
+      "page": 9
+    },
+    {
+      "id": "s2e27-0080",
+      "speaker": "TRAILBREAKER",
+      "en": "What happened to \"ready\" and \"get set\"?",
+      "page": 9
+    },
+    {
+      "id": "s2e27-0081",
+      "speaker": "CLIFFJUMPER",
+      "en": "I got so excited I guess I forgot.",
+      "page": 9
+    },
+    {
+      "id": "s2e27-0082",
+      "speaker": "SPIKE",
+      "en": "They're raising so much dust I can't see who's winning.",
+      "page": 9
+    },
+    {
+      "id": "s2e27-0083",
+      "speaker": "IRONHIDE",
+      "en": "Stand aside... here they come!",
+      "page": 9
+    },
+    {
+      "id": "s2e27-0084",
+      "speaker": "OPTIMUS PRIME",
+      "en": "What took you so long?",
+      "page": 9
+    },
+    {
+      "id": "s2e27-0085",
+      "speaker": "SPIKE",
+      "en": "I guess we struck out on the tests.",
+      "page": 9
+    },
+    {
+      "id": "s2e27-0086",
+      "speaker": "BUMBLEBEE",
+      "en": "Hey, guys! Teletraan I reports more activity at the energy crevice! The lights are glowing more and more intensely.",
+      "page": 9
+    },
+    {
+      "id": "s2e27-0087",
+      "speaker": "IRONHIDE",
+      "en": "I'll say... They're reachin' critical temperatures! We've got to stop that reaction before the whole area explodes!",
+      "page": 9
+    },
+    {
+      "id": "s2e27-0088",
+      "speaker": "MEGATRON",
+      "en": "These energy amplifiers are giving Teletraan I exactly the wrong readings... which are just the right readings to lure the Autobots back to the crevice and their doom!",
+      "page": 9
+    },
+    {
+      "id": "s2e27-0089",
+      "speaker": "OPTIMUS PRIME / PRIME DOUBLE",
+      "en": "Autobots...",
+      "page": 9
+    },
+    {
+      "id": "s2e27-0090",
+      "speaker": "IRONHIDE",
+      "en": "Hold it! Until we get your identities unscrambled, I give the orders! Autobots... transform!... and roll out for the energy crevice! Autobots... transform!",
+      "page": 10
+    },
+    {
+      "id": "s2e27-0091",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Be on guard. We could be heading into another Decepticon trap!",
+      "page": 10
+    },
+    {
+      "id": "s2e27-0092",
+      "speaker": "PRIME DOUBLE",
+      "en": "We'll spring any traps that need to be sprung!",
+      "page": 10
+    },
+    {
+      "id": "s2e27-0093",
+      "speaker": "HUFFER",
+      "en": "Did someone mention \"traps\"?",
+      "page": 10
+    },
+    {
+      "id": "s2e27-0094",
+      "speaker": "GEARS",
+      "en": "I don't mind hittin' the dirt... but I don't enjoy eatin' it!",
+      "page": 10
+    },
+    {
+      "id": "s2e27-0095",
+      "speaker": "STARSCREAM",
+      "en": "The Autobots are gloriously confused! We shall crush them once and for all!",
+      "page": 10
+    },
+    {
+      "id": "s2e27-0096",
+      "speaker": "MEGATRON",
+      "en": "Not yet! They must be willing to follow my Prime Clone into that crevice! He must win their complete trust! And to do that... he must destroy one of us!",
+      "page": 10
+    },
+    {
+      "id": "s2e27-0097",
+      "speaker": "STARSCREAM",
+      "en": "Yes... yes... destroying a Decepticon will convince the Autobots your replica is the real Optimus Prime!",
+      "page": 10
+    },
+    {
+      "id": "s2e27-0098",
+      "speaker": "MEGATRON",
+      "en": "Exactly! And do you have any idea which Decepticon will be brave enough to make that sacrifice.",
+      "page": 10
+    },
+    {
+      "id": "s2e27-0099",
+      "speaker": "STARSCREAM",
+      "en": "It should be a trusted officer to make it look really good.",
+      "page": 11
+    },
+    {
+      "id": "s2e27-0100",
+      "speaker": "MEGATRON",
+      "en": "Precisely... Which is why I've decided on... you.",
+      "page": 11
+    },
+    {
+      "id": "s2e27-0101",
+      "speaker": "STARSCREAM",
+      "en": "I? Starscream, pride of the Cybertron war academy? Never! Do you hear me... NEVER!",
+      "page": 11
+    },
+    {
+      "id": "s2e27-0102",
+      "speaker": "MEGATRON",
+      "en": "Soundwave! Eject Laserbeak! Bring Starscream back... without delay!",
+      "page": 11
+    },
+    {
+      "id": "s2e27-0103",
+      "speaker": "SPIKE",
+      "en": "Windcharger, look... Laserbeak and Starscream! They came out of the mountainside.",
+      "page": 11
+    },
+    {
+      "id": "s2e27-0104",
+      "speaker": "SPIKE",
+      "en": "It looks like Laserbeak's chasing Starscream!",
+      "page": 11
+    },
+    {
+      "id": "s2e27-0105",
+      "speaker": "WINDCHARGER",
+      "en": "Then let's find out why?",
+      "page": 11
+    },
+    {
+      "id": "s2e27-0106",
+      "speaker": "SPIKE",
+      "en": "We'll check out that mountainside! They seemed to come right out of it!",
+      "page": 11
+    },
+    {
+      "id": "s2e27-0107",
+      "speaker": "STARSCREAM",
+      "en": "you're not taking me back! I refuse to sacrifice myself...",
+      "page": 11
+    },
+    {
+      "id": "s2e27-0108",
+      "speaker": "SPIKE",
+      "en": "There's got to be a way in because this is where they came out!",
+      "page": 11
+    },
+    {
+      "id": "s2e27-0109",
+      "speaker": "WINDCHARGER",
+      "en": "Quick, Spike... Duck!!",
+      "page": 11
+    },
+    {
+      "id": "s2e27-0110",
+      "speaker": "MEGATRON",
+      "en": "Your cowardice prevented you from hearing me out, Starscream... I am planning to have my clone of Optimus Prime destroy your clone. Not you! After that show of leadership, the Autobots will follow the false Prime into the energy crevice and certain doom. Now.",
+      "page": 12
+    },
+    {
+      "id": "s2e27-0111",
+      "speaker": "STARSCREAM",
+      "en": "It doesn't even tickle my transistors! Very handsome, if I say so myself. Will it be as brave as I am in battle?",
+      "page": 12
+    },
+    {
+      "id": "s2e27-0112",
+      "speaker": "MEGATRON",
+      "en": "Brave... Well, let's say... \"as obedient\"! Because I will be controlling all of its actions. Now the time has come... for \"Starscream\" to sacrifice himself in battle!",
+      "page": 12
+    },
+    {
+      "id": "s2e27-0113",
+      "speaker": "STARSCREAM / STARSCREAM CLONE",
+      "en": "As you command, Megatron!",
+      "page": 12
+    },
+    {
+      "id": "s2e27-0114",
+      "speaker": "SPIKE",
+      "en": "It's Laserbeak! Run, Windcharger! Whoooaa...!",
+      "page": 12
+    },
+    {
+      "id": "s2e27-0115",
+      "speaker": "WINDCHARGER",
+      "en": "Aieeeeeee!!",
+      "page": 12
+    },
+    {
+      "id": "s2e27-0116",
+      "speaker": "MEGATRON",
+      "en": "Ah... you are more fortunate than your Autobot friend, puny human. He no longer exists!",
+      "page": 13
+    },
+    {
+      "id": "s2e27-0117",
+      "speaker": "MEGATRON",
+      "en": "Soundwave... let the boy come closer. I want him to watch his friends being led to their doom... in the crevice of light!",
+      "page": 13
+    },
+    {
+      "id": "s2e27-0118",
+      "speaker": "SPIKE",
+      "en": "Not a chance, Megarat! The Autobots won't be played for suckers — you and your Deceptigoons will lose!",
+      "page": 13
+    },
+    {
+      "id": "s2e27-0119",
+      "speaker": "MEGATRON",
+      "en": "Not this time... and once we have dispensed with Optimus Prime and the Autobots we will dispose of you! Now watch! Quite an interesting little drama, isn't it?",
+      "page": 13
+    },
+    {
+      "id": "s2e27-0120",
+      "speaker": "PRIME DOUBLE",
+      "en": "Jazz... hit the deck... I want a clean shot at Starscream!",
+      "page": 13
+    },
+    {
+      "id": "s2e27-0121",
+      "speaker": "MEGATRON",
+      "en": "Marvelous! I have written a brilliant scenario of Autobot destruction!",
+      "page": 13
+    },
+    {
+      "id": "s2e27-0122",
+      "speaker": "STARSCREAM",
+      "en": "Not quite as brilliant as it would be if I were there myself to wipe out Optimus Prime!",
+      "page": 14
+    },
+    {
+      "id": "s2e27-0123",
+      "speaker": "MEGATRON",
+      "en": "But that is not Optimus Prime, you dynametal dolt!",
+      "page": 14
+    },
+    {
+      "id": "s2e27-0124",
+      "speaker": "MEGATRON",
+      "en": "This is your cue, Starscream... say your line!",
+      "page": 14
+    },
+    {
+      "id": "s2e27-0125",
+      "speaker": "STARSCREAM",
+      "en": "Decepticons! Autobots!",
+      "page": 14
+    },
+    {
+      "id": "s2e27-0126",
+      "speaker": "STARSCREAM CLONE",
+      "en": "Hold your fire!",
+      "page": 14
+    },
+    {
+      "id": "s2e27-0127",
+      "speaker": "THUNDERCRACKER",
+      "en": "Did you have a blowout in your brain box, Starscream? I've got an Autobot right...",
+      "page": 14
+    },
+    {
+      "id": "s2e27-0128",
+      "speaker": "STARSCREAM CLONE",
+      "en": "I said hold your fire!! I challenge the leader of the Autobots... the great Optimus Prime, to a one-on-one battle... to the finish!",
+      "page": 14
+    },
+    {
+      "id": "s2e27-0129",
+      "speaker": "IRONHIDE",
+      "en": "How're you gonna know which one to take on?",
+      "page": 14
+    },
+    {
+      "id": "s2e27-0130",
+      "speaker": "STARSCREAM CLONE",
+      "en": "Bah! This is the one that I will destroy!",
+      "page": 14
+    },
+    {
+      "id": "s2e27-0131",
+      "speaker": "TRAILBREAKER",
+      "en": "All right... so what happens when one of you wins?",
+      "page": 14
+    },
+    {
+      "id": "s2e27-0132",
+      "speaker": "STARSCREAM CLONE",
+      "en": "The loser and his troops must leave the area immediately... and forever!",
+      "page": 14
+    },
+    {
+      "id": "s2e27-0133",
+      "speaker": "PRIME DOUBLE",
+      "en": "Agreed! Let's get on with it!",
+      "page": 15
+    },
+    {
+      "id": "s2e27-0134",
+      "speaker": "THUNDERCRACKER",
+      "en": "Then... let the contest begin!",
+      "page": 15
+    },
+    {
+      "id": "s2e27-0135",
+      "speaker": "STARSCREAM CLONE",
+      "en": "There will be nothing left of him but molecular crumbs! Victory is mine!",
+      "page": 15
+    },
+    {
+      "id": "s2e27-0136",
+      "speaker": "TRAILBREAKER",
+      "en": "Listen, Autobots... this Prime destroyed the Decepticons' number two varmint... he can't be working for Megatron!",
+      "page": 15
+    },
+    {
+      "id": "s2e27-0137",
+      "speaker": "HUFFER",
+      "en": "Which means he must be the real Optimus Prime. What're your orders, Prime.",
+      "page": 15
+    },
+    {
+      "id": "s2e27-0138",
+      "speaker": "PRIME DOUBLE",
+      "en": "Follow me, Autobots! Into the crevice. We've got to investigate the source of those energy emissions.",
+      "page": 15
+    },
+    {
+      "id": "s2e27-0139",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ironhide! Wheeljack! Trailbreaker!... Autobots, all of you! Do not follow him!",
+      "page": 15
+    },
+    {
+      "id": "s2e27-0140",
+      "speaker": "JAZZ",
+      "en": "Hey, man, the real Optimus Prime wouldn't chicken out on a little recon operation!",
+      "page": 15
+    },
+    {
+      "id": "s2e27-0141",
+      "speaker": "RATCHET",
+      "en": "Right. We follow him!",
+      "page": 15
+    },
+    {
+      "id": "s2e27-0142",
+      "speaker": "AUTOBOTS",
+      "en": "Windcharger?! You were in the crevice!",
+      "page": 15
+    },
+    {
+      "id": "s2e27-0143",
+      "speaker": "IRONHIDE",
+      "en": "Then... this is Optimus Prime... and he is telling us the truth. The crevice is safe!",
+      "page": 16
+    },
+    {
+      "id": "s2e27-0144",
+      "speaker": "WINDCHARGER",
+      "en": "No way! The only reason I survived is because I transformed before I landed on a heap of Korlonium crystals! Those crystals destroy all electronic parts on contact!",
+      "page": 16
+    },
+    {
+      "id": "s2e27-0145",
+      "speaker": "WHEELJACK",
+      "en": "But when you transformed your rubber tires insulated you",
+      "page": 16
+    },
+    {
+      "id": "s2e27-0146",
+      "speaker": "WINDCHARGER",
+      "en": "Exactly. you're being led into a trap set by Megatron... who's also got Spike!",
+      "page": 16
+    },
+    {
+      "id": "s2e27-0147",
+      "speaker": "PRIME DOUBLE",
+      "en": "Pure drivel! Megatron has obviously reprogrammed Windcharger's logic circuits to mislead you all. There is nothing that will harm us in the crevice! Now... follow me and we'll give Megatron a taste of his own medicine!",
+      "page": 16
+    },
+    {
+      "id": "s2e27-0148",
+      "speaker": "BUMBLEBEE",
+      "en": "But what about Spike?",
+      "page": 16
+    },
+    {
+      "id": "s2e27-0149",
+      "speaker": "PRIME DOUBLE",
+      "en": "He's unimportant! Follow me!",
+      "page": 16
+    },
+    {
+      "id": "s2e27-0150",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Forget the crystals... Autobots!",
+      "page": 17
+    },
+    {
+      "id": "s2e27-0151",
+      "speaker": "IRONHIDE",
+      "en": "Now we know which Prime is Prime! The real one would save Spike...",
+      "page": 17
+    },
+    {
+      "id": "s2e27-0152",
+      "speaker": "JAZZ",
+      "en": "Yeah... even if we never get those weird crystals!",
+      "page": 17
+    },
+    {
+      "id": "s2e27-0153",
+      "speaker": "RATCHET",
+      "en": "So... you're the phoney!",
+      "page": 17
+    },
+    {
+      "id": "s2e27-0154",
+      "speaker": "WINDCHARGER",
+      "en": "That's what I've been trying to tell you! He's an evil clone... an empty shell!",
+      "page": 17
+    },
+    {
+      "id": "s2e27-0155",
+      "speaker": "IRONHIDE",
+      "en": "Autobots... destroy the imposter!!!",
+      "page": 17
+    },
+    {
+      "id": "s2e27-0156",
+      "speaker": "MEGATRON",
+      "en": "No! Do not... My magnificent creation... vaporized! With Prime's replica destroyed we must escape... now!",
+      "page": 17
+    },
+    {
+      "id": "s2e27-0157",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Faster... before they run for it!",
+      "page": 17
+    },
+    {
+      "id": "s2e27-0158",
+      "speaker": "MEGATRON",
+      "en": "You won't catch me, Prime, but here's something to catch... if you can!",
+      "page": 17
+    },
+    {
+      "id": "s2e27-0159",
+      "speaker": "OPTIMUS PRIME",
+      "en": "He... he's... dropped Spike",
+      "page": 17
+    },
+    {
+      "id": "s2e27-0160",
+      "speaker": "POWERGLIDE",
+      "en": "From one ship to another! No big deal!",
+      "page": 17
+    },
+    {
+      "id": "s2e27-0161",
+      "speaker": "SPIKE",
+      "en": "I'm sorry I couldn't hang on to Megatron, guys.",
+      "page": 17
+    },
+    {
+      "id": "s2e27-0162",
+      "speaker": "IRONHIDE",
+      "en": "Oh... Don't worry, Spike. We'll nail him next time.",
+      "page": 17
+    },
+    {
+      "id": "s2e27-0163",
+      "speaker": "SPIKE",
+      "en": "Is it really you, Optimus Prime... I mean really?",
+      "page": 18
+    },
+    {
+      "id": "s2e27-0164",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Yes, Spike. This time I am definitely me... or I, myself... whoever I am, put 'er there, partner!",
+      "page": 18
+    }
+  ]
+}
