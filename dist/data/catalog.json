@@ -182,6 +182,15 @@
       "lines": 194,
       "pages": 20,
       "file": "data/episodes/s2e22.json"
+    },
+    {
+      "id": "s2e23",
+      "number": 23,
+      "season": 2,
+      "title": "The Autobot Run",
+      "lines": 182,
+      "pages": 26,
+      "file": "data/episodes/s2e23.json"
     }
   ]
 }

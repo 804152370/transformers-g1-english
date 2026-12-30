@@ -1,0 +1,1116 @@
+{
+  "id": "s2e23",
+  "number": 23,
+  "season": 2,
+  "title": "The Autobot Run",
+  "lines": 182,
+  "pages": 26,
+  "file": "data/episodes/s2e23.json",
+  "source": "23 The Autobot Run - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "23 The Autobot Run - Dialogue script.pdf",
+      "bytes": 1193955,
+      "sha256": "eb44d70ad795169de5edbb7e382d9cbf3f92aa52984916489d3e662fa6c90864",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference"
+  },
+  "dialogue": [
+    {
+      "id": "s2e23-0001",
+      "speaker": "SPIKE",
+      "en": "Great race, wasn't it, Chip?",
+      "page": 1
+    },
+    {
+      "id": "s2e23-0002",
+      "speaker": "CHIP",
+      "en": "Ya, but hey, it'd really be terrific if the Autobots were in it. Like a big race for charity.",
+      "page": 1
+    },
+    {
+      "id": "s2e23-0003",
+      "speaker": "SPIKE",
+      "en": "If Optimus Prime would go for it. Let's find out.",
+      "page": 1
+    },
+    {
+      "id": "s2e23-0004",
+      "speaker": "BUMBLEBEE",
+      "en": "Ready to roll home guys?",
+      "page": 1
+    },
+    {
+      "id": "s2e23-0005",
+      "speaker": "CHIP",
+      "en": "Sure, Bumblebee!",
+      "page": 1
+    },
+    {
+      "id": "s2e23-0006",
+      "speaker": "BUMBLEBEE",
+      "en": "One limo-bot coming up!",
+      "page": 1
+    },
+    {
+      "id": "s2e23-0007",
+      "speaker": "SPIKE",
+      "en": "Bumblebee... how would you feel about a little racing?",
+      "page": 1
+    },
+    {
+      "id": "s2e23-0008",
+      "speaker": "SPIKE",
+      "en": "Okay... so long as it's under the speed limit!",
+      "page": 1
+    },
+    {
+      "id": "s2e23-0009",
+      "speaker": "MEGATRON",
+      "en": "Constructicons, attention! When will you complete the transfixatron?",
+      "page": 2
+    },
+    {
+      "id": "s2e23-0010",
+      "speaker": "LONG HAUL",
+      "en": "In one moment, Master Megatron.",
+      "page": 2
+    },
+    {
+      "id": "s2e23-0011",
+      "speaker": "SCRAPPER",
+      "en": "The transfixatron is finished.",
+      "page": 2
+    },
+    {
+      "id": "s2e23-0012",
+      "speaker": "MEGATRON",
+      "en": "Splendid, splendid, Scrapper.",
+      "page": 2
+    },
+    {
+      "id": "s2e23-0013",
+      "speaker": "MEGATRON",
+      "en": "Laserbeak -- report on your surveillance of the small humans.",
+      "page": 2
+    },
+    {
+      "id": "s2e23-0014",
+      "speaker": "CHIP",
+      "en": "Ya, but hey, it'd really be terrific if the Autobots were in it. Like a big race for charity.",
+      "page": 2
+    },
+    {
+      "id": "s2e23-0015",
+      "speaker": "SPIKE",
+      "en": "If Optimus Prime would go for it.",
+      "page": 2
+    },
+    {
+      "id": "s2e23-0016",
+      "speaker": "MEGATRON",
+      "en": "Enough, Soundwave! I shall make use of that information after I test the transfixatron",
+      "page": 2
+    },
+    {
+      "id": "s2e23-0017",
+      "speaker": "STARSCREAM",
+      "en": "The transfixatron, my afterburner! Instead of wasting time on that, you should have been leading us against the Autobots! That idiotic contraption probably won't even work.",
+      "page": 3
+    },
+    {
+      "id": "s2e23-0018",
+      "speaker": "MEGATRON",
+      "en": "Let's just find out, Starscream... transform!",
+      "page": 3
+    },
+    {
+      "id": "s2e23-0019",
+      "speaker": "STARSCREAM",
+      "en": "No, Megatron, you can't mean to --!",
+      "page": 3
+    },
+    {
+      "id": "s2e23-0020",
+      "speaker": "MEGATRON",
+      "en": "What's a test without a guinea pigatron? Transform, I say!",
+      "page": 3
+    },
+    {
+      "id": "s2e23-0021",
+      "speaker": "STARSCREAM",
+      "en": "As you command.",
+      "page": 3
+    },
+    {
+      "id": "s2e23-0022",
+      "speaker": "MEGATRON",
+      "en": "Now -- let us see if this idiotic contraption works!",
+      "page": 3
+    },
+    {
+      "id": "s2e23-0023",
+      "speaker": "STARSCREAM",
+      "en": "Uh -- I feel nothing. Your precious invention is high tech garbage!",
+      "page": 3
+    },
+    {
+      "id": "s2e23-0024",
+      "speaker": "MEGATRON",
+      "en": "Really? Then transform back to your root mode, Starscream! And come back to me.",
+      "page": 3
+    },
+    {
+      "id": "s2e23-0025",
+      "speaker": "STARSCREAM",
+      "en": "I... I can't transform! What have you done to me?",
+      "page": 4
+    },
+    {
+      "id": "s2e23-0026",
+      "speaker": "MEGATRON",
+      "en": "I have transfixed you into your present state and you will stay that way until I free you.",
+      "page": 4
+    },
+    {
+      "id": "s2e23-0027",
+      "speaker": "STARSCREAM",
+      "en": "Release me, Megatron... please! I'll do anything you command",
+      "page": 4
+    },
+    {
+      "id": "s2e23-0028",
+      "speaker": "MEGATRON",
+      "en": "Hmmm! Perhaps I should leave you as a jet plane... forever?!",
+      "page": 4
+    },
+    {
+      "id": "s2e23-0029",
+      "speaker": "STARSCREAM",
+      "en": "You can't leave me like this! I'm too valuable to you... to the Decepticon cause... Megatron, I'm begging you!",
+      "page": 4
+    },
+    {
+      "id": "s2e23-0030",
+      "speaker": "MEGATRON",
+      "en": "Oh, stop whining, I'll neutralize the effect.",
+      "page": 4
+    },
+    {
+      "id": "s2e23-0031",
+      "speaker": "MEGATRON",
+      "en": "I shall use the transfixatron against our Autobot foes... meanwhile, Constructicons, begin production of the second device!",
+      "page": 4
+    },
+    {
+      "id": "s2e23-0032",
+      "speaker": "SPIKE",
+      "en": "And the ticket money goes to charity, so what do you say, Optimus Prime?",
+      "page": 5
+    },
+    {
+      "id": "s2e23-0033",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hmmm... it is a worthy cause... and we have been rather... inactive lately.",
+      "page": 5
+    },
+    {
+      "id": "s2e23-0034",
+      "speaker": "IRONHIDE",
+      "en": "Go for it, Optimus! I need action or I'll rust out!",
+      "page": 5
+    },
+    {
+      "id": "s2e23-0035",
+      "speaker": "SUNSTREAKER",
+      "en": "I'm sure a large audience would enjoy my performance.",
+      "page": 5
+    },
+    {
+      "id": "s2e23-0036",
+      "speaker": "HUFFER",
+      "en": "Humph... just a waste of time and energy if you ask me.",
+      "page": 5
+    },
+    {
+      "id": "s2e23-0037",
+      "speaker": "BRAWN",
+      "en": "Who's askin' you, party pooper? On the other hand, Huffer, somebody's got to stay here and stand guard.",
+      "page": 5
+    },
+    {
+      "id": "s2e23-0038",
+      "speaker": "RATCHET",
+      "en": "Tell you what Huffer, Wheeljack and I will keep you company.",
+      "page": 5
+    },
+    {
+      "id": "s2e23-0039",
+      "speaker": "OPTIMUS PRIME",
+      "en": "All right then Autobots... transform! Roll for the show",
+      "page": 5
+    },
+    {
+      "id": "s2e23-0040",
+      "speaker": "ANNOUNCER",
+      "en": "And now, to compete in the greatest automobile race in history. Ladies and gentlemen... our celebrity guests... the sensational Autobots!",
+      "page": 6
+    },
+    {
+      "id": "s2e23-0041",
+      "speaker": "MAN IN CROWD",
+      "en": "Hey! Where are their cars?",
+      "page": 6
+    },
+    {
+      "id": "s2e23-0042",
+      "speaker": "CHIP",
+      "en": "Some people are in for a surprise",
+      "page": 6
+    },
+    {
+      "id": "s2e23-0043",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Let's give them a show they'll never forget... Autobots, transform!",
+      "page": 6
+    },
+    {
+      "id": "s2e23-0044",
+      "speaker": "IRONHIDE",
+      "en": "Let's get this show on the road! Got lead in your driveshaft?",
+      "page": 6
+    },
+    {
+      "id": "s2e23-0045",
+      "speaker": "TRAILBREAKER",
+      "en": "I don't see you breaking the sound barrier, Ironhide!",
+      "page": 6
+    },
+    {
+      "id": "s2e23-0046",
+      "speaker": "CHIP",
+      "en": "Come on, Ironhide... Trailbreaker! You can do it!",
+      "page": 6
+    },
+    {
+      "id": "s2e23-0047",
+      "speaker": "SUNSTREAKER",
+      "en": "Show time! Move over, you snailacious slowpokes!",
+      "page": 6
+    },
+    {
+      "id": "s2e23-0048",
+      "speaker": "MIRAGE",
+      "en": "I don't like to show off, but since it's for charity...",
+      "page": 7
+    },
+    {
+      "id": "s2e23-0049",
+      "speaker": "JAZZ",
+      "en": "Okay, Mirage, you wanna play fancy, hang onto your muffler! A little travelling music and... awaaaay we go!",
+      "page": 7
+    },
+    {
+      "id": "s2e23-0050",
+      "speaker": "LONG HAUL",
+      "en": "Wish I were going with them -- to fight!",
+      "page": 7
+    },
+    {
+      "id": "s2e23-0051",
+      "speaker": "BONECRUSHER",
+      "en": "When this device is ready it'll wreck those Autobots good, Long Haul! They won't know what hit them!",
+      "page": 7
+    },
+    {
+      "id": "s2e23-0052",
+      "speaker": "SKYWARP",
+      "en": "Teleportation complete... Megatron. I am directly over the raceway.",
+      "page": 7
+    },
+    {
+      "id": "s2e23-0053",
+      "speaker": "MEGATRON",
+      "en": "Employ the transfixatron before they see you!",
+      "page": 7
+    },
+    {
+      "id": "s2e23-0054",
+      "speaker": "SPIKE",
+      "en": "What was that?",
+      "page": 7
+    },
+    {
+      "id": "s2e23-0055",
+      "speaker": "CHIP",
+      "en": "I don't know",
+      "page": 8
+    },
+    {
+      "id": "s2e23-0056",
+      "speaker": "BUMBLEBEE",
+      "en": "Awww, probably just energy evaporation from all the speed... maybe... I hope..",
+      "page": 8
+    },
+    {
+      "id": "s2e23-0057",
+      "speaker": "MEGATRON",
+      "en": "Well, Skywarp?",
+      "page": 8
+    },
+    {
+      "id": "s2e23-0058",
+      "speaker": "SKYWARP",
+      "en": "They never knew what hit 'em!",
+      "page": 8
+    },
+    {
+      "id": "s2e23-0059",
+      "speaker": "MEGATRON",
+      "en": "Excellent! Treachery is your forte, my dear Skywarp! Now the Autobots can no longer call themselves \"Transformers\".",
+      "page": 8
+    },
+    {
+      "id": "s2e23-0060",
+      "speaker": "IRONHIDE",
+      "en": "Hey, Trailbreaker... did you feel a weird jolt in your circuitry a minute ago?",
+      "page": 8
+    },
+    {
+      "id": "s2e23-0061",
+      "speaker": "TRAILBREAKER",
+      "en": "Interesting excuse, Ironhide old buddy, but you're still losing the race.",
+      "page": 8
+    },
+    {
+      "id": "s2e23-0062",
+      "speaker": "MIRAGE",
+      "en": "Finish line dead ahead, Jazz!",
+      "page": 8
+    },
+    {
+      "id": "s2e23-0063",
+      "speaker": "JAZZ",
+      "en": "Then let's whip us some dust! Bye, bye, Mirage Baby!",
+      "page": 9
+    },
+    {
+      "id": "s2e23-0064",
+      "speaker": "CHIP",
+      "en": "C'mon, Autobots!",
+      "page": 9
+    },
+    {
+      "id": "s2e23-0065",
+      "speaker": "SPIKE",
+      "en": "Floor those accelerators! You're almost home!",
+      "page": 9
+    },
+    {
+      "id": "s2e23-0066",
+      "speaker": "ANNOUNCER",
+      "en": "Ladies and gentlemen... the winner of the Autobot run is... is... uh, well... I guess the real winners are us folks. It's been a whale of a show!",
+      "page": 9
+    },
+    {
+      "id": "s2e23-0067",
+      "speaker": "ANNOUNCER",
+      "en": "And, now, for the next event the Autobots will perform some incredible car stunts!",
+      "page": 9
+    },
+    {
+      "id": "s2e23-0068",
+      "speaker": "SUNSTREAKER",
+      "en": "Okay, guys, line up -- one next to the other",
+      "page": 9
+    },
+    {
+      "id": "s2e23-0069",
+      "speaker": "MIRAGE",
+      "en": "If you're gonna do what I think, Sunstreaker -- you got boom-glitches in your brain garage.",
+      "page": 9
+    },
+    {
+      "id": "s2e23-0070",
+      "speaker": "IRONHIDE",
+      "en": "Ah, lay off Mirage, give Mr. Ego a chance",
+      "page": 10
+    },
+    {
+      "id": "s2e23-0071",
+      "speaker": "CHIP",
+      "en": "What're they doing, Spike?",
+      "page": 10
+    },
+    {
+      "id": "s2e23-0072",
+      "speaker": "SPIKE",
+      "en": "Makin' Evel Knievel look like a kiddie car driver!",
+      "page": 10
+    },
+    {
+      "id": "s2e23-0073",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Sunstreaker, wait... you won't be able to get up enough momentum to clear that distance!",
+      "page": 10
+    },
+    {
+      "id": "s2e23-0074",
+      "speaker": "SUNSTREAKER",
+      "en": "Don't worry, Prime... when they built me, they broke the mold!",
+      "page": 10
+    },
+    {
+      "id": "s2e23-0075",
+      "speaker": "IRONHIDE",
+      "en": "I always said you were moldy!",
+      "page": 10
+    },
+    {
+      "id": "s2e23-0076",
+      "speaker": "SUNSTREAKER",
+      "en": "Oh... oh... not enough momentum...! I'm not gonna make it! Huh? Thanks for the magnetic field, Windcharger! But be careful when you set me down... I just had a new wax job and I don't want to scuff my patina!",
+      "page": 10
+    },
+    {
+      "id": "s2e23-0077",
+      "speaker": "JAZZ",
+      "en": "Well, guys, what's next? I'm for anything except demolition derby-ing!",
+      "page": 11
+    },
+    {
+      "id": "s2e23-0078",
+      "speaker": "HOUND",
+      "en": "Uh, oh! If my scopes' picking up what I think it is, the show's over!",
+      "page": 11
+    },
+    {
+      "id": "s2e23-0079",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Decepticons! Prepare for attack! Autobots -- transform!",
+      "page": 11
+    },
+    {
+      "id": "s2e23-0080",
+      "speaker": "IRONHIDE",
+      "en": "Optimus -- something's haywire! I... can't... transform!",
+      "page": 11
+    },
+    {
+      "id": "s2e23-0081",
+      "speaker": "JAZZ",
+      "en": "Me neither",
+      "page": 11
+    },
+    {
+      "id": "s2e23-0082",
+      "speaker": "MIRAGE",
+      "en": "We're stuck in vehicular mode!",
+      "page": 11
+    },
+    {
+      "id": "s2e23-0083",
+      "speaker": "SUNSTREAKER",
+      "en": "I can't... change back to my normal, handsome self!",
+      "page": 11
+    },
+    {
+      "id": "s2e23-0084",
+      "speaker": "MEGATRON",
+      "en": "It seems you Autobots have a slight identity problem? Thanks to my transfixatron, you will remain trapped in vehicular mode... forever! Now, if these earth germs will kindly leave the premises. That's better... now we can accomplish the purpose of our little visit. The total destruction of our helpless foes.",
+      "page": 11
+    },
+    {
+      "id": "s2e23-0085",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We can't transform, but we're not helpless. Autobots, roll for it!",
+      "page": 13
+    },
+    {
+      "id": "s2e23-0086",
+      "speaker": "MEGATRON",
+      "en": "The overconfident fool! Destroy him and his minions!",
+      "page": 13
+    },
+    {
+      "id": "s2e23-0087",
+      "speaker": "BUMBLEBEE",
+      "en": "Get in before the Decepticons see us.",
+      "page": 13
+    },
+    {
+      "id": "s2e23-0088",
+      "speaker": "SPIKE",
+      "en": "But... what about our friends?",
+      "page": 13
+    },
+    {
+      "id": "s2e23-0089",
+      "speaker": "BUMBLEBEE",
+      "en": "We can do more to help them back at headquarters.",
+      "page": 13
+    },
+    {
+      "id": "s2e23-0090",
+      "speaker": "IRONHIDE",
+      "en": "C'mon guys! Don't let a few flat tires stop you! Rev and roll!",
+      "page": 13
+    },
+    {
+      "id": "s2e23-0091",
+      "speaker": "THUNDERCRACKER",
+      "en": "Time to turn on the heat",
+      "page": 13
+    },
+    {
+      "id": "s2e23-0092",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Incendiary blasts... making me.. overheat",
+      "page": 13
+    },
+    {
+      "id": "s2e23-0093",
+      "speaker": "IRONHIDE",
+      "en": "Ouch! I'm getting a sunburn on the inside!",
+      "page": 13
+    },
+    {
+      "id": "s2e23-0094",
+      "speaker": "MEGATRON",
+      "en": "Finish the job, Soundwave. Be sure they are not able to contact Autobot headquarters.",
+      "page": 13
+    },
+    {
+      "id": "s2e23-0095",
+      "speaker": "SOUNDWAVE",
+      "en": "As you command, Megatron Their communications will be made useless!",
+      "page": 14
+    },
+    {
+      "id": "s2e23-0096",
+      "speaker": "MEGATRON",
+      "en": "Excellent! Now take them away!",
+      "page": 14
+    },
+    {
+      "id": "s2e23-0097",
+      "speaker": "SPIKE",
+      "en": "And to make things worse, we can't make radio contact with Optimus and the others!",
+      "page": 14
+    },
+    {
+      "id": "s2e23-0098",
+      "speaker": "HUFFER",
+      "en": "I knew the racing bit was bad news, but would anybody listen to me? Oh, nooooo!",
+      "page": 14
+    },
+    {
+      "id": "s2e23-0099",
+      "speaker": "BRAWN",
+      "en": "Stifle it, Huffer Or I'll put my footio in your audio,",
+      "page": 14
+    },
+    {
+      "id": "s2e23-0100",
+      "speaker": "CHIP",
+      "en": "It's not over yet! We still have Teletraan I.",
+      "page": 14
+    },
+    {
+      "id": "s2e23-0101",
+      "speaker": "RATCHET",
+      "en": "What's your plan, Chip?",
+      "page": 14
+    },
+    {
+      "id": "s2e23-0102",
+      "speaker": "CHIP",
+      "en": "I'm feeding Teletraan I your transforming process data. Maybe it can tell us what went wrong.",
+      "page": 15
+    },
+    {
+      "id": "s2e23-0103",
+      "speaker": "WHEELJACK",
+      "en": "Hmm... according to those figures. The only thing that could prevent transformation is some kind of transfixation ray.",
+      "page": 15
+    },
+    {
+      "id": "s2e23-0104",
+      "speaker": "SPIKE",
+      "en": "What if Megatron came up with such a thing?",
+      "page": 15
+    },
+    {
+      "id": "s2e23-0105",
+      "speaker": "WHEELJACK",
+      "en": "Well, we could devise an ultra frequency ray to counteract its effect.",
+      "page": 15
+    },
+    {
+      "id": "s2e23-0106",
+      "speaker": "SPIKE",
+      "en": "Then let's get on it!",
+      "page": 15
+    },
+    {
+      "id": "s2e23-0107",
+      "speaker": "WHEELJACK",
+      "en": "Ratchet... tools!",
+      "page": 15
+    },
+    {
+      "id": "s2e23-0108",
+      "speaker": "MEGATRON",
+      "en": "Ironic isn't it, Autobots... that after so many valiant battles, you will meet your end. In the crushing jaws of this device so lovingly fashioned by my constructicons.",
+      "page": 15
+    },
+    {
+      "id": "s2e23-0109",
+      "speaker": "IRONHIDE",
+      "en": "Get on with it, Megatron. Spare us the wind bag routine!",
+      "page": 16
+    },
+    {
+      "id": "s2e23-0110",
+      "speaker": "MEGATRON",
+      "en": "As you wish. But first, a demonstration of your fate... bring out the Decepticon body shell! Long Haul... do the honors!",
+      "page": 16
+    },
+    {
+      "id": "s2e23-0111",
+      "speaker": "SPIKE",
+      "en": "Hey, look. It's one of Hound's holograms!",
+      "page": 16
+    },
+    {
+      "id": "s2e23-0112",
+      "speaker": "CHIP",
+      "en": "Teletraan I should be able to fix on that location fast enough! Yes, Teletraan I's pinpointed it exactly!",
+      "page": 16
+    },
+    {
+      "id": "s2e23-0113",
+      "speaker": "SOUNDWAVE",
+      "en": "Alert! Energy transmission detected. Transmission terminated.",
+      "page": 16
+    },
+    {
+      "id": "s2e23-0114",
+      "speaker": "MEGATRON",
+      "en": "Charming Your remains will take up very little room on the scrap heap.",
+      "page": 16
+    },
+    {
+      "id": "s2e23-0115",
+      "speaker": "MEGATRON",
+      "en": "Long Haul... Scrapper... I suggest that the talkative Ironhide be your first client",
+      "page": 17
+    },
+    {
+      "id": "s2e23-0116",
+      "speaker": "LONG HAUL",
+      "en": "Finally... we're gonna make little Autobots outta big ones.",
+      "page": 17
+    },
+    {
+      "id": "s2e23-0117",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We must help Ironhide.",
+      "page": 17
+    },
+    {
+      "id": "s2e23-0118",
+      "speaker": "MIRAGE",
+      "en": "c'mon, Autobots... we can't let Prime do it all himself. If he can crank up, we can too!",
+      "page": 17
+    },
+    {
+      "id": "s2e23-0119",
+      "speaker": "MEGATRON",
+      "en": "Bah! Leave them to the tender mercies of my Constructicons. Their pathetically brave stance is useless!",
+      "page": 17
+    },
+    {
+      "id": "s2e23-0120",
+      "speaker": "MEGATRON",
+      "en": "The Autobots are helpless in their automotive form.",
+      "page": 17
+    },
+    {
+      "id": "s2e23-0121",
+      "speaker": "IRONHIDE",
+      "en": "Later, guys. It's been really great knowin' you!",
+      "page": 17
+    },
+    {
+      "id": "s2e23-0122",
+      "speaker": "WHEELJACK",
+      "en": "Done! I can't believe how fast we put it together. If we're right, this grenade will release energy rays that'll counteract Megatron's transfixation.",
+      "page": 18
+    },
+    {
+      "id": "s2e23-0123",
+      "speaker": "HUFFER",
+      "en": "Yeah. But if you're wrong",
+      "page": 18
+    },
+    {
+      "id": "s2e23-0124",
+      "speaker": "WHEELJACK",
+      "en": "Then we might possibly do even more harm than has already been done.",
+      "page": 18
+    },
+    {
+      "id": "s2e23-0125",
+      "speaker": "RATCHET",
+      "en": "Then we've got to test the grenade.",
+      "page": 18
+    },
+    {
+      "id": "s2e23-0126",
+      "speaker": "SPIKE",
+      "en": "There isn't time!",
+      "page": 18
+    },
+    {
+      "id": "s2e23-0127",
+      "speaker": "CHIP",
+      "en": "And we already know where the Autobots were taken,",
+      "page": 18
+    },
+    {
+      "id": "s2e23-0128",
+      "speaker": "HUFFER",
+      "en": "But... we're outnumbered.",
+      "page": 18
+    },
+    {
+      "id": "s2e23-0129",
+      "speaker": "BRAWN",
+      "en": "What's wrong, Huffer? Your backbone infrastructure turnin' yellow?",
+      "page": 18
+    },
+    {
+      "id": "s2e23-0130",
+      "speaker": "RATCHET",
+      "en": "Brawn's right. If it might save our friends, we've got to take the chance.",
+      "page": 19
+    },
+    {
+      "id": "s2e23-0131",
+      "speaker": "CLIFFJUMPER",
+      "en": "There's gotta be something we can do!",
+      "page": 20
+    },
+    {
+      "id": "s2e23-0132",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Maybe there is, Cliffjumper!",
+      "page": 20
+    },
+    {
+      "id": "s2e23-0133",
+      "speaker": "THUNDERCRACKER",
+      "en": "Hey, what's that?!",
+      "page": 20
+    },
+    {
+      "id": "s2e23-0134",
+      "speaker": "STARSCREAM",
+      "en": "I'd call it a target!",
+      "page": 20
+    },
+    {
+      "id": "s2e23-0135",
+      "speaker": "MEGATRON",
+      "en": "Stop that roller! Demolish it",
+      "page": 20
+    },
+    {
+      "id": "s2e23-0136",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Now... while roller has their attention...",
+      "page": 20
+    },
+    {
+      "id": "s2e23-0137",
+      "speaker": "IRONHIDE",
+      "en": "I knew you'd come through, Prime and not an astro-second too soon",
+      "page": 20
+    },
+    {
+      "id": "s2e23-0138",
+      "speaker": "MEGATRON",
+      "en": "You fools...! Do you think you've escaped the inevitable!",
+      "page": 20
+    },
+    {
+      "id": "s2e23-0139",
+      "speaker": "BUMBLEBEE",
+      "en": "I hope we're in time!",
+      "page": 21
+    },
+    {
+      "id": "s2e23-0140",
+      "speaker": "HUFFER",
+      "en": "I don't believe it!",
+      "page": 21
+    },
+    {
+      "id": "s2e23-0141",
+      "speaker": "SPIKE",
+      "en": "This can't be happening!",
+      "page": 21
+    },
+    {
+      "id": "s2e23-0142",
+      "speaker": "BUMBLEBEE",
+      "en": "What are we waiting for?",
+      "page": 21
+    },
+    {
+      "id": "s2e23-0143",
+      "speaker": "SPIKE",
+      "en": "To use that anti-transfixation grenade!",
+      "page": 21
+    },
+    {
+      "id": "s2e23-0144",
+      "speaker": "THUNDERCRACKER",
+      "en": "Your termination is overdue, earth-crawlers!",
+      "page": 21
+    },
+    {
+      "id": "s2e23-0145",
+      "speaker": "SPIKE",
+      "en": "Wheeljack, protect the grenade",
+      "page": 21
+    },
+    {
+      "id": "s2e23-0146",
+      "speaker": "SKYWARP",
+      "en": "Grenade, eh? We'll see to that!",
+      "page": 21
+    },
+    {
+      "id": "s2e23-0147",
+      "speaker": "WHEELJACK",
+      "en": "What is it? A heat-seeking missile!",
+      "page": 21
+    },
+    {
+      "id": "s2e23-0148",
+      "speaker": "BRAWN",
+      "en": "Spike... the grenade!!",
+      "page": 21
+    },
+    {
+      "id": "s2e23-0149",
+      "speaker": "SPIKE",
+      "en": "Got it! But not for long!",
+      "page": 22
+    },
+    {
+      "id": "s2e23-0150",
+      "speaker": "SOUNDWAVE",
+      "en": "Give the grenade to me, human microbe!",
+      "page": 22
+    },
+    {
+      "id": "s2e23-0151",
+      "speaker": "SPIKE",
+      "en": "Not this time, Soundwave! Chip, think fast!",
+      "page": 22
+    },
+    {
+      "id": "s2e23-0152",
+      "speaker": "CHIP",
+      "en": "Now, if I can just get close enough to the Autobots.",
+      "page": 22
+    },
+    {
+      "id": "s2e23-0153",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage... stop him!",
+      "page": 22
+    },
+    {
+      "id": "s2e23-0154",
+      "speaker": "CHIP",
+      "en": "If it doesn't work, we've all bought the farm.",
+      "page": 22
+    },
+    {
+      "id": "s2e23-0155",
+      "speaker": "SUNSTREAKER",
+      "en": "I'm transforming... I see my true beauty emerging!",
+      "page": 22
+    },
+    {
+      "id": "s2e23-0156",
+      "speaker": "TRAILBREAKER",
+      "en": "All of us can transform again!",
+      "page": 22
+    },
+    {
+      "id": "s2e23-0157",
+      "speaker": "IRONHIDE",
+      "en": "Jumpin' gyros, Optimus -- we're like we were!",
+      "page": 23
+    },
+    {
+      "id": "s2e23-0158",
+      "speaker": "OPTIMUS PRIME",
+      "en": "A bit battered, old friend, but alive.",
+      "page": 23
+    },
+    {
+      "id": "s2e23-0159",
+      "speaker": "MEGATRON",
+      "en": "You won't last long enough for repairs, Optimus Prime, Constructicons -- end this charade, now!",
+      "page": 23
+    },
+    {
+      "id": "s2e23-0160",
+      "speaker": "LONG HAUL",
+      "en": "At last! Conflict! Hitting! Destroying!",
+      "page": 23
+    },
+    {
+      "id": "s2e23-0161",
+      "speaker": "SCRAPPER",
+      "en": "Constructicons... transform! Now, phase two!",
+      "page": 23
+    },
+    {
+      "id": "s2e23-0162",
+      "speaker": "DEVASTATOR",
+      "en": "Goodbye, Autobots... Devastator is back!",
+      "page": 23
+    },
+    {
+      "id": "s2e23-0163",
+      "speaker": "CLIFFJUMPER",
+      "en": "You know what they say... the bigger they are the louder they crash!",
+      "page": 23
+    },
+    {
+      "id": "s2e23-0164",
+      "speaker": "DEVASTATOR",
+      "en": "Surrender to your fate!",
+      "page": 23
+    },
+    {
+      "id": "s2e23-0165",
+      "speaker": "IRONHIDE",
+      "en": "We ain't licked yet! Let 'em have it, Optimus!",
+      "page": 24
+    },
+    {
+      "id": "s2e23-0166",
+      "speaker": "MEGATRON",
+      "en": "Extinguish their laser cores forever, Devastator Finish them!",
+      "page": 24
+    },
+    {
+      "id": "s2e23-0167",
+      "speaker": "WHEELJACK",
+      "en": "Cliffjumper... reply! Are you still functioning?",
+      "page": 24
+    },
+    {
+      "id": "s2e23-0168",
+      "speaker": "WHEELJACK",
+      "en": "There must be some way to whip that tower of scrap! Hey! Cliffjumper, help me grab the transfixatron. We'll give 'em a taste of their own electro-medicine!",
+      "page": 24
+    },
+    {
+      "id": "s2e23-0169",
+      "speaker": "CLIFFJUMPER",
+      "en": "You got it, Buddy!",
+      "page": 24
+    },
+    {
+      "id": "s2e23-0170",
+      "speaker": "DEVASTATOR",
+      "en": "Prepare for oblivion, Autobots!",
+      "page": 24
+    },
+    {
+      "id": "s2e23-0171",
+      "speaker": "CLIFFJUMPER",
+      "en": "Hey, Devastator, you'll get a real charge out of this!",
+      "page": 24
+    },
+    {
+      "id": "s2e23-0172",
+      "speaker": "DEVASTATOR",
+      "en": "Those beams... they make me feel strange...",
+      "page": 24
+    },
+    {
+      "id": "s2e23-0173",
+      "speaker": "WHEELJACK",
+      "en": "If my theory's correct, the transfixatron oughtta cancel Devastator's robot form!",
+      "page": 25
+    },
+    {
+      "id": "s2e23-0174",
+      "speaker": "DEVASTATOR",
+      "en": "Cannot... maintain transformation identity!",
+      "page": 25
+    },
+    {
+      "id": "s2e23-0175",
+      "speaker": "MEGATRON",
+      "en": "It's not possible! They've beaten Devastator!",
+      "page": 25
+    },
+    {
+      "id": "s2e23-0176",
+      "speaker": "IRONHIDE",
+      "en": "And now we're gonna beat you, Megatron! Ain't we fellas?!",
+      "page": 25
+    },
+    {
+      "id": "s2e23-0177",
+      "speaker": "MEGATRON",
+      "en": "We're outnumbered!",
+      "page": 25
+    },
+    {
+      "id": "s2e23-0178",
+      "speaker": "STARSCREAM",
+      "en": "Let me guess: we retreat!",
+      "page": 25
+    },
+    {
+      "id": "s2e23-0179",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ironhide, Trailbreaker. I believe you know what to do!",
+      "page": 25
+    },
+    {
+      "id": "s2e23-0180",
+      "speaker": "IRONHIDE / TRAILBREAKER",
+      "en": "With pleasure, Prime!",
+      "page": 26
+    },
+    {
+      "id": "s2e23-0181",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Now back to headquarters for rest, recovery",
+      "page": 26
+    },
+    {
+      "id": "s2e23-0182",
+      "speaker": "RATCHET",
+      "en": "... and repairs, repairs, repairs! Sometimes being an automotive genius isn't all it's cracked up to be!",
+      "page": 26
+    }
+  ]
+}
