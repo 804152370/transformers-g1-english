@@ -3,7 +3,7 @@
   "number": 39,
   "season": 2,
   "title": "Blaster Blues",
-  "lines": 159,
+  "lines": 158,
   "pages": 20,
   "file": "data/episodes/s2e39.json",
   "source": "39 Blaster Blues - Dialogue script.pdf",
@@ -43,7 +43,7 @@
     {
       "id": "s2e39-0004",
       "speaker": "BLASTER",
-      "en": "They don't gotta be, I'11l send 'em the beat with hi-fi heat.",
+      "en": "They don't gotta be, I'll send 'em the beat with hi-fi heat.",
       "page": 1
     },
     {
@@ -127,7 +127,7 @@
     {
       "id": "s2e39-0018",
       "speaker": "MEGATRON",
-      "en": "You fool You could have destroyed the Voltronic Galaxer!",
+      "en": "You fool! You could have destroyed the Voltronic Galaxer!",
       "page": 3
     },
     {
@@ -187,7 +187,7 @@
     {
       "id": "s2e39-0028",
       "speaker": "OPTIMUS PRIME",
-      "en": "THat's our cue. Autobots transform!",
+      "en": "That's our cue. Autobots transform!",
       "page": 4
     },
     {
@@ -211,7 +211,7 @@
     {
       "id": "s2e39-0032",
       "speaker": "HALEY",
-      "en": "You're...You're too late ~- They away with the Voltronic Galaxer!",
+      "en": "You're...You're too late — They got away with the Voltronic Galaxer!",
       "page": 5
     },
     {
@@ -241,7 +241,7 @@
     {
       "id": "s2e39-0037",
       "speaker": "OPTIMUS PRIME",
-      "en": "Huffer, Tracks -- report! Any sign of Deception interference?",
+      "en": "Huffer, Tracks -- report! Any sign of Decepticon interference?",
       "page": 5
     },
     {
@@ -271,7 +271,7 @@
     {
       "id": "s2e39-0042",
       "speaker": "BLASTER",
-      "en": "Hey, talk about no-place. I can't even a bottom forty station out here.",
+      "en": "Hey, talk about no-place. I can't even pick up a bottom forty station out here.",
       "page": 6
     },
     {
@@ -313,7 +313,7 @@
     {
       "id": "s2e39-0049",
       "speaker": "MEGATRON",
-      "en": "This will jam the airwaves between here and Earth. Autobot spies Astrotrain -- clear the area of all foreign debris!",
+      "en": "This will jam the airwaves between here and Earth. Autobot spies! Astrotrain -- clear the area of all foreign debris!",
       "page": 6
     },
     {
@@ -367,13 +367,13 @@
     {
       "id": "s2e39-0058",
       "speaker": "MEGATRON",
-      "en": "So, Optimus Prime sent you to eavesdrop On our plans to conquer the earth, did he? Astrotrain, weld him into place! He will make an excellent trans- scrambler",
+      "en": "So, Optimus Prime sent you to eavesdrop on our plans to conquer the earth, did he? Astrotrain, weld him into place! He will make an excellent trans-scrambler",
       "page": 8
     },
     {
       "id": "s2e39-0059",
       "speaker": "MEGATRON",
-      "en": "And this otherwise useless piece of scrap will serve as a power booster There! Starscream, Thundercracker, return to Earth.",
+      "en": "And this otherwise useless piece of scrap will serve as a power booster. There! Starscream, Thundercracker, return to Earth.",
       "page": 8
     },
     {
@@ -505,7 +505,7 @@
     {
       "id": "s2e39-0081",
       "speaker": "INFERNO",
-      "en": "You can spare the rest of the trees Red Alert. This fire's all but out",
+      "en": "You can spare the rest of the trees, Red Alert. This fire's all but out",
       "page": 11
     },
     {
@@ -523,7 +523,7 @@
     {
       "id": "s2e39-0084",
       "speaker": "MARSHALL",
-      "en": "Give me a forecast... not a blank look! We'll, I don't need a forecast to tell me there's a snow storm! Attention, motorists, attention.. Attention, motorists stay-- off the mountain roads.",
+      "en": "Give me a forecast... not a blank look! Well, I don't need a forecast to tell me there's a snow storm! Attention, motorists, attention.. Attention, motorists stay off the mountain roads.",
       "page": 11
     },
     {
@@ -545,14 +545,8 @@
       "page": 11
     },
     {
-      "id": "s2e39-0088",
-      "speaker": "ALL",
-      "en": "BUT.",
-      "page": 11
-    },
-    {
       "id": "s2e39-0089",
-      "speaker": "OPTIMUS PRIME",
+      "speaker": "ALL BUT PRIME",
       "en": "Transform and roll for it!",
       "page": 11
     },
@@ -607,7 +601,7 @@
     {
       "id": "s2e39-0098",
       "speaker": "MEGATRON",
-      "en": "I am th leader of the Decepticons... Ruler of the planet Earth! Don't worry, flesh creatures! Soon you will have a new leader to piece your planet back together!",
+      "en": "I am the leader of the Decepticons... Ruler of the planet Earth! Don't worry, flesh creatures! Soon you will have a new leader to piece your planet back together!",
       "page": 12
     },
     {
@@ -679,7 +673,7 @@
     {
       "id": "s2e39-0110",
       "speaker": "MEGATRON",
-      "en": "Earthlings, I will return your airwaves to you... for a price. Listen carefully... I want all of your energy reserves! I want your coal, your oil, your gas, electricity, of it! And only then will I return your airwaves to you",
+      "en": "Earthlings, I will return your airwaves to you... for a price. Listen carefully... I want all of your energy reserves! I want your coal, your oil, your gas, electricity, all of it! And only then will I return your airwaves to you",
       "page": 14
     },
     {
@@ -715,7 +709,7 @@
     {
       "id": "s2e39-0116",
       "speaker": "SPIKE",
-      "en": "But we've got to get PRime to headquarters!",
+      "en": "But we've got to get Prime to headquarters!",
       "page": 15
     },
     {
@@ -733,13 +727,13 @@
     {
       "id": "s2e39-0119",
       "speaker": "TRAILBREAKER",
-      "en": "Why that son of an eight- track",
+      "en": "Why that son of an eight-track!",
       "page": 15
     },
     {
       "id": "s2e39-0120",
       "speaker": "RATCHET",
-      "en": ". We gotta get these humans to safety-- fast!",
+      "en": "We gotta get these humans to safety-- fast!",
       "page": 15
     },
     {
@@ -823,7 +817,7 @@
     {
       "id": "s2e39-0134",
       "speaker": "OMEGA SUPREME",
-      "en": "Omega Supreme preparing for battle... passengers: disembark Release Autobots: Megatron!",
+      "en": "Omega Supreme preparing for battle... passengers: disembark. Release Autobots, Megatron!",
       "page": 18
     },
     {
@@ -925,19 +919,19 @@
     {
       "id": "s2e39-0151",
       "speaker": "ASTROTRAIN",
-      "en": "Face it, Omega -~ you're too outdated to catch me! Yaaaaaa...!",
+      "en": "Face it, Omega — you're too outdated to catch me! Yaaaaaa...!",
       "page": 19
     },
     {
       "id": "s2e39-0152",
       "speaker": "MEGATRON",
-      "en": "very well, Prime! You have won... for now!",
+      "en": "Very well, Prime! You have won... for now!",
       "page": 19
     },
     {
       "id": "s2e39-0153",
       "speaker": "POWERGLIDE",
-      "en": "Hurry! WE gotta save Blaster and Cosmos!",
+      "en": "Hurry! We gotta save Blaster and Cosmos!",
       "page": 20
     },
     {
@@ -961,7 +955,7 @@
     {
       "id": "s2e39-0157",
       "speaker": "OPTIMUS PRIME",
-      "en": "Yes, Blaster. But remember, your volume ~- like any capability -- is also a responsibility... You must decide when is the right time -- and the wrong time -- to use it.",
+      "en": "Yes, Blaster. But remember, your volume — like any capability -- is also a responsibility... You must decide when is the right time -- and the wrong time -- to use it.",
       "page": 20
     },
     {
