@@ -22,7 +22,7 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq poppler-utils tesseract-ocr-eng tesseract-ocr
       - name: Validate scans and recognize dialogue by page
-        run: python3 -u scripts/stage-season2-31-40.py 31
+        run: python3 -u scripts/stage-season2-31-40.py
         env:
           OMP_THREAD_LIMIT: '1'
       - uses: actions/upload-artifact@v7
@@ -32,3 +32,31 @@ jobs:
           path: work/season2-31-40/review/
           retention-days: 3
           if-no-files-found: error
+  save-review:
+    needs: scan
+    if: always() && github.event_name == 'push' && github.ref == 'refs/heads/prepare-episodes-31-40' && needs.scan.result != 'cancelled'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v7
+        with:
+          name: dialogue-review-${{ github.run_id }}-${{ github.run_attempt }}
+          path: work/scans
+      - name: Keep OCR text only on the review branch
+        run: |
+          mkdir -p review/scans
+          for n in {31..40}; do
+            if test -f "work/scans/$n.json"; then
+              cp "work/scans/$n.json" "review/scans/$n.json"
+              git add -- "review/scans/$n.json"
+            fi
+          done
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --cached --quiet; then
+            git commit -m "Stage OCR page text for dialogue review only"
+            git push origin HEAD:refs/heads/prepare-episodes-31-40
+          fi

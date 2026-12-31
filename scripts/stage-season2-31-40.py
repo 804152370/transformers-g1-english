@@ -55,7 +55,7 @@ for row in rows:
             texts = []
             for page in range(1, pages + 1):
                 image = subprocess.check_output(['pdftoppm','-f',str(page),'-l',str(page),'-singlefile','-gray','-scale-to','2400',str(dest)],timeout=40)
-                text = subprocess.run(['tesseract','stdin','stdout','-l','eng','--psm','6'],input=image,stdout=subprocess.PIPE,check=True,timeout=60).stdout.decode()
+                text = subprocess.run(['tesseract','stdin','stdout','-l','eng','--psm','6','-c','preserve_interword_spaces=1'],input=image,stdout=subprocess.PIPE,check=True,timeout=60).stdout.decode()
                 texts.append(text)
                 print('Page',page,'words',len(text.split()))
             if sum(len(t.split()) for t in texts) < 100:
