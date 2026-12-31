@@ -1,0 +1,55 @@
+name: Prepare bilingual review
+on:
+  push:
+    branches: [prepare-episodes-31-40]
+    paths:
+      - review/drafts/*.json
+      - scripts/review-translations.py
+      - .github/workflows/review-translations.yml
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Prepare candidate vocabulary and translations
+        run: python3 -u scripts/review-translations.py
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: translations-${{ github.run_id }}-${{ github.run_attempt }}
+          path: work/candidates/
+          retention-days: 3
+          if-no-files-found: error
+  save:
+    needs: prepare
+    if: always() && github.ref == 'refs/heads/prepare-episodes-31-40' && needs.prepare.result != 'cancelled'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v7
+        with:
+          name: translations-${{ github.run_id }}-${{ github.run_attempt }}
+          path: work/candidates
+      - name: Save draft output for checking
+        run: |
+          mkdir -p review/candidates
+          for n in {31..40} words; do
+            if test -f "work/candidates/$n.json"; then
+              cp "work/candidates/$n.json" "review/candidates/$n.json"
+              git add -- "review/candidates/$n.json"
+            fi
+          done
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --cached --quiet; then
+            git commit -m "Keep candidate translations and dictionary additions separate from website"
+            git push origin HEAD:refs/heads/prepare-episodes-31-40
+          fi
