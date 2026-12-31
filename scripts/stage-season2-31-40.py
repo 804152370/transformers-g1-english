@@ -2,6 +2,7 @@
 Only writes under work/. Does not change catalog, published content or progress.
 """
 from pathlib import Path
+import sys
 import hashlib
 import json
 import subprocess
@@ -16,7 +17,14 @@ if [r['number'] for r in rows] != list(range(31, 41)):
 out = root / 'work' / 'season2-31-40'
 out.mkdir(exist_ok=True, parents=True)
 failed = []
+review = out / 'review'
+review.mkdir(exist_ok=True)
+selected = set(map(int,sys.argv[1:])) or set(range(31,41))
+if not selected <= set(range(31,41)):
+    raise SystemExit('Invalid episode selection')
 for row in rows:
+    if row['number'] not in selected:
+        continue
     n = row['number']
     try:
         if int(row['script']) != n - 1:
@@ -42,6 +50,18 @@ for row in rows:
             if pdf != dest:
                 dest.hardlink_to(pdf)
             print(n, row['title'], pages, digest)
+            if pages > 100:
+                raise ValueError('Unexpected page count')
+            texts = []
+            for page in range(1, pages + 1):
+                image = subprocess.check_output(['pdftoppm','-f',str(page),'-l',str(page),'-singlefile','-gray','-scale-to','2400',str(dest)],timeout=40)
+                text = subprocess.run(['tesseract','stdin','stdout','-l','eng','--psm','6'],input=image,stdout=subprocess.PIPE,check=True,timeout=60).stdout.decode()
+                texts.append(text)
+                print('Page',page,'words',len(text.split()))
+            if sum(len(t.split()) for t in texts) < 100:
+                raise ValueError('Insufficient text')
+            result = dict(row, sha256=digest, bytes=dest.stat().st_size, pages=texts)
+            (review / f'{n}.json').write_text(json.dumps(result,indent=2),encoding='utf8')
     except Exception as err:
         print(n, err)
         failed.append(n)
