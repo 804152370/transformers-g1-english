@@ -3,7 +3,7 @@
   "number": 40,
   "season": 2,
   "title": "A Decepticon Raider in King Arthur's Court",
-  "lines": 238,
+  "lines": 240,
   "pages": 37,
   "file": "data/episodes/s2e40.json",
   "source": "40 A Decepticon Raider in King Arthur's Court - Dialogue script.pdf",
@@ -181,13 +181,13 @@
     {
       "id": "s2e40-0027",
       "speaker": "RUMBLE",
-      "en": "You'd better believe it! They've some kinda weird lookin' Autobots... And they're attackin'... me!",
+      "en": "You'd better believe it! They're some kinda weird lookin' Autobots... And they're attackin'... me!",
       "page": 4
     },
     {
       "id": "s2e40-0028",
       "speaker": "SIR WIGEND",
-      "en": "A spy from the Red Knight! Charge! Eee-gads! \"wt Giants!!!",
+      "en": "A spy from the Red Knight! Charge! Eee-gads! Giants!!!",
       "page": 4
     },
     {
@@ -199,7 +199,7 @@
     {
       "id": "s2e40-0030",
       "speaker": "RAMJET",
-      "en": "MHunh! Inferior construction, even for an Autobot! One good whack, it breaks right in two!",
+      "en": "Hunh! Inferior construction, even for an Autobot! One good whack, it breaks right in two!",
       "page": 5
     },
     {
@@ -217,7 +217,7 @@
     {
       "id": "s2e40-0033",
       "speaker": "STARSCREAM",
-      "en": "Courageous little pipsqueak, aren't I am Starscream of Cybertron'",
+      "en": "Courageous little pipsqueak, aren't you? I am Starscream of Cybertron!",
       "page": 5
     },
     {
@@ -259,7 +259,7 @@
     {
       "id": "s2e40-0040",
       "speaker": "WIGEND",
-      "en": "Forget that ne'er do well wizard! What would I not give to see these fellows arrayed against Sir Aetheling the Red!",
+      "en": "Forget that ne'er-do-well wizard! What would I not give to see these fellows arrayed against Sir Aetheling the Red!",
       "page": 6
     },
     {
@@ -277,7 +277,7 @@
     {
       "id": "s2e40-0043",
       "speaker": "RUMBLE",
-      "en": "What year's that.",
+      "en": "What year's that?",
       "page": 7
     },
     {
@@ -355,13 +355,13 @@
     {
       "id": "s2e40-0056",
       "speaker": "SPIKE",
-      "en": "You mean",
+      "en": "You mean...",
       "page": 9
     },
     {
       "id": "s2e40-0057",
       "speaker": "NIMUE",
-      "en": "Fashion is always a year behind camelot out here in the countryside...",
+      "en": "Fashion is always a year behind Camelot out here in the countryside...",
       "page": 9
     },
     {
@@ -403,7 +403,7 @@
     {
       "id": "s2e40-0064",
       "speaker": "WARPATH",
-      "en": "Don't worry, little lady... between Sir Hoist and me here, we've got more than a thousand of tem...",
+      "en": "Don't worry, little lady... between Sir Hoist and me here, we've got more than a thousand of 'em...",
       "page": 10
     },
     {
@@ -445,7 +445,7 @@
     {
       "id": "s2e40-0071",
       "speaker": "HOIST",
-      "en": "I'll do what I can Sir Aetheling, why are you and Sir Wigend feuding?",
+      "en": "I'll do what I can. Sir Aetheling, why are you and Sir Wigend feuding?",
       "page": 11
     },
     {
@@ -469,7 +469,19 @@
     {
       "id": "s2e40-0075",
       "speaker": "SPIKE",
-      "en": "Hoist! What's wrong? Gettin' low on energy. I expect we'll be seeing Starscream tomorrow. I hope I can convince him none of us belong here, so we can all return home. Well, how do I look?",
+      "en": "Hoist! What's wrong?",
+      "page": 12
+    },
+    {
+      "id": "s2e40-0239",
+      "speaker": "HOIST",
+      "en": "Gettin' low on energy. I expect we'll be seeing Starscream tomorrow. I hope I can convince him none of us belong here, so we can all return home.",
+      "page": 12
+    },
+    {
+      "id": "s2e40-0240",
+      "speaker": "SPIKE",
+      "en": "Well, how do I look?",
       "page": 12
     },
     {
@@ -535,7 +547,7 @@
     {
       "id": "s2e40-0086",
       "speaker": "SPIKE",
-      "en": "AT least I hung on to my horse.",
+      "en": "At least I hung on to my horse.",
       "page": 13
     },
     {
@@ -601,13 +613,13 @@
     {
       "id": "s2e40-0097",
       "speaker": "STARSCREAM",
-      "en": "No! It's impossible! The Autobots can't have followed us here! This is my world to conquer... ming!",
+      "en": "No! It's impossible! The Autobots can't have followed us here! This is my world to conquer... mine!",
       "page": 15
     },
     {
       "id": "s2e40-0098",
       "speaker": "HOIST",
-      "en": "This world belongs to none of us, Starscream! Please, we're all dangerously low on energy,- let's just go home!",
+      "en": "This world belongs to none of us, Starscream! Please, we're all dangerously low on energy — let's just go home!",
       "page": 15
     },
     {
@@ -625,7 +637,7 @@
     {
       "id": "s2e40-0101",
       "speaker": "NIMUE",
-      "en": "Way to go, father. You triumphed! Sir Wigend, your champions lost Now try to act noble even if thou aren't and tell my father thou art sorry!",
+      "en": "Way to go, father. You triumphed! Sir Wigend, your champions lost. Now try to act noble even if thou aren't and tell my father thou art sorry!",
       "page": 15
     },
     {
@@ -685,7 +697,7 @@
     {
       "id": "s2e40-0111",
       "speaker": "HOIST",
-      "en": "WE1L1, we'd better do something fast Or the 6th century will never be the same!",
+      "en": "Well, we'd better do something fast or the 6th century will never be the same!",
       "page": 17
     },
     {
@@ -715,7 +727,7 @@
     {
       "id": "s2e40-0116",
       "speaker": "STARSCREAM",
-      "en": "_ I give the orders now and this is my castle, as it will soon be.. My world.",
+      "en": "I give the orders now and this is my castle, as it will soon be... my world.",
       "page": 19
     },
     {
@@ -739,13 +751,13 @@
     {
       "id": "s2e40-0120",
       "speaker": "WIGEND",
-      "en": "Wulf, what art though doing? Those belonged to my grandmother! I was going to give them to",
+      "en": "Wulf, what art thou doing? Those belonged to my grandmother! I was going to give them to...",
       "page": 19
     },
     {
       "id": "s2e40-0121",
       "speaker": "STARSCREAM",
-      "en": "Your new lord, Starscream? Why, thank you, because I need them, to make wire.. For my new electric dynamo!",
+      "en": "Your new lord, Starscream? Why, thank you, because I need them, to make wire... for my new electric dynamo!",
       "page": 20
     },
     {
@@ -775,7 +787,7 @@
     {
       "id": "s2e40-0126",
       "speaker": "STARSCREAM",
-      "en": "Hurry it up? Ha! There's hardly enough to charge my basic life- support systems! Faster, you malingering peasants!",
+      "en": "Hurry it up? Ha! There's hardly enough to charge my basic life-support systems! Faster, you malingering peasants!",
       "page": 20
     },
     {
@@ -829,7 +841,7 @@
     {
       "id": "s2e40-0135",
       "speaker": "STARSCREAM",
-      "en": "No, Rumble, not il... You can take this barrel and follow those birds... where they roost, you will find \"potassium nitrate\" by the ton.",
+      "en": "No, Rumble, not I... You can take this barrel and follow those birds... where they roost, you will find \"potassium nitrate\" by the ton.",
       "page": 22
     },
     {
@@ -853,7 +865,7 @@
     {
       "id": "s2e40-0139",
       "speaker": "NIMUE",
-      "en": "I care not. Thou hast done enough already First thou tries to steal my father's castle, and now, these monsters thou calls friends are going to make slaves of us all, and.",
+      "en": "I care not. Thou hast done enough already. First thou tries to steal my father's castle, and now, these monsters thou calls friends are going to make slaves of us all, and...",
       "page": 23
     },
     {
@@ -883,7 +895,7 @@
     {
       "id": "s2e40-0144",
       "speaker": "WIGEND",
-      "en": "Yes. By the way, didst thou know thine eyes are the most beautiful.",
+      "en": "Yes. By the way, didst thou know thine eyes are the most beautiful?",
       "page": 23
     },
     {
@@ -979,13 +991,13 @@
     {
       "id": "s2e40-0160",
       "speaker": "SPIKE",
-      "en": ". Like I started to say before...",
+      "en": "Like I started to say before...",
       "page": 25
     },
     {
       "id": "s2e40-0161",
       "speaker": "NIMUE",
-      "en": "Spike, why should i want to be saved from Sir Wigend. When we've just decided to get married?",
+      "en": "Spike, why should I want to be saved from Sir Wigend when we've just decided to get married?",
       "page": 26
     },
     {
@@ -1027,7 +1039,7 @@
     {
       "id": "s2e40-0168",
       "speaker": "AETHELING",
-      "en": "Without our seige tower, how will we scale the walls?",
+      "en": "Without our siege tower, how will we scale the walls?",
       "page": 27
     },
     {
@@ -1111,7 +1123,7 @@
     {
       "id": "s2e40-0182",
       "speaker": "HOIST",
-      "en": "Hang in there, Warpath! ca i I'm on my way up!",
+      "en": "Hang in there, Warpath! I'm on my way up!",
       "page": 28
     },
     {
@@ -1129,7 +1141,7 @@
     {
       "id": "s2e40-0185",
       "speaker": "AETHELING",
-      "en": ". Here! Take my hand!",
+      "en": "Here! Take my hand!",
       "page": 29
     },
     {
@@ -1153,7 +1165,7 @@
     {
       "id": "s2e40-0189",
       "speaker": "WARPATH",
-      "en": "Ugh! Guess I needed recharging after",
+      "en": "Ugh! Guess I needed recharging after...",
       "page": 29
     },
     {
@@ -1183,13 +1195,13 @@
     {
       "id": "s2e40-0194",
       "speaker": "HOIST",
-      "en": "En...er...9gy.",
+      "en": "En...er...gy.",
       "page": 30
     },
     {
       "id": "s2e40-0195",
       "speaker": "BEORHT",
-      "en": "So these Are the famous giant knights!",
+      "en": "So these are the famous giant knights!",
       "page": 31
     },
     {
@@ -1207,7 +1219,7 @@
     {
       "id": "s2e40-0198",
       "speaker": "STARSCREAM",
-      "en": "Leaving Lord Starscream. to stand invincible in this primitive world!",
+      "en": "Leaving Lord Starscream to stand invincible in this primitive world!",
       "page": 31
     },
     {
@@ -1219,7 +1231,7 @@
     {
       "id": "s2e40-0200",
       "speaker": "STARSCREAM",
-      "en": "Foolish human! Magic can never defeat. Science!!!",
+      "en": "Foolish human! Magic can never defeat... science!!!",
       "page": 31
     },
     {
@@ -1255,7 +1267,7 @@
     {
       "id": "s2e40-0206",
       "speaker": "WIGEND",
-      "en": "I never liked that wall anyway! 3c",
+      "en": "I never liked that wall anyway!",
       "page": 32
     },
     {
@@ -1387,7 +1399,7 @@
     {
       "id": "s2e40-0228",
       "speaker": "BEORHT",
-      "en": "There's no reason it shouldn't work! I-used_all the normal ingredients..",
+      "en": "There's no reason it shouldn't work! I used all the normal ingredients..",
       "page": 35
     },
     {
