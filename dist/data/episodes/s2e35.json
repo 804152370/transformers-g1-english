@@ -3,7 +3,7 @@
   "number": 35,
   "season": 2,
   "title": "Megatron's Master Plan, part 1",
-  "lines": 173,
+  "lines": 176,
   "pages": 16,
   "file": "data/episodes/s2e35.json",
   "source": "35 Megatron's Master Plan, part 1 - Dialogue script.pdf",
@@ -55,7 +55,7 @@
     {
       "id": "s2e35-0006",
       "speaker": "STARSCREAM",
-      "en": "Ignore the humans Fill the Energon cubes!",
+      "en": "Ignore the humans. Fill the Energon cubes!",
       "page": 1
     },
     {
@@ -79,7 +79,7 @@
     {
       "id": "s2e35-0010",
       "speaker": "SOLDIER",
-      "en": "Hit the deck! They're gonna.",
+      "en": "Hit the deck! They're gonna...",
       "page": 2
     },
     {
@@ -151,7 +151,7 @@
     {
       "id": "s2e35-0022",
       "speaker": "MAYOR",
-      "en": "You also showed us and_ everybody out there, Bumblebee!",
+      "en": "You also showed us and everybody out there, Bumblebee!",
       "page": 2
     },
     {
@@ -211,7 +211,7 @@
     {
       "id": "s2e35-0032",
       "speaker": "MEGATRON",
-      "en": "Greetings, Mr. Berger. I trust your flight wasn't too unpleasant Perhaps you recognize me. I am Megatron, leader of the Decepticons!",
+      "en": "Greetings, Mr. Berger. I trust your flight wasn't too unpleasant. Perhaps you recognize me. I am Megatron, leader of the Decepticons!",
       "page": 3
     },
     {
@@ -295,7 +295,13 @@
     {
       "id": "s2e35-0046",
       "speaker": "OPTIMUS PRIME",
-      "en": "The workers aren't here yet. That gives us plenty of time to drain this oil field dry! Gosh! What's Prime up to?",
+      "en": "The workers aren't here yet. That gives us plenty of time to drain this oil field dry!",
+      "page": 5
+    },
+    {
+      "id": "s2e35-0174",
+      "speaker": "UNKNOWN",
+      "en": "Gosh! What's Prime up to?",
       "page": 5
     },
     {
@@ -439,13 +445,25 @@
     {
       "id": "s2e35-0070",
       "speaker": "BERGER",
-      "en": "Yes, Megatron! And I have it all on videotape for the world to see! 2? Don't come back!?? Hey guys... look. Berger dropped one of his video cameras. Let's make some home movies.",
+      "en": "Yes, Megatron! And I have it all on videotape for the world to see!",
+      "page": 7
+    },
+    {
+      "id": "s2e35-0175",
+      "speaker": "UNKNOWN",
+      "en": "Don't come back!",
+      "page": 7
+    },
+    {
+      "id": "s2e35-0176",
+      "speaker": "UNKNOWN",
+      "en": "Hey guys... look. Berger dropped one of his video cameras. Let's make some home movies.",
       "page": 7
     },
     {
       "id": "s2e35-0071",
       "speaker": "MEGATRON",
-      "en": "No more filming. We must return this tape to Berger It contains valuable evidence.",
+      "en": "No more filming. We must return this tape to Berger. It contains valuable evidence.",
       "page": 7
     },
     {
@@ -481,7 +499,7 @@
     {
       "id": "s2e35-0077",
       "speaker": "TV DIRECTOR",
-      "en": "But, Mr. Berger, I can't interrupt the Mayor -~ with your tape!",
+      "en": "But, Mr. Berger, I can't interrupt the Mayor — with your tape!",
       "page": 8
     },
     {
@@ -637,7 +655,7 @@
     {
       "id": "s2e35-0103",
       "speaker": "OPTIMUS PRIME",
-      "en": "We are returning to headquarters, You may reach us there.",
+      "en": "We are returning to headquarters. You may reach us there.",
       "page": 10
     },
     {
@@ -691,7 +709,7 @@
     {
       "id": "s2e35-0112",
       "speaker": "SUNSTREAKER",
-      "en": "I knew the humans would turn on us someday! They are such undependable creatures -..inferior life forms! ld",
+      "en": "I knew the humans would turn on us someday! They are such undependable creatures ...inferior life forms!",
       "page": 10
     },
     {
@@ -721,7 +739,7 @@
     {
       "id": "s2e35-0117",
       "speaker": "WHEELJACK",
-      "en": "External security breeched.",
+      "en": "External security breached.",
       "page": 11
     },
     {
@@ -769,7 +787,7 @@
     {
       "id": "s2e35-0125",
       "speaker": "MAYOR",
-      "en": "Optimus Prime, this is the Mayor speaking! You are all under arrest! I repeat... All Autobots are under arrest! il",
+      "en": "Optimus Prime, this is the Mayor speaking! You are all under arrest! I repeat... All Autobots are under arrest!",
       "page": 11
     },
     {
@@ -859,7 +877,7 @@
     {
       "id": "s2e35-0140",
       "speaker": "BERGER",
-      "en": "For too long, these robots have wielded too much power on this planet Now, let us rid ourselves of these meddlesome beasts!",
+      "en": "For too long, these robots have wielded too much power on this planet. Now, let us rid ourselves of these meddlesome beasts!",
       "page": 13
     },
     {
@@ -943,7 +961,7 @@
     {
       "id": "s2e35-0154",
       "speaker": "CHIP CHASE",
-      "en": "Wait, your honor My friend is bringing more evidence.",
+      "en": "Wait, your honor! My friend is bringing more evidence.",
       "page": 14
     },
     {
@@ -1009,7 +1027,7 @@
     {
       "id": "s2e35-0165",
       "speaker": "OPTIMUS PRIME",
-      "en": "Wherever we go, we'll miss you. You and Spike and Sparkplug have been true friends IS\"",
+      "en": "Wherever we go, we'll miss you. You and Spike and Sparkplug have been true friends.",
       "page": 15
     },
     {
@@ -1039,13 +1057,13 @@
     {
       "id": "s2e35-0170",
       "speaker": "BERGER",
-      "en": "Funny. It doesn't look that way from where I stand What are we doing here? And when do I get my reward. You promised me three cities",
+      "en": "Funny. It doesn't look that way from where I stand. What are we doing here? And when do I get my reward? You promised me three cities",
       "page": 16
     },
     {
       "id": "s2e35-0171",
       "speaker": "MEGATRON",
-      "en": "Be patient First comes my reward.",
+      "en": "Be patient. First comes my reward.",
       "page": 16
     },
     {
@@ -1057,7 +1075,7 @@
     {
       "id": "s2e35-0173",
       "speaker": "MEGATRON",
-      "en": "Now, nothing can save the Autobots. I've destroyed their computer's communications capability and re-targeted them to the sun, They will become one with oblivion.",
+      "en": "Now, nothing can save the Autobots. I've destroyed their computer's communications capability and re-targeted them to the sun. They will become one with oblivion.",
       "page": 16
     }
   ]
