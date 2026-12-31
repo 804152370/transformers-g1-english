@@ -1,0 +1,6794 @@
+{
+  "a-okay": {
+    "word": "a-okay",
+    "meanings": [
+      "[主美国口语]",
+      "a. [A(LL) OK]极妙的； 极好的； 完善的",
+      "adv. 一切正常而顺当地；完美地； 极好地"
+    ],
+    "phonetic": "'eiəu'kei"
+  },
+  "absorb": {
+    "word": "absorb",
+    "meanings": [
+      "vt. 吸收； 使全神贯注； 同化",
+      "[医] 吸收"
+    ],
+    "phonetic": "әb'sɒ:b"
+  },
+  "accomplishment": {
+    "word": "accomplishment",
+    "meanings": [
+      "n. 成就； 完成"
+    ],
+    "phonetic": "ә'kʌmpliʃmәnt"
+  },
+  "accused": {
+    "word": "accused",
+    "meanings": [
+      "n. 被告"
+    ],
+    "phonetic": "ә'kju:zd"
+  },
+  "acted": {
+    "word": "acted",
+    "meanings": [
+      "v. 行动（act的过去分词）；行使…职能；扮演角色"
+    ],
+    "phonetic": ""
+  },
+  "admired": {
+    "word": "admired",
+    "meanings": [
+      "v. 羡慕； 赞美；钦佩（admire的过去分词）",
+      "a. 受人钦佩的；感到羡慕的"
+    ],
+    "phonetic": "əd'maɪəd"
+  },
+  "admission": {
+    "word": "admission",
+    "meanings": [
+      "n. 准许进入； 入场费； 录用",
+      "[经] 加入； 入股"
+    ],
+    "phonetic": "әd'miʃәn"
+  },
+  "adulation": {
+    "word": "adulation",
+    "meanings": [
+      "n. 谄媚； 过分的称赞"
+    ],
+    "phonetic": ".ædju'leiʃәn"
+  },
+  "afford": {
+    "word": "afford",
+    "meanings": [
+      "vt. 买得起； 足以； 给予"
+    ],
+    "phonetic": "ә'fɒ:d"
+  },
+  "ag": {
+    "word": "ag",
+    "meanings": [
+      "a. 农业的",
+      "[计] 应用生成器； 结合图； 属性语法"
+    ],
+    "phonetic": "æg"
+  },
+  "aiding": {
+    "word": "aiding",
+    "meanings": [
+      "n. 帮助"
+    ],
+    "phonetic": ""
+  },
+  "aimin": {
+    "word": "aimin",
+    "meanings": [
+      "n. (Aimin)人名；(法)艾曼"
+    ],
+    "phonetic": ""
+  },
+  "airlines": {
+    "word": "airlines",
+    "meanings": [
+      "n. 航空业；航空公司（airline的复数）"
+    ],
+    "phonetic": ""
+  },
+  "airport": {
+    "word": "airport",
+    "meanings": [
+      "n. 飞机场",
+      "[机] 航空站； 机场"
+    ],
+    "phonetic": "'єәpɒ:t"
+  },
+  "airwaves": {
+    "word": "airwaves",
+    "meanings": [
+      "电视广播"
+    ],
+    "phonetic": "'eәweivz"
+  },
+  "alarms": {
+    "word": "alarms",
+    "meanings": [
+      "n. 警钟( alarm的名词复数 )",
+      "v. 警告( alarm的第三人称单数 )； 使惊慌； 使惊恐"
+    ],
+    "phonetic": "əˈlɑ:mz"
+  },
+  "alas": {
+    "word": "alas",
+    "meanings": [
+      "interj. 唉"
+    ],
+    "phonetic": "ә'læs"
+  },
+  "allows": {
+    "word": "allows",
+    "meanings": [
+      "n. 允许"
+    ],
+    "phonetic": ""
+  },
+  "although": {
+    "word": "although",
+    "meanings": [
+      "conj. 虽然； 尽管"
+    ],
+    "phonetic": "ɒ:l'ðou"
+  },
+  "amends": {
+    "word": "amends",
+    "meanings": [
+      "n. 赔偿",
+      "[经] 赔偿"
+    ],
+    "phonetic": "ә'mendz"
+  },
+  "amusement": {
+    "word": "amusement",
+    "meanings": [
+      "n. 兴味； 娱乐； 消遣",
+      "[法] 娱乐； 娱乐活动"
+    ],
+    "phonetic": "ә'mju:zmәnt"
+  },
+  "anc": {
+    "word": "anc",
+    "meanings": [
+      "abbr. 非洲民族会议（African National Council）；美国新闻社（American News Company）；（美国）大气氮公司（Atmospheric Nitrogen Corporation）"
+    ],
+    "phonetic": ""
+  },
+  "ancestors": {
+    "word": "ancestors",
+    "meanings": [
+      "n. 祖先( ancestor的复数形式 )； 祖宗； 原型"
+    ],
+    "phonetic": "'ænsestəz"
+  },
+  "ankle": {
+    "word": "ankle",
+    "meanings": [
+      "n. 踝",
+      "[医] 踝； 踝关节"
+    ],
+    "phonetic": "'æŋkl"
+  },
+  "anno": {
+    "word": "anno",
+    "meanings": [
+      "n. [拉]伊斯兰教纪元"
+    ],
+    "phonetic": ""
+  },
+  "ante": {
+    "word": "ante",
+    "meanings": [
+      "n. 赌注",
+      "v. 下赌注"
+    ],
+    "phonetic": "'ænti"
+  },
+  "anticipated": {
+    "word": "anticipated",
+    "meanings": [
+      "a. 预期的；期望的"
+    ],
+    "phonetic": ""
+  },
+  "apologies": {
+    "word": "apologies",
+    "meanings": [
+      "n. 道歉；道歉语（apology的复数）"
+    ],
+    "phonetic": ""
+  },
+  "appointment": {
+    "word": "appointment",
+    "meanings": [
+      "n. 约会； 委任的职位； 委派",
+      "[经] 任命； 派； 指定"
+    ],
+    "phonetic": "ә'pɒintmәnt"
+  },
+  "appreciate": {
+    "word": "appreciate",
+    "meanings": [
+      "vt. 赏识； 鉴别； 为...而感激",
+      "vi. 增值； 涨价"
+    ],
+    "phonetic": "ә'pri:ʃieit"
+  },
+  "appreciated": {
+    "word": "appreciated",
+    "meanings": [
+      "v. 感激( appreciate的过去式和过去分词 )； 欣赏； （充分）意识到"
+    ],
+    "phonetic": "əˈpri:ʃieitid"
+  },
+  "approval": {
+    "word": "approval",
+    "meanings": [
+      "n. 赞成； 批准",
+      "[化] 核准"
+    ],
+    "phonetic": "ә'pru:vl"
+  },
+  "arch": {
+    "word": "arch",
+    "meanings": [
+      "n. 拱门； 拱形； 足弓",
+      "vt. 使成弓形",
+      "vi. 拱起； 成弓形"
+    ],
+    "phonetic": "ɑ:tʃ"
+  },
+  "archaeologists": {
+    "word": "archaeologists",
+    "meanings": [
+      "n. 考古学家( archaeologist的复数形式 )"
+    ],
+    "phonetic": "ˌɑ:kɪˈɔlədʒɪsts"
+  },
+  "architecture": {
+    "word": "architecture",
+    "meanings": [
+      "n. 建筑学； 建筑式样",
+      "[计] 体系结构"
+    ],
+    "phonetic": "'ɑ:kitektʃә"
+  },
+  "armor": {
+    "word": "armor",
+    "meanings": [
+      "n. 盔甲； 潜水服； 装甲",
+      "vt. 为...装甲"
+    ],
+    "phonetic": "'ɑ:mә"
+  },
+  "arms": {
+    "word": "arms",
+    "meanings": [
+      "n. 武器； 军事行动",
+      "[机] 武器； 军械； 枪械"
+    ],
+    "phonetic": "ɑ:mz"
+  },
+  "arrayed": {
+    "word": "arrayed",
+    "meanings": [
+      "a. 排列的；摆好的；准备就序的",
+      "v. 排列（array的过去分词）"
+    ],
+    "phonetic": "ə'reid"
+  },
+  "arrest": {
+    "word": "arrest",
+    "meanings": [
+      "n. 逮捕； 监禁",
+      "vt. 拘捕； 抑制； 吸引"
+    ],
+    "phonetic": "ә'rest"
+  },
+  "ashamed": {
+    "word": "ashamed",
+    "meanings": [
+      "a. 惭愧的； 羞耻的"
+    ],
+    "phonetic": "ә'ʃeimd"
+  },
+  "asking": {
+    "word": "asking",
+    "meanings": [
+      "n. 请求"
+    ],
+    "phonetic": "'ɑ:skiŋ"
+  },
+  "asleep": {
+    "word": "asleep",
+    "meanings": [
+      "a. 睡着的； 长眠的； 麻木的",
+      "adv. 熟睡地"
+    ],
+    "phonetic": "ә'sli:p"
+  },
+  "assured": {
+    "word": "assured",
+    "meanings": [
+      "a. 确定的； 自信的",
+      "[经] 被保险人； 被保证者； 投保人"
+    ],
+    "phonetic": "ә'ʃuәd"
+  },
+  "atomized": {
+    "word": "atomized",
+    "meanings": [
+      "a. 原子化的；雾化的"
+    ],
+    "phonetic": ""
+  },
+  "autograph": {
+    "word": "autograph",
+    "meanings": [
+      "n. 亲笔； 亲笔签名； 手稿",
+      "vt. 亲笔签名于； 亲笔写"
+    ],
+    "phonetic": "'ɒ:tәugrɑ:f"
+  },
+  "auxiliary": {
+    "word": "auxiliary",
+    "meanings": [
+      "n. 辅助者； 辅助物； 附属机构",
+      "a. 辅助的； 备用的"
+    ],
+    "phonetic": "ɒ:g'ziljәri"
+  },
+  "available": {
+    "word": "available",
+    "meanings": [
+      "a. 可利用的； 可获得的； 有效的",
+      "[医] 有效的； 可得的"
+    ],
+    "phonetic": "ә'veilәbl"
+  },
+  "avast": {
+    "word": "avast",
+    "meanings": [
+      "int. 停!且慢!"
+    ],
+    "phonetic": "ә'væst"
+  },
+  "avenge": {
+    "word": "avenge",
+    "meanings": [
+      "vt. 为...报复； 报仇"
+    ],
+    "phonetic": "ә'vendʒ"
+  },
+  "awa": {
+    "word": "awa",
+    "meanings": [
+      "[苏](=away)离开； 远； 那边"
+    ],
+    "phonetic": "ә'wɑ:, -'wɔ:"
+  },
+  "badder": {
+    "word": "badder",
+    "meanings": [
+      "a. 的非正式写法"
+    ],
+    "phonetic": "'bædə"
+  },
+  "bait": {
+    "word": "bait",
+    "meanings": [
+      "n. 饵",
+      "vt. 以饵引诱； 欺负",
+      "vi. 中途休息"
+    ],
+    "phonetic": "beit"
+  },
+  "balance": {
+    "word": "balance",
+    "meanings": [
+      "n. 平衡； 差额",
+      "vi. 平衡； 相等",
+      "vt. 称； 权衡； 比较"
+    ],
+    "phonetic": "'bælәns"
+  },
+  "bam": {
+    "word": "bam",
+    "meanings": [
+      "n. 欺骗； 哄骗",
+      "vt. 欺骗； 哄骗",
+      "[计] 基本存取方法； 基本运算模块； 字块分配映象"
+    ],
+    "phonetic": "bæm"
+  },
+  "bane": {
+    "word": "bane",
+    "meanings": [
+      "n. 祸根； 毒药； 灭亡的原因",
+      "[医] 毒物； 毒； 毒药"
+    ],
+    "phonetic": "bein"
+  },
+  "banishment": {
+    "word": "banishment",
+    "meanings": [
+      "n. 放逐； 驱逐",
+      "[法] 驱逐出境； 放逐； 流利"
+    ],
+    "phonetic": "'bæniʃmәnt"
+  },
+  "barbarians": {
+    "word": "barbarians",
+    "meanings": [
+      "n. 野蛮人；蛮夷（barbarian的复数形式）"
+    ],
+    "phonetic": ""
+  },
+  "bashed": {
+    "word": "bashed",
+    "meanings": [
+      "v. 痛击； 猛击( bash的过去式和过去分词 )； 严厉批评"
+    ],
+    "phonetic": "bæʃt"
+  },
+  "basic": {
+    "word": "basic",
+    "meanings": [
+      "n. 基本原理； 要素； 基本规律",
+      "a. 基本的； 碱性的",
+      "(计算机)BASIC语言"
+    ],
+    "phonetic": "'beisik"
+  },
+  "beanstalk": {
+    "word": "beanstalk",
+    "meanings": [
+      "n. 豆茎"
+    ],
+    "phonetic": "'bi:nstɒ:k"
+  },
+  "beasties": {
+    "word": "beasties",
+    "meanings": [
+      "n. 小动物"
+    ],
+    "phonetic": "'biːstɪ"
+  },
+  "behalf": {
+    "word": "behalf",
+    "meanings": [
+      "n. 利益； 方面"
+    ],
+    "phonetic": "bi'hɑ:f"
+  },
+  "bei": {
+    "word": "bei",
+    "meanings": [
+      "abbr. 行为事件访谈法（Behavioral Event Interview）；无白金式电子点火（Breakerless Electronic Ignition）；英国国际电气公司（British Electricity International Ltd.）"
+    ],
+    "phonetic": ""
+  },
+  "believes": {
+    "word": "believes",
+    "meanings": [
+      "v. 信仰；相信；认为（believe的三单形式）"
+    ],
+    "phonetic": ""
+  },
+  "belonged": {
+    "word": "belonged",
+    "meanings": [
+      "v. 属于( belong的过去式和过去分词 )； 是…的成员； 应被放在"
+    ],
+    "phonetic": "bɪ'lɒŋd"
+  },
+  "benefits": {
+    "word": "benefits",
+    "meanings": [
+      "n. 利益； 收益；福利"
+    ],
+    "phonetic": ""
+  },
+  "berger": {
+    "word": "berger",
+    "meanings": [
+      "伯杰(姓氏)"
+    ],
+    "phonetic": "'bә:dʒә"
+  },
+  "betray": {
+    "word": "betray",
+    "meanings": [
+      "vt. 出卖； 背叛； 辜负",
+      "[法] 出卖； 背叛； 泄漏"
+    ],
+    "phonetic": "bi'trei"
+  },
+  "bid": {
+    "word": "bid",
+    "meanings": [
+      "n. 出价",
+      "v. 命令； 吩咐； 请求"
+    ],
+    "phonetic": "bid"
+  },
+  "bins": {
+    "word": "bins",
+    "meanings": [
+      "n. 箱子；素材屉；工具屉（bin的复数形式）"
+    ],
+    "phonetic": "binz"
+  },
+  "bitter": {
+    "word": "bitter",
+    "meanings": [
+      "a. 苦的； 痛苦的； 怀恨的",
+      "adv. 刺骨",
+      "v. (使)变苦"
+    ],
+    "phonetic": "'bitә"
+  },
+  "black": {
+    "word": "black",
+    "meanings": [
+      "n. 黑色； 黑颜料",
+      "a. 黑色的"
+    ],
+    "phonetic": "blæk"
+  },
+  "blam": {
+    "word": "blam",
+    "meanings": [
+      "n. (Blam)人名；(罗、塞)布拉姆"
+    ],
+    "phonetic": ""
+  },
+  "blank": {
+    "word": "blank",
+    "meanings": [
+      "n. 空格； 空白",
+      "a. 空白的； 空虚的； 完全的",
+      "vi. 消失； 成为空白"
+    ],
+    "phonetic": "blæŋk"
+  },
+  "blazed": {
+    "word": "blazed",
+    "meanings": [
+      "v. 猛烈地燃烧( blaze的过去式和过去分词 )； 发光； 照耀"
+    ],
+    "phonetic": "bleizd"
+  },
+  "bleed": {
+    "word": "bleed",
+    "meanings": [
+      "vi. 流血； 悲痛； 渗出",
+      "vt. 使出血； 榨取"
+    ],
+    "phonetic": "bli:d"
+  },
+  "blitz": {
+    "word": "blitz",
+    "meanings": [
+      "n. 闪电战",
+      "vt. 以闪电战攻击"
+    ],
+    "phonetic": "blits"
+  },
+  "blocked": {
+    "word": "blocked",
+    "meanings": [
+      "a. 堵塞的；被封锁的"
+    ],
+    "phonetic": "blɔkt"
+  },
+  "blokes": {
+    "word": "blokes",
+    "meanings": [
+      "n. 人； 家伙( bloke的复数形式 )"
+    ],
+    "phonetic": "bləʊks"
+  },
+  "blood": {
+    "word": "blood",
+    "meanings": [
+      "n. 血； 血统； 流血",
+      "vt. 使出血； 用血涂"
+    ],
+    "phonetic": "blʌd"
+  },
+  "blueprints": {
+    "word": "blueprints",
+    "meanings": [
+      "n. 蓝图；模板（blueprint的复数）"
+    ],
+    "phonetic": ""
+  },
+  "bluffing": {
+    "word": "bluffing",
+    "meanings": [
+      "n. 褶边装置；诈骗；唬弄"
+    ],
+    "phonetic": ""
+  },
+  "bod": {
+    "word": "bod",
+    "meanings": [
+      "[化] 生化需氧量"
+    ],
+    "phonetic": "bɔd"
+  },
+  "bogus": {
+    "word": "bogus",
+    "meanings": [
+      "a. 假的； 伪造的",
+      "[经] 伪的； 伪造的"
+    ],
+    "phonetic": "'bәugәs"
+  },
+  "boisterous": {
+    "word": "boisterous",
+    "meanings": [
+      "a. 猛烈的； 喧闹的； 狂暴的"
+    ],
+    "phonetic": "'bɒistәrәs"
+  },
+  "bom": {
+    "word": "bom",
+    "meanings": [
+      "abbr. 物料清单（Bill of Materiel）"
+    ],
+    "phonetic": ""
+  },
+  "boots": {
+    "word": "boots",
+    "meanings": [
+      "n. （英）擦靴的仆役；靴子（boot的复数）"
+    ],
+    "phonetic": "bu:ts"
+  },
+  "bossy": {
+    "word": "bossy",
+    "meanings": [
+      "a. 专横的； 浮雕装饰的"
+    ],
+    "phonetic": "'bɒsi"
+  },
+  "bounty": {
+    "word": "bounty",
+    "meanings": [
+      "n. 慷慨； 宽大； 礼物",
+      "[经] 奖励金； 补贴"
+    ],
+    "phonetic": "'baunti"
+  },
+  "brainwashed": {
+    "word": "brainwashed",
+    "meanings": [
+      "v. <贬>对…进行洗脑； 把某种思想强加于； 通过宣传灌输说服( brainwash的过去式和过去分词 )"
+    ],
+    "phonetic": "ˈbreɪnˌwɔʃt"
+  },
+  "bravery": {
+    "word": "bravery",
+    "meanings": [
+      "n. 勇敢"
+    ],
+    "phonetic": "'breivәri"
+  },
+  "breastplates": {
+    "word": "breastplates",
+    "meanings": [
+      "n. 胸甲； 胸革带； 腹甲( breastplate的复数形式 )"
+    ],
+    "phonetic": "ˈbrestpleits"
+  },
+  "brighter": {
+    "word": "brighter",
+    "meanings": [
+      "a. 聪明的( bright的比较级 )； 光亮的； 辉煌的"
+    ],
+    "phonetic": "braitə"
+  },
+  "brilliance": {
+    "word": "brilliance",
+    "meanings": [
+      "n. 卓越； 光辉",
+      "[电] 辉度"
+    ],
+    "phonetic": "'briljәns"
+  },
+  "britain": {
+    "word": "britain",
+    "meanings": [
+      "n. 英国"
+    ],
+    "phonetic": "'britәn"
+  },
+  "bucks": {
+    "word": "bucks",
+    "meanings": [
+      "n. 雄鹿队（篮球队名）；巴克斯（英国伦敦附近的一个郡名）"
+    ],
+    "phonetic": ""
+  },
+  "buffed": {
+    "word": "buffed",
+    "meanings": [
+      "a. 健壮的；肌肉发达的"
+    ],
+    "phonetic": ""
+  },
+  "bullet": {
+    "word": "bullet",
+    "meanings": [
+      "n. 子弹",
+      "[医] 弹； 子弹； 距节(马)"
+    ],
+    "phonetic": "'bulit"
+  },
+  "bunga": {
+    "word": "bunga",
+    "meanings": [
+      "[地名] [巴基斯坦、尼日利亚] 本加； [地名] [冰岛] 本加山"
+    ],
+    "phonetic": ""
+  },
+  "bungler": {
+    "word": "bungler",
+    "meanings": [
+      "n. 工作笨拙的人"
+    ],
+    "phonetic": ""
+  },
+  "burial": {
+    "word": "burial",
+    "meanings": [
+      "n. 埋葬； 葬礼",
+      "[法] 埋葬； 葬礼"
+    ],
+    "phonetic": "'beriәl"
+  },
+  "burnt-out": {
+    "word": "burnt-out",
+    "meanings": [
+      "a. 竭尽的； 烧坏的； 疲倦不堪的"
+    ],
+    "phonetic": "ˈbɜ:ntˈaʊt"
+  },
+  "buster": {
+    "word": "buster",
+    "meanings": [
+      "n. 庞然大物； 非凡的人； 闹饮"
+    ],
+    "phonetic": "'bʌstә"
+  },
+  "by-passed": {
+    "word": "by-passed",
+    "meanings": [
+      "加分路的"
+    ],
+    "phonetic": "'baɪpɑ:sd"
+  },
+  "c": {
+    "word": "c",
+    "meanings": [
+      "[计] 调用； 访问； 呼叫",
+      "[化] 碳的化学符号； 胞苷"
+    ],
+    "phonetic": "si:"
+  },
+  "ca": {
+    "word": "ca",
+    "meanings": [
+      "[医] 钙(20号元素)； 阴极； 负极"
+    ],
+    "phonetic": ""
+  },
+  "cad": {
+    "word": "cad",
+    "meanings": [
+      "n. 卑鄙的男人； 下流人； 无赖",
+      "[计] 字符汇编/反汇编； 计算机辅助设计； 计算机辅助探测"
+    ],
+    "phonetic": "kæd"
+  },
+  "calm": {
+    "word": "calm",
+    "meanings": [
+      "n. 平稳； 风平浪静",
+      "a. 平静的； 冷静的",
+      "vi. 平静下来； 镇静"
+    ],
+    "phonetic": "kɑ:m"
+  },
+  "camelot": {
+    "word": "camelot",
+    "meanings": [
+      "n. 卡米洛特(传说中英国亚瑟王宫殿所在之地)"
+    ],
+    "phonetic": "'kæmilɒt"
+  },
+  "cameras": {
+    "word": "cameras",
+    "meanings": [
+      "照相机； 暗箱； 摄像机"
+    ],
+    "phonetic": ""
+  },
+  "campaign": {
+    "word": "campaign",
+    "meanings": [
+      "n. 战役； 运动； 竞选运动",
+      "vi. 参加运动； 作战"
+    ],
+    "phonetic": "kæm'pein"
+  },
+  "cancelled": {
+    "word": "cancelled",
+    "meanings": [
+      "a. 被取消的",
+      "v. 取消( cancel的过去式和过去分词 )； 废除； 注销"
+    ],
+    "phonetic": "'kænsəld"
+  },
+  "capability": {
+    "word": "capability",
+    "meanings": [
+      "n. 能力； 性能； 约束力",
+      "[化] 能力"
+    ],
+    "phonetic": ".keipә'biliti"
+  },
+  "capital": {
+    "word": "capital",
+    "meanings": [
+      "n. 首都； 大写字母； 资本",
+      "a. 首都的； 重要的"
+    ],
+    "phonetic": "'kæpitәl"
+  },
+  "carefully": {
+    "word": "carefully",
+    "meanings": [
+      "adv. 小心地； 谨慎地"
+    ],
+    "phonetic": "'kєәfuli"
+  },
+  "carriages": {
+    "word": "carriages",
+    "meanings": [
+      "n. （火车的）客车厢( carriage的复数形式 )； （旧时载客的）四轮马车； 运输"
+    ],
+    "phonetic": "'kærɪdʒɪz"
+  },
+  "castle": {
+    "word": "castle",
+    "meanings": [
+      "n. 城堡； 象棋中的车",
+      "vt. 置于城堡中； 盘踞于"
+    ],
+    "phonetic": "'kæsl. 'kɑ:sl"
+  },
+  "cat": {
+    "word": "cat",
+    "meanings": [
+      "n. 猫； 恶妇",
+      "vi. 呕吐",
+      "计算机辅助教育； 计算机辅助测试； 计算机辅助翻译"
+    ],
+    "phonetic": "kæt"
+  },
+  "cataclysmic": {
+    "word": "cataclysmic",
+    "meanings": [
+      "a. 洪水的； 灾变的； 政治和社会大变动的"
+    ],
+    "phonetic": ",kætә'klizmik"
+  },
+  "cavalry": {
+    "word": "cavalry",
+    "meanings": [
+      "n. 骑兵"
+    ],
+    "phonetic": "'kævәlri"
+  },
+  "ccp": {
+    "word": "ccp",
+    "meanings": [
+      "[计] 调用控制端口； 计算机程序设计检验合格证； 通信控制程序"
+    ],
+    "phonetic": ""
+  },
+  "ce": {
+    "word": "ce",
+    "meanings": [
+      "[计] 组件选通",
+      "[医] 铈(58号元素)"
+    ],
+    "phonetic": ""
+  },
+  "century": {
+    "word": "century",
+    "meanings": [
+      "n. 世纪； 百年"
+    ],
+    "phonetic": "'sentʃuri"
+  },
+  "cf": {
+    "word": "cf",
+    "meanings": [
+      "[医] 克里斯马斯因子； 补体结合"
+    ],
+    "phonetic": ""
+  },
+  "challenges": {
+    "word": "challenges",
+    "meanings": [
+      "n. 挑战( challenge的名词复数 )； 要求； （警卫等）查问口令"
+    ],
+    "phonetic": "ˈtʃælindʒz"
+  },
+  "champion": {
+    "word": "champion",
+    "meanings": [
+      "n. 冠军； 拥护者； 战士",
+      "vt. 保卫； 拥护",
+      "a. 优胜的"
+    ],
+    "phonetic": "'tʃæmpiәn"
+  },
+  "champions": {
+    "word": "champions",
+    "meanings": [
+      "n. 夺标；盟主；冠军（champion的复数形式）"
+    ],
+    "phonetic": ""
+  },
+  "changing": {
+    "word": "changing",
+    "meanings": [
+      "v. 交换；兑换；改变（change的ing形式）"
+    ],
+    "phonetic": "'tʃeindʒiŋ"
+  },
+  "charcoal": {
+    "word": "charcoal",
+    "meanings": [
+      "n. 木炭",
+      "[化] 木炭"
+    ],
+    "phonetic": "'tʃɑ:kәul"
+  },
+  "charged": {
+    "word": "charged",
+    "meanings": [
+      "a. 充满强烈感情的； 带电的； 气氛紧张的"
+    ],
+    "phonetic": "tʃɑ:dʒd"
+  },
+  "chasers": {
+    "word": "chasers",
+    "meanings": [
+      "n. 解酒水( chaser的复数形式 )"
+    ],
+    "phonetic": "ˈtʃeisəz"
+  },
+  "children": {
+    "word": "children",
+    "meanings": [
+      "pl. 孩子； 孩子们"
+    ],
+    "phonetic": "'tʃildrәn"
+  },
+  "chin": {
+    "word": "chin",
+    "meanings": [
+      "n. 下巴； 颏",
+      "[医] 颏"
+    ],
+    "phonetic": "tʃin"
+  },
+  "chivalrous": {
+    "word": "chivalrous",
+    "meanings": [
+      "a. 骑士的； 勇敢的"
+    ],
+    "phonetic": "'ʃivәlrәs"
+  },
+  "christen": {
+    "word": "christen",
+    "meanings": [
+      "vt. 为...施洗礼； 命名"
+    ],
+    "phonetic": "'krisәn"
+  },
+  "chronological": {
+    "word": "chronological",
+    "meanings": [
+      "a. 年代学的； 按时间顺序的； 按照年月顺序的",
+      "[计] 编年的； 按年月日顺序的"
+    ],
+    "phonetic": ", krɔnә'lɔdʒikәl"
+  },
+  "citizens": {
+    "word": "citizens",
+    "meanings": [
+      "n. 市民；公民（citizen的复数）"
+    ],
+    "phonetic": ""
+  },
+  "claimed": {
+    "word": "claimed",
+    "meanings": [
+      "v. 宣称；声称；断言（claim的过去式）"
+    ],
+    "phonetic": ""
+  },
+  "clang": {
+    "word": "clang",
+    "meanings": [
+      "n. 当当声； 铿锵声",
+      "vi. 发出当当声； 发铿锵声",
+      "vt. 使发铿锵声"
+    ],
+    "phonetic": "klæŋ"
+  },
+  "clocks": {
+    "word": "clocks",
+    "meanings": [
+      "n. 钟表；时钟（clock的复数）"
+    ],
+    "phonetic": ""
+  },
+  "closing": {
+    "word": "closing",
+    "meanings": [
+      "n. 结束",
+      "a. 结束的"
+    ],
+    "phonetic": "'klәuziŋ"
+  },
+  "clown": {
+    "word": "clown",
+    "meanings": [
+      "n. 小丑； 乡下人"
+    ],
+    "phonetic": "klaun"
+  },
+  "cn": {
+    "word": "cn",
+    "meanings": [
+      "[计] 通信网络"
+    ],
+    "phonetic": ""
+  },
+  "cne": {
+    "word": "cne",
+    "meanings": [
+      "[计] 经认证的Netware工程师"
+    ],
+    "phonetic": ""
+  },
+  "co": {
+    "word": "co",
+    "meanings": [
+      "[医] 钴(27号元素)"
+    ],
+    "phonetic": ""
+  },
+  "coal": {
+    "word": "coal",
+    "meanings": [
+      "n. 煤； 木炭",
+      "v. 加煤"
+    ],
+    "phonetic": "kәul"
+  },
+  "coasting": {
+    "word": "coasting",
+    "meanings": [
+      "n. 海岸线；沿岸航行；沿海贸易"
+    ],
+    "phonetic": "'kәustiŋ"
+  },
+  "collapse": {
+    "word": "collapse",
+    "meanings": [
+      "n. 崩溃； 倒塌； 虚脱",
+      "vi. 倒塌； 崩溃； 瓦解",
+      "vt. 使倒塌； 折叠"
+    ],
+    "phonetic": "kә'læps"
+  },
+  "collided": {
+    "word": "collided",
+    "meanings": [
+      "v. 碰撞； 冲突（collide的过去分词）"
+    ],
+    "phonetic": ""
+  },
+  "coloring": {
+    "word": "coloring",
+    "meanings": [
+      "n. 着色； 色彩； 色调",
+      "[建] 着色； 染色"
+    ],
+    "phonetic": "'kʌlәriŋ"
+  },
+  "combination": {
+    "word": "combination",
+    "meanings": [
+      "n. 组合； 合并； 联合",
+      "[计] 组合图"
+    ],
+    "phonetic": ".kɒmbi'neiʃәn"
+  },
+  "communication": {
+    "word": "communication",
+    "meanings": [
+      "n. 交流； 交通； 通讯",
+      "[计] 通信"
+    ],
+    "phonetic": "kә.mju:ni'keiʃәn"
+  },
+  "compensating": {
+    "word": "compensating",
+    "meanings": [
+      "[计] 补偿",
+      "[经] 抵销； 补偿"
+    ],
+    "phonetic": "'kɔmpenseitiŋ"
+  },
+  "compute": {
+    "word": "compute",
+    "meanings": [
+      "v. 计算； 估算",
+      "n. 计算； 估算"
+    ],
+    "phonetic": "kәm'pju:t"
+  },
+  "concluded": {
+    "word": "concluded",
+    "meanings": [
+      "v. 结束( conclude的过去式和过去分词 )； 得出结论； 断定"
+    ],
+    "phonetic": "kənˈklu:did"
+  },
+  "conclusive": {
+    "word": "conclusive",
+    "meanings": [
+      "a. 决定性的； 确定性的； 最后的",
+      "[法] 决定性的； 不容置疑的； 确实的"
+    ],
+    "phonetic": "kәn'klu:siv"
+  },
+  "conference": {
+    "word": "conference",
+    "meanings": [
+      "n. 会议",
+      "[经] 会议； 讨论会； 协商会"
+    ],
+    "phonetic": "'kɒnfәrәns"
+  },
+  "confidence": {
+    "word": "confidence",
+    "meanings": [
+      "n. 信心",
+      "[电] 可靠"
+    ],
+    "phonetic": "'kɒnfidәns"
+  },
+  "confiscate": {
+    "word": "confiscate",
+    "meanings": [
+      "vt. 没收； 把...充公； 查抄",
+      "a. 被没收的"
+    ],
+    "phonetic": "'kɒnfiskeit"
+  },
+  "connection": {
+    "word": "connection",
+    "meanings": [
+      "n. 连接； 关系； 前后关系",
+      "[计] 连接"
+    ],
+    "phonetic": "kә'nekʃәn"
+  },
+  "considered": {
+    "word": "considered",
+    "meanings": [
+      "a. 考虑过的； 被尊重的"
+    ],
+    "phonetic": "kәn'sidәd"
+  },
+  "construct": {
+    "word": "construct",
+    "meanings": [
+      "vt. 构造； 建造； 对...进行构思",
+      "n. 构成物"
+    ],
+    "phonetic": "kәn'strʌkt"
+  },
+  "constructing": {
+    "word": "constructing",
+    "meanings": [
+      "[计] 构造"
+    ],
+    "phonetic": ""
+  },
+  "contacted": {
+    "word": "contacted",
+    "meanings": [
+      "v. 联络（通过电话或信件）( contact的过去式和过去分词 )； 使接触； 与（某人）接触（或交往）"
+    ],
+    "phonetic": "ˈkɔntæktid"
+  },
+  "contains": {
+    "word": "contains",
+    "meanings": [
+      "v. 包含；容纳；包含某字符串（contain的单三形式）"
+    ],
+    "phonetic": ""
+  },
+  "contributions": {
+    "word": "contributions",
+    "meanings": [
+      "n. 贡献；出资"
+    ],
+    "phonetic": ""
+  },
+  "conveying": {
+    "word": "conveying",
+    "meanings": [
+      "[计] 可转换的"
+    ],
+    "phonetic": "kәn'veiiŋ"
+  },
+  "cooperate": {
+    "word": "cooperate",
+    "meanings": [
+      "vi. 合作； 协力； 配合",
+      "[化] 合作"
+    ],
+    "phonetic": "kәu'ɒpәreit"
+  },
+  "correctly": {
+    "word": "correctly",
+    "meanings": [
+      "adv. 对； 正确； 恰当"
+    ],
+    "phonetic": "kә'rektli"
+  },
+  "cos": {
+    "word": "cos",
+    "meanings": [
+      "n. 余弦",
+      "[医] 寇斯(爱琴海一岛屿；Hippocrates的出生地)"
+    ],
+    "phonetic": "kɔs"
+  },
+  "cosmos": {
+    "word": "cosmos",
+    "meanings": [
+      "n. 宇宙； 秩序； 和谐",
+      "[医] 大波斯菊"
+    ],
+    "phonetic": "'kɔzmɔs"
+  },
+  "costume": {
+    "word": "costume",
+    "meanings": [
+      "n. 装束； 服装"
+    ],
+    "phonetic": "'kɒstju:m"
+  },
+  "counteroffensive": {
+    "word": "counteroffensive",
+    "meanings": [
+      "n. 反攻； 反击； 逆袭"
+    ],
+    "phonetic": "'kauntәrә'fensiv"
+  },
+  "courses": {
+    "word": "courses",
+    "meanings": [
+      "[医] 月经"
+    ],
+    "phonetic": ""
+  },
+  "court": {
+    "word": "court",
+    "meanings": [
+      "n. 法院； 庭院； 奉承",
+      "vt. 献殷勤； 追求； 招致",
+      "vi. 求爱"
+    ],
+    "phonetic": "kɒ:t"
+  },
+  "covers": {
+    "word": "covers",
+    "meanings": [
+      "n. 覆盖；封面； 盖子"
+    ],
+    "phonetic": ""
+  },
+  "cows": {
+    "word": "cows",
+    "meanings": [
+      "n. 牛；乳牛（cow的复数）"
+    ],
+    "phonetic": ""
+  },
+  "crate": {
+    "word": "crate",
+    "meanings": [
+      "n. 板条箱； 装货箱",
+      "[建] 篓； 筐"
+    ],
+    "phonetic": "kreit"
+  },
+  "crawl": {
+    "word": "crawl",
+    "meanings": [
+      "n. 爬行； 匍匐而行； 养鱼池",
+      "v. 爬行"
+    ],
+    "phonetic": "krɒ:l"
+  },
+  "crayons": {
+    "word": "crayons",
+    "meanings": [
+      "v. 用彩色蜡笔[粉笔]画( crayon的第三人称单数 )"
+    ],
+    "phonetic": "ˈkreiənz"
+  },
+  "creator": {
+    "word": "creator",
+    "meanings": [
+      "n. 上帝； 创造者； 创作者"
+    ],
+    "phonetic": "kri:'eitә(r)"
+  },
+  "crews": {
+    "word": "crews",
+    "meanings": [
+      "n. 一起工作的人； 一群做同一工作的人"
+    ],
+    "phonetic": ""
+  },
+  "croton": {
+    "word": "croton",
+    "meanings": [
+      "n. 巴豆"
+    ],
+    "phonetic": "'krәutәn"
+  },
+  "crumble": {
+    "word": "crumble",
+    "meanings": [
+      "v. (使)粉碎； (使)成为碎屑； 瓦解"
+    ],
+    "phonetic": "'krʌmbl"
+  },
+  "curs": {
+    "word": "curs",
+    "meanings": [
+      "n. 杂种狗；卑鄙的人（cur的复数）"
+    ],
+    "phonetic": ""
+  },
+  "dac": {
+    "word": "dac",
+    "meanings": [
+      "[计] 数据采集与控制； 数据采集中心； 数-模转换器"
+    ],
+    "phonetic": ""
+  },
+  "dah": {
+    "word": "dah",
+    "meanings": [
+      "n. 短刀； 长划"
+    ],
+    "phonetic": "dɑ:"
+  },
+  "dance": {
+    "word": "dance",
+    "meanings": [
+      "n. 跳舞； 舞蹈； 舞会",
+      "v. 跳舞"
+    ],
+    "phonetic": "dæns. dɑ:ns"
+  },
+  "databanks": {
+    "word": "databanks",
+    "meanings": [
+      "(databank 的复数) n. [计]数据库"
+    ],
+    "phonetic": ""
+  },
+  "dates": {
+    "word": "dates",
+    "meanings": [
+      "n. 日期；枣子； 大枣"
+    ],
+    "phonetic": ""
+  },
+  "daughter": {
+    "word": "daughter",
+    "meanings": [
+      "n. 女儿",
+      "a. 女儿的"
+    ],
+    "phonetic": "'dɒ:tә"
+  },
+  "daylights": {
+    "word": "daylights",
+    "meanings": [
+      "n. 生命；理智；间隙（daylight的复数）"
+    ],
+    "phonetic": ""
+  },
+  "deactivated": {
+    "word": "deactivated",
+    "meanings": [
+      "v. 解除动员( deactivate的过去式和过去分词 )； 使无效； 复员"
+    ],
+    "phonetic": "di:'æktɪveɪtɪd"
+  },
+  "death": {
+    "word": "death",
+    "meanings": [
+      "n. 死亡",
+      "[医] 死亡"
+    ],
+    "phonetic": "deθ"
+  },
+  "decide": {
+    "word": "decide",
+    "meanings": [
+      "v. 决定； 判决"
+    ],
+    "phonetic": "di'said"
+  },
+  "decision": {
+    "word": "decision",
+    "meanings": [
+      "n. 决定； 决心； 决断",
+      "[计] 判定"
+    ],
+    "phonetic": "di'siʒәn"
+  },
+  "declare": {
+    "word": "declare",
+    "meanings": [
+      "v. 宣布； 声明； 申报"
+    ],
+    "phonetic": "di'klєә"
+  },
+  "declared": {
+    "word": "declared",
+    "meanings": [
+      "a. 公告的； 公然的"
+    ],
+    "phonetic": "di'klєәd"
+  },
+  "decrease": {
+    "word": "decrease",
+    "meanings": [
+      "n. 减少； 减少量",
+      "v. 减少"
+    ],
+    "phonetic": "'di:kri:s"
+  },
+  "deduced": {
+    "word": "deduced",
+    "meanings": [
+      "v. 推论； 演绎( deduce的过去式和过去分词 )"
+    ],
+    "phonetic": "diˈdju:st"
+  },
+  "deed": {
+    "word": "deed",
+    "meanings": [
+      "n. 行为； 实行； 契约",
+      "vt. 立契转让"
+    ],
+    "phonetic": "di:d"
+  },
+  "defendants": {
+    "word": "defendants",
+    "meanings": [
+      "n. 被告( defendant的复数形式 )"
+    ],
+    "phonetic": "dɪ'fendənts"
+  },
+  "demanded": {
+    "word": "demanded",
+    "meanings": [
+      "v. 要求( demand的过去式和过去分词 )； 需要； 想要知道"
+    ],
+    "phonetic": "diˈmɑ:ndid"
+  },
+  "demonstrated": {
+    "word": "demonstrated",
+    "meanings": [
+      "v. 举行示威游行（或集会）( demonstrate的过去式和过去分词 )； 示范。展示； 显示"
+    ],
+    "phonetic": "ˈdemənstreitid"
+  },
+  "depressed": {
+    "word": "depressed",
+    "meanings": [
+      "a. 沮丧的； 降低的",
+      "[医] 抑郁的； 阻抑的； 压低的"
+    ],
+    "phonetic": "di'prest"
+  },
+  "deserved": {
+    "word": "deserved",
+    "meanings": [
+      "a. 应得的； 理所当然的； 该受的"
+    ],
+    "phonetic": "di'zә:vd"
+  },
+  "destruct": {
+    "word": "destruct",
+    "meanings": [
+      "n. 自毁",
+      "vi. 自毁"
+    ],
+    "phonetic": "di'strʌkt"
+  },
+  "det": {
+    "word": "det",
+    "meanings": [
+      "[机] 避蚊氨"
+    ],
+    "phonetic": ""
+  },
+  "details": {
+    "word": "details",
+    "meanings": [
+      "n. 详细资料；细节（detail的复数）"
+    ],
+    "phonetic": ""
+  },
+  "deteriorating": {
+    "word": "deteriorating",
+    "meanings": [
+      "v. 恶化； 变坏( deteriorate的现在分词 )"
+    ],
+    "phonetic": "diˈtiəriəreitɪŋ"
+  },
+  "deuce": {
+    "word": "deuce",
+    "meanings": [
+      "n. 两点； 平手； 平分",
+      "[经] 二元钞票"
+    ],
+    "phonetic": "dju:s"
+  },
+  "devoured": {
+    "word": "devoured",
+    "meanings": [
+      "v. 吞没( devour的过去式和过去分词 )； 耗尽； 津津有味地看"
+    ],
+    "phonetic": "diˈvauəd"
+  },
+  "didst": {
+    "word": "didst",
+    "meanings": [
+      "v. <古> (与thou一起使用) do的第二人称单数过去式"
+    ],
+    "phonetic": "didst"
+  },
+  "die": {
+    "word": "die",
+    "meanings": [
+      "vi. 死亡； 消逝； 平息",
+      "vt. 死",
+      "n. 骰子； 冲模"
+    ],
+    "phonetic": "dai"
+  },
+  "died": {
+    "word": "died",
+    "meanings": [
+      "v. 死亡； 消逝（die的过去式和过去分词）"
+    ],
+    "phonetic": ""
+  },
+  "director": {
+    "word": "director",
+    "meanings": [
+      "n. 主管； 导演； 董事",
+      "[计] 寻向偶极子； 指挥仪"
+    ],
+    "phonetic": "di'rektә"
+  },
+  "dirge": {
+    "word": "dirge",
+    "meanings": [
+      "n. 挽歌； 哀乐"
+    ],
+    "phonetic": "dә:dʒ"
+  },
+  "disarm": {
+    "word": "disarm",
+    "meanings": [
+      "vt. 解除武装； 裁军； 缓和",
+      "vi. 放下武器"
+    ],
+    "phonetic": "dis'ɑ:m"
+  },
+  "disarmament": {
+    "word": "disarmament",
+    "meanings": [
+      "n. 裁军",
+      "[法] 裁军； 解除军备"
+    ],
+    "phonetic": "dis'ɑ:mәmәnt"
+  },
+  "disaster": {
+    "word": "disaster",
+    "meanings": [
+      "n. 灾祸； 不幸； 彻底失败"
+    ],
+    "phonetic": "di'zɑ:stә"
+  },
+  "disband": {
+    "word": "disband",
+    "meanings": [
+      "vt. 解散； 遣散",
+      "vi. 被解散"
+    ],
+    "phonetic": "dis'bænd"
+  },
+  "discrete": {
+    "word": "discrete",
+    "meanings": [
+      "a. 不连续的； 离散的",
+      "[计] 离散的"
+    ],
+    "phonetic": "dis'kri:t"
+  },
+  "disembark": {
+    "word": "disembark",
+    "meanings": [
+      "v. (使)上岸； (使)登陆"
+    ],
+    "phonetic": ".disim'bɑ:k"
+  },
+  "disguises": {
+    "word": "disguises",
+    "meanings": [
+      "n. 伪装( disguise的名词复数 )； 伪装品",
+      "v. 假扮( disguise的第三人称单数 )； 化装； 伪装"
+    ],
+    "phonetic": "disˈɡaiziz"
+  },
+  "disintegrate": {
+    "word": "disintegrate",
+    "meanings": [
+      "vt. (使)分解； (使)碎裂",
+      "[医] 分解； 分裂； 蜕变"
+    ],
+    "phonetic": "dis'intigreit"
+  },
+  "dispatched": {
+    "word": "dispatched",
+    "meanings": [
+      "v. （常指为了特殊原因或执行特殊任务而迅速地）派遣( dispatch的过去式和过去分词 )； 杀死； （迅速地）发出"
+    ],
+    "phonetic": "dɪs'pætʃt"
+  },
+  "dispute": {
+    "word": "dispute",
+    "meanings": [
+      "n. 争论",
+      "v. 争论"
+    ],
+    "phonetic": "dis'pju:t"
+  },
+  "disrupted": {
+    "word": "disrupted",
+    "meanings": [
+      "v. 使混乱； 扰乱( disrupt的过去式和过去分词 )"
+    ],
+    "phonetic": "disˈrʌptid"
+  },
+  "disruption": {
+    "word": "disruption",
+    "meanings": [
+      "n. 分裂； 崩溃； 瓦解"
+    ],
+    "phonetic": "dis'rʌpʃәn"
+  },
+  "disruptions": {
+    "word": "disruptions",
+    "meanings": [
+      "n. 中断( disruption的复数形式 )； 分裂； 瓦解"
+    ],
+    "phonetic": "disˈrʌpʃənz"
+  },
+  "disturbances": {
+    "word": "disturbances",
+    "meanings": [
+      "n. 骚乱( disturbance的复数形式 )； 打扰； 困扰"
+    ],
+    "phonetic": "dɪs'tɜ:bənsɪz"
+  },
+  "diverting": {
+    "word": "diverting",
+    "meanings": [
+      "a. 有趣的； 娱乐的"
+    ],
+    "phonetic": "dai'vә:tiŋ"
+  },
+  "donated": {
+    "word": "donated",
+    "meanings": [
+      "v. （尤指向慈善机构）捐赠( donate的过去式和过去分词 )； 献（血）； 捐（血）"
+    ],
+    "phonetic": "dəuˈneitid"
+  },
+  "drawbridge": {
+    "word": "drawbridge",
+    "meanings": [
+      "n. (可开闭的)吊桥"
+    ],
+    "phonetic": "'drɒ:bridʒ"
+  },
+  "dreadful": {
+    "word": "dreadful",
+    "meanings": [
+      "a. 可怕的"
+    ],
+    "phonetic": "'dredful"
+  },
+  "drew": {
+    "word": "drew",
+    "meanings": [
+      "draw的过去式"
+    ],
+    "phonetic": "dru:"
+  },
+  "dribbling": {
+    "word": "dribbling",
+    "meanings": [
+      "(燃料或油从系统内)漏泄"
+    ],
+    "phonetic": "'dribliŋ"
+  },
+  "drifts": {
+    "word": "drifts",
+    "meanings": [
+      "n. 漂流物；分额；作业分额（drift的复数）"
+    ],
+    "phonetic": ""
+  },
+  "drone": {
+    "word": "drone",
+    "meanings": [
+      "n. 雄蜂； 懒惰者； 嗡嗡的声音",
+      "vi. 嗡嗡作声； 混日子",
+      "vt. 低沉地说"
+    ],
+    "phonetic": "drәun"
+  },
+  "drooling": {
+    "word": "drooling",
+    "meanings": [
+      "[医] 流涎"
+    ],
+    "phonetic": ""
+  },
+  "droppings": {
+    "word": "droppings",
+    "meanings": [
+      "n. 禽兽的粪便"
+    ],
+    "phonetic": ""
+  },
+  "dying": {
+    "word": "dying",
+    "meanings": [
+      "a. 垂死的",
+      "[法] 快要死的； 垂死的； 临终的"
+    ],
+    "phonetic": "'daiiŋ"
+  },
+  "dynamo": {
+    "word": "dynamo",
+    "meanings": [
+      "n. 发电机",
+      "[医] 电机； 发电机"
+    ],
+    "phonetic": "'dainәmәu"
+  },
+  "eavesdropped": {
+    "word": "eavesdropped",
+    "meanings": [
+      "v. 偷听（别人的谈话）( eavesdrop的过去式和过去分词 )"
+    ],
+    "phonetic": "ˈi:vzˌdrɔpt"
+  },
+  "economy": {
+    "word": "economy",
+    "meanings": [
+      "n. 经济； 理财； 节约",
+      "[医] 经济； 整体"
+    ],
+    "phonetic": "i'kɒnәmi"
+  },
+  "el": {
+    "word": "el",
+    "meanings": [
+      "abbr. 预期损失（Expected Loss）"
+    ],
+    "phonetic": "el"
+  },
+  "elected": {
+    "word": "elected",
+    "meanings": [
+      "vt. 选举； 推选"
+    ],
+    "phonetic": "i'lektid"
+  },
+  "election": {
+    "word": "election",
+    "meanings": [
+      "n. 选举； 当选； 选择权",
+      "[法] 选举； 当选"
+    ],
+    "phonetic": "i'lekʃәn"
+  },
+  "electrocuted": {
+    "word": "electrocuted",
+    "meanings": [
+      "v. <美>处电刑； 触电致死( electrocute的过去式和过去分词 )"
+    ],
+    "phonetic": "ilektrəkju:tid"
+  },
+  "electron": {
+    "word": "electron",
+    "meanings": [
+      "n. 电子",
+      "[化] 电子"
+    ],
+    "phonetic": "i'lektrɒn"
+  },
+  "element": {
+    "word": "element",
+    "meanings": [
+      "n. 元件； 元素； 要素",
+      "[计] 部分； 成分； 单元"
+    ],
+    "phonetic": "'elimәnt"
+  },
+  "elephant": {
+    "word": "elephant",
+    "meanings": [
+      "n. 象"
+    ],
+    "phonetic": "'elifәnt"
+  },
+  "elevator": {
+    "word": "elevator",
+    "meanings": [
+      "n. 电梯； 升降机",
+      "[化] 提升机"
+    ],
+    "phonetic": "'eliveitә"
+  },
+  "en": {
+    "word": "en",
+    "meanings": [
+      "n. 字母N； (铅字)半方",
+      "prep. 在...中； 作为"
+    ],
+    "phonetic": "en"
+  },
+  "enabling": {
+    "word": "enabling",
+    "meanings": [
+      "a. 有可能； 或有条件完成的",
+      "v. 使能够； 提供做…的权利[措施]( enable的现在分词 )； 使可能"
+    ],
+    "phonetic": "iˈneiblɪŋ"
+  },
+  "enc": {
+    "word": "enc",
+    "meanings": [
+      "abbr. 工程指挥； 技术控制（Engineering Command）"
+    ],
+    "phonetic": ""
+  },
+  "endlessly": {
+    "word": "endlessly",
+    "meanings": [
+      "adv. 不断地； 无穷尽地"
+    ],
+    "phonetic": "'endlisli"
+  },
+  "enforcement": {
+    "word": "enforcement",
+    "meanings": [
+      "n. 执行； 强制",
+      "[法] 实施； 加强； 厉行"
+    ],
+    "phonetic": "in'fɒ:smәnt"
+  },
+  "engaged": {
+    "word": "engaged",
+    "meanings": [
+      "a. 忙碌的； 使用中的"
+    ],
+    "phonetic": "in'geidʒd"
+  },
+  "entered": {
+    "word": "entered",
+    "meanings": [
+      "a. 进入的"
+    ],
+    "phonetic": ""
+  },
+  "enterprise": {
+    "word": "enterprise",
+    "meanings": [
+      "n. 企业； 事业心； 进取心",
+      "[计] 企业"
+    ],
+    "phonetic": "'entәpraiz"
+  },
+  "entrances": {
+    "word": "entrances",
+    "meanings": [
+      "n. 入口( entrance的名词复数 )； 进入； 登场"
+    ],
+    "phonetic": "ˈentrənsiz"
+  },
+  "envy": {
+    "word": "envy",
+    "meanings": [
+      "n. 羡慕； 嫉妒",
+      "vt. 羡慕； 嫉妒"
+    ],
+    "phonetic": "'envi"
+  },
+  "equalize": {
+    "word": "equalize",
+    "meanings": [
+      "vt. 使相等； 补偿",
+      "vi. 相等"
+    ],
+    "phonetic": "'i:kwәlaiz"
+  },
+  "es": {
+    "word": "es",
+    "meanings": [
+      "[化] 电子能谱； 电子能谱学； 专家系统",
+      "[医] 低于模糊意识(低于下意识)"
+    ],
+    "phonetic": ""
+  },
+  "escapes": {
+    "word": "escapes",
+    "meanings": [
+      "n. 逃走( escape的名词复数 )； 消遣",
+      "v. 逃脱( escape的第三人称单数 )； （气体； 液体等）漏出"
+    ],
+    "phonetic": "isˈkeips"
+  },
+  "eta": {
+    "word": "eta",
+    "meanings": [
+      "估计的到达时间"
+    ],
+    "phonetic": "'i:tә"
+  },
+  "evidence": {
+    "word": "evidence",
+    "meanings": [
+      "n. 根据； 证据； 迹象",
+      "[经] 证据； 凭证"
+    ],
+    "phonetic": "'evidәns"
+  },
+  "evolved": {
+    "word": "evolved",
+    "meanings": [
+      "n. 进化了的"
+    ],
+    "phonetic": ""
+  },
+  "exd": {
+    "word": "exd",
+    "meanings": [
+      "abbr. examined 审查过的；验讫的"
+    ],
+    "phonetic": ""
+  },
+  "expertise": {
+    "word": "expertise",
+    "meanings": [
+      "n. 专家意见； 专门技术",
+      "[法] 专门知识； 专家意见"
+    ],
+    "phonetic": ".ekspә:'ti:z"
+  },
+  "explanation": {
+    "word": "explanation",
+    "meanings": [
+      "n. 解释； 说明； 辩解",
+      "[经] 解释； 注释； 说明"
+    ],
+    "phonetic": ".eksplә'neiʃәn"
+  },
+  "expose": {
+    "word": "expose",
+    "meanings": [
+      "vt. 使暴露； 使曝光； 揭穿",
+      "[医] 暴露； 露置"
+    ],
+    "phonetic": "ik'spәuz"
+  },
+  "exposed": {
+    "word": "exposed",
+    "meanings": [
+      "a. 暴露的； 无掩蔽的； 易受攻击的"
+    ],
+    "phonetic": "ik'spәuzd"
+  },
+  "exquisite": {
+    "word": "exquisite",
+    "meanings": [
+      "a. 精致的； 细腻的； 敏锐的"
+    ],
+    "phonetic": "'ekskwizit"
+  },
+  "external": {
+    "word": "external",
+    "meanings": [
+      "n. 外部； 外面",
+      "a. 外部的； 客观的； 表面的"
+    ],
+    "phonetic": "ik'stә:nl"
+  },
+  "eyeball": {
+    "word": "eyeball",
+    "meanings": [
+      "n. 眼球",
+      "[医] 眼球"
+    ],
+    "phonetic": "'aibɒ:l"
+  },
+  "fabric": {
+    "word": "fabric",
+    "meanings": [
+      "n. 织物； 布； 结构",
+      "[经] 组织； 建筑物； 工厂"
+    ],
+    "phonetic": "'fæbrik"
+  },
+  "fabulous": {
+    "word": "fabulous",
+    "meanings": [
+      "a. 传说的； 寓言般的； 难以置信的"
+    ],
+    "phonetic": "'fæbjulәs"
+  },
+  "faith": {
+    "word": "faith",
+    "meanings": [
+      "n. 信心； 信任； 忠实",
+      "[法] 信任； 信仰； 信念"
+    ],
+    "phonetic": "feiθ"
+  },
+  "fake": {
+    "word": "fake",
+    "meanings": [
+      "n. 假货； 欺骗； 诡计",
+      "a. 假的",
+      "vt. 假造； 仿造"
+    ],
+    "phonetic": "feik"
+  },
+  "fans": {
+    "word": "fans",
+    "meanings": [
+      "n. 风扇；狂热者； 粉丝（fan的复数形式）"
+    ],
+    "phonetic": ""
+  },
+  "fashion": {
+    "word": "fashion",
+    "meanings": [
+      "n. 流行； 风尚； 时样",
+      "vt. 形成； 造； 作"
+    ],
+    "phonetic": "'fæʃәn"
+  },
+  "fearsome": {
+    "word": "fearsome",
+    "meanings": [
+      "a. 吓人的； 可怕的； 害怕的"
+    ],
+    "phonetic": "'fiәsәm"
+  },
+  "feedback": {
+    "word": "feedback",
+    "meanings": [
+      "n. 反馈； 反应",
+      "[计] 反馈"
+    ],
+    "phonetic": "'fi:dbæk"
+  },
+  "feels": {
+    "word": "feels",
+    "meanings": [
+      "v. 觉得；体会；触摸（feel的第三人称单数）"
+    ],
+    "phonetic": ""
+  },
+  "fellows": {
+    "word": "fellows",
+    "meanings": [
+      "n. 研究员；伙伴们（fellow的复数形式）"
+    ],
+    "phonetic": ""
+  },
+  "fence": {
+    "word": "fence",
+    "meanings": [
+      "n. 围墙； 栅栏； 买卖赃物的人",
+      "vt. 用篱笆围住； 练习剑术； 防护",
+      "vi. 击剑； 搪塞"
+    ],
+    "phonetic": "fens"
+  },
+  "fetch": {
+    "word": "fetch",
+    "meanings": [
+      "n. 取得； 拿； 诡计",
+      "vt. 接来； 取来； 售得",
+      "vi. 取物； 前进"
+    ],
+    "phonetic": "fetʃ"
+  },
+  "feuding": {
+    "word": "feuding",
+    "meanings": [
+      "vi. 长期不和（feud的现在分词形式）"
+    ],
+    "phonetic": ""
+  },
+  "fiendish": {
+    "word": "fiendish",
+    "meanings": [
+      "a. 恶魔似的"
+    ],
+    "phonetic": "'fi:ndiʃ"
+  },
+  "fighter": {
+    "word": "fighter",
+    "meanings": [
+      "n. 斗士； 战士； 好战者"
+    ],
+    "phonetic": "'faitә"
+  },
+  "film": {
+    "word": "film",
+    "meanings": [
+      "n. 软片； 薄膜； 胶卷",
+      "vt. 覆以薄膜； 拍摄",
+      "vi. 生薄膜； 拍电影"
+    ],
+    "phonetic": "film"
+  },
+  "filming": {
+    "word": "filming",
+    "meanings": [
+      "n. 摄影；拍摄；薄膜形成"
+    ],
+    "phonetic": "'filmiŋ"
+  },
+  "filthy": {
+    "word": "filthy",
+    "meanings": [
+      "a. 污秽的； 丑恶的"
+    ],
+    "phonetic": "'filθi"
+  },
+  "finks": {
+    "word": "finks",
+    "meanings": [
+      "破坏罢工者"
+    ],
+    "phonetic": "'fɪŋks"
+  },
+  "fishy": {
+    "word": "fishy",
+    "meanings": [
+      "a. 鱼似的； 多鱼的； 腥臭的"
+    ],
+    "phonetic": "'fiʃi"
+  },
+  "fissured": {
+    "word": "fissured",
+    "meanings": [
+      "a. 裂缝的"
+    ],
+    "phonetic": ""
+  },
+  "fits": {
+    "word": "fits",
+    "meanings": [
+      "n. 合身的衣服；阵发；一阵（fit的复数）"
+    ],
+    "phonetic": ""
+  },
+  "flashlight": {
+    "word": "flashlight",
+    "meanings": [
+      "n. 手电筒； 闪光信号灯"
+    ],
+    "phonetic": "'flæʃlait"
+  },
+  "fleeting": {
+    "word": "fleeting",
+    "meanings": [
+      "a. 疾驰的； 短暂的； 飞逝的"
+    ],
+    "phonetic": ""
+  },
+  "focusing": {
+    "word": "focusing",
+    "meanings": [
+      "[化] 调焦； 聚焦"
+    ],
+    "phonetic": "'fәukәsiŋ"
+  },
+  "forced": {
+    "word": "forced",
+    "meanings": [
+      "a. 被迫的； 强迫的； 用力的",
+      "[法] 强制的； 法定的； 强迫的"
+    ],
+    "phonetic": "fɒ:st"
+  },
+  "forecast": {
+    "word": "forecast",
+    "meanings": [
+      "n. 预想； 预测； 预报",
+      "vt. 预想； 预测； 预报",
+      "[计] 趋势预测"
+    ],
+    "phonetic": "'fɒ:kɑ:st"
+  },
+  "foreign": {
+    "word": "foreign",
+    "meanings": [
+      "a. 外国的； 外交的； 外省的",
+      "[机] 外来的"
+    ],
+    "phonetic": "'fɒ:rin"
+  },
+  "formulated": {
+    "word": "formulated",
+    "meanings": [
+      "v. 构想出( formulate的过去式和过去分词 )； 规划； 确切地阐述"
+    ],
+    "phonetic": "ˈfɔ:mjuleitid"
+  },
+  "foul": {
+    "word": "foul",
+    "meanings": [
+      "a. 污秽的； 邪恶的； 恶臭的",
+      "vt. 弄脏； 妨害； 污蔑",
+      "vi. 腐烂； 犯规； 缠结"
+    ],
+    "phonetic": "faul"
+  },
+  "fourteen": {
+    "word": "fourteen",
+    "meanings": [
+      "num. 十四； 十四个"
+    ],
+    "phonetic": "'fɒ:'ti:n"
+  },
+  "fret": {
+    "word": "fret",
+    "meanings": [
+      "n. 烦躁； 磨损； 焦急",
+      "vi. 烦恼； 不满； 磨损",
+      "vt. 使烦恼； 腐蚀； 使磨损"
+    ],
+    "phonetic": "fret"
+  },
+  "fried": {
+    "word": "fried",
+    "meanings": [
+      "a. 油炸的"
+    ],
+    "phonetic": "fraid"
+  },
+  "fum": {
+    "word": "fum",
+    "meanings": [
+      "[医][=5-fluorouracil and methotrexate]5-氟脲嘧啶和氨甲喋啶"
+    ],
+    "phonetic": "'fʌm"
+  },
+  "funeral": {
+    "word": "funeral",
+    "meanings": [
+      "n. 葬礼； 出殡"
+    ],
+    "phonetic": "'fju:nәrәl"
+  },
+  "fuss": {
+    "word": "fuss",
+    "meanings": [
+      "n. 大惊小怪； 小题大作； 忙乱",
+      "vi. 无事自扰； 焦急； 焦燥",
+      "vt. 使激动； 使烦燥"
+    ],
+    "phonetic": "fʌs"
+  },
+  "fussing": {
+    "word": "fussing",
+    "meanings": [
+      "v. 小题大做； 大惊小怪( fuss的现在分词 )； 烦恼"
+    ],
+    "phonetic": "fʌsɪŋ"
+  },
+  "ga": {
+    "word": "ga",
+    "meanings": [
+      "[医] 镓(31号元素)"
+    ],
+    "phonetic": ""
+  },
+  "garden": {
+    "word": "garden",
+    "meanings": [
+      "n. 花园； 果园； 菜园",
+      "vi. 栽培花木",
+      "vt. 造园"
+    ],
+    "phonetic": "'gɑ:dn"
+  },
+  "generously": {
+    "word": "generously",
+    "meanings": [
+      "adv. 宽大地；慷慨地；丰盛地"
+    ],
+    "phonetic": ""
+  },
+  "gently": {
+    "word": "gently",
+    "meanings": [
+      "adv. 温和地； 温柔地； 轻轻地"
+    ],
+    "phonetic": "'dʒentli"
+  },
+  "geology": {
+    "word": "geology",
+    "meanings": [
+      "n. 地质学； 地质情况"
+    ],
+    "phonetic": "dʒi'ɒlәdʒi"
+  },
+  "gh": {
+    "word": "gh",
+    "meanings": [
+      "[化] 促生长素"
+    ],
+    "phonetic": ""
+  },
+  "giants": {
+    "word": "giants",
+    "meanings": [
+      "n. 巨人（giant的复数形式）；癸干忒斯；巨人族（希腊神话中常与天上诸神作战的种族）"
+    ],
+    "phonetic": "'dʒaiәnts"
+  },
+  "gizmos": {
+    "word": "gizmos",
+    "meanings": [
+      "(gizmo 的复数) n. 小发明； 小玩意儿"
+    ],
+    "phonetic": ""
+  },
+  "glide": {
+    "word": "glide",
+    "meanings": [
+      "n. 滑动； 滑过； 流水",
+      "vi. 滑动； 滑翔； 溜走",
+      "vt. 使滑动"
+    ],
+    "phonetic": "glaid"
+  },
+  "god": {
+    "word": "god",
+    "meanings": [
+      "n. 上帝； 神像； 偶像",
+      "vt. 使神化"
+    ],
+    "phonetic": "^ɔd"
+  },
+  "godspeed": {
+    "word": "godspeed",
+    "meanings": [
+      "n. 成功； 幸运"
+    ],
+    "phonetic": "gɒd'spi:d"
+  },
+  "goest": {
+    "word": "goest",
+    "meanings": [
+      "<古>go的第二人称单数现在式"
+    ],
+    "phonetic": "'^әjist"
+  },
+  "good-bye": {
+    "word": "good-bye",
+    "meanings": [
+      "interj. 再见； 再会",
+      "n. 告别"
+    ],
+    "phonetic": "'^ud'bai"
+  },
+  "gosh": {
+    "word": "gosh",
+    "meanings": [
+      "interj. 唉； 天啊； 天哪"
+    ],
+    "phonetic": "gɒʃ"
+  },
+  "grapple": {
+    "word": "grapple",
+    "meanings": [
+      "v. 抓住； 掌握",
+      "n. 抓住； 系紧； 掌握"
+    ],
+    "phonetic": "græpl"
+  },
+  "grease": {
+    "word": "grease",
+    "meanings": [
+      "n. 脂肪； 兽脂； 油脂",
+      "vt. 涂脂于； 贿赂"
+    ],
+    "phonetic": "gri:s"
+  },
+  "greene": {
+    "word": "greene",
+    "meanings": [
+      "n. 格林（姓氏）"
+    ],
+    "phonetic": ""
+  },
+  "grievances": {
+    "word": "grievances",
+    "meanings": [
+      "n. 垒块；抱怨； 不平（grievance的复数形式）"
+    ],
+    "phonetic": ""
+  },
+  "grovel": {
+    "word": "grovel",
+    "meanings": [
+      "vi. 趴； 匍匐； 卑躬屈膝"
+    ],
+    "phonetic": "'grɒvl"
+  },
+  "guilding": {
+    "word": "guilding",
+    "meanings": [
+      "[人名] 吉尔丁"
+    ],
+    "phonetic": ""
+  },
+  "guilt": {
+    "word": "guilt",
+    "meanings": [
+      "n. 罪行； 内疚",
+      "[法] 罪； 犯罪； 罪行"
+    ],
+    "phonetic": "gilt"
+  },
+  "guilty": {
+    "word": "guilty",
+    "meanings": [
+      "a. 犯罪的； 有过失的； 自觉有错的",
+      "[法] 有罪的； 犯罪的； 自觉有罪的"
+    ],
+    "phonetic": "'gilti"
+  },
+  "gull": {
+    "word": "gull",
+    "meanings": [
+      "n. 鸥； 易受骗之人； 呆子",
+      "vt. 欺诈； 骗"
+    ],
+    "phonetic": "gʌl"
+  },
+  "gullible": {
+    "word": "gullible",
+    "meanings": [
+      "a. 易受骗的",
+      "[法] 易受骗的； 轻信的"
+    ],
+    "phonetic": "'gʌlibl"
+  },
+  "gunda": {
+    "word": "gunda",
+    "meanings": [
+      "n. (Gunda)人名；(德)贡达"
+    ],
+    "phonetic": ""
+  },
+  "gunpowder": {
+    "word": "gunpowder",
+    "meanings": [
+      "n. 火药",
+      "[化] 有烟火药； 火药"
+    ],
+    "phonetic": "'gʌnpaudә"
+  },
+  "gy": {
+    "word": "gy",
+    "meanings": [
+      "abbr. 灰色（gray）；圭亚那（Guyana）"
+    ],
+    "phonetic": ""
+  },
+  "hai": {
+    "word": "hai",
+    "meanings": [
+      "abbr. 国际保健行动（Health Action International）；自动调温式空气滤清器系统（Hot Air Intake）"
+    ],
+    "phonetic": ""
+  },
+  "hair": {
+    "word": "hair",
+    "meanings": [
+      "n. 头发； 毛发； 些微",
+      "[医] 毛； 发"
+    ],
+    "phonetic": "hєә"
+  },
+  "haircut": {
+    "word": "haircut",
+    "meanings": [
+      "n. 理发； (男子的)发式"
+    ],
+    "phonetic": "'hєәkʌt"
+  },
+  "hairy": {
+    "word": "hairy",
+    "meanings": [
+      "a. 多毛的； 毛状的； 长毛的"
+    ],
+    "phonetic": "'hєәri"
+  },
+  "haley": {
+    "word": "haley",
+    "meanings": [
+      "n. 哈利（人名）"
+    ],
+    "phonetic": ""
+  },
+  "halfway": {
+    "word": "halfway",
+    "meanings": [
+      "a. 中途的； 不彻底的； 部分的",
+      "adv. 半路地； 在中途； 在半途"
+    ],
+    "phonetic": "'hɑ:f'wei"
+  },
+  "hall": {
+    "word": "hall",
+    "meanings": [
+      "n. 门厅； 走廊； 会堂"
+    ],
+    "phonetic": "hɒ:l"
+  },
+  "handles": {
+    "word": "handles",
+    "meanings": [
+      "n. 把；柄；控键（handle的复数形式）"
+    ],
+    "phonetic": ""
+  },
+  "hangar": {
+    "word": "hangar",
+    "meanings": [
+      "n. 棚厂； 飞机库"
+    ],
+    "phonetic": "'hæŋә"
+  },
+  "harmless": {
+    "word": "harmless",
+    "meanings": [
+      "a. 无害处的； 未受损害的； 无辜的",
+      "[法] 无害的； 无恶意的； 无损害的"
+    ],
+    "phonetic": "'hɑ:mlis"
+  },
+  "hast": {
+    "word": "hast",
+    "meanings": [
+      "have的第二人称单数现在式"
+    ],
+    "phonetic": "hæst"
+  },
+  "hat": {
+    "word": "hat",
+    "meanings": [
+      "n. 帽子",
+      "vt. 给...戴帽子"
+    ],
+    "phonetic": "hæt"
+  },
+  "haya": {
+    "word": "haya",
+    "meanings": [
+      "[地名] [印度尼西亚] 哈亚"
+    ],
+    "phonetic": ""
+  },
+  "healthy": {
+    "word": "healthy",
+    "meanings": [
+      "a. 健康的； 有益健康的； 卫生的",
+      "[医] 健康的"
+    ],
+    "phonetic": "'helθi"
+  },
+  "heep": {
+    "word": "heep",
+    "meanings": [
+      "abbr. 道路工程交换项目（Highway Engineering Exchange Program）",
+      "n. (Heep)人名；(德)黑普"
+    ],
+    "phonetic": ""
+  },
+  "hell": {
+    "word": "hell",
+    "meanings": [
+      "n. 地狱； 邪恶势力； 苦境",
+      "vi. 狂饮； 飞驰"
+    ],
+    "phonetic": "hel"
+  },
+  "heroic": {
+    "word": "heroic",
+    "meanings": [
+      "a. 英勇的； 英雄式的； 壮丽雄伟的",
+      "n. 英雄诗； 史诗； 英勇行为"
+    ],
+    "phonetic": "hi'rәuik"
+  },
+  "hesitate": {
+    "word": "hesitate",
+    "meanings": [
+      "vi. 犹豫； 迟疑； 踌躇"
+    ],
+    "phonetic": "'heziteit"
+  },
+  "hi-fi": {
+    "word": "hi-fi",
+    "meanings": [
+      "n. 高保真度",
+      "a. 高保真度的"
+    ],
+    "phonetic": "'haifai"
+  },
+  "hickey": {
+    "word": "hickey",
+    "meanings": [
+      "n. [口]器械；[俚]唇印；螺纹接合器"
+    ],
+    "phonetic": "'hiki"
+  },
+  "hideout": {
+    "word": "hideout",
+    "meanings": [
+      "n. 隐匿处"
+    ],
+    "phonetic": "'haidaut"
+  },
+  "hiding": {
+    "word": "hiding",
+    "meanings": [
+      "n. 隐匿； 隐藏之事； 隐匿之所",
+      "[法] 躲藏； 躲藏处"
+    ],
+    "phonetic": "'haidiŋ"
+  },
+  "higher": {
+    "word": "higher",
+    "meanings": [
+      "[经] 上扬"
+    ],
+    "phonetic": "'haiә"
+  },
+  "hill": {
+    "word": "hill",
+    "meanings": [
+      "n. 小山； 丘陵； 小土堆",
+      "vt. 作成土堆； 堆成小丘"
+    ],
+    "phonetic": "hil"
+  },
+  "hip": {
+    "word": "hip",
+    "meanings": [
+      "n. 臀部； 蔷薇果； 忧郁",
+      "a. 熟悉内情的",
+      "vt. 使忧郁； 给(屋顶)造屋脊"
+    ],
+    "phonetic": "hip"
+  },
+  "historic": {
+    "word": "historic",
+    "meanings": [
+      "a. 历史上著名的； 有历史性的"
+    ],
+    "phonetic": "hi'stɒrik"
+  },
+  "hitch": {
+    "word": "hitch",
+    "meanings": [
+      "n. 猛拉； 急推； 蹒跚",
+      "vt. 猛拉； 系住",
+      "vi. 蹒跚； 被钩住"
+    ],
+    "phonetic": "hitʃ"
+  },
+  "hoax": {
+    "word": "hoax",
+    "meanings": [
+      "vt. 欺骗； 哄骗； 愚弄",
+      "n. 愚弄人； 恶作剧"
+    ],
+    "phonetic": "hәuks"
+  },
+  "hobble": {
+    "word": "hobble",
+    "meanings": [
+      "vi. 蹒跚",
+      "vt. 使跛行； 阻碍",
+      "n. 跛行"
+    ],
+    "phonetic": "'hɒbl"
+  },
+  "hoe": {
+    "word": "hoe",
+    "meanings": [
+      "n. 锄头",
+      "v. 用锄耕地； 锄"
+    ],
+    "phonetic": "hәu"
+  },
+  "hog": {
+    "word": "hog",
+    "meanings": [
+      "n. 猪； 贪婪者； 象猪般的人",
+      "v. (使)拱起"
+    ],
+    "phonetic": "hɒg"
+  },
+  "hogging": {
+    "word": "hogging",
+    "meanings": [
+      "[计] 扰乱"
+    ],
+    "phonetic": "'hɔ^iŋ"
+  },
+  "hoist": {
+    "word": "hoist",
+    "meanings": [
+      "n. 升高； 起重机； 推动",
+      "v. 升起； 升高； 举起"
+    ],
+    "phonetic": "hɒist"
+  },
+  "holes": {
+    "word": "holes",
+    "meanings": [
+      "n. 小孔；破洞（hole的复数）"
+    ],
+    "phonetic": ""
+  },
+  "hollywood": {
+    "word": "hollywood",
+    "meanings": [
+      "n. 好莱坞； 美国电影界； 美国电影工业"
+    ],
+    "phonetic": "'hɔliwud"
+  },
+  "honorary": {
+    "word": "honorary",
+    "meanings": [
+      "a. 荣誉的； 无报酬的； 道义上的",
+      "[法] 名誉的； 荣誉的"
+    ],
+    "phonetic": "'ɒnәrәri"
+  },
+  "hoods": {
+    "word": "hoods",
+    "meanings": [
+      "n. 兜帽( hood的名词复数 )； 头巾； （汽车、童车等的）折合式车篷",
+      "v. 兜帽( hood的第三人称单数 )； 头巾； （汽车、童车等的）折合式车篷"
+    ],
+    "phonetic": "hudz"
+  },
+  "hoof": {
+    "word": "hoof",
+    "meanings": [
+      "n. 蹄； (人的)脚",
+      "vt. 以蹄踢； 行走； 步行",
+      "vi. 走； 踢； 踏"
+    ],
+    "phonetic": "hu:f"
+  },
+  "hopefully": {
+    "word": "hopefully",
+    "meanings": [
+      "adv. 有希望地； 如果希望能实现的话"
+    ],
+    "phonetic": "'hәjpfjli"
+  },
+  "horizontal": {
+    "word": "horizontal",
+    "meanings": [
+      "n. 水平线； 水平面； 水平位置",
+      "a. 水平线的； 平坦的； 横的",
+      "n. 水平"
+    ],
+    "phonetic": ".hɒri'zɒntәl"
+  },
+  "horse": {
+    "word": "horse",
+    "meanings": [
+      "n. 马； 骑兵； 脚架",
+      "vi. 骑马； 取笑",
+      "vt. 使骑马； 系马于"
+    ],
+    "phonetic": "hɒ:s"
+  },
+  "horseless": {
+    "word": "horseless",
+    "meanings": [
+      "a. 无马的； 不用马的"
+    ],
+    "phonetic": "'hɒ:slis"
+  },
+  "horses": {
+    "word": "horses",
+    "meanings": [
+      "n. 马；马匹（horse的复数形式）"
+    ],
+    "phonetic": ""
+  },
+  "hothead": {
+    "word": "hothead",
+    "meanings": [
+      "n. 性急人"
+    ],
+    "phonetic": "'hɒthed"
+  },
+  "houston": {
+    "word": "houston",
+    "meanings": [
+      "n. 休斯敦"
+    ],
+    "phonetic": "'hju:stәn"
+  },
+  "hover": {
+    "word": "hover",
+    "meanings": [
+      "vi. 盘旋； 翱翔； 徘徊",
+      "vt. 孵",
+      "n. 翱翔"
+    ],
+    "phonetic": "'hʌvә"
+  },
+  "hq": {
+    "word": "hq",
+    "meanings": [
+      "司令部； 指挥部； 总部"
+    ],
+    "phonetic": ""
+  },
+  "hulls": {
+    "word": "hulls",
+    "meanings": [
+      "n. 船体( hull的名词复数 )； 船身； 外壳"
+    ],
+    "phonetic": "hʌlz"
+  },
+  "humiliating": {
+    "word": "humiliating",
+    "meanings": [
+      "a. 丢脸的； 耻辱的； 羞愧的"
+    ],
+    "phonetic": "hju:'milieitiŋ"
+  },
+  "hung": {
+    "word": "hung",
+    "meanings": [
+      "hang的过去式和过去分词"
+    ],
+    "phonetic": "hʌŋ"
+  },
+  "idiot": {
+    "word": "idiot",
+    "meanings": [
+      "n. 白痴； 极蠢之人",
+      "[医] 白痴者； 痴子"
+    ],
+    "phonetic": "'idiәt"
+  },
+  "ignored": {
+    "word": "ignored",
+    "meanings": [
+      "v. 忽略；不理会；不顾（ignore的过去分词）"
+    ],
+    "phonetic": ""
+  },
+  "impurities": {
+    "word": "impurities",
+    "meanings": [
+      "n. 杂质（impurity的复数）"
+    ],
+    "phonetic": ""
+  },
+  "incompetent": {
+    "word": "incompetent",
+    "meanings": [
+      "a. 无能力的； 无资格的； 机能不全的",
+      "n. 无能力者"
+    ],
+    "phonetic": "in'kɒmpitәnt"
+  },
+  "increases": {
+    "word": "increases",
+    "meanings": [
+      "n. 增加量( increase的名词复数 )",
+      "v. 增加； 增大； 增多( increase的第三人称单数 )"
+    ],
+    "phonetic": "inˈkri:siz"
+  },
+  "inferior": {
+    "word": "inferior",
+    "meanings": [
+      "a. 次等的； 较差的； 下方的",
+      "n. 部下； 次品； 下标(符号)"
+    ],
+    "phonetic": "in'fiәriә"
+  },
+  "influence": {
+    "word": "influence",
+    "meanings": [
+      "n. 影响力； 权力； 势力",
+      "vt. 影响； 改变"
+    ],
+    "phonetic": "'influәns"
+  },
+  "ingrates": {
+    "word": "ingrates",
+    "meanings": [
+      "a. 忘恩的；不知恩的",
+      "n. 忘恩负义的人"
+    ],
+    "phonetic": "'ɪngreɪt; ɪn'greɪt"
+  },
+  "ingredients": {
+    "word": "ingredients",
+    "meanings": [
+      "材料；作料"
+    ],
+    "phonetic": ""
+  },
+  "inject": {
+    "word": "inject",
+    "meanings": [
+      "vt. 注射； 注入； 使入轨",
+      "[医] 注射"
+    ],
+    "phonetic": "in'dʒekt"
+  },
+  "insistence": {
+    "word": "insistence",
+    "meanings": [
+      "n. 坚持； 坚决主张"
+    ],
+    "phonetic": "in'sistәns"
+  },
+  "inspect": {
+    "word": "inspect",
+    "meanings": [
+      "vt. 检查； 检阅； 检验",
+      "vi. 检查"
+    ],
+    "phonetic": "in'spekt"
+  },
+  "inspire": {
+    "word": "inspire",
+    "meanings": [
+      "vt. 使感动； 激发； 启示",
+      "vi. 吸入； 赋予灵感"
+    ],
+    "phonetic": "in'spaiә"
+  },
+  "inspired": {
+    "word": "inspired",
+    "meanings": [
+      "a. 得到灵感的； 有灵感的； 官方授意的"
+    ],
+    "phonetic": "in'spaiәd"
+  },
+  "insurance": {
+    "word": "insurance",
+    "meanings": [
+      "n. 保险； 保险业； 保险费",
+      "[医] 保险"
+    ],
+    "phonetic": "in'ʃurәns"
+  },
+  "intelligence": {
+    "word": "intelligence",
+    "meanings": [
+      "n. 智力； 情报； 信息",
+      "[医] 智力"
+    ],
+    "phonetic": "in'telidʒәns"
+  },
+  "intercepted": {
+    "word": "intercepted",
+    "meanings": [
+      "v. 拦截( intercept的过去式和过去分词 )； 截住； 截击"
+    ],
+    "phonetic": "ˌɪntəˈseptid"
+  },
+  "interruption": {
+    "word": "interruption",
+    "meanings": [
+      "n. 打扰； 中断； 障碍物",
+      "[医] 间断； 阻断； 中止"
+    ],
+    "phonetic": ".intә'rʌpʃәn"
+  },
+  "intimidate": {
+    "word": "intimidate",
+    "meanings": [
+      "vt. 威胁； 恐吓",
+      "[法] 恐吓； 威胁； 使恐惧"
+    ],
+    "phonetic": "in'timideit"
+  },
+  "invented": {
+    "word": "invented",
+    "meanings": [
+      "n. 虚拟",
+      "v. 发明； 创造( invent的过去式和过去分词 )； 编造"
+    ],
+    "phonetic": "ɪn'ventɪd"
+  },
+  "invite": {
+    "word": "invite",
+    "meanings": [
+      "vt. 邀请； 请求； 引起",
+      "n. 邀请"
+    ],
+    "phonetic": "in'vait"
+  },
+  "ira": {
+    "word": "ira",
+    "meanings": [
+      "abbr. 爱尔兰共和军（Irish Republican Army）；个人退休帐户（Individual Retirement Account）"
+    ],
+    "phonetic": "'aiәrә"
+  },
+  "irrationally": {
+    "word": "irrationally",
+    "meanings": [
+      "adv. 不合理地； 无理性地"
+    ],
+    "phonetic": "ɪ'ræʃnəlɪ"
+  },
+  "irritating": {
+    "word": "irritating",
+    "meanings": [
+      "a. 刺激的； 使愤怒的； 气人的"
+    ],
+    "phonetic": "'iriteitiŋ"
+  },
+  "itt": {
+    "word": "itt",
+    "meanings": [
+      "国际电话电报公司(美国)",
+      "[计] 长途电话中断线"
+    ],
+    "phonetic": ""
+  },
+  "jewelry": {
+    "word": "jewelry",
+    "meanings": [
+      "n. 珠宝； 珠宝类"
+    ],
+    "phonetic": "'dʒu:әlri"
+  },
+  "joan": {
+    "word": "joan",
+    "meanings": [
+      "n. 琼（女子名）"
+    ],
+    "phonetic": ""
+  },
+  "john": {
+    "word": "john",
+    "meanings": [
+      "n. 盥洗室； 厕所； 嫖客"
+    ],
+    "phonetic": "dʒɔn"
+  },
+  "joint": {
+    "word": "joint",
+    "meanings": [
+      "n. 连接处； 接合； 关节",
+      "a. 共同的； 联合的； 连接的",
+      "vt. 连接； 接合； 使有接头"
+    ],
+    "phonetic": "dʒɒint"
+  },
+  "joints": {
+    "word": "joints",
+    "meanings": [
+      "n. 关节；连接； 接头"
+    ],
+    "phonetic": ""
+  },
+  "jose": {
+    "word": "jose",
+    "meanings": [
+      "n. 约瑟（人名）"
+    ],
+    "phonetic": ""
+  },
+  "judgment": {
+    "word": "judgment",
+    "meanings": [
+      "n. 裁判； 宣告； 判决书",
+      "[医] 判断"
+    ],
+    "phonetic": "'dʒʌdʒmәnt"
+  },
+  "justice": {
+    "word": "justice",
+    "meanings": [
+      "n. 正义； 公平； 公正"
+    ],
+    "phonetic": "'dʒʌstis"
+  },
+  "justin": {
+    "word": "justin",
+    "meanings": [
+      "n. 贾斯廷（男子名）"
+    ],
+    "phonetic": "'dʒʌstin"
+  },
+  "keeping": {
+    "word": "keeping",
+    "meanings": [
+      "n. 保管； 供养； 一致",
+      "[法] 保管； 保护； 管理"
+    ],
+    "phonetic": "'ki:piŋ"
+  },
+  "kicked": {
+    "word": "kicked",
+    "meanings": [
+      "v. 踢( kick的过去式和过去分词 )； 踢蹬； 踢（腿）"
+    ],
+    "phonetic": "kikt"
+  },
+  "kiddo": {
+    "word": "kiddo",
+    "meanings": [
+      "n. 老兄； 老姐"
+    ],
+    "phonetic": "'kidәu"
+  },
+  "kidnapped": {
+    "word": "kidnapped",
+    "meanings": [
+      "[电影]历劫孤星"
+    ],
+    "phonetic": ""
+  },
+  "kidnapping": {
+    "word": "kidnapping",
+    "meanings": [
+      "n. 绑架；诱拐"
+    ],
+    "phonetic": ""
+  },
+  "kinder": {
+    "word": "kinder",
+    "meanings": [
+      "adv. 有几分；有一点"
+    ],
+    "phonetic": "'kindәr"
+  },
+  "knight": {
+    "word": "knight",
+    "meanings": [
+      "n. 骑士； 爵士",
+      "vt. 授以爵位"
+    ],
+    "phonetic": "nait"
+  },
+  "knights": {
+    "word": "knights",
+    "meanings": [
+      "n. 骑兵； 骑士（knight的复数）"
+    ],
+    "phonetic": ""
+  },
+  "lad": {
+    "word": "lad",
+    "meanings": [
+      "n. 青年； 家伙； 少年"
+    ],
+    "phonetic": "læd"
+  },
+  "ladder": {
+    "word": "ladder",
+    "meanings": [
+      "n. 梯； 梯状物； 发迹的途径",
+      "vi. 袜子抽丝； 成名"
+    ],
+    "phonetic": "'lædә"
+  },
+  "landslide": {
+    "word": "landslide",
+    "meanings": [
+      "n. 山崩",
+      "[化] 滑坡"
+    ],
+    "phonetic": "'lændslaid"
+  },
+  "language": {
+    "word": "language",
+    "meanings": [
+      "n. 语言； 文字； 措辞",
+      "[计] 语言"
+    ],
+    "phonetic": "'læŋgwidʒ"
+  },
+  "lay-off": {
+    "word": "lay-off",
+    "meanings": [
+      "n. 解雇； (临时)解雇期； 关闭",
+      "[经] 临时解雇； 停止工作； 休息"
+    ],
+    "phonetic": ""
+  },
+  "ld": {
+    "word": "ld",
+    "meanings": [
+      "致死剂量"
+    ],
+    "phonetic": ""
+  },
+  "le": {
+    "word": "le",
+    "meanings": [
+      "[计] 小于或等于"
+    ],
+    "phonetic": ""
+  },
+  "lean": {
+    "word": "lean",
+    "meanings": [
+      "n. 瘦肉； 倾斜； 倾斜度",
+      "a. 瘦的； 贫乏的； 歉收的",
+      "vi. 倚靠； 倾斜； 依赖"
+    ],
+    "phonetic": "li:n"
+  },
+  "learns": {
+    "word": "learns",
+    "meanings": [
+      "v. 学习( learn的第三人称单数 )； 学会； 得知"
+    ],
+    "phonetic": "lə:nz"
+  },
+  "leavin": {
+    "word": "leavin",
+    "meanings": [
+      "n. 远走高飞（歌曲名）"
+    ],
+    "phonetic": ""
+  },
+  "leftover": {
+    "word": "leftover",
+    "meanings": [
+      "n. 剩货； 残留物； 剩饭",
+      "a. 残余的"
+    ],
+    "phonetic": "'leftәuvә"
+  },
+  "legitimate": {
+    "word": "legitimate",
+    "meanings": [
+      "a. 合法的； 正当的； 婚生的",
+      "vt. 认为正当； 立为嫡嗣； 使合法"
+    ],
+    "phonetic": "li'dʒitimәt"
+  },
+  "letters": {
+    "word": "letters",
+    "meanings": [
+      "n. 字母；书信；读者投书栏（letter的复数）"
+    ],
+    "phonetic": ""
+  },
+  "levels": {
+    "word": "levels",
+    "meanings": [
+      "n. 色阶调整；控制色阶；水平"
+    ],
+    "phonetic": ""
+  },
+  "liaison": {
+    "word": "liaison",
+    "meanings": [
+      "n. 联络"
+    ],
+    "phonetic": "li:'eizɒn"
+  },
+  "likewise": {
+    "word": "likewise",
+    "meanings": [
+      "adv. 同样地； 也"
+    ],
+    "phonetic": "'laikwaiz"
+  },
+  "limping": {
+    "word": "limping",
+    "meanings": [
+      "[医] 跛行"
+    ],
+    "phonetic": ""
+  },
+  "lineup": {
+    "word": "lineup",
+    "meanings": [
+      "n. 阵容； 阵形； 布阵"
+    ],
+    "phonetic": "'lainʌp"
+  },
+  "lithium": {
+    "word": "lithium",
+    "meanings": [
+      "n. 锂",
+      "[化] 锂Li"
+    ],
+    "phonetic": "'liθiәm"
+  },
+  "litter": {
+    "word": "litter",
+    "meanings": [
+      "n. 垃圾； 杂乱； 轿",
+      "vt. 乱丢； 铺草； 弄乱",
+      "vi. 产仔； 乱丢垃圾"
+    ],
+    "phonetic": "'litә"
+  },
+  "littering": {
+    "word": "littering",
+    "meanings": [
+      "[法] 乱丢废物； 乱扔废弃物的行为"
+    ],
+    "phonetic": ""
+  },
+  "lo": {
+    "word": "lo",
+    "meanings": [
+      "interj. 瞧； 看"
+    ],
+    "phonetic": "lәu"
+  },
+  "locations": {
+    "word": "locations",
+    "meanings": [
+      "n. 位置；定位件；地点（location的复数）"
+    ],
+    "phonetic": ""
+  },
+  "loony": {
+    "word": "loony",
+    "meanings": [
+      "a. 发狂的； 极蠢的",
+      "n. 疯子"
+    ],
+    "phonetic": "'lu:ni"
+  },
+  "lots": {
+    "word": "lots",
+    "meanings": [
+      "n. 大量； 许多；一堆"
+    ],
+    "phonetic": "lɔts"
+  },
+  "loyal": {
+    "word": "loyal",
+    "meanings": [
+      "a. 忠诚的； 忠实的； 忠贞的"
+    ],
+    "phonetic": "'lɒiәl"
+  },
+  "lumpy": {
+    "word": "lumpy",
+    "meanings": [
+      "a. 多瘤的； 波浪起伏的； 粗笨的"
+    ],
+    "phonetic": "'lʌmpi"
+  },
+  "lunar": {
+    "word": "lunar",
+    "meanings": [
+      "a. 阴历的； 月的； 微亮的(指光)",
+      "[医] 月的； 银的"
+    ],
+    "phonetic": "'lu:nә"
+  },
+  "lura": {
+    "word": "lura",
+    "meanings": [
+      "[医] 袋口； 漏斗口"
+    ],
+    "phonetic": ""
+  },
+  "lusting": {
+    "word": "lusting",
+    "meanings": [
+      "vi. 贪求（lust的现在分词形式）"
+    ],
+    "phonetic": ""
+  },
+  "magenta": {
+    "word": "magenta",
+    "meanings": [
+      "n. 品红色； 洋红",
+      "[化] (碱性)品红； 洋红"
+    ],
+    "phonetic": "mә'dʒentә"
+  },
+  "magic": {
+    "word": "magic",
+    "meanings": [
+      "n. 魔术； 魔法",
+      "a. 魔术的； 有魔力的； 不可思议的"
+    ],
+    "phonetic": "'mædʒik"
+  },
+  "magical": {
+    "word": "magical",
+    "meanings": [
+      "a. 魔术的； 有魔力的； 不可思议的"
+    ],
+    "phonetic": "'mædʒikәl"
+  },
+  "magicians": {
+    "word": "magicians",
+    "meanings": [
+      "n. 魔术师( magician的复数形式 )； 巫师； 术士"
+    ],
+    "phonetic": "məˈdʒɪʃənz"
+  },
+  "mail": {
+    "word": "mail",
+    "meanings": [
+      "n. 邮件； 邮政； 邮递",
+      "vt. 邮寄； 给...穿盔甲",
+      "[计] 邮件"
+    ],
+    "phonetic": "meil"
+  },
+  "malingering": {
+    "word": "malingering",
+    "meanings": [
+      "[医] 诈病； 装病"
+    ],
+    "phonetic": ""
+  },
+  "mammoths": {
+    "word": "mammoths",
+    "meanings": [
+      "n. 长毛象；猛犸象；庞然大物",
+      "a. 巨大的； 庞大的；猛犸似的"
+    ],
+    "phonetic": "'mæməθ"
+  },
+  "married": {
+    "word": "married",
+    "meanings": [
+      "a. 已婚的； 婚姻的",
+      "[法] 结了婚的； 有配偶的； 夫妇的"
+    ],
+    "phonetic": "'mærid"
+  },
+  "martial": {
+    "word": "martial",
+    "meanings": [
+      "a. 战争的； 军事的； 尚武的",
+      "[医] 含铁的"
+    ],
+    "phonetic": "'mɑ:ʃәl"
+  },
+  "mask": {
+    "word": "mask",
+    "meanings": [
+      "n. 面具； 假面具； 掩饰",
+      "vt. 戴面具； 掩饰； 使模糊",
+      "vi. 化装； 戴面具； 掩饰"
+    ],
+    "phonetic": "mæsk"
+  },
+  "masterpiece": {
+    "word": "masterpiece",
+    "meanings": [
+      "n. 杰作； 名著"
+    ],
+    "phonetic": "'mɑ:stәpi:s"
+  },
+  "mattered": {
+    "word": "mattered",
+    "meanings": [
+      "v. 要紧( matter的过去式和过去分词 )； 化脓； 有重大影响"
+    ],
+    "phonetic": "ˈmætəd"
+  },
+  "mayas": {
+    "word": "mayas",
+    "meanings": [
+      "(Maya 的复数) n. 马雅人； 马雅语",
+      "a. 马雅人的； 马雅语的"
+    ],
+    "phonetic": ""
+  },
+  "mayor": {
+    "word": "mayor",
+    "meanings": [
+      "n. 市长",
+      "[法] 市长"
+    ],
+    "phonetic": "'mєә"
+  },
+  "mayorship": {
+    "word": "mayorship",
+    "meanings": [
+      "n. 市长职位(或头衔)"
+    ],
+    "phonetic": "'meәʃip,'meiә-"
+  },
+  "meager": {
+    "word": "meager",
+    "meanings": [
+      "a. 质量差的； 贫乏的； 不毛的"
+    ],
+    "phonetic": "'mi:gә"
+  },
+  "meaning": {
+    "word": "meaning",
+    "meanings": [
+      "n. 意义； 含义； 目的",
+      "a. 意味深长的"
+    ],
+    "phonetic": "'mi:niŋ"
+  },
+  "meddlesome": {
+    "word": "meddlesome",
+    "meanings": [
+      "a. 爱管闲事的； 好干涉的"
+    ],
+    "phonetic": "'medlsәm"
+  },
+  "meeting": {
+    "word": "meeting",
+    "meanings": [
+      "n. 会议； 会面",
+      "[法] 会议； 会谈； 集会"
+    ],
+    "phonetic": "'mi:tiŋ"
+  },
+  "megawatts": {
+    "word": "megawatts",
+    "meanings": [
+      "n. 百万瓦特（megawatt的复数）"
+    ],
+    "phonetic": ""
+  },
+  "messin": {
+    "word": "messin",
+    "meanings": [
+      "n. (Messin)人名；(法)梅桑"
+    ],
+    "phonetic": ""
+  },
+  "messing": {
+    "word": "messing",
+    "meanings": [
+      "n. 杂乱； 弄乱（mess的动名词形式）"
+    ],
+    "phonetic": ""
+  },
+  "micro-chip": {
+    "word": "micro-chip",
+    "meanings": [
+      "微芯片"
+    ],
+    "phonetic": ""
+  },
+  "microscope": {
+    "word": "microscope",
+    "meanings": [
+      "n. 显微镜",
+      "[化] 显微镜"
+    ],
+    "phonetic": "'maikrәuskәup"
+  },
+  "microscopic": {
+    "word": "microscopic",
+    "meanings": [
+      "a. 显微镜的； 用显微镜可见的； 微观的",
+      "[计] 微观的"
+    ],
+    "phonetic": "maikrә'skɔpik"
+  },
+  "mightiest": {
+    "word": "mightiest",
+    "meanings": [
+      "强大的",
+      "有力的（ mighty的最高级 ）"
+    ],
+    "phonetic": ""
+  },
+  "ming": {
+    "word": "ming",
+    "meanings": [
+      "n. 明朝"
+    ],
+    "phonetic": "miŋ"
+  },
+  "mistakes": {
+    "word": "mistakes",
+    "meanings": [
+      "n. 错误( mistake的名词复数 )； 过失； 误解",
+      "v. 弄错； 误解( mistake的第三人称单数 )； 认不出"
+    ],
+    "phonetic": "misˈteiks"
+  },
+  "misunderstand": {
+    "word": "misunderstand",
+    "meanings": [
+      "vt. 误解； 误会"
+    ],
+    "phonetic": ".misʌndә'stænd"
+  },
+  "mo": {
+    "word": "mo",
+    "meanings": [
+      "n. 顷刻； 瞬间； 函购",
+      "[化] 分子轨道"
+    ],
+    "phonetic": "mәu"
+  },
+  "moat": {
+    "word": "moat",
+    "meanings": [
+      "n. 壕沟； 护城河",
+      "vt. 将...围以壕沟"
+    ],
+    "phonetic": "mәut"
+  },
+  "mobilized": {
+    "word": "mobilized",
+    "meanings": [
+      "v. 动员起来； 调动； 鼓动起( mobilize的过去式和过去分词 )"
+    ],
+    "phonetic": "ˈməubilaizd"
+  },
+  "modes": {
+    "word": "modes",
+    "meanings": [
+      "n. 分辨率；方法；模式（mode的复数形式）"
+    ],
+    "phonetic": ""
+  },
+  "modest": {
+    "word": "modest",
+    "meanings": [
+      "a. 谦逊的； 羞怯的； 端庄的",
+      "[经] 适当的"
+    ],
+    "phonetic": "'mɒdist"
+  },
+  "mom": {
+    "word": "mom",
+    "meanings": [
+      "n. 妈妈"
+    ],
+    "phonetic": "mʌm"
+  },
+  "moments": {
+    "word": "moments",
+    "meanings": [
+      "n. 片刻（moment复数形式）"
+    ],
+    "phonetic": ""
+  },
+  "monkey": {
+    "word": "monkey",
+    "meanings": [
+      "n. 猴子； 猿； 打桩锤",
+      "vi. 淘气； 胡闹",
+      "vt. 嘲弄"
+    ],
+    "phonetic": "'mʌŋki"
+  },
+  "monumental": {
+    "word": "monumental",
+    "meanings": [
+      "a. 纪念碑的； 做为纪念的； 不朽的"
+    ],
+    "phonetic": ".mɒnju'mentәl"
+  },
+  "moon": {
+    "word": "moon",
+    "meanings": [
+      "n. 月亮； 月球； 月光",
+      "vi. 闲荡",
+      "vt. 虚度"
+    ],
+    "phonetic": "mu:n"
+  },
+  "moral": {
+    "word": "moral",
+    "meanings": [
+      "n. 道德； 品行； 寓意",
+      "a. 道德的； 品性端正的； 精神上的"
+    ],
+    "phonetic": "'mɒrәl"
+  },
+  "moronic": {
+    "word": "moronic",
+    "meanings": [
+      "a. 低能的； 迟钝的"
+    ],
+    "phonetic": "mɒ:'rɒnik"
+  },
+  "morons": {
+    "word": "morons",
+    "meanings": [
+      "n. <口>傻子( moron的复数形式 )； 痴愚者（指心理年龄在8至12岁的成年人）"
+    ],
+    "phonetic": "ˈmɔ:rˌɔnz"
+  },
+  "motorists": {
+    "word": "motorists",
+    "meanings": [
+      "n. 汽车驾驶员( motorist的复数形式 )"
+    ],
+    "phonetic": "ˈməʊtərɪsts"
+  },
+  "motors": {
+    "word": "motors",
+    "meanings": [
+      "n. 汽车公司证券；汽车；发动机（motor的复数）"
+    ],
+    "phonetic": ""
+  },
+  "mound": {
+    "word": "mound",
+    "meanings": [
+      "n. 土墩； 堤； 小山",
+      "vt. 筑堤； 用土堆防卫",
+      "vi. 积成堆"
+    ],
+    "phonetic": "maund"
+  },
+  "mount": {
+    "word": "mount",
+    "meanings": [
+      "n. 乘骑用马； 框； 衬纸",
+      "vi. 乘马； 爬上； 增长",
+      "vt. 爬上； 使上马； 装上"
+    ],
+    "phonetic": "maunt"
+  },
+  "moves": {
+    "word": "moves",
+    "meanings": [
+      "v. 移动；搬家；感动（move的第三人称单数）"
+    ],
+    "phonetic": "mu:vz"
+  },
+  "movies": {
+    "word": "movies",
+    "meanings": [
+      "n. 电影"
+    ],
+    "phonetic": "'mu:vis"
+  },
+  "mudball": {
+    "word": "mudball",
+    "meanings": [
+      "un. 泥球"
+    ],
+    "phonetic": ""
+  },
+  "muscle": {
+    "word": "muscle",
+    "meanings": [
+      "n. 肌肉； 臂力",
+      "[医] 肌"
+    ],
+    "phonetic": "'mʌsl"
+  },
+  "mv": {
+    "word": "mv",
+    "meanings": [
+      "市面价值； 平均变化； 中压",
+      "[计] 毫伏"
+    ],
+    "phonetic": ""
+  },
+  "naga": {
+    "word": "naga",
+    "meanings": [
+      "n. 那伽（象征安全和繁荣昌盛的水神）；那加人；那加语"
+    ],
+    "phonetic": ""
+  },
+  "names": {
+    "word": "names",
+    "meanings": [
+      "n. 名字；名望（name的复数形式）"
+    ],
+    "phonetic": ""
+  },
+  "navigational": {
+    "word": "navigational",
+    "meanings": [
+      "[计] 导航的",
+      "[经] 船舶的"
+    ],
+    "phonetic": ""
+  },
+  "nay": {
+    "word": "nay",
+    "meanings": [
+      "adv. 否； 不； 不仅如此",
+      "n. 拒绝； 反对； 投反对票"
+    ],
+    "phonetic": "nei"
+  },
+  "ne'er": {
+    "word": "ne'er",
+    "meanings": [
+      "adv. 决不"
+    ],
+    "phonetic": "neә"
+  },
+  "necessarily": {
+    "word": "necessarily",
+    "meanings": [
+      "adv. 必然地； 必须地； 必要地"
+    ],
+    "phonetic": "'nesisәrili"
+  },
+  "negatron": {
+    "word": "negatron",
+    "meanings": [
+      "n. 负电子",
+      "[化] 负电子"
+    ],
+    "phonetic": "'negәtrɒn"
+  },
+  "network": {
+    "word": "network",
+    "meanings": [
+      "n. 网络； 广播网； 网状物",
+      "[计] 网络"
+    ],
+    "phonetic": "'netwә:k"
+  },
+  "newfangled": {
+    "word": "newfangled",
+    "meanings": [
+      "a. 新奇的； 最新式的； 最新流行的"
+    ],
+    "phonetic": "'nju:fæŋgld"
+  },
+  "newly": {
+    "word": "newly",
+    "meanings": [
+      "adv. 重新； 最近"
+    ],
+    "phonetic": "'nju:li"
+  },
+  "nitrate": {
+    "word": "nitrate",
+    "meanings": [
+      "n. 硝酸盐",
+      "[化] 硝酸盐(或酯)"
+    ],
+    "phonetic": "'naitreit"
+  },
+  "no-place": {
+    "word": "no-place",
+    "meanings": [
+      "adv. <美><非正>任何地方都不"
+    ],
+    "phonetic": "'nəʊpl'eɪs"
+  },
+  "noblest": {
+    "word": "noblest",
+    "meanings": [
+      "a. 高贵的（noble的最高级）；华丽的"
+    ],
+    "phonetic": "'nəublist"
+  },
+  "non-functional": {
+    "word": "non-functional",
+    "meanings": [
+      "无功能的"
+    ],
+    "phonetic": "'nɒnf'ʌŋkʃənl"
+  },
+  "nore": {
+    "word": "nore",
+    "meanings": [
+      "n. 诺尔（英泰晤士河一沙岛）"
+    ],
+    "phonetic": "nәuә"
+  },
+  "nullified": {
+    "word": "nullified",
+    "meanings": [
+      "v. 使抵消( nullify的过去式和过去分词 )； 使无效"
+    ],
+    "phonetic": "ˈnʌləˌfaɪd"
+  },
+  "oaf": {
+    "word": "oaf",
+    "meanings": [
+      "n. 呆子； 畸形儿"
+    ],
+    "phonetic": "әuf"
+  },
+  "observatory": {
+    "word": "observatory",
+    "meanings": [
+      "n. 天文台； 气象台； 了望台"
+    ],
+    "phonetic": "әb'zә:vәtәri"
+  },
+  "obvious": {
+    "word": "obvious",
+    "meanings": [
+      "a. 明显的； 明白的； 显然的"
+    ],
+    "phonetic": "'ɒbviәs"
+  },
+  "occasion": {
+    "word": "occasion",
+    "meanings": [
+      "n. 场合； 时机； 机会",
+      "vt. 惹起； 引起"
+    ],
+    "phonetic": "ә'keiʒәn"
+  },
+  "occuring": {
+    "word": "occuring",
+    "meanings": [
+      "v. 发生( occur的现在分词 )； 被想起； 被发现"
+    ],
+    "phonetic": ""
+  },
+  "ocp": {
+    "word": "ocp",
+    "meanings": [
+      "abbr. Oracle认证专家（Oracle Certified Professional）；开路电位（Open Circuit Potential）；烯烃共聚物（Olefin Co-Polymer）"
+    ],
+    "phonetic": ""
+  },
+  "offers": {
+    "word": "offers",
+    "meanings": [
+      "n. 提议；出价；求婚"
+    ],
+    "phonetic": ""
+  },
+  "officially": {
+    "word": "officially",
+    "meanings": [
+      "adv. 作为公务员； 职务上； 官方地"
+    ],
+    "phonetic": "ә'fiʃәli"
+  },
+  "omega": {
+    "word": "omega",
+    "meanings": [
+      "n. 希腊字母的最后一个字； 终了； 最后",
+      "[医] ω(希腊文第二十四个字母)"
+    ],
+    "phonetic": "'әumigә"
+  },
+  "oops": {
+    "word": "oops",
+    "meanings": [
+      "interj. (表示惊讶、沮丧、谢罪等)哎哟"
+    ],
+    "phonetic": "u:ps"
+  },
+  "opener": {
+    "word": "opener",
+    "meanings": [
+      "n. 开...的人； 开局人； 开创人",
+      "[经] 申请开证人"
+    ],
+    "phonetic": "'әupәnә"
+  },
+  "opinion": {
+    "word": "opinion",
+    "meanings": [
+      "n. 意见； 评价； 主张",
+      "[经] 意见"
+    ],
+    "phonetic": "ә'pinjәn"
+  },
+  "opponents": {
+    "word": "opponents",
+    "meanings": [
+      "n. 对手（opponent的复数形式）"
+    ],
+    "phonetic": ""
+  },
+  "opportunity": {
+    "word": "opportunity",
+    "meanings": [
+      "n. 机会； 时机"
+    ],
+    "phonetic": ".ɒpә'tju:niti"
+  },
+  "oration": {
+    "word": "oration",
+    "meanings": [
+      "n. 演说； 致辞； 引语"
+    ],
+    "phonetic": "ɒ:'reiʃәn"
+  },
+  "originate": {
+    "word": "originate",
+    "meanings": [
+      "vt. 创始； 发明； 发起",
+      "vi. 发源； 发生； 起航",
+      "[计] 发自"
+    ],
+    "phonetic": "ә'ridʒineit"
+  },
+  "outdated": {
+    "word": "outdated",
+    "meanings": [
+      "a. 旧式的； 落伍的； 过时的"
+    ],
+    "phonetic": ".aut'deitid"
+  },
+  "over-heating": {
+    "word": "over-heating",
+    "meanings": [
+      "[机] 过热"
+    ],
+    "phonetic": ""
+  },
+  "overcharge": {
+    "word": "overcharge",
+    "meanings": [
+      "v. 讨价过高； 装载过多； 过度充电",
+      "n. 超载； 装药过多； 过度充电"
+    ],
+    "phonetic": ".әuvә'tʃɑ:dʒ"
+  },
+  "overhaul": {
+    "word": "overhaul",
+    "meanings": [
+      "vt. 分解检查； 翻修； 精细检查",
+      "n. 分解检查； 精细检查； 大检修"
+    ],
+    "phonetic": ".әuvә'hɒ:l"
+  },
+  "overthrown": {
+    "word": "overthrown",
+    "meanings": [
+      "overthrow的过去分词"
+    ],
+    "phonetic": ".әuvә'θrәun"
+  },
+  "ow": {
+    "word": "ow",
+    "meanings": [
+      "interj. 啊唷"
+    ],
+    "phonetic": "au"
+  },
+  "owns": {
+    "word": "owns",
+    "meanings": [
+      "n. 属于自己的东西（own的复数）"
+    ],
+    "phonetic": ""
+  },
+  "packages": {
+    "word": "packages",
+    "meanings": [
+      "n. 程序包；包装；包裹（package的复数）"
+    ],
+    "phonetic": ""
+  },
+  "packs": {
+    "word": "packs",
+    "meanings": [
+      "n. 生存集群；包裹；资料袋（pack的复数）"
+    ],
+    "phonetic": ""
+  },
+  "pains": {
+    "word": "pains",
+    "meanings": [
+      "n. 麻烦； 辛苦"
+    ],
+    "phonetic": ""
+  },
+  "palatable": {
+    "word": "palatable",
+    "meanings": [
+      "a. 美味的； 好吃的； 可口的",
+      "[医] 适口的； 味美的"
+    ],
+    "phonetic": "'pælәtәbl"
+  },
+  "panel": {
+    "word": "panel",
+    "meanings": [
+      "n. 嵌板； 仪表板； 专题讨论小组",
+      "vt. 嵌镶板"
+    ],
+    "phonetic": "'pænl"
+  },
+  "passengers": {
+    "word": "passengers",
+    "meanings": [
+      "n. 乘客( passenger的名词复数 )； 旅客； 白吃饭的人"
+    ],
+    "phonetic": "'pæsndʒɚ"
+  },
+  "patient": {
+    "word": "patient",
+    "meanings": [
+      "n. 病人； 承受者",
+      "a. 忍耐的； 容忍的； 有耐性的"
+    ],
+    "phonetic": "'peiʃәnt"
+  },
+  "pawn": {
+    "word": "pawn",
+    "meanings": [
+      "n. 典当； 抵押物； 人质",
+      "vt. 当掉； 以...担保"
+    ],
+    "phonetic": "pɒ:n"
+  },
+  "paycheck": {
+    "word": "paycheck",
+    "meanings": [
+      "n. 付薪水的支票； 薪水"
+    ],
+    "phonetic": "'pei'tʃek"
+  },
+  "peacefully": {
+    "word": "peacefully",
+    "meanings": [
+      "adv. 平静地"
+    ],
+    "phonetic": ""
+  },
+  "peasants": {
+    "word": "peasants",
+    "meanings": [
+      "n. 农民( peasant的名词复数 )； 农夫； 佃农"
+    ],
+    "phonetic": "'pesnts"
+  },
+  "photon": {
+    "word": "photon",
+    "meanings": [
+      "n. 光子； 光量子； 光度",
+      "[化] 光量子； 光子"
+    ],
+    "phonetic": "'fәutɒn"
+  },
+  "pipsqueak": {
+    "word": "pipsqueak",
+    "meanings": [
+      "n. 矮小的人； 小人物； 无足轻重的东西"
+    ],
+    "phonetic": "'pipskwi:k"
+  },
+  "pitch": {
+    "word": "pitch",
+    "meanings": [
+      "n. 程度； 坡度； 顶点",
+      "vt. 投； 掷； 向前倾跌",
+      "vi. 搭帐篷； 投掷； 向前跌"
+    ],
+    "phonetic": "pitʃ"
+  },
+  "pits": {
+    "word": "pits",
+    "meanings": [
+      "n. 凹点；凸面；维修区（pit的复数）"
+    ],
+    "phonetic": ""
+  },
+  "plaques": {
+    "word": "plaques",
+    "meanings": [
+      "n. （纪念性的）匾牌( plaque的复数形式 )； 纪念匾； <医>牙斑"
+    ],
+    "phonetic": "p'lɑ:ks"
+  },
+  "polite": {
+    "word": "polite",
+    "meanings": [
+      "a. 有礼貌的； 文雅的； 客气的"
+    ],
+    "phonetic": "pә'lait"
+  },
+  "polls": {
+    "word": "polls",
+    "meanings": [
+      "n. 投票；民意调查；投票模块（poll的复数形式）"
+    ],
+    "phonetic": ""
+  },
+  "pop": {
+    "word": "pop",
+    "meanings": [
+      "n. 砰然声； 枪击； 含气饮料",
+      "a. 流行的； 热门的； 通俗的",
+      "vt. 使发出爆裂声； 开枪打； 突然伸出"
+    ],
+    "phonetic": "pɒp"
+  },
+  "pose": {
+    "word": "pose",
+    "meanings": [
+      "n. 姿势； 姿态； 装模作样",
+      "vi. 摆姿势； 装模作样； 假装",
+      "vt. 使摆好姿势； 提出； 造成"
+    ],
+    "phonetic": "pәuz"
+  },
+  "postponing": {
+    "word": "postponing",
+    "meanings": [
+      "v. 延期； 推迟( postpone的现在分词 )"
+    ],
+    "phonetic": "'pəʊst'pəʊnɪŋ"
+  },
+  "potassium": {
+    "word": "potassium",
+    "meanings": [
+      "n. 钾",
+      "[化] 钾K"
+    ],
+    "phonetic": "pә'tæsiәm"
+  },
+  "pounding": {
+    "word": "pounding",
+    "meanings": [
+      "n. 重击；重击声"
+    ],
+    "phonetic": "'pәundiŋ"
+  },
+  "precariously": {
+    "word": "precariously",
+    "meanings": [
+      "adv. 不安全地；不牢靠地"
+    ],
+    "phonetic": ""
+  },
+  "precision": {
+    "word": "precision",
+    "meanings": [
+      "n. 精密； 精确； 精确度",
+      "a. 精密的； 精确的",
+      "[计] 精度"
+    ],
+    "phonetic": "pri'siʒәn"
+  },
+  "predicament": {
+    "word": "predicament",
+    "meanings": [
+      "n. 处境； 穷境； 困局"
+    ],
+    "phonetic": "pri'dikәmәnt"
+  },
+  "preparations": {
+    "word": "preparations",
+    "meanings": [
+      "n. 准备工作； 准备( preparation的复数形式 )； 配制剂"
+    ],
+    "phonetic": "prepə'reɪʃnz"
+  },
+  "press": {
+    "word": "press",
+    "meanings": [
+      "n. 压； 揿； 按",
+      "vt. 压； 压榨； 紧抱",
+      "vi. 压； 重压； 催促"
+    ],
+    "phonetic": "pres"
+  },
+  "pretending": {
+    "word": "pretending",
+    "meanings": [
+      "v. 假装；伪装（pretend的现在分词）"
+    ],
+    "phonetic": ""
+  },
+  "pretends": {
+    "word": "pretends",
+    "meanings": [
+      "v. 假装( pretend的第三人称单数 )； 伪装； （尤指儿童）（在游戏中）装扮"
+    ],
+    "phonetic": "priˈtendz"
+  },
+  "primeval": {
+    "word": "primeval",
+    "meanings": [
+      "a. 初期的； 原始的； 远古的"
+    ],
+    "phonetic": "prai'mi:vl"
+  },
+  "primitives": {
+    "word": "primitives",
+    "meanings": [
+      "n. 原始人（primitive的复数形式）"
+    ],
+    "phonetic": "p'rɪmɪtɪvz"
+  },
+  "private": {
+    "word": "private",
+    "meanings": [
+      "a. 私人的； 秘密的； 私立的",
+      "n. 士兵； 隐士； 阴部",
+      "[计] 私人的"
+    ],
+    "phonetic": "'praivit"
+  },
+  "projects": {
+    "word": "projects",
+    "meanings": [
+      "n. 项目；企划；工程（project的复数）"
+    ],
+    "phonetic": ""
+  },
+  "propaganda": {
+    "word": "propaganda",
+    "meanings": [
+      "n. 宣传； 宣传活动",
+      "[医] 宣传"
+    ],
+    "phonetic": ".prɒpә'gændә"
+  },
+  "protected": {
+    "word": "protected",
+    "meanings": [
+      "a. 受保护的"
+    ],
+    "phonetic": ""
+  },
+  "protecting": {
+    "word": "protecting",
+    "meanings": [
+      "v. 保护( protect的现在分词 )； 防护； 投保"
+    ],
+    "phonetic": "prəˈtektɪŋ"
+  },
+  "proton": {
+    "word": "proton",
+    "meanings": [
+      "n. 质子",
+      "[化] 质子"
+    ],
+    "phonetic": "'prәutɒn"
+  },
+  "proves": {
+    "word": "proves",
+    "meanings": [
+      "v. 证明( prove的第三人称单数 )； 检验； 试验"
+    ],
+    "phonetic": "pru:vz"
+  },
+  "public": {
+    "word": "public",
+    "meanings": [
+      "n. 公众； 民众",
+      "a. 公众的； 公共的； 公立的"
+    ],
+    "phonetic": "'pʌblik"
+  },
+  "pulsations": {
+    "word": "pulsations",
+    "meanings": [
+      "(pulsation 的复数) n. 悸动； 震动",
+      "[化] 脉动"
+    ],
+    "phonetic": ""
+  },
+  "punches": {
+    "word": "punches",
+    "meanings": [
+      "n. 猛击( punch的名词复数 )； 拳打； 冲床",
+      "v. 用拳猛击( punch的第三人称单数 )； 打孔"
+    ],
+    "phonetic": "pʌntʃiz"
+  },
+  "pursue": {
+    "word": "pursue",
+    "meanings": [
+      "vt. 追赶； 追踪； 追随",
+      "vi. 追赶； 继续"
+    ],
+    "phonetic": "pә'sju:"
+  },
+  "pute": {
+    "word": "pute",
+    "meanings": [
+      "a. 单纯的"
+    ],
+    "phonetic": "pju:t"
+  },
+  "putting": {
+    "word": "putting",
+    "meanings": [
+      "n. 投掷；（高尔夫球）打球入洞"
+    ],
+    "phonetic": "'putiŋ"
+  },
+  "pyre": {
+    "word": "pyre",
+    "meanings": [
+      "n. (火葬用)柴堆"
+    ],
+    "phonetic": "'paiә"
+  },
+  "quest": {
+    "word": "quest",
+    "meanings": [
+      "n. 探索； 寻求； 调查",
+      "v. 寻找； 找； 追寻猎物"
+    ],
+    "phonetic": "kwest"
+  },
+  "radiation": {
+    "word": "radiation",
+    "meanings": [
+      "n. 辐射",
+      "[化] 放射"
+    ],
+    "phonetic": ".reidi'eiʃәn"
+  },
+  "rages": {
+    "word": "rages",
+    "meanings": [
+      "n. 狂怒； 盛怒( rage的名词复数 )"
+    ],
+    "phonetic": "reidʒz"
+  },
+  "raided": {
+    "word": "raided",
+    "meanings": [
+      "vi. 对…进行突然袭击（raid的过去式与过去分词形式）"
+    ],
+    "phonetic": ""
+  },
+  "ramjet": {
+    "word": "ramjet",
+    "meanings": [
+      "n. 冲压式喷气发动机"
+    ],
+    "phonetic": "'ræmdʒet"
+  },
+  "rampage": {
+    "word": "rampage",
+    "meanings": [
+      "n. 乱闹； 乱冲； 暴跳",
+      "vi. 乱闹； 狂暴"
+    ],
+    "phonetic": "'ræmpeidʒ"
+  },
+  "rapido": {
+    "word": "rapido",
+    "meanings": [
+      "n. 快车"
+    ],
+    "phonetic": "'rɑ:pidәj"
+  },
+  "rash": {
+    "word": "rash",
+    "meanings": [
+      "a. 轻率的； 匆忙的； 鲁莽的",
+      "n. 皮疹"
+    ],
+    "phonetic": "ræʃ"
+  },
+  "rass": {
+    "word": "rass",
+    "meanings": [
+      "n. (Rass)人名；(德、阿拉伯)拉斯",
+      "abbr. 无线电声波探测系统（Radio Acoustic Sounding System）"
+    ],
+    "phonetic": ""
+  },
+  "raster": {
+    "word": "raster",
+    "meanings": [
+      "n. 光栅",
+      "[电] 试映图"
+    ],
+    "phonetic": "'ræstә"
+  },
+  "rate": {
+    "word": "rate",
+    "meanings": [
+      "n. 比率； 率； 速度",
+      "vt. 估价； 认为； 鉴定等级",
+      "vi. 被评价； 责骂"
+    ],
+    "phonetic": "reit"
+  },
+  "rating": {
+    "word": "rating",
+    "meanings": [
+      "n. 等级； 额定功率； 责骂",
+      "[经] 等级评定"
+    ],
+    "phonetic": "'reitiŋ"
+  },
+  "re": {
+    "word": "re",
+    "meanings": [
+      "prep. 关于",
+      "n. 不动产； 房地产",
+      "[计] 赖斯编码"
+    ],
+    "phonetic": "ri:"
+  },
+  "reality": {
+    "word": "reality",
+    "meanings": [
+      "n. 实在； 事实； 实体",
+      "[法] 现实； 实在存在的事物； 实在性"
+    ],
+    "phonetic": "ri'æliti"
+  },
+  "reasons": {
+    "word": "reasons",
+    "meanings": [
+      "n. 理由；理智；原因（reason的复数）"
+    ],
+    "phonetic": ""
+  },
+  "recorder": {
+    "word": "recorder",
+    "meanings": [
+      "n. 记录员； 录音机",
+      "n. 记录器",
+      "[计] 宏录制器； 记录器"
+    ],
+    "phonetic": "ri'kɒ:dә"
+  },
+  "recording": {
+    "word": "recording",
+    "meanings": [
+      "a. 记录的； 记录用的",
+      "n. 录音"
+    ],
+    "phonetic": "ri'kɒ:diŋ"
+  },
+  "reduction": {
+    "word": "reduction",
+    "meanings": [
+      "n. 减少； 缩影； 变化",
+      "[化] 还原"
+    ],
+    "phonetic": "ri'dʌkʃәn"
+  },
+  "reductor": {
+    "word": "reductor",
+    "meanings": [
+      "n. 减速器； 减压器； 还原器",
+      "[医] 还原剂； 复位器"
+    ],
+    "phonetic": "ri'dʌktә"
+  },
+  "refuel": {
+    "word": "refuel",
+    "meanings": [
+      "v. 补给燃料"
+    ],
+    "phonetic": "ri:'fju:әl"
+  },
+  "refusing": {
+    "word": "refusing",
+    "meanings": [
+      "v. 拒绝； 回绝( refuse的现在分词 )； 推却"
+    ],
+    "phonetic": "riˈfju:zɪŋ"
+  },
+  "registering": {
+    "word": "registering",
+    "meanings": [
+      "a. 登记的；套版"
+    ],
+    "phonetic": "'redʒistәriŋ"
+  },
+  "regretfully": {
+    "word": "regretfully",
+    "meanings": [
+      "adv. 懊悔地； 抱歉地"
+    ],
+    "phonetic": "rɪˈgretfəli"
+  },
+  "relations": {
+    "word": "relations",
+    "meanings": [
+      "n. 交往； 关系； 事务"
+    ],
+    "phonetic": ""
+  },
+  "relatives": {
+    "word": "relatives",
+    "meanings": [
+      "n. 亲属；[语法学]关系词（relative的复数）"
+    ],
+    "phonetic": ""
+  },
+  "relocate": {
+    "word": "relocate",
+    "meanings": [
+      "vt. 重新安置； 再配置； 放在新地方",
+      "[计] 再定位； 浮动"
+    ],
+    "phonetic": "ri:'lәukeit"
+  },
+  "remembered": {
+    "word": "remembered",
+    "meanings": [
+      "v. 记得； 牢记( remember的过去式和过去分词 )； 纪念"
+    ],
+    "phonetic": "riˈmembəd"
+  },
+  "reputation": {
+    "word": "reputation",
+    "meanings": [
+      "n. 名誉； 名声； 声望",
+      "[法] 名声； 名誉； 公认证据"
+    ],
+    "phonetic": ".repju'teiʃәn"
+  },
+  "reserve": {
+    "word": "reserve",
+    "meanings": [
+      "n. 储备品； 贮量； 后备军",
+      "vt. 保留； 保存； 预订"
+    ],
+    "phonetic": "ri'zә:v"
+  },
+  "resistance": {
+    "word": "resistance",
+    "meanings": [
+      "n. 抵抗力； 反抗； 耐力",
+      "[化] 抵抗； 抗性； 阻力"
+    ],
+    "phonetic": "ri'zistәns"
+  },
+  "respect": {
+    "word": "respect",
+    "meanings": [
+      "n. 尊敬； 尊重； 问候",
+      "vt. 尊敬； 注意； 遵守"
+    ],
+    "phonetic": "ri'spekt"
+  },
+  "responsibility": {
+    "word": "responsibility",
+    "meanings": [
+      "n. 责任； 职责； 负担",
+      "[化] 职责"
+    ],
+    "phonetic": "ri.spɒnsә'biliti"
+  },
+  "result": {
+    "word": "result",
+    "meanings": [
+      "n. 结果； 成绩； 答案",
+      "vi. 产生； 结果； 致使",
+      "[计] 结果"
+    ],
+    "phonetic": "ri'zʌlt"
+  },
+  "results": {
+    "word": "results",
+    "meanings": [
+      "n. 结果；成绩（result的复数）"
+    ],
+    "phonetic": ""
+  },
+  "retract": {
+    "word": "retract",
+    "meanings": [
+      "v. 缩回； 收回； 取消"
+    ],
+    "phonetic": "ri'trækt"
+  },
+  "returning": {
+    "word": "returning",
+    "meanings": [
+      "v. 归还； 返回； 回复（return的ing形式）"
+    ],
+    "phonetic": ""
+  },
+  "rewarded": {
+    "word": "rewarded",
+    "meanings": [
+      "v. 酬谢； 奖赏( reward的过去式和过去分词 )"
+    ],
+    "phonetic": "riˈwɔ:did"
+  },
+  "rig": {
+    "word": "rig",
+    "meanings": [
+      "n. 装备； 帆装",
+      "vt. 装配； 装扮； 给船装帆"
+    ],
+    "phonetic": "rig"
+  },
+  "rightful": {
+    "word": "rightful",
+    "meanings": [
+      "a. 合法的； 正直的； 恰当的",
+      "[法] 正当的； 合法的； 依法有求权的"
+    ],
+    "phonetic": "'raitful"
+  },
+  "rightly": {
+    "word": "rightly",
+    "meanings": [
+      "adv. 合适地； 正当地； 正确地"
+    ],
+    "phonetic": "'raitli"
+  },
+  "risky": {
+    "word": "risky",
+    "meanings": [
+      "a. 危险的"
+    ],
+    "phonetic": "'riski"
+  },
+  "roads": {
+    "word": "roads",
+    "meanings": [
+      "n. 开敞或半开敞锚地；道路（road的复数）"
+    ],
+    "phonetic": ""
+  },
+  "rollin": {
+    "word": "rollin",
+    "meanings": [
+      "n. 转入（返回）",
+      "n. (Rollin)人名；(英、德、西、意、葡、瑞典、芬)罗林；(法)罗兰"
+    ],
+    "phonetic": "'rɔlin"
+  },
+  "roof": {
+    "word": "roof",
+    "meanings": [
+      "n. 屋顶； 室顶",
+      "vt. 给...盖屋顶； 遮蔽"
+    ],
+    "phonetic": "ru:f"
+  },
+  "roost": {
+    "word": "roost",
+    "meanings": [
+      "n. 栖木； 休息所； 群栖的禽鸟",
+      "vi. 栖息； 安歇",
+      "vt. 使栖息"
+    ],
+    "phonetic": "ru:st"
+  },
+  "rounds": {
+    "word": "rounds",
+    "meanings": [
+      "n. 圆形物；旋转；巡视"
+    ],
+    "phonetic": ""
+  },
+  "royal": {
+    "word": "royal",
+    "meanings": [
+      "n. 王室； 皇族",
+      "a. 王室的； 皇家的； 盛大的"
+    ],
+    "phonetic": "'rɒiәl"
+  },
+  "rugs": {
+    "word": "rugs",
+    "meanings": [
+      "n. 地毯；毯子（rug的复数）"
+    ],
+    "phonetic": ""
+  },
+  "runs": {
+    "word": "runs",
+    "meanings": [
+      "n. 顺串；泻肚子；流量（run的复数形式）"
+    ],
+    "phonetic": ""
+  },
+  "runway": {
+    "word": "runway",
+    "meanings": [
+      "n. 跑道； 河床； 过道",
+      "[化] 单轨架空道； 吊车道"
+    ],
+    "phonetic": "'rʌnwei"
+  },
+  "rush": {
+    "word": "rush",
+    "meanings": [
+      "n. 匆促； 冲进； 急流",
+      "vi. 冲； 奔； 闯",
+      "vt. 使冲； 匆忙地做； 突袭"
+    ],
+    "phonetic": "rʌʃ"
+  },
+  "ry": {
+    "word": "ry",
+    "meanings": [
+      "abbr. 铁路（railway）"
+    ],
+    "phonetic": ""
+  },
+  "saith": {
+    "word": "saith",
+    "meanings": [
+      "says的古体"
+    ],
+    "phonetic": "seθ"
+  },
+  "sake": {
+    "word": "sake",
+    "meanings": [
+      "n. 目的； 缘故； 理由"
+    ],
+    "phonetic": "seik"
+  },
+  "satisfied": {
+    "word": "satisfied",
+    "meanings": [
+      "a. 感到满意的"
+    ],
+    "phonetic": "'sætisfaiәd"
+  },
+  "sc": {
+    "word": "sc",
+    "meanings": [
+      "[计] 系统控制； 存储容量； 半导体",
+      "[医] 钪(21号元素)"
+    ],
+    "phonetic": ""
+  },
+  "scores": {
+    "word": "scores",
+    "meanings": [
+      "n. 大量； 众多； 二十( score的名词复数 )"
+    ],
+    "phonetic": "skɔ:z"
+  },
+  "scrambler": {
+    "word": "scrambler",
+    "meanings": [
+      "n. 扰频器； 爬行者",
+      "[计] 密码器"
+    ],
+    "phonetic": "'skræmblә"
+  },
+  "scrap-heap": {
+    "word": "scrap-heap",
+    "meanings": [
+      "废料堆"
+    ],
+    "phonetic": "'skræphi:p"
+  },
+  "scurvy": {
+    "word": "scurvy",
+    "meanings": [
+      "a. 下流的； 卑鄙的； 无礼的",
+      "n. 坏血病"
+    ],
+    "phonetic": "'skә:vi"
+  },
+  "scuse": {
+    "word": "scuse",
+    "meanings": [
+      "[人名] 斯丘斯"
+    ],
+    "phonetic": ""
+  },
+  "sector": {
+    "word": "sector",
+    "meanings": [
+      "n. 扇形； 部门； 部分",
+      "vt. 把...分成扇形",
+      "[计] 扇面； 扇区； 段"
+    ],
+    "phonetic": "'sektә"
+  },
+  "sees": {
+    "word": "sees",
+    "meanings": [
+      "abbr. 扩展企业应用套件（Sage Extended Enterprise Suite）"
+    ],
+    "phonetic": ""
+  },
+  "seige": {
+    "word": "seige",
+    "meanings": [
+      "n. (Seige)人名；(日)清家(姓)"
+    ],
+    "phonetic": ""
+  },
+  "selfish": {
+    "word": "selfish",
+    "meanings": [
+      "a. 自私的； 利己主义的； 自我中心的"
+    ],
+    "phonetic": "'selfiʃ"
+  },
+  "sentenced": {
+    "word": "sentenced",
+    "meanings": [
+      "v. 宣判； 判决( sentence的过去式和过去分词 )"
+    ],
+    "phonetic": "ˈsentənst"
+  },
+  "sentinel": {
+    "word": "sentinel",
+    "meanings": [
+      "n. 哨兵； 标记",
+      "vt. 警戒； 守卫",
+      "[计] 标记"
+    ],
+    "phonetic": "'sentinl"
+  },
+  "series": {
+    "word": "series",
+    "meanings": [
+      "n. 串联； 序列； 连续",
+      "[计] 系列"
+    ],
+    "phonetic": "'siәri:z"
+  },
+  "sh": {
+    "word": "sh",
+    "meanings": [
+      "interj. 嘘"
+    ],
+    "phonetic": "ʃ"
+  },
+  "shag": {
+    "word": "shag",
+    "meanings": [
+      "n. 粗毛； 蓬乱一团",
+      "vt. 使蓬松； 使杂乱",
+      "vi. 蓬松"
+    ],
+    "phonetic": "ʃæg"
+  },
+  "shaggy": {
+    "word": "shaggy",
+    "meanings": [
+      "a. 毛发蓬乱的； 粗浓的； 草木丛生的"
+    ],
+    "phonetic": "'ʃægi"
+  },
+  "shakin": {
+    "word": "shakin",
+    "meanings": [
+      "n. (Shakin)人名；(俄)沙金"
+    ],
+    "phonetic": ""
+  },
+  "shalt": {
+    "word": "shalt",
+    "meanings": [
+      "vbl.shall的第二人称单数现在式"
+    ],
+    "phonetic": "ʃælt;ʃәlt;ʃilt"
+  },
+  "shawn": {
+    "word": "shawn",
+    "meanings": [
+      "n. 肖恩（男子、女子名）"
+    ],
+    "phonetic": "ʃɔ:n"
+  },
+  "shift": {
+    "word": "shift",
+    "meanings": [
+      "n. 变化； 移动； 轮班",
+      "vt. 替换； 转移； 改变",
+      "vi. 转换； 移动； 转变"
+    ],
+    "phonetic": "ʃift"
+  },
+  "shoots": {
+    "word": "shoots",
+    "meanings": [
+      "n. 嫩枝"
+    ],
+    "phonetic": ""
+  },
+  "short-lived": {
+    "word": "short-lived",
+    "meanings": [
+      "a. 短命的； 短暂的",
+      "[经] 短暂的"
+    ],
+    "phonetic": ""
+  },
+  "shorting": {
+    "word": "shorting",
+    "meanings": [
+      "[计] 强调符的表示"
+    ],
+    "phonetic": ""
+  },
+  "shoulda": {
+    "word": "shoulda",
+    "meanings": [
+      "<美俚>= should have"
+    ],
+    "phonetic": "'ʃudә"
+  },
+  "showed": {
+    "word": "showed",
+    "meanings": [
+      "show的过去式和过去分词"
+    ],
+    "phonetic": ""
+  },
+  "shown": {
+    "word": "shown",
+    "meanings": [
+      "show的过去分词"
+    ],
+    "phonetic": "ʃәun"
+  },
+  "shrink": {
+    "word": "shrink",
+    "meanings": [
+      "n. 收缩； 萎缩； 回避",
+      "vi. 收缩； 退缩； 萎缩",
+      "vt. 使收缩； 使缩小"
+    ],
+    "phonetic": "ʃriŋk"
+  },
+  "sick": {
+    "word": "sick",
+    "meanings": [
+      "n. 病人",
+      "a. 不舒服； 有病的； 恶心的",
+      "vt. 呕吐； 追击； 使(狗)去攻击"
+    ],
+    "phonetic": "sik"
+  },
+  "sides": {
+    "word": "sides",
+    "meanings": [
+      "n. 边；面数；台词表（side的复数形式）"
+    ],
+    "phonetic": "saidz"
+  },
+  "silly": {
+    "word": "silly",
+    "meanings": [
+      "a. 愚蠢的； 糊涂的"
+    ],
+    "phonetic": "'sili"
+  },
+  "silver": {
+    "word": "silver",
+    "meanings": [
+      "n. 银； 银币； 银器",
+      "a. 银的； 银制的； 银器的",
+      "vt. 镀银"
+    ],
+    "phonetic": "'silvә"
+  },
+  "simply": {
+    "word": "simply",
+    "meanings": [
+      "adv. 简单地； 只是； 简直"
+    ],
+    "phonetic": "'simpli"
+  },
+  "simulated": {
+    "word": "simulated",
+    "meanings": [
+      "a. 模仿的",
+      "[计] 模拟的"
+    ],
+    "phonetic": ""
+  },
+  "singed": {
+    "word": "singed",
+    "meanings": [
+      "v. 浅表烧焦( singe的过去式和过去分词 )； （毛发）燎； 烧焦尖端[边儿]"
+    ],
+    "phonetic": "sɪndʒd"
+  },
+  "sits": {
+    "word": "sits",
+    "meanings": [
+      "v. 坐（sit的第三人称单数形式）"
+    ],
+    "phonetic": ""
+  },
+  "sized": {
+    "word": "sized",
+    "meanings": [
+      "a. 依大小排列的； 依大小调整的； 型号的"
+    ],
+    "phonetic": "'saizd"
+  },
+  "sizzling": {
+    "word": "sizzling",
+    "meanings": [
+      "v. 发咝咝声( sizzle的现在分词 )； 表现良好； 进行顺利"
+    ],
+    "phonetic": "ˈsɪzlɪŋ"
+  },
+  "slaughtered": {
+    "word": "slaughtered",
+    "meanings": [
+      "v. 屠杀； 杀戮； 屠宰( slaughter的过去式和过去分词 )"
+    ],
+    "phonetic": "ˈslɔ:təd"
+  },
+  "slick": {
+    "word": "slick",
+    "meanings": [
+      "a. 光滑的； 熟练的； 聪明的",
+      "adv. 灵活地； 聪明地",
+      "vt. 使光滑； 使漂亮"
+    ],
+    "phonetic": "slik"
+  },
+  "sloppy": {
+    "word": "sloppy",
+    "meanings": [
+      "a. 泥泞的； 潮湿的； 粗心的"
+    ],
+    "phonetic": "'slɒpi"
+  },
+  "smashed": {
+    "word": "smashed",
+    "meanings": [
+      "a. 喝醉酒的",
+      "[法] 酒醉的"
+    ],
+    "phonetic": "smæʃt"
+  },
+  "smoke": {
+    "word": "smoke",
+    "meanings": [
+      "n. 烟； 雾气； 烟熏剂",
+      "vi. 吸烟； 冒烟； 弥漫",
+      "vt. 以烟熏； 抽烟而导致..."
+    ],
+    "phonetic": "smәuk"
+  },
+  "smokescreen": {
+    "word": "smokescreen",
+    "meanings": [
+      "n. 烟幕； 掩盖某人真实意图的东西"
+    ],
+    "phonetic": ""
+  },
+  "solomon": {
+    "word": "solomon",
+    "meanings": [
+      "n. 所罗门(古以色列国王)； 聪明人； 贤人",
+      "[计] 所罗门阵列处理机"
+    ],
+    "phonetic": "'sɒlәmәn"
+  },
+  "someday": {
+    "word": "someday",
+    "meanings": [
+      "adv. 有一天"
+    ],
+    "phonetic": "'sʌmdei"
+  },
+  "sone": {
+    "word": "sone",
+    "meanings": [
+      "[医] 味(音响单位)"
+    ],
+    "phonetic": "sәun"
+  },
+  "sorcery": {
+    "word": "sorcery",
+    "meanings": [
+      "n. 巫术； 魔术",
+      "[法] 巫术"
+    ],
+    "phonetic": "'sɒ:sәri"
+  },
+  "soul": {
+    "word": "soul",
+    "meanings": [
+      "n. 灵魂； 心灵； 精神",
+      "a. 黑人的"
+    ],
+    "phonetic": "sәul"
+  },
+  "spacecraft": {
+    "word": "spacecraft",
+    "meanings": [
+      "n. 航天飞船"
+    ],
+    "phonetic": "'speiskræft"
+  },
+  "spacecrafts": {
+    "word": "spacecrafts",
+    "meanings": [
+      "(spacecraft 的复数) n. 航天飞船"
+    ],
+    "phonetic": ""
+  },
+  "spaceship": {
+    "word": "spaceship",
+    "meanings": [
+      "n. 宇宙飞船"
+    ],
+    "phonetic": "'speisʃip"
+  },
+  "spared": {
+    "word": "spared",
+    "meanings": [
+      "v. 抽出( spare的过去式和过去分词 )； 节省； （尤指不会造成不便或损失地）供给"
+    ],
+    "phonetic": "spɛəd"
+  },
+  "spark": {
+    "word": "spark",
+    "meanings": [
+      "n. 火花； 火星； 闪光",
+      "vi. 闪光； 发火花； 求婚",
+      "vt. 发动； 鼓舞； 使有朝气"
+    ],
+    "phonetic": "spɑ:k"
+  },
+  "speck": {
+    "word": "speck",
+    "meanings": [
+      "n. 斑点； 有斑点的东西； 污点",
+      "vt. 使有斑点"
+    ],
+    "phonetic": "spek"
+  },
+  "speech": {
+    "word": "speech",
+    "meanings": [
+      "n. 演讲； 说话； 谈话",
+      "[医] 言语； 语言"
+    ],
+    "phonetic": "spi:tʃ"
+  },
+  "spoiled": {
+    "word": "spoiled",
+    "meanings": [
+      "spoil的过去式和过去分词",
+      "[经] 损坏的"
+    ],
+    "phonetic": ""
+  },
+  "spooked": {
+    "word": "spooked",
+    "meanings": [
+      "v. 吓； 吓唬( spook的过去式和过去分词 )"
+    ],
+    "phonetic": "spu:kt"
+  },
+  "staged": {
+    "word": "staged",
+    "meanings": [
+      "a. 分期的"
+    ],
+    "phonetic": "steidʒd"
+  },
+  "stale": {
+    "word": "stale",
+    "meanings": [
+      "n. 尿",
+      "a. 不新鲜的； 陈腐的； 疲惫的",
+      "vt. 使变旧； 走味"
+    ],
+    "phonetic": "steil"
+  },
+  "stall": {
+    "word": "stall",
+    "meanings": [
+      "n. 厩； 停车处； 牧师职位",
+      "vt. 关入厩； 停顿； 推托",
+      "vi. 被关在厩内； 陷于泥中； 停止"
+    ],
+    "phonetic": "stɒ:l"
+  },
+  "stars": {
+    "word": "stars",
+    "meanings": [
+      "n. 明星类； 明星（star的复数形式）"
+    ],
+    "phonetic": ""
+  },
+  "stayed": {
+    "word": "stayed",
+    "meanings": [
+      "v. 停留； 制止（stay的过去分词形式）"
+    ],
+    "phonetic": ""
+  },
+  "sticking": {
+    "word": "sticking",
+    "meanings": [
+      "a. 粘的； 有粘性的",
+      "[计] 坚持性"
+    ],
+    "phonetic": "'stikiŋ"
+  },
+  "stiff": {
+    "word": "stiff",
+    "meanings": [
+      "a. 坚硬的； 严厉的； 呆板的",
+      "n. 死尸； 醉鬼； 钞票",
+      "vt. 不肯付...小费"
+    ],
+    "phonetic": "stif"
+  },
+  "stomaches": {
+    "word": "stomaches",
+    "meanings": [
+      "n. 胃( stomach的名词复数 )； 腹部； 食欲"
+    ],
+    "phonetic": "ˈstʌməkiz"
+  },
+  "stones": {
+    "word": "stones",
+    "meanings": [
+      "n. 小石头；石子（stone的复数）"
+    ],
+    "phonetic": ""
+  },
+  "stoop": {
+    "word": "stoop",
+    "meanings": [
+      "n. 佝偻； 屈从； 弯腰",
+      "vi. 弯下； 屈从； 弯腰",
+      "vt. 使屈从； 使弯曲"
+    ],
+    "phonetic": "stu:p"
+  },
+  "stowaway": {
+    "word": "stowaway",
+    "meanings": [
+      "n. 偷渡者； 匿身处",
+      "[法] 偷乘火车； 轮船的人； 偷渡者"
+    ],
+    "phonetic": "'stәuә.wei"
+  },
+  "stowaways": {
+    "word": "stowaways",
+    "meanings": [
+      "n. 偷乘船[飞机]者( stowaway的复数形式 )"
+    ],
+    "phonetic": "s'təʊəweɪz"
+  },
+  "straight": {
+    "word": "straight",
+    "meanings": [
+      "n. 直线； 直",
+      "a. 直的； 笔直的； 正直的",
+      "adv. 直接地； 立即； 不断地"
+    ],
+    "phonetic": "streit"
+  },
+  "strap": {
+    "word": "strap",
+    "meanings": [
+      "n. 带； 皮带",
+      "vt. (用皮带)捆扎"
+    ],
+    "phonetic": "stræp"
+  },
+  "strata": {
+    "word": "strata",
+    "meanings": [
+      "pl. 层； 地层； 阶层",
+      "[医] 层"
+    ],
+    "phonetic": "'streitә"
+  },
+  "stratosphere": {
+    "word": "stratosphere",
+    "meanings": [
+      "n. 同温层； 最上层； 尖端的学科领域",
+      "[医] 同温层； 平流层"
+    ],
+    "phonetic": "'strætәsfiә"
+  },
+  "streaking": {
+    "word": "streaking",
+    "meanings": [
+      "n. 裸奔",
+      "[电] 条纹"
+    ],
+    "phonetic": "'stri:kiŋ"
+  },
+  "strokes": {
+    "word": "strokes",
+    "meanings": [
+      "n. 中风"
+    ],
+    "phonetic": ""
+  },
+  "study": {
+    "word": "study",
+    "meanings": [
+      "n. 学习； 研究； 学科",
+      "vt. 学习； 读书； 研究",
+      "vi. 学习； 思索"
+    ],
+    "phonetic": "'stʌdi"
+  },
+  "stunning": {
+    "word": "stunning",
+    "meanings": [
+      "a. 打昏迷的； 弄得人昏头昏脑的； 令人震惊的"
+    ],
+    "phonetic": "'stʌniŋ"
+  },
+  "subatomic": {
+    "word": "subatomic",
+    "meanings": [
+      "a. 逊原子的； 原子内的； 比原子更小的",
+      "[化] 亚原子的"
+    ],
+    "phonetic": "'sʌbә'tɔmik"
+  },
+  "subjugated": {
+    "word": "subjugated",
+    "meanings": [
+      "v. 征服； 降伏( subjugate的过去式和过去分词 )"
+    ],
+    "phonetic": "ˈsʌbdʒəˌgeɪtid"
+  },
+  "succeeded": {
+    "word": "succeeded",
+    "meanings": [
+      "v. 成功；继承（succeed过去分词）"
+    ],
+    "phonetic": ""
+  },
+  "suffer": {
+    "word": "suffer",
+    "meanings": [
+      "vt. 遭受； 经历； 忍受",
+      "vi. 受痛苦； 受损害"
+    ],
+    "phonetic": "'sʌfә"
+  },
+  "suits": {
+    "word": "suits",
+    "meanings": [
+      "n. 西服；套装；讼案（suit的复数）"
+    ],
+    "phonetic": ""
+  },
+  "sulphur": {
+    "word": "sulphur",
+    "meanings": [
+      "n. 硫； 硫磺",
+      "[化] 硫"
+    ],
+    "phonetic": "'sʌlfә"
+  },
+  "sultan": {
+    "word": "sultan",
+    "meanings": [
+      "n. 苏丹(某些伊斯兰国家统治者的称号)"
+    ],
+    "phonetic": "'sʌltn"
+  },
+  "superiority": {
+    "word": "superiority",
+    "meanings": [
+      "n. 优越； 高傲",
+      "[化] 优越性"
+    ],
+    "phonetic": "sju:.piәri'ɒriti"
+  },
+  "superstition": {
+    "word": "superstition",
+    "meanings": [
+      "n. 迷信",
+      "[法] 迷信"
+    ],
+    "phonetic": ".sju:pә'stiʃәn"
+  },
+  "supplied": {
+    "word": "supplied",
+    "meanings": [
+      "a. 有...提供的；备有...的"
+    ],
+    "phonetic": ""
+  },
+  "surge": {
+    "word": "surge",
+    "meanings": [
+      "n. 巨涌； 汹涌； 澎湃",
+      "vi. 汹涌； 澎湃； 颠簸",
+      "vt. 使汹涌奔腾； 急放"
+    ],
+    "phonetic": "sә:dʒ"
+  },
+  "surprising": {
+    "word": "surprising",
+    "meanings": [
+      "a. 令人惊讶的"
+    ],
+    "phonetic": "sә'praiziŋ"
+  },
+  "survives": {
+    "word": "survives",
+    "meanings": [
+      "v. 幸存； 活下来( survive的第三人称单数 )； 比…活得长"
+    ],
+    "phonetic": "səˈvaivz"
+  },
+  "survivors": {
+    "word": "survivors",
+    "meanings": [
+      "n. 幸存者； 残存者； 生还者( survivor的复数形式 )"
+    ],
+    "phonetic": "sə'vaɪvəz"
+  },
+  "swabs": {
+    "word": "swabs",
+    "meanings": [
+      "n. （医用的）拭子； 药签( swab的名词复数 )； （用拭子取下的）化验标准",
+      "v. 用拭子拭抹或擦净（某物）( swab的第三人称单数 )； （用拖把、抹布等）擦洗（某物）"
+    ],
+    "phonetic": "swɔbz"
+  },
+  "swine": {
+    "word": "swine",
+    "meanings": [
+      "n. 猪； 卑鄙的家伙"
+    ],
+    "phonetic": "swain"
+  },
+  "switched": {
+    "word": "switched",
+    "meanings": [
+      "a. 转换的"
+    ],
+    "phonetic": "switʃt"
+  },
+  "swivel": {
+    "word": "swivel",
+    "meanings": [
+      "n. 转环； 旋转轴承； 转椅座架",
+      "v. (使)旋转"
+    ],
+    "phonetic": "'swivl"
+  },
+  "t": {
+    "word": "t",
+    "meanings": [
+      "[计] 表； 终端； 测试",
+      "[医] 温度； 胸的； 胸廓的"
+    ],
+    "phonetic": "ti:"
+  },
+  "tactics": {
+    "word": "tactics",
+    "meanings": [
+      "n. 用兵学； 战术； 兵法",
+      "[经] 战术； 策略"
+    ],
+    "phonetic": "'tæktiks"
+  },
+  "tage": {
+    "word": "tage",
+    "meanings": [
+      "n. [体育]终点绒线"
+    ],
+    "phonetic": ""
+  },
+  "tangle": {
+    "word": "tangle",
+    "meanings": [
+      "n. 缠结； 纠结的一团； 困惑",
+      "vt. 使缠结； 缠住",
+      "vi. 缠结； 乱作一团"
+    ],
+    "phonetic": "'tæŋgl"
+  },
+  "tank": {
+    "word": "tank",
+    "meanings": [
+      "n. 槽； 箱； 柜",
+      "vt. 储于箱中"
+    ],
+    "phonetic": "tæŋk"
+  },
+  "tapes": {
+    "word": "tapes",
+    "meanings": [
+      "n. 录音带； 胶纸带；条带"
+    ],
+    "phonetic": ""
+  },
+  "targeted": {
+    "word": "targeted",
+    "meanings": [
+      "[医]定向的"
+    ],
+    "phonetic": "'tɑːɡɪtɪd"
+  },
+  "tarnish": {
+    "word": "tarnish",
+    "meanings": [
+      "n. 失泽； 失泽膜； 污点",
+      "vt. 使失去光泽； 玷污",
+      "vi. 失去光泽； 被玷污"
+    ],
+    "phonetic": "'tɑ:niʃ"
+  },
+  "taxi": {
+    "word": "taxi",
+    "meanings": [
+      "n. 出租车",
+      "vi. 乘出租车",
+      "vt. 用出租车送"
+    ],
+    "phonetic": "'tæksi"
+  },
+  "tc": {
+    "word": "tc",
+    "meanings": [
+      "[计] 任务控制； 终端控制； 传输控制",
+      "[医] 锝(43号元素)"
+    ],
+    "phonetic": ""
+  },
+  "te": {
+    "word": "te",
+    "meanings": [
+      "[医] 碲(52号元素)； 破伤风"
+    ],
+    "phonetic": "ti:"
+  },
+  "teh": {
+    "word": "teh",
+    "meanings": [
+      "abbr. test equipment hook-up 测试设备接线图；试验设备连接装置"
+    ],
+    "phonetic": ""
+  },
+  "tellin": {
+    "word": "tellin",
+    "meanings": [
+      "樱蛤"
+    ],
+    "phonetic": "'telin"
+  },
+  "tem": {
+    "word": "tem",
+    "meanings": [
+      "[医] 三乙烯亚胺三嗪； 替姆； 癌宁"
+    ],
+    "phonetic": ""
+  },
+  "tenderfeet": {
+    "word": "tenderfeet",
+    "meanings": [
+      "n. tenderfoot的复数形式"
+    ],
+    "phonetic": ""
+  },
+  "tere": {
+    "word": "tere",
+    "meanings": [
+      "[医] 研摩(调剂用词)"
+    ],
+    "phonetic": ""
+  },
+  "testimony": {
+    "word": "testimony",
+    "meanings": [
+      "n. 证言； 证据； 声明",
+      "[医] 证据"
+    ],
+    "phonetic": "'testimәni"
+  },
+  "tf": {
+    "word": "tf",
+    "meanings": [
+      "[化] 转移因子"
+    ],
+    "phonetic": ""
+  },
+  "th": {
+    "word": "th",
+    "meanings": [
+      "[医] 钍(90号元素)"
+    ],
+    "phonetic": ""
+  },
+  "thee": {
+    "word": "thee",
+    "meanings": [
+      "pron. 你"
+    ],
+    "phonetic": "ði:"
+  },
+  "thi": {
+    "word": "thi",
+    "meanings": [
+      "abbr. 温度-湿度指数（Temperature Humidity Index）"
+    ],
+    "phonetic": ""
+  },
+  "thick": {
+    "word": "thick",
+    "meanings": [
+      "a. 厚的； 粗壮的； 浓的",
+      "adv. 厚地； 密地； 浓浓地",
+      "n. 最浓处； 最厚处； 最密集处"
+    ],
+    "phonetic": "θik"
+  },
+  "thine": {
+    "word": "thine",
+    "meanings": [
+      "pron. 你的东西； 你的"
+    ],
+    "phonetic": "ðain"
+  },
+  "thou": {
+    "word": "thou",
+    "meanings": [
+      "pron. 汝； 你； 尔"
+    ],
+    "phonetic": "θau"
+  },
+  "thumb": {
+    "word": "thumb",
+    "meanings": [
+      "n. 拇指",
+      "vt. 以拇指拨弄； 笨拙地摆弄； 用拇指翻旧"
+    ],
+    "phonetic": "θʌm"
+  },
+  "thus": {
+    "word": "thus",
+    "meanings": [
+      "adv. 如此； 因此； 到如此程度",
+      "[医] 乳香"
+    ],
+    "phonetic": "ðʌs"
+  },
+  "thy": {
+    "word": "thy",
+    "meanings": [
+      "pron. 你的"
+    ],
+    "phonetic": "ðai"
+  },
+  "tie": {
+    "word": "tie",
+    "meanings": [
+      "n. 带子； 线； 鞋带",
+      "vt. 系； 打结； 扎",
+      "vi. 结合； 打结； 不分胜负"
+    ],
+    "phonetic": "tai"
+  },
+  "tighter": {
+    "word": "tighter",
+    "meanings": [
+      "a. 紧的( tight的比较级 )； （安排）紧凑的； 紧身的"
+    ],
+    "phonetic": "taitə"
+  },
+  "tiny": {
+    "word": "tiny",
+    "meanings": [
+      "a. 很少的； 微小的"
+    ],
+    "phonetic": "'taini"
+  },
+  "tne": {
+    "word": "tne",
+    "meanings": [
+      "[医][=tris sodium chloride EDTA buffer]三羟甲基氨基甲烷氯化钠EDTA缓冲剂"
+    ],
+    "phonetic": ",tiɛn'i"
+  },
+  "toast": {
+    "word": "toast",
+    "meanings": [
+      "n. 吐司； 烤面包； 干杯",
+      "vt. 敬酒； 烤； 使暖和",
+      "vi. 烤； 烘"
+    ],
+    "phonetic": "tәust"
+  },
+  "tongue": {
+    "word": "tongue",
+    "meanings": [
+      "n. 舌； 语言能力； 讲话方式",
+      "vt. 舔； 斥责； 发...的音",
+      "vi. 使用舌头； 吹管乐器"
+    ],
+    "phonetic": "tʌŋ"
+  },
+  "toppled": {
+    "word": "toppled",
+    "meanings": [
+      "v. 不稳而倒下( topple的过去式和过去分词 )； 将…推翻； 打倒"
+    ],
+    "phonetic": "ˈtɔpld"
+  },
+  "topside": {
+    "word": "topside",
+    "meanings": [
+      "n. 干舷部"
+    ],
+    "phonetic": "'tɒpsaid"
+  },
+  "tour": {
+    "word": "tour",
+    "meanings": [
+      "n. 旅游； 观光旅行； 任期",
+      "vi. 旅行； 周游； 巡回",
+      "vt. 周游； 观光； 游历"
+    ],
+    "phonetic": "tuә"
+  },
+  "tourist": {
+    "word": "tourist",
+    "meanings": [
+      "n. 观光客； 旅行者",
+      "a. 旅游的"
+    ],
+    "phonetic": "'tuәrist"
+  },
+  "tournament": {
+    "word": "tournament",
+    "meanings": [
+      "n. 比赛； 竞赛； 锦标赛"
+    ],
+    "phonetic": "'tә:nәmәnt"
+  },
+  "towards": {
+    "word": "towards",
+    "meanings": [
+      "prep. 向； 对于； 为了"
+    ],
+    "phonetic": "tә'wɔ:dz"
+  },
+  "towers": {
+    "word": "towers",
+    "meanings": [
+      "n. 塔；塔器；空中跳台（tower的复数）"
+    ],
+    "phonetic": ""
+  },
+  "traced": {
+    "word": "traced",
+    "meanings": [
+      "v. 描绘( trace的过去式和过去分词 )； 追溯； 发现"
+    ],
+    "phonetic": "treist"
+  },
+  "trans": {
+    "word": "trans",
+    "meanings": [
+      "[电] transimitter的简写"
+    ],
+    "phonetic": ""
+  },
+  "transit": {
+    "word": "transit",
+    "meanings": [
+      "n. 经过； 通行； 运输",
+      "vt. 运送； 使通过； 经过",
+      "vi. 通过"
+    ],
+    "phonetic": "'trænsit"
+  },
+  "translate": {
+    "word": "translate",
+    "meanings": [
+      "vt. 翻译； 解释； 转化",
+      "vi. 翻译； 被译",
+      "[计] 转换"
+    ],
+    "phonetic": "træns'leit"
+  },
+  "transmat": {
+    "word": "transmat",
+    "meanings": [
+      "反射软片"
+    ],
+    "phonetic": ""
+  },
+  "transmissions": {
+    "word": "transmissions",
+    "meanings": [
+      "n. 播送( transmission的复数形式 )； 传送； （电台或电视）信息"
+    ],
+    "phonetic": "trænzˈmiʃənz"
+  },
+  "transporter": {
+    "word": "transporter",
+    "meanings": [
+      "n. 输送人； 运输机",
+      "[化] 运输船； 运输机"
+    ],
+    "phonetic": "træns'pɒ:tә"
+  },
+  "trashed": {
+    "word": "trashed",
+    "meanings": [
+      "vt. 废弃（trash的过去式与过去分词形式）"
+    ],
+    "phonetic": ""
+  },
+  "trave": {
+    "word": "trave",
+    "meanings": [
+      "n. 天花板格；[建]横梁；木缚架"
+    ],
+    "phonetic": "treiv"
+  },
+  "travelers": {
+    "word": "travelers",
+    "meanings": [
+      "n. 旅行者；旅客（traveler的复数形式）"
+    ],
+    "phonetic": ""
+  },
+  "traveling": {
+    "word": "traveling",
+    "meanings": [
+      "a. 旅行的； 旅行用的； 移动的"
+    ],
+    "phonetic": "'trævliŋ"
+  },
+  "treads": {
+    "word": "treads",
+    "meanings": [
+      "v. 踩； 踏( tread的第三人称单数 )； 踩成"
+    ],
+    "phonetic": "tredz"
+  },
+  "treasure": {
+    "word": "treasure",
+    "meanings": [
+      "n. 宝物； 财富",
+      "vt. 珍爱； 重视； 秘藏"
+    ],
+    "phonetic": "'treʒә"
+  },
+  "trial": {
+    "word": "trial",
+    "meanings": [
+      "n. 审判； 试验； 艰苦",
+      "a. 审讯的； 试验性的"
+    ],
+    "phonetic": "'traiәl"
+  },
+  "trigger": {
+    "word": "trigger",
+    "meanings": [
+      "n. 触发器； 扳机",
+      "vt. 触发； 发射； 引起",
+      "vi. 松开扳柄"
+    ],
+    "phonetic": "'trigә"
+  },
+  "triggered": {
+    "word": "triggered",
+    "meanings": [
+      "a. 触发的；起动的；有扳机的"
+    ],
+    "phonetic": "'triɡәd"
+  },
+  "trucks": {
+    "word": "trucks",
+    "meanings": [
+      "n. 卡车（truck的复数）"
+    ],
+    "phonetic": ""
+  },
+  "trunk": {
+    "word": "trunk",
+    "meanings": [
+      "n. 树干； 干线； 躯干",
+      "vt. 把...放入旅行箱内",
+      "a. 树干的； 躯干的； 干线的"
+    ],
+    "phonetic": "trʌŋk"
+  },
+  "tryin": {
+    "word": "tryin",
+    "meanings": [
+      "vi. 设法；试着"
+    ],
+    "phonetic": ""
+  },
+  "tube": {
+    "word": "tube",
+    "meanings": [
+      "n. 管； 软管； 隧道",
+      "vt. 把...装管； 使通过管子",
+      "[计] 管子"
+    ],
+    "phonetic": "tju:b"
+  },
+  "tunes": {
+    "word": "tunes",
+    "meanings": [
+      "n. 曲调； 曲子( tune的名词复数 )",
+      "v. 调音( tune的第三人称单数 )； 调整； （给收音机、电视等）调谐"
+    ],
+    "phonetic": "tju:nz"
+  },
+  "tungsten": {
+    "word": "tungsten",
+    "meanings": [
+      "n. 钨",
+      "[化] 钨W"
+    ],
+    "phonetic": "'tʌŋstәn"
+  },
+  "twist": {
+    "word": "twist",
+    "meanings": [
+      "n. 一扭； 扭曲； 曲折",
+      "vt. 拧； 扭； 捻",
+      "vi. 转向； 弯曲； 缠绕"
+    ],
+    "phonetic": "twist"
+  },
+  "twisted": {
+    "word": "twisted",
+    "meanings": [
+      "a. 扭曲的"
+    ],
+    "phonetic": "'twistid"
+  },
+  "two-way": {
+    "word": "two-way",
+    "meanings": [
+      "a. 双行道的； 两路的； 相互的"
+    ],
+    "phonetic": "'tu:'wei"
+  },
+  "twosome": {
+    "word": "twosome",
+    "meanings": [
+      "n. 两人一组； 两个一组； 两人玩的游戏"
+    ],
+    "phonetic": "'tu:sәm"
+  },
+  "tyrants": {
+    "word": "tyrants",
+    "meanings": [
+      "n. 专制统治者( tyrant的复数形式 )； 暴君似的人； （古希腊的）僭主"
+    ],
+    "phonetic": "ˈtaɪərənts"
+  },
+  "ug": {
+    "word": "ug",
+    "meanings": [
+      "abbr. 地下（underground）"
+    ],
+    "phonetic": ""
+  },
+  "ul": {
+    "word": "ul",
+    "meanings": [
+      "abbr. （美）保险商实验所（Underwriters' Laboratories）"
+    ],
+    "phonetic": ""
+  },
+  "um": {
+    "word": "um",
+    "meanings": [
+      "int. 嗯（表示迟疑）"
+    ],
+    "phonetic": "әm"
+  },
+  "unarmed": {
+    "word": "unarmed",
+    "meanings": [
+      "a. 没有武装的； 非武装的； 徒手的"
+    ],
+    "phonetic": "'ʌn'ɑ:md"
+  },
+  "uncanny": {
+    "word": "uncanny",
+    "meanings": [
+      "a. 怪诞的； 可怕的； 离奇的"
+    ],
+    "phonetic": ".ʌn'kæni"
+  },
+  "unchanged": {
+    "word": "unchanged",
+    "meanings": [
+      "a. 无变化的",
+      "[经] 持稳的"
+    ],
+    "phonetic": ".ʌn'tʃeindʒd"
+  },
+  "undependable": {
+    "word": "undependable",
+    "meanings": [
+      "a. 不可靠的； 靠不住的； 不可信赖的"
+    ],
+    "phonetic": ",ʌndi'pendәbl"
+  },
+  "underneath": {
+    "word": "underneath",
+    "meanings": [
+      "adv. 在下面",
+      "prep. 在...的下面"
+    ],
+    "phonetic": ".ʌndә'ni:θ"
+  },
+  "understaffed": {
+    "word": "understaffed",
+    "meanings": [
+      "a. 人员不足的； 人手不足的"
+    ],
+    "phonetic": ".ʌndә'stæft"
+  },
+  "understanding": {
+    "word": "understanding",
+    "meanings": [
+      "n. 理解； 谅解",
+      "[法] 协商； 协议； 谅解"
+    ],
+    "phonetic": ".ʌndә'stændiŋ"
+  },
+  "unfeeling": {
+    "word": "unfeeling",
+    "meanings": [
+      "a. 无感觉的； 无情的； 冷酷的"
+    ],
+    "phonetic": ".ʌn'fi:liŋ"
+  },
+  "universal": {
+    "word": "universal",
+    "meanings": [
+      "a. 全世界的； 普遍的； 宇宙的",
+      "n. 一般概念"
+    ],
+    "phonetic": ".ju:ni'vә:sl"
+  },
+  "unpleasant": {
+    "word": "unpleasant",
+    "meanings": [
+      "a. 使人不愉快的； 使人厌恶的； 煞风景的"
+    ],
+    "phonetic": ".ʌn'pleznt"
+  },
+  "unscientific": {
+    "word": "unscientific",
+    "meanings": [
+      "a. 不科学的； 不符合科学原理的"
+    ],
+    "phonetic": "'ʌn.saiәn'tifik"
+  },
+  "unstoppable": {
+    "word": "unstoppable",
+    "meanings": [
+      "a. 无法停止的； 不可阻碍的"
+    ],
+    "phonetic": "ʌnˈstɒpəbl"
+  },
+  "unwashed": {
+    "word": "unwashed",
+    "meanings": [
+      "a. 未洗的； 不洁的； 平民百姓的"
+    ],
+    "phonetic": ".ʌn'wɒʃt"
+  },
+  "ura": {
+    "word": "ura",
+    "meanings": [
+      "尿嘧啶"
+    ],
+    "phonetic": ""
+  },
+  "urge": {
+    "word": "urge",
+    "meanings": [
+      "n. 冲动； 推动力； 迫切的要求",
+      "vt. 驱策； 力劝； 竭力主张",
+      "vi. 强烈要求"
+    ],
+    "phonetic": "ә:dʒ"
+  },
+  "vacation": {
+    "word": "vacation",
+    "meanings": [
+      "n. 假期； 休假",
+      "[法] 假期； 停审期； 休庭期"
+    ],
+    "phonetic": "vei'keiʃәn"
+  },
+  "van": {
+    "word": "van",
+    "meanings": [
+      "n. 货车； 篷车； 先锋",
+      "vt. 用货车搬运",
+      "[计] 增值网"
+    ],
+    "phonetic": "væn"
+  },
+  "vastly": {
+    "word": "vastly",
+    "meanings": [
+      "adv. 广大地； 许多； 巨大"
+    ],
+    "phonetic": "'vɑ:stli"
+  },
+  "veil": {
+    "word": "veil",
+    "meanings": [
+      "n. 面纱； 面罩； 借口",
+      "vt. 戴面纱； 隐藏； 遮蔽",
+      "vi. 蒙上面纱"
+    ],
+    "phonetic": "veil"
+  },
+  "vessel": {
+    "word": "vessel",
+    "meanings": [
+      "n. 船； 容器； 脉管",
+      "[医] 管； 脉管； (容)器"
+    ],
+    "phonetic": "'vesl"
+  },
+  "vibrations": {
+    "word": "vibrations",
+    "meanings": [
+      "n. 摆动( vibration的复数形式 )； 震动； 感受"
+    ],
+    "phonetic": "'vaɪbreɪʃənz"
+  },
+  "video": {
+    "word": "video",
+    "meanings": [
+      "n. 影像； 电视",
+      "a. 图像的； 电视的"
+    ],
+    "phonetic": "'vidiәu"
+  },
+  "videotape": {
+    "word": "videotape",
+    "meanings": [
+      "n. 录相磁带",
+      "vt. 把电视节目录在录像磁带上"
+    ],
+    "phonetic": ""
+  },
+  "viewed": {
+    "word": "viewed",
+    "meanings": [
+      "vt. 看（view的过去式与过去分词形式）"
+    ],
+    "phonetic": "vju:d"
+  },
+  "viewer": {
+    "word": "viewer",
+    "meanings": [
+      "n. 观察者； 看电视者； 视察员",
+      "[化] 指示器"
+    ],
+    "phonetic": "'vju:ә"
+  },
+  "viewing": {
+    "word": "viewing",
+    "meanings": [
+      "[计] 可见的"
+    ],
+    "phonetic": "'vju:iŋ"
+  },
+  "villains": {
+    "word": "villains",
+    "meanings": [
+      "n. 恶棍( villain的复数形式 )； 罪犯； （小说、戏剧等中的）反面人物"
+    ],
+    "phonetic": "ˈvilənz"
+  },
+  "violated": {
+    "word": "violated",
+    "meanings": [
+      "v. 亵渎( violate的过去式和过去分词 )； 违反； 侵犯"
+    ],
+    "phonetic": "ˈvaiəleitid"
+  },
+  "vocabulary": {
+    "word": "vocabulary",
+    "meanings": [
+      "n. 词汇(量)； 词汇表",
+      "[计] 词表"
+    ],
+    "phonetic": "vә'kæbjulәri"
+  },
+  "vocal": {
+    "word": "vocal",
+    "meanings": [
+      "a. 嗓音的； 声音的； 有声的",
+      "n. 元音； 声乐作品"
+    ],
+    "phonetic": "'vәukl"
+  },
+  "volume": {
+    "word": "volume",
+    "meanings": [
+      "n. 册； 卷； 体积",
+      "vi. 成团卷起",
+      "vt. 把...收集成卷"
+    ],
+    "phonetic": "'vɒljum"
+  },
+  "vulnerable": {
+    "word": "vulnerable",
+    "meanings": [
+      "a. 易受伤害的； 有弱点的； 易受影响的",
+      "[医] 易损的"
+    ],
+    "phonetic": "'vʌlnәrәbl"
+  },
+  "wah": {
+    "word": "wah",
+    "meanings": [
+      "abbr. 在家工作（Work at Home）；哇音效果器"
+    ],
+    "phonetic": ""
+  },
+  "walls": {
+    "word": "walls",
+    "meanings": [
+      "n. 墙壁；墙体（wall的复数）"
+    ],
+    "phonetic": ""
+  },
+  "wandered": {
+    "word": "wandered",
+    "meanings": [
+      "v. 漫游( wander的过去式和过去分词 )； 走神； 神志恍惚"
+    ],
+    "phonetic": "ˈwɔndəd"
+  },
+  "wandering": {
+    "word": "wandering",
+    "meanings": [
+      "a. 漫游的； 徘徊的； 流浪的",
+      "n. 闲逛； 流浪； 离题"
+    ],
+    "phonetic": "'wɒndәriŋ"
+  },
+  "warpath": {
+    "word": "warpath",
+    "meanings": [
+      "n. 征途； 敌对行动； 敌对情绪"
+    ],
+    "phonetic": "'wɔ:pɑ:θ"
+  },
+  "warps": {
+    "word": "warps",
+    "meanings": [
+      "n. 弯曲( warp的名词复数 )； 歪斜； 经线",
+      "v. 弄弯； 变歪( warp的第三人称单数 )； 使（行为等）不合情理"
+    ],
+    "phonetic": "wɔ:ps"
+  },
+  "wars": {
+    "word": "wars",
+    "meanings": [
+      "n. 战争（war的复数形式）"
+    ],
+    "phonetic": ""
+  },
+  "watched": {
+    "word": "watched",
+    "meanings": [
+      "vt. 注视； 注意（watch的过去式与过去分词形式）"
+    ],
+    "phonetic": ""
+  },
+  "waxed": {
+    "word": "waxed",
+    "meanings": [
+      "a. 上过蜡的；防水的"
+    ],
+    "phonetic": "'wæksid"
+  },
+  "ways": {
+    "word": "ways",
+    "meanings": [
+      "n. 方法（way的复数）；滑路"
+    ],
+    "phonetic": "weiz"
+  },
+  "week": {
+    "word": "week",
+    "meanings": [
+      "n. 星期； 周"
+    ],
+    "phonetic": "wi:k"
+  },
+  "weighing": {
+    "word": "weighing",
+    "meanings": [
+      "[化] 称量"
+    ],
+    "phonetic": "'weiiŋ"
+  },
+  "weld": {
+    "word": "weld",
+    "meanings": [
+      "n. 焊接处； 焊接",
+      "vt. 焊接； 使密接； 使结合",
+      "vi. 焊牢"
+    ],
+    "phonetic": "weld"
+  },
+  "wenches": {
+    "word": "wenches",
+    "meanings": [
+      "n. 通奸( wench的名词复数 )",
+      "v. 通奸( wench的第三人称单数 )"
+    ],
+    "phonetic": "wentʃiz"
+  },
+  "whack": {
+    "word": "whack",
+    "meanings": [
+      "vt. 猛击； 重打； 削减",
+      "vi. 重击",
+      "n. 重击； 重打"
+    ],
+    "phonetic": "hwæk"
+  },
+  "wham": {
+    "word": "wham",
+    "meanings": [
+      "n. 重打声",
+      "v. 重打"
+    ],
+    "phonetic": "hwæm"
+  },
+  "whereupon": {
+    "word": "whereupon",
+    "meanings": [
+      "conj. 因此； 于是"
+    ],
+    "phonetic": ",(h)weәrә'pɔn"
+  },
+  "wherever": {
+    "word": "wherever",
+    "meanings": [
+      "adv. 无论哪里"
+    ],
+    "phonetic": "hwєәr'evә"
+  },
+  "whom": {
+    "word": "whom",
+    "meanings": [
+      "pron. 谁"
+    ],
+    "phonetic": "hu:m"
+  },
+  "whoops": {
+    "word": "whoops",
+    "meanings": [
+      "interj. 哎哟"
+    ],
+    "phonetic": "hwu:ps"
+  },
+  "whopper": {
+    "word": "whopper",
+    "meanings": [
+      "n. 特大之物； 弥天大谎"
+    ],
+    "phonetic": "'hwɒpә"
+  },
+  "whose": {
+    "word": "whose",
+    "meanings": [
+      "pron. 谁的"
+    ],
+    "phonetic": "hu:z"
+  },
+  "whup": {
+    "word": "whup",
+    "meanings": [
+      "[美俚]大胜"
+    ],
+    "phonetic": "(h)wʌp"
+  },
+  "wielded": {
+    "word": "wielded",
+    "meanings": [
+      "v. 手持着使用（武器、工具等）( wield的过去式和过去分词 )； 具有； 运用（权力）"
+    ],
+    "phonetic": "wi:ldid"
+  },
+  "wilt": {
+    "word": "wilt",
+    "meanings": [
+      "v. (使)枯萎； (使)衰弱； (使)畏缩",
+      "n. 枯萎； 衰弱； 憔悴"
+    ],
+    "phonetic": "wilt"
+  },
+  "wires": {
+    "word": "wires",
+    "meanings": [
+      "n. 电线；线变形器（wire的复数）；小五金"
+    ],
+    "phonetic": ""
+  },
+  "withhold": {
+    "word": "withhold",
+    "meanings": [
+      "vt. 使停止； 扣留； 保留",
+      "vi. 克制； 忍住"
+    ],
+    "phonetic": "wið'hәuld"
+  },
+  "wizard": {
+    "word": "wizard",
+    "meanings": [
+      "n. 男巫； 术士； 奇才",
+      "a. 男巫的； 巫术的",
+      "[计] 向导"
+    ],
+    "phonetic": "'wizәd"
+  },
+  "woofer": {
+    "word": "woofer",
+    "meanings": [
+      "n. 低音扬声器",
+      "[电] 低音扬声器"
+    ],
+    "phonetic": "'wu:fә"
+  },
+  "woosh": {
+    "word": "woosh",
+    "meanings": [
+      "n. 飞快的移动",
+      "v. (使)飞快移动",
+      "int. (飞速行进等发出的声音)嗖； 呼； 咳"
+    ],
+    "phonetic": "wuʃ"
+  },
+  "wreckage": {
+    "word": "wreckage",
+    "meanings": [
+      "n. 残骸； 失事； 破坏",
+      "[经] (船双等的)失事遭难"
+    ],
+    "phonetic": "'rekidʒ"
+  },
+  "wt": {
+    "word": "wt",
+    "meanings": [
+      "[计] 字终端； 预查"
+    ],
+    "phonetic": ""
+  },
+  "wulf": {
+    "word": "wulf",
+    "meanings": [
+      "[人名] 伍尔夫"
+    ],
+    "phonetic": ""
+  },
+  "wwe": {
+    "word": "wwe",
+    "meanings": [
+      "abbr. 美国职业摔角（World Wrestling Entertainment）"
+    ],
+    "phonetic": ""
+  },
+  "wy": {
+    "word": "wy",
+    "meanings": [
+      "abbr. 美国怀俄明州邮递区号（Wyoming）"
+    ],
+    "phonetic": ""
+  },
+  "ye": {
+    "word": "ye",
+    "meanings": [
+      "abbr. 亚萨卡； 乒乓底板（Yasaka Extra）；酵母抽提物（Yeast Extracts）"
+    ],
+    "phonetic": "ji:"
+  },
+  "year": {
+    "word": "year",
+    "meanings": [
+      "n. 年； 年度； 年龄",
+      "[经] 年度"
+    ],
+    "phonetic": "jiә"
+  },
+  "yeow": {
+    "word": "yeow",
+    "meanings": [
+      "（突然感到疼痛时发出的声音）哎哟； 啊唷"
+    ],
+    "phonetic": ""
+  },
+  "yikes": {
+    "word": "yikes",
+    "meanings": [
+      "int. <口>[表示惊讶]呀!"
+    ],
+    "phonetic": "jaiks"
+  },
+  "youl": {
+    "word": "youl",
+    "meanings": [
+      "n. (Youl)人名；(布基)尤尔"
+    ],
+    "phonetic": ""
+  },
+  "young": {
+    "word": "young",
+    "meanings": [
+      "a. 年轻的； 无经验的； 朝气蓬勃的",
+      "n. 青年们； 幼小动物； 崽"
+    ],
+    "phonetic": "jʌŋ"
+  },
+  "z": {
+    "word": "z",
+    "meanings": [
+      "[计] 阻抗； 零； 零标志",
+      "[医] 原子序数"
+    ],
+    "phonetic": "zed; (?@) zi:"
+  },
+  "zack": {
+    "word": "zack",
+    "meanings": [
+      "n. [澳]六便士之硬币"
+    ],
+    "phonetic": "zæk"
+  },
+  "zillion": {
+    "word": "zillion",
+    "meanings": [
+      "n. 无限大的数字"
+    ],
+    "phonetic": "'ziljәn"
+  },
+  "zing": {
+    "word": "zing",
+    "meanings": [
+      "n. 尖啸声； 活力",
+      "vi. 发尖啸声",
+      "vt. 对...挑剔"
+    ],
+    "phonetic": "ziŋ"
+  },
+  "zip": {
+    "word": "zip",
+    "meanings": [
+      "n. 尖啸声； 拉链； 活力",
+      "vt. 给...以速度； 使增加活力； 拉(拉链)",
+      "vi. 有力而迅速地行动； 嘘嘘地响； 拉拉链"
+    ],
+    "phonetic": "zip"
+  },
+  "zonk": {
+    "word": "zonk",
+    "meanings": [
+      "vt.& vi. （使）筋疲力尽； （使）疲惫不堪"
+    ],
+    "phonetic": "'zəʊŋk"
+  },
+  "zoom": {
+    "word": "zoom",
+    "meanings": [
+      "n. 急速上升； 变焦摄影； 嗡嗡声",
+      "vi. 猛增； 急速上升； 摄象机移动",
+      "vt. 使摄象机移动"
+    ],
+    "phonetic": "zu:m"
+  },
+  "zooming": {
+    "word": "zooming",
+    "meanings": [
+      "n. 动能攒升",
+      "[计] 图形变比； 移高目标"
+    ],
+    "phonetic": "'zu:miŋ"
+  },
+  "zowie": {
+    "word": "zowie",
+    "meanings": [
+      "int. <美>好! 呦(表示激动；热情；赞叹等的感叹词)"
+    ],
+    "phonetic": "'zaui"
+  }
+}
