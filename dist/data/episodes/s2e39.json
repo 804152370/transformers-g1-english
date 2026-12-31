@@ -19,7 +19,7 @@
   "contentReview": {
     "status": "script-reference",
     "audioVerified": false,
-    "translation": "Machine-assisted draft with targeted corrections"
+    "translation": "Bilingual script review against page OCR; audio not checked"
   },
   "dialogue": [
     {

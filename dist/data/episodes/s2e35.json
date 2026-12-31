@@ -19,7 +19,7 @@
   "contentReview": {
     "status": "script-reference",
     "audioVerified": false,
-    "translation": "Machine-assisted draft with targeted corrections"
+    "translation": "Bilingual script review against page OCR; audio not checked"
   },
   "dialogue": [
     {
@@ -493,7 +493,7 @@
     {
       "id": "s2e35-0076",
       "speaker": "MAYOR",
-      "en": "Citizens of Central City...as your newly elected Mayor, I take great pride in officially opening this solar energy... Uh... heh-heh... Sorry wrong speech... Citizens of Central City, it gives me great honor to",
+      "en": "Citizens of Central City...as your newly elected Mayor, I take great pride in officially opening this solar energy... Uh... heh-heh... Sorry, wrong speech... Citizens of Central City, it gives me great honor to...",
       "page": 8
     },
     {

@@ -19,7 +19,7 @@
   "contentReview": {
     "status": "script-reference",
     "audioVerified": false,
-    "translation": "Machine-assisted draft with targeted corrections"
+    "translation": "Bilingual script review against page OCR; audio not checked"
   },
   "dialogue": [
     {
@@ -97,7 +97,7 @@
     {
       "id": "s2e34-0013",
       "speaker": "IRONHIDE",
-      "en": "Quit talkin' to that circuit and fix it! I can't remember a thing without",
+      "en": "Quit talkin' to that circuit and fix it! I can't remember a thing without it.",
       "page": 2
     },
     {
@@ -619,7 +619,7 @@
     {
       "id": "s2e34-0100",
       "speaker": "POWERGLIDE",
-      "en": "Then awa~a-a-y we go!",
+      "en": "Then awa-a-a-y we go!",
       "page": 9
     },
     {

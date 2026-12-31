@@ -3,7 +3,7 @@
   "number": 38,
   "season": 2,
   "title": "Desertion of the Dinobots, part 2",
-  "lines": 195,
+  "lines": 194,
   "pages": 19,
   "file": "data/episodes/s2e38.json",
   "source": "38 Desertion of the Dinobots, part 2 - Dialogue script.pdf",
@@ -19,7 +19,7 @@
   "contentReview": {
     "status": "script-reference",
     "audioVerified": false,
-    "translation": "Machine-assisted draft with targeted corrections"
+    "translation": "Bilingual script review against page OCR; audio not checked"
   },
   "dialogue": [
     {
@@ -530,12 +530,6 @@
       "id": "s2e38-0085",
       "speaker": "SWOOP",
       "en": "When us Dinobots come... us capture Decepticon! Guards come. Big fight.",
-      "page": 9
-    },
-    {
-      "id": "s2e38-0086",
-      "speaker": "SWOOP",
-      "en": "Slag!",
       "page": 9
     },
     {
