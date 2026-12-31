@@ -3,7 +3,6 @@ on:
   push:
     branches: [prepare-episodes-31-40]
     paths:
-      - .github/workflows/dialogue-ocr.yml
       - scripts/stage-season2-31-40.py
       - review/season2-31-40.json
   workflow_dispatch:
@@ -22,9 +21,7 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq poppler-utils tesseract-ocr-eng tesseract-ocr
       - name: Validate scans and recognize dialogue by page
-        run: |
-          curl -fsSL --retry 2 https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/main/eng.traineddata -o "$RUNNER_TEMP/eng.traineddata"
-          TESSDATA_PREFIX="$RUNNER_TEMP" python3 -u scripts/stage-season2-31-40.py 36 38
+        run: python3 -u scripts/stage-season2-31-40.py
         env:
           OMP_THREAD_LIMIT: '1'
       - uses: actions/upload-artifact@v7
@@ -49,11 +46,11 @@ jobs:
           path: work/scans
       - name: Keep OCR text only on the review branch
         run: |
-          mkdir -p review/alternate
+          mkdir -p review/scans
           for n in {31..40}; do
             if test -f "work/scans/$n.json"; then
-              cp "work/scans/$n.json" "review/alternate/$n.json"
-              git add -- "review/alternate/$n.json"
+              cp "work/scans/$n.json" "review/scans/$n.json"
+              git add -- "review/scans/$n.json"
             fi
           done
           git config user.name 'github-actions[bot]'
