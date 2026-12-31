@@ -1,0 +1,818 @@
+{
+  "id": "s2e31",
+  "number": 31,
+  "season": 2,
+  "title": "Dinobot Island, part 2",
+  "lines": 132,
+  "pages": 15,
+  "file": "data/episodes/s2e31.json",
+  "source": "31 Dinobot Island, part 2 - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "31 Dinobot Island, part 2 - Dialogue script.pdf",
+      "bytes": 1075164,
+      "sha256": "8bde88b49fe651ab344c95feef9fbce8be4f30211ecf4759aec28e046c486812",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections"
+  },
+  "dialogue": [
+    {
+      "id": "s2e31-0001",
+      "speaker": "MEGATRON",
+      "en": "Those dull-witted Dinobots will trouble us no further! Now nothing stands between us and the vast energies of this prehistoric island!",
+      "page": 1
+    },
+    {
+      "id": "s2e31-0002",
+      "speaker": "STARSCREAM",
+      "en": "But draining those energies might upset the chronological balance of this island. It already drifts precariously in the sea of time",
+      "page": 1
+    },
+    {
+      "id": "s2e31-0003",
+      "speaker": "MEGATRON",
+      "en": "Scientific gobblydegook, Starscream. Do as I say!",
+      "page": 1
+    },
+    {
+      "id": "s2e31-0004",
+      "speaker": "STARSCREAM",
+      "en": "Yes, \"mighty\" Megatron.",
+      "page": 1
+    },
+    {
+      "id": "s2e31-0005",
+      "speaker": "THRUST",
+      "en": "Oooh, I don't like this, Ramjet! Something is happening!",
+      "page": 1
+    },
+    {
+      "id": "s2e31-0006",
+      "speaker": "STARSCREAM",
+      "en": "Hmmm...an unexplained reaction is occuring...perhaps Megatron has finally made the one error which will make me Decepticon leader.",
+      "page": 1
+    },
+    {
+      "id": "s2e31-0007",
+      "speaker": "RATCHET",
+      "en": "There! The old control room's back to normal You'd never guess the Dinobots almost turned it to chrome crumbs!",
+      "page": 2
+    },
+    {
+      "id": "s2e31-0008",
+      "speaker": "WHEELJACK",
+      "en": "Well, they won't do that again - at least while they're training on Dinobot Island,",
+      "page": 2
+    },
+    {
+      "id": "s2e31-0009",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You've done an admirable repair job, Ratchet,",
+      "page": 2
+    },
+    {
+      "id": "s2e31-0010",
+      "speaker": "RATCHET",
+      "en": "I had a pretty good assistant, Optimus.",
+      "page": 2
+    },
+    {
+      "id": "s2e31-0011",
+      "speaker": "SPARKPLUG",
+      "en": "I still have a ton to learn about these fancy Autobot gizmos! But, I gotta keep up with Spike. Hey... where is that son of mine?",
+      "page": 2
+    },
+    {
+      "id": "s2e31-0012",
+      "speaker": "IRONHIDE",
+      "en": "He went to the library with Bumblebee for some books on dinosaurs.",
+      "page": 2
+    },
+    {
+      "id": "s2e31-0013",
+      "speaker": "HUFFER",
+      "en": "I'd have thought he'd be dinosaured out after his experience on Dinobot Island!. What's that - more bad news?",
+      "page": 2
+    },
+    {
+      "id": "s2e31-0014",
+      "speaker": "WHEELJACK",
+      "en": "Teletraan I's picking up a strange energy disturbance,",
+      "page": 2
+    },
+    {
+      "id": "s2e31-0015",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Any details, Wheeljack?",
+      "page": 3
+    },
+    {
+      "id": "s2e31-0016",
+      "speaker": "WHEELJACK",
+      "en": "It appears to be some kind of Time Warp!",
+      "page": 3
+    },
+    {
+      "id": "s2e31-0017",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Can you get a fix on it?",
+      "page": 3
+    },
+    {
+      "id": "s2e31-0018",
+      "speaker": "WHEELJACK",
+      "en": "No problem - it's in the vicinity of the city...near the library!",
+      "page": 3
+    },
+    {
+      "id": "s2e31-0019",
+      "speaker": "SPARKPLUG",
+      "en": "Hey, that's where Spike went!",
+      "page": 3
+    },
+    {
+      "id": "s2e31-0020",
+      "speaker": "RATCHET",
+      "en": "Think there's a Decepticon connection, Optimus?",
+      "page": 3
+    },
+    {
+      "id": "s2e31-0021",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Indeed. Ironhide...Sunstreaker... Sideswipe...Huffer...Hound...transform and start your engines! cut!",
+      "page": 3
+    },
+    {
+      "id": "s2e31-0022",
+      "speaker": "RATCHET",
+      "en": "Try not to worry, Sparkplug...we all want to help Spike!",
+      "page": 3
+    },
+    {
+      "id": "s2e31-0023",
+      "speaker": "BARBARIAN",
+      "en": "Ura manamabirno! Ramballalala uramala! Ya gagga nagonda! Gagga nagonda! Hai, yamaral! Ira, lura lura! Haya, luramala!",
+      "page": 3
+    },
+    {
+      "id": "s2e31-0024",
+      "speaker": "HUFFER",
+      "en": "What a great time to hit rush hour traffic!",
+      "page": 3
+    },
+    {
+      "id": "s2e31-0025",
+      "speaker": "SUNSTREAKER",
+      "en": "Hey, watch it! I just had my chassis waxed and buffed!",
+      "page": 3
+    },
+    {
+      "id": "s2e31-0026",
+      "speaker": "DRIVER",
+      "en": "Yeah?!? If that hairy elephant sits on you, they'll have to get you out with a can opener...hey, wait a second...whose driving that car?",
+      "page": 4
+    },
+    {
+      "id": "s2e31-0027",
+      "speaker": "SUNSTREAKER",
+      "en": "I am! Now what's on your mind?",
+      "page": 4
+    },
+    {
+      "id": "s2e31-0028",
+      "speaker": "DRIVER",
+      "en": "I didn't see what I thought I saw...I didn't...didn't...didn't!",
+      "page": 4
+    },
+    {
+      "id": "s2e31-0029",
+      "speaker": "IRONHIDE",
+      "en": "Now, where's Spike and Bumblebee?!",
+      "page": 4
+    },
+    {
+      "id": "s2e31-0030",
+      "speaker": "HOUND",
+      "en": "I'm getting an Autobot reading...from there!",
+      "page": 4
+    },
+    {
+      "id": "s2e31-0031",
+      "speaker": "HUFFER",
+      "en": "Under this rubble! Fast!",
+      "page": 4
+    },
+    {
+      "id": "s2e31-0032",
+      "speaker": "BUMBLEBEE",
+      "en": "\"Bout time you guys showed up!",
+      "page": 4
+    },
+    {
+      "id": "s2e31-0033",
+      "speaker": "IRONHIDE",
+      "en": "What about Spike? Is he...?",
+      "page": 4
+    },
+    {
+      "id": "s2e31-0034",
+      "speaker": "SPIKE",
+      "en": "Not a scratch, Ironhide...though I can't say the same for Bumblebee. He protected me with his body. He's a real hero!",
+      "page": 4
+    },
+    {
+      "id": "s2e31-0035",
+      "speaker": "BUMBLEBEE",
+      "en": "Aw, anybody'd have done the same",
+      "page": 4
+    },
+    {
+      "id": "s2e31-0036",
+      "speaker": "HOUND",
+      "en": "Warning, Optimus Prime! The energy disturbance is directly ahead!",
+      "page": 4
+    },
+    {
+      "id": "s2e31-0037",
+      "speaker": "IRONHIDE",
+      "en": "Let me get a better look, and...huh?!? What are they?",
+      "page": 5
+    },
+    {
+      "id": "s2e31-0038",
+      "speaker": "HOUND",
+      "en": "New Earth-like forms?",
+      "page": 5
+    },
+    {
+      "id": "s2e31-0039",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Or, old ones that entered this area through that time warp.",
+      "page": 5
+    },
+    {
+      "id": "s2e31-0040",
+      "speaker": "HOUND",
+      "en": "There's something on the other side of the warp. And it's coming through!",
+      "page": 5
+    },
+    {
+      "id": "s2e31-0041",
+      "speaker": "MEGATRON",
+      "en": "Good work, Decepticons! Continue to harvest this bounty of primeval energies there's no one to stop us now!",
+      "page": 5
+    },
+    {
+      "id": "s2e31-0042",
+      "speaker": "BARBARIAN",
+      "en": "Gunda nah? Naga gunda? Wunga ga dindy! Dindy wah!",
+      "page": 5
+    },
+    {
+      "id": "s2e31-0043",
+      "speaker": "IRONHIDE",
+      "en": "We gotta do somethin', Optimus!",
+      "page": 5
+    },
+    {
+      "id": "s2e31-0044",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Agreed...but gently! Remember, those creatures are flesh and blood -- not unfeeling machines, like the Decepticons! Forward!",
+      "page": 5
+    },
+    {
+      "id": "s2e31-0045",
+      "speaker": "SIDESWIPE",
+      "en": "Then we'll just have to pull our punches!",
+      "page": 5
+    },
+    {
+      "id": "s2e31-0046",
+      "speaker": "HUFFER",
+      "en": "I doubt his insurance covers elephant damage Don't fight me, shaggy. I'm not the biggest Autobot...but I'm one of the strongest!",
+      "page": 5
+    },
+    {
+      "id": "s2e31-0047",
+      "speaker": "IRONHIDE",
+      "en": "Hey, don't you guys know there're laws against littering?!? No?!? Well, stick around 'til you do!",
+      "page": 6
+    },
+    {
+      "id": "s2e31-0048",
+      "speaker": "SIDESWIPE",
+      "en": "I hope you packed your trunk!",
+      "page": 6
+    },
+    {
+      "id": "s2e31-0049",
+      "speaker": "BARBARIAN",
+      "en": "Bunga Dorg!",
+      "page": 6
+    },
+    {
+      "id": "s2e31-0050",
+      "speaker": "SUNSTREAKER",
+      "en": "Why, you unwashed primitives! You could have fissured my finish!",
+      "page": 6
+    },
+    {
+      "id": "s2e31-0051",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Huffer, Ironhide, Sideswipe -- we must put the animals where they'll be safe and out of the way! And [I know just the place!",
+      "page": 6
+    },
+    {
+      "id": "s2e31-0052",
+      "speaker": "IRONHIDE",
+      "en": "Awwwright, beasties...in you go!",
+      "page": 6
+    },
+    {
+      "id": "s2e31-0053",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It can't be!",
+      "page": 6
+    },
+    {
+      "id": "s2e31-0054",
+      "speaker": "HUFFER",
+      "en": "What, Optimus?",
+      "page": 6
+    },
+    {
+      "id": "s2e31-0055",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The time warp is closing! In a few moments...these barbarians and mammoths will be trapped in today's world... forever!",
+      "page": 6
+    },
+    {
+      "id": "s2e31-0056",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We must get the barbarians and mammoths through the time warp before it closes!",
+      "page": 6
+    },
+    {
+      "id": "s2e31-0057",
+      "speaker": "HOUND",
+      "en": "Maybe we can slow it down! Ready, Sunstreaker?",
+      "page": 7
+    },
+    {
+      "id": "s2e31-0058",
+      "speaker": "SUNSTREAKER",
+      "en": "I believe I can solo this, Hound!",
+      "page": 7
+    },
+    {
+      "id": "s2e31-0059",
+      "speaker": "HOUND",
+      "en": "Everybody can use a little help now and again, Sunstreaker!",
+      "page": 7
+    },
+    {
+      "id": "s2e31-0060",
+      "speaker": "IRONHIDE",
+      "en": "C'mon, you walking shag rugs...time to go back to your own time,",
+      "page": 7
+    },
+    {
+      "id": "s2e31-0061",
+      "speaker": "SIDESWIPE",
+      "en": "Keep moving!",
+      "page": 7
+    },
+    {
+      "id": "s2e31-0062",
+      "speaker": "OPTIMUS PRIME",
+      "en": "That should do the trick!",
+      "page": 7
+    },
+    {
+      "id": "s2e31-0063",
+      "speaker": "HUFFER",
+      "en": "Whew, I thought they'd never leave!",
+      "page": 7
+    },
+    {
+      "id": "s2e31-0064",
+      "speaker": "OPTIMUS PRIME",
+      "en": "There were no Decepticons around, but someone or something must have caused that time warp. Then again, it could have been a freak event.",
+      "page": 7
+    },
+    {
+      "id": "s2e31-0065",
+      "speaker": "SPIKE",
+      "en": "Say, Optimus...I know who might be able to figure out what happened...Chip, and Teletraan I,",
+      "page": 7
+    },
+    {
+      "id": "s2e31-0066",
+      "speaker": "CHIP CHASE",
+      "en": "Teletraan I should solve the mystery, Optimus Prime...with the right input",
+      "page": 7
+    },
+    {
+      "id": "s2e31-0067",
+      "speaker": "SPIKE",
+      "en": "You'll do it, Chip!",
+      "page": 7
+    },
+    {
+      "id": "s2e31-0068",
+      "speaker": "BEACHCOMBER",
+      "en": "Like, if you need geology type info, hey, just call on Yours Truly, Beachcomber. I dig projects that don't require conflict, know?",
+      "page": 8
+    },
+    {
+      "id": "s2e31-0069",
+      "speaker": "PERCEPTOR",
+      "en": "And if you need a true scientist to explain Beachcomber to you...don't hesitate to call on me, Perceptor!",
+      "page": 8
+    },
+    {
+      "id": "s2e31-0070",
+      "speaker": "CHIP CHASE",
+      "en": "Thanks, Perceptor...you too, Beachcomber. I can use lots of help",
+      "page": 8
+    },
+    {
+      "id": "s2e31-0071",
+      "speaker": "WHEELJACK",
+      "en": "Not another time warp!",
+      "page": 8
+    },
+    {
+      "id": "s2e31-0072",
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's precisely what Teletraan I is registering! Try to find the location, Chip.",
+      "page": 8
+    },
+    {
+      "id": "s2e31-0073",
+      "speaker": "CHIP CHASE",
+      "en": "Better make that locations, Optimus Prime! We just picked up two new time warps!",
+      "page": 8
+    },
+    {
+      "id": "s2e31-0074",
+      "speaker": "OPTIMUS PRIME / WHEELJACK",
+      "en": "Two time warps?",
+      "page": 8
+    },
+    {
+      "id": "s2e31-0075",
+      "speaker": "PIRATE CAPTAIN",
+      "en": "Avast, ye scurvy swabs! We be boarding your vessel to confiscate your treasure!",
+      "page": 8
+    },
+    {
+      "id": "s2e31-0076",
+      "speaker": "COWBOY LEADER",
+      "en": "Don't rightly know where this trail's a'takin' us, boys... But since we're runnin' from the law, we'll get away faster if'n we rustle these newfangled mechanical horses!",
+      "page": 8
+    },
+    {
+      "id": "s2e31-0077",
+      "speaker": "SEASPRAY",
+      "en": "According to my radar, we're almost at the time warp!",
+      "page": 9
+    },
+    {
+      "id": "s2e31-0078",
+      "speaker": "CLIFFJUMPER",
+      "en": "Who needs radar, Seaspray?! Use your optic scanners!",
+      "page": 9
+    },
+    {
+      "id": "s2e31-0079",
+      "speaker": "PIRATE CAPTAIN",
+      "en": "We be wantin' your treasure - and the wenches, too!!",
+      "page": 9
+    },
+    {
+      "id": "s2e31-0080",
+      "speaker": "CLIFFJUMPER",
+      "en": "Oh, cool off, Long John!",
+      "page": 9
+    },
+    {
+      "id": "s2e31-0081",
+      "speaker": "PIRATE CAPTAIN",
+      "en": "What sorcery be this?!?",
+      "page": 9
+    },
+    {
+      "id": "s2e31-0082",
+      "speaker": "TRACKS",
+      "en": "I'd rather stay in my stunning auto mode.. but then I couldn't do this!",
+      "page": 9
+    },
+    {
+      "id": "s2e31-0083",
+      "speaker": "PIRATE CAPTAIN",
+      "en": "Arrrrr! He's made it black as night!",
+      "page": 9
+    },
+    {
+      "id": "s2e31-0084",
+      "speaker": "SEASPRAY",
+      "en": "I know what you mean, Tracks. But different strokes for different blokes!",
+      "page": 9
+    },
+    {
+      "id": "s2e31-0085",
+      "speaker": "CLIFFJUMPER",
+      "en": "C'mon, Tracks...we've gotta push this crate back into the warp...before it closes!",
+      "page": 9
+    },
+    {
+      "id": "s2e31-0086",
+      "speaker": "COWBOY LEADER",
+      "en": "Whoa, there! C'mon, let's whup these dad-burned tenderfeet!",
+      "page": 9
+    },
+    {
+      "id": "s2e31-0087",
+      "speaker": "PROWL",
+      "en": "O-kay, let's straighten out this mess.",
+      "page": 9
+    },
+    {
+      "id": "s2e31-0088",
+      "speaker": "COWBOY LEADER",
+      "en": "Talkin' horseless carriages! What's next?!?",
+      "page": 10
+    },
+    {
+      "id": "s2e31-0089",
+      "speaker": "PROWL",
+      "en": "Disarmament...acid-pellet style!",
+      "page": 10
+    },
+    {
+      "id": "s2e31-0090",
+      "speaker": "JAZZ",
+      "en": "Next, how about Number One on the Bottom Forty.",
+      "page": 10
+    },
+    {
+      "id": "s2e31-0091",
+      "speaker": "COWBOY LEADER",
+      "en": "This trail's spooked, boys! Mount up! We're riding!",
+      "page": 10
+    },
+    {
+      "id": "s2e31-0092",
+      "speaker": "RED ALERT",
+      "en": "Not in this direction, \"boys\"! Don't you dare! Pitch in, Inferno! Or do you want me to do it all by myself?!?",
+      "page": 10
+    },
+    {
+      "id": "s2e31-0093",
+      "speaker": "INFERNO",
+      "en": "Let me put out their fire for good!",
+      "page": 10
+    },
+    {
+      "id": "s2e31-0094",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Well, Chip...have you formulated an explanation?",
+      "page": 10
+    },
+    {
+      "id": "s2e31-0095",
+      "speaker": "CHIP CHASE",
+      "en": "The time disturbances can be traced to Dinobot Island!",
+      "page": 10
+    },
+    {
+      "id": "s2e31-0096",
+      "speaker": "WHEELJACK",
+      "en": "Something is making this volcano active again!",
+      "page": 10
+    },
+    {
+      "id": "s2e31-0097",
+      "speaker": "CHIP CHASE",
+      "en": "Not surprising, Something has disrupted the energies on Dinobot Island...the same energies that kept it unchanged for millions of years. But now holes have been ripped in the \"time flow\", and if something isn't done fast, the instability could destroy the fabric of time itself! And the Earth - the entire Universe ~- will disintegrate into chaos!",
+      "page": 10
+    },
+    {
+      "id": "s2e31-0098",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The energy disruptions on Dinobot Island have activated this volcano as well! We must repair the damage to the time flow at once! Warpath, Beachcomber, Perceptor...Ironhide Smokescreen, Trailbreaker...strap on your jetpacks and follow me...to Dinobot Island!",
+      "page": 11
+    },
+    {
+      "id": "s2e31-0099",
+      "speaker": "MEGATRON",
+      "en": "More energon cubes! More, I say!",
+      "page": 11
+    },
+    {
+      "id": "s2e31-0100",
+      "speaker": "STARSCREAM",
+      "en": "No! We have violated this island with cataclysmic results! We must leave now... before the entire island explodes!",
+      "page": 11
+    },
+    {
+      "id": "s2e31-0101",
+      "speaker": "MEGATRON",
+      "en": "I don't care if the entire Earth explodes! We can always relocate!",
+      "page": 11
+    },
+    {
+      "id": "s2e31-0102",
+      "speaker": "SLAG",
+      "en": "Huuuuuh...Slag...tired!",
+      "page": 11
+    },
+    {
+      "id": "s2e31-0103",
+      "speaker": "SWOOP",
+      "en": "Good...tar off...good!",
+      "page": 12
+    },
+    {
+      "id": "s2e31-0104",
+      "speaker": "GRIMLOCK",
+      "en": "Free! Me, Grimlock, everbody...free! But Dinobot Island in danger!",
+      "page": 12
+    },
+    {
+      "id": "s2e31-0105",
+      "speaker": "SWOOP",
+      "en": "Unnnnnnh...maybe Decepticons do bad stuff to island?",
+      "page": 12
+    },
+    {
+      "id": "s2e31-0106",
+      "speaker": "SLAG",
+      "en": "Then we do more badder stuff to Decepticons! Melt them down!",
+      "page": 12
+    },
+    {
+      "id": "s2e31-0107",
+      "speaker": "GRIMLOCK",
+      "en": "Yes, yes, yes! Wreck Decepticons now!",
+      "page": 12
+    },
+    {
+      "id": "s2e31-0108",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The Decepticons are here! I knew they were at the bottom of this!",
+      "page": 12
+    },
+    {
+      "id": "s2e31-0109",
+      "speaker": "IRONHIDE",
+      "en": "Those crypto-ferric rat finks!",
+      "page": 12
+    },
+    {
+      "id": "s2e31-0110",
+      "speaker": "OPTIMUS PRIME",
+      "en": "If that stolen.energy is taken from this area this entire galaxy could crumble.",
+      "page": 12
+    },
+    {
+      "id": "s2e31-0111",
+      "speaker": "IRONHIDE",
+      "en": "Yeah? Try tellin' that to them!",
+      "page": 12
+    },
+    {
+      "id": "s2e31-0112",
+      "speaker": "MEGATRON",
+      "en": "You were a fool to come here, Optimus Prime! And fools pay a heavy price!",
+      "page": 12
+    },
+    {
+      "id": "s2e31-0113",
+      "speaker": "IRONHIDE",
+      "en": "Prime...!",
+      "page": 12
+    },
+    {
+      "id": "s2e31-0114",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'm okay...repair systems...already compensating for damage.",
+      "page": 12
+    },
+    {
+      "id": "s2e31-0115",
+      "speaker": "IRONHIDE",
+      "en": "Great! Then let's make the Decepticons Decepti-crumbs!",
+      "page": 12
+    },
+    {
+      "id": "s2e31-0116",
+      "speaker": "MEGATRON",
+      "en": "Resist! Terminate them! Reduce them to lithium litter!",
+      "page": 13
+    },
+    {
+      "id": "s2e31-0117",
+      "speaker": "STARSCREAM",
+      "en": "Attack...from the sky!",
+      "page": 13
+    },
+    {
+      "id": "s2e31-0118",
+      "speaker": "WARPATH",
+      "en": "Zowie! Wham! Bang! I'll blow 'em out of the blue, Perceptor! They don't call me \"Warpath\" 'cause I'm gentle!",
+      "page": 13
+    },
+    {
+      "id": "s2e31-0119",
+      "speaker": "STARSCREAM",
+      "en": "Boisterous clown! You won't hit anything - with your circuits nullified!",
+      "page": 13
+    },
+    {
+      "id": "s2e31-0120",
+      "speaker": "PERCEPTOR",
+      "en": "Null-ray...disrupting electron flow...",
+      "page": 13
+    },
+    {
+      "id": "s2e31-0121",
+      "speaker": "MEGATRON",
+      "en": "Soundwave...prepare to receive!",
+      "page": 13
+    },
+    {
+      "id": "s2e31-0122",
+      "speaker": "BEACHCOMBER",
+      "en": "Like, I hope we don't destroy this place before we can study it...oh, wow!",
+      "page": 13
+    },
+    {
+      "id": "s2e31-0123",
+      "speaker": "WARPATH",
+      "en": "Hang in there, Beachcomber! Here comes the cavalry! Dah dah dah dah dah dah dah dah Hey, Blitzwing! Thank you!",
+      "page": 13
+    },
+    {
+      "id": "s2e31-0124",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Stop! Lay down all weapons! The fighting increases the time disruption!",
+      "page": 13
+    },
+    {
+      "id": "s2e31-0125",
+      "speaker": "MEGATRON",
+      "en": "You heard him, Decepticons! Unarmed Autobots will fall before our firepower!",
+      "page": 14
+    },
+    {
+      "id": "s2e31-0126",
+      "speaker": "SLUDGE",
+      "en": "Unnnh, now, Grimlock? We attack Decepticons now?",
+      "page": 14
+    },
+    {
+      "id": "s2e31-0127",
+      "speaker": "GRIMLOCK",
+      "en": "Yes. But not alone! Me, Grimlock, smart! Inspire dumb dinosaurs fight, too!",
+      "page": 14
+    },
+    {
+      "id": "s2e31-0128",
+      "speaker": "SLAG",
+      "en": "They inspired, all right! Now we fight together!",
+      "page": 14
+    },
+    {
+      "id": "s2e31-0129",
+      "speaker": "MEGATRON",
+      "en": "Victory is near...I want to savor this moment, Never mind the Autobots! Repel those monsters! If only one Decepticon survives this assault, it shall be 1! No! It is impossible! I saw you perish beneath the tar pits!",
+      "page": 14
+    },
+    {
+      "id": "s2e31-0130",
+      "speaker": "GRIMLOCK",
+      "en": "You wrong...and you ugly, too!",
+      "page": 14
+    },
+    {
+      "id": "s2e31-0131",
+      "speaker": "MEGATRON",
+      "en": "Retreat, Decepticons...this battle has been lost",
+      "page": 14
+    },
+    {
+      "id": "s2e31-0132",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Now, perhaps we can restore the time flow to normal...by releasing the energies stolen from this island. The Dinobots have not only proved they can control their powers... They have demonstrated that they have great value to our cause! They will remain at Autobots Headquarters from now on! Finally, Trailbreaker's forcefield will insure that the mysterious energies of Dinobot Island will be secure 'til the end of time.",
+      "page": 14
+    }
+  ]
+}

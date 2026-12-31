@@ -1,0 +1,980 @@
+{
+  "id": "s2e39",
+  "number": 39,
+  "season": 2,
+  "title": "Blaster Blues",
+  "lines": 159,
+  "pages": 20,
+  "file": "data/episodes/s2e39.json",
+  "source": "39 Blaster Blues - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "39 Blaster Blues - Dialogue script.pdf",
+      "bytes": 954561,
+      "sha256": "6d652f1012f39d84c7ba994b3acda1607ac7a0f58b0881de71f0ed8fa960237f",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections"
+  },
+  "dialogue": [
+    {
+      "id": "s2e39-0001",
+      "speaker": "CARLY",
+      "en": "Great sounds!",
+      "page": 1
+    },
+    {
+      "id": "s2e39-0002",
+      "speaker": "BLASTER",
+      "en": "Yeah, music, the universal language!",
+      "page": 1
+    },
+    {
+      "id": "s2e39-0003",
+      "speaker": "SPIKE",
+      "en": "Awesome! Too bad the other Autobots aren't here to enjoy it!",
+      "page": 1
+    },
+    {
+      "id": "s2e39-0004",
+      "speaker": "BLASTER",
+      "en": "They don't gotta be, I'11l send 'em the beat with hi-fi heat.",
+      "page": 1
+    },
+    {
+      "id": "s2e39-0005",
+      "speaker": "COSMOS",
+      "en": "All right!",
+      "page": 1
+    },
+    {
+      "id": "s2e39-0006",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Prepare for target practice..",
+      "page": 1
+    },
+    {
+      "id": "s2e39-0007",
+      "speaker": "OMEGA SUPREME",
+      "en": "Omega Supreme... always.. prepared.",
+      "page": 1
+    },
+    {
+      "id": "s2e39-0008",
+      "speaker": "SPARKPLUG",
+      "en": "Yeow!",
+      "page": 1
+    },
+    {
+      "id": "s2e39-0009",
+      "speaker": "OPTIMUS PRIME",
+      "en": "My audio receptors! What is that noise!",
+      "page": 1
+    },
+    {
+      "id": "s2e39-0010",
+      "speaker": "HOIST",
+      "en": "Humans call it music",
+      "page": 1
+    },
+    {
+      "id": "s2e39-0011",
+      "speaker": "SPARKPLUG",
+      "en": "Not this human!",
+      "page": 2
+    },
+    {
+      "id": "s2e39-0012",
+      "speaker": "JAZZ",
+      "en": "Sounds all right to me!",
+      "page": 2
+    },
+    {
+      "id": "s2e39-0013",
+      "speaker": "HALEY",
+      "en": "The Earth is but a speck on the arm of the universe.. There must be intelligent life out there... waiting, as we are, to be contacted. My Voltronic Galaxer will scramble my words into pulsations enabling alien life to translate them to their own language. To whom it may concern... I, Professor Haley, on behalf of my fellow scientists and the planet Earth, invite you to join with us in the spirit of friendship!",
+      "page": 2
+    },
+    {
+      "id": "s2e39-0014",
+      "speaker": "MEGATRON",
+      "en": "We appreciate your hospitality, Professor",
+      "page": 2
+    },
+    {
+      "id": "s2e39-0015",
+      "speaker": "HALEY",
+      "en": "A response! Where are you? In another galaxy?",
+      "page": 2
+    },
+    {
+      "id": "s2e39-0016",
+      "speaker": "MEGATRON",
+      "en": "Much closer than that...",
+      "page": 3
+    },
+    {
+      "id": "s2e39-0017",
+      "speaker": "STARSCREAM",
+      "en": "But we'll gladly blitz you to another galaxy",
+      "page": 3
+    },
+    {
+      "id": "s2e39-0018",
+      "speaker": "MEGATRON",
+      "en": "You fool You could have destroyed the Voltronic Galaxer!",
+      "page": 3
+    },
+    {
+      "id": "s2e39-0019",
+      "speaker": "HALEY",
+      "en": "Autobots... Autobots... request assistance... helllllilp!!!",
+      "page": 3
+    },
+    {
+      "id": "s2e39-0020",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Blaster! Decrease volume... Blaster... Shut up!",
+      "page": 3
+    },
+    {
+      "id": "s2e39-0021",
+      "speaker": "HALEY",
+      "en": "Help... Decepticons attacking!",
+      "page": 3
+    },
+    {
+      "id": "s2e39-0022",
+      "speaker": "IRONHIDE",
+      "en": "Where did the call originate?",
+      "page": 3
+    },
+    {
+      "id": "s2e39-0023",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I don't know. All I can hear is that blasted Blaster.",
+      "page": 3
+    },
+    {
+      "id": "s2e39-0024",
+      "speaker": "BLASTER",
+      "en": "We're gonna shake and roll with a touch of soul.",
+      "page": 4
+    },
+    {
+      "id": "s2e39-0025",
+      "speaker": "AUTOBOTS",
+      "en": "Shut up!",
+      "page": 4
+    },
+    {
+      "id": "s2e39-0026",
+      "speaker": "BLASTER",
+      "en": "Huh?",
+      "page": 4
+    },
+    {
+      "id": "s2e39-0027",
+      "speaker": "HALEY",
+      "en": "Haley Observatory... Decepticons attacking... Hurry!",
+      "page": 4
+    },
+    {
+      "id": "s2e39-0028",
+      "speaker": "OPTIMUS PRIME",
+      "en": "THat's our cue. Autobots transform!",
+      "page": 4
+    },
+    {
+      "id": "s2e39-0029",
+      "speaker": "BLASTER",
+      "en": "Hey, guys... I was only trying to turn you on to some good tunes",
+      "page": 4
+    },
+    {
+      "id": "s2e39-0030",
+      "speaker": "HALEY",
+      "en": "Anything but this! Please, not this!",
+      "page": 4
+    },
+    {
+      "id": "s2e39-0031",
+      "speaker": "MEGATRON",
+      "en": "Get off before you lose more than your machine! Take good care of the cargo, Astrotrain! Nothing must happen to it.",
+      "page": 4
+    },
+    {
+      "id": "s2e39-0032",
+      "speaker": "HALEY",
+      "en": "You're...You're too late ~- They away with the Voltronic Galaxer!",
+      "page": 5
+    },
+    {
+      "id": "s2e39-0033",
+      "speaker": "JAZZ",
+      "en": "We were held up by a little musical diversion,",
+      "page": 5
+    },
+    {
+      "id": "s2e39-0034",
+      "speaker": "OPTIMUS PRIME",
+      "en": "What would the Decepticons want with your machine?",
+      "page": 5
+    },
+    {
+      "id": "s2e39-0035",
+      "speaker": "HALEY",
+      "en": "I don't know. They could unscramble codes or intercept radio transmission I suppose.",
+      "page": 5
+    },
+    {
+      "id": "s2e39-0036",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We'll get it back for you, Professor!",
+      "page": 5
+    },
+    {
+      "id": "s2e39-0037",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Huffer, Tracks -- report! Any sign of Deception interference?",
+      "page": 5
+    },
+    {
+      "id": "s2e39-0038",
+      "speaker": "HUFFER",
+      "en": "Negative, Prime!",
+      "page": 5
+    },
+    {
+      "id": "s2e39-0039",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Well, keep checking -- and stay in contact! Powerglide, Spike -- report!",
+      "page": 5
+    },
+    {
+      "id": "s2e39-0040",
+      "speaker": "SPIKE",
+      "en": "No sign of Decepticons or the Voltronic Galaxer...",
+      "page": 6
+    },
+    {
+      "id": "s2e39-0041",
+      "speaker": "CARLY",
+      "en": "And we've been halfway around the hemisphere!",
+      "page": 6
+    },
+    {
+      "id": "s2e39-0042",
+      "speaker": "BLASTER",
+      "en": "Hey, talk about no-place. I can't even a bottom forty station out here.",
+      "page": 6
+    },
+    {
+      "id": "s2e39-0043",
+      "speaker": "COSMOS",
+      "en": "Quit complaining.",
+      "page": 6
+    },
+    {
+      "id": "s2e39-0044",
+      "speaker": "BLASTER",
+      "en": "Bingo!",
+      "page": 6
+    },
+    {
+      "id": "s2e39-0045",
+      "speaker": "COSMOS",
+      "en": "Finally -- some action!",
+      "page": 6
+    },
+    {
+      "id": "s2e39-0046",
+      "speaker": "BLASTER",
+      "en": "I'll get it all down on tape!",
+      "page": 6
+    },
+    {
+      "id": "s2e39-0047",
+      "speaker": "COSMOS",
+      "en": "Switching off engines and coasting...",
+      "page": 6
+    },
+    {
+      "id": "s2e39-0048",
+      "speaker": "BLASTER",
+      "en": "Checking recording levels",
+      "page": 6
+    },
+    {
+      "id": "s2e39-0049",
+      "speaker": "MEGATRON",
+      "en": "This will jam the airwaves between here and Earth. Autobot spies Astrotrain -- clear the area of all foreign debris!",
+      "page": 6
+    },
+    {
+      "id": "s2e39-0050",
+      "speaker": "ASTROTRAIN",
+      "en": "You got it, Megatron!",
+      "page": 7
+    },
+    {
+      "id": "s2e39-0051",
+      "speaker": "COSMOS",
+      "en": "Uh-oh! They spotted us!",
+      "page": 7
+    },
+    {
+      "id": "s2e39-0052",
+      "speaker": "BLASTER",
+      "en": "Me and my big woofer! Let's fly!",
+      "page": 7
+    },
+    {
+      "id": "s2e39-0053",
+      "speaker": "COSMOS",
+      "en": "Can't... get the... speed! Whooooaaaahhh!! Maybe he'd like a shot of his own stuff!",
+      "page": 7
+    },
+    {
+      "id": "s2e39-0054",
+      "speaker": "BLASTER",
+      "en": "I can't find him anywhere!",
+      "page": 7
+    },
+    {
+      "id": "s2e39-0055",
+      "speaker": "COSMOS",
+      "en": "He found us!",
+      "page": 7
+    },
+    {
+      "id": "s2e39-0056",
+      "speaker": "BLASTER",
+      "en": "Can't you do anything?",
+      "page": 7
+    },
+    {
+      "id": "s2e39-0057",
+      "speaker": "COSMOS",
+      "en": "Not anymore!",
+      "page": 7
+    },
+    {
+      "id": "s2e39-0058",
+      "speaker": "MEGATRON",
+      "en": "So, Optimus Prime sent you to eavesdrop On our plans to conquer the earth, did he? Astrotrain, weld him into place! He will make an excellent trans- scrambler",
+      "page": 8
+    },
+    {
+      "id": "s2e39-0059",
+      "speaker": "MEGATRON",
+      "en": "And this otherwise useless piece of scrap will serve as a power booster There! Starscream, Thundercracker, return to Earth.",
+      "page": 8
+    },
+    {
+      "id": "s2e39-0060",
+      "speaker": "COSMOS",
+      "en": "Hey, what's goin' on?",
+      "page": 8
+    },
+    {
+      "id": "s2e39-0061",
+      "speaker": "BLASTER",
+      "en": "Is this your idea of a joke?",
+      "page": 8
+    },
+    {
+      "id": "s2e39-0062",
+      "speaker": "MEGATRON",
+      "en": "The fun has begun... but it's no joke...",
+      "page": 8
+    },
+    {
+      "id": "s2e39-0063",
+      "speaker": "AIR TRAFFIC CONTROLLERS",
+      "en": "Request landing clearance, Clearance accepted... Flight clearance... Please wait... Runway fourteen, prepare for taxi. Hey, what's happening?! We're losing our communications! Come in, 431 come in!",
+      "page": 9
+    },
+    {
+      "id": "s2e39-0064",
+      "speaker": "PILOT",
+      "en": "Request flight pattern. Come in.. Wing Airlines, clear the runway... clear the runway!",
+      "page": 9
+    },
+    {
+      "id": "s2e39-0065",
+      "speaker": "POWERGLIDE",
+      "en": "Hey, Spike -- radio in for landing clearance, will ya?!",
+      "page": 9
+    },
+    {
+      "id": "s2e39-0066",
+      "speaker": "SPIKE",
+      "en": "The radio's dead!",
+      "page": 9
+    },
+    {
+      "id": "s2e39-0067",
+      "speaker": "CARLY",
+      "en": "Looks like everyone's radio is out!",
+      "page": 9
+    },
+    {
+      "id": "s2e39-0068",
+      "speaker": "POWERGLIDE",
+      "en": "Hey, buddy -- keep to your side of the sky!",
+      "page": 9
+    },
+    {
+      "id": "s2e39-0069",
+      "speaker": "PILOT",
+      "en": "Hello... come in... hello?",
+      "page": 10
+    },
+    {
+      "id": "s2e39-0070",
+      "speaker": "POWERGLIDE",
+      "en": "Follow me, pal. I'll bring you in safely -- without a radio!",
+      "page": 10
+    },
+    {
+      "id": "s2e39-0071",
+      "speaker": "WORKER 1",
+      "en": "Must be the ten-forty out of Croton Falls.",
+      "page": 10
+    },
+    {
+      "id": "s2e39-0072",
+      "speaker": "WORKER 2",
+      "en": "I'll radio them to the auxiliary track.",
+      "page": 10
+    },
+    {
+      "id": "s2e39-0073",
+      "speaker": "WORKER 3",
+      "en": "Ten-forty, come in...",
+      "page": 10
+    },
+    {
+      "id": "s2e39-0074",
+      "speaker": "WORKER 2",
+      "en": "Hello?",
+      "page": 10
+    },
+    {
+      "id": "s2e39-0075",
+      "speaker": "WORKER 1",
+      "en": "You okay? Call the fire lookout!",
+      "page": 10
+    },
+    {
+      "id": "s2e39-0076",
+      "speaker": "INFERNO",
+      "en": "Smell any smoke?",
+      "page": 10
+    },
+    {
+      "id": "s2e39-0077",
+      "speaker": "RED ALERT",
+      "en": "No, but I will. There's always a fire... somewhere.",
+      "page": 10
+    },
+    {
+      "id": "s2e39-0078",
+      "speaker": "INFERNO",
+      "en": "And that's somewhere -- dead ahead!",
+      "page": 10
+    },
+    {
+      "id": "s2e39-0079",
+      "speaker": "RED ALERT",
+      "en": "I'll knock out the fire!",
+      "page": 11
+    },
+    {
+      "id": "s2e39-0080",
+      "speaker": "MEGATRON",
+      "en": "Testing... one, two, three... Testing... testing.",
+      "page": 11
+    },
+    {
+      "id": "s2e39-0081",
+      "speaker": "INFERNO",
+      "en": "You can spare the rest of the trees Red Alert. This fire's all but out",
+      "page": 11
+    },
+    {
+      "id": "s2e39-0082",
+      "speaker": "RED ALERT",
+      "en": "That's not what my sensors say.",
+      "page": 11
+    },
+    {
+      "id": "s2e39-0083",
+      "speaker": "INFERNO",
+      "en": "Decepticons! }",
+      "page": 11
+    },
+    {
+      "id": "s2e39-0084",
+      "speaker": "MARSHALL",
+      "en": "Give me a forecast... not a blank look! We'll, I don't need a forecast to tell me there's a snow storm! Ateention, motorists, attention.. Attention, motorists stay-- off the mountain roads.",
+      "page": 11
+    },
+    {
+      "id": "s2e39-0085",
+      "speaker": "RATCHET",
+      "en": "Teletraan's gone dead!",
+      "page": 11
+    },
+    {
+      "id": "s2e39-0086",
+      "speaker": "OPTIMUS PRIME",
+      "en": "And so has all radio transmission on Earth!",
+      "page": 11
+    },
+    {
+      "id": "s2e39-0087",
+      "speaker": "SPARKPLUG",
+      "en": "The entire planet? We're talking major catastrophe! What are we gonna do?",
+      "page": 11
+    },
+    {
+      "id": "s2e39-0088",
+      "speaker": "ALL",
+      "en": "BUT.",
+      "page": 11
+    },
+    {
+      "id": "s2e39-0089",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Transform and roll for it!",
+      "page": 11
+    },
+    {
+      "id": "s2e39-0090",
+      "speaker": "PROWL",
+      "en": "Convert to snow tires!",
+      "page": 12
+    },
+    {
+      "id": "s2e39-0091",
+      "speaker": "DRIVER",
+      "en": "Help! Help!",
+      "page": 12
+    },
+    {
+      "id": "s2e39-0092",
+      "speaker": "HOIST",
+      "en": "I got you! And just in time!",
+      "page": 12
+    },
+    {
+      "id": "s2e39-0093",
+      "speaker": "RATCHET",
+      "en": "Take it easy everyone, keep calm!",
+      "page": 12
+    },
+    {
+      "id": "s2e39-0094",
+      "speaker": "TRAILBREAKER",
+      "en": "Looks like I'm gonna have to use force on you, pal!",
+      "page": 12
+    },
+    {
+      "id": "s2e39-0095",
+      "speaker": "HOIST",
+      "en": "Stay in your cars-- We're working as fast as we can!",
+      "page": 12
+    },
+    {
+      "id": "s2e39-0096",
+      "speaker": "MEGATRON",
+      "en": "Greetings, humans... This is Megatron...",
+      "page": 12
+    },
+    {
+      "id": "s2e39-0097",
+      "speaker": "RATCHET",
+      "en": "Quick! Cover the humans! We must absorb the bombs!",
+      "page": 12
+    },
+    {
+      "id": "s2e39-0098",
+      "speaker": "MEGATRON",
+      "en": "I am th leader of the Decepticons... Ruler of the planet Earth! Don't worry, flesh creatures! Soon you will have a new leader to piece your planet back together!",
+      "page": 12
+    },
+    {
+      "id": "s2e39-0099",
+      "speaker": "COSMOS",
+      "en": "Or leave it in pieces! We've got to do something",
+      "page": 13
+    },
+    {
+      "id": "s2e39-0100",
+      "speaker": "BLASTER",
+      "en": "I'm trying!",
+      "page": 13
+    },
+    {
+      "id": "s2e39-0101",
+      "speaker": "MEGATRON",
+      "en": "Soon the Autobots will be of no use to you... I control the airwaves.",
+      "page": 13
+    },
+    {
+      "id": "s2e39-0102",
+      "speaker": "CARLY",
+      "en": "Megatron is on every frequency!",
+      "page": 13
+    },
+    {
+      "id": "s2e39-0103",
+      "speaker": "SPIKE",
+      "en": "Look out, Prime!",
+      "page": 13
+    },
+    {
+      "id": "s2e39-0104",
+      "speaker": "POWERGLIDE",
+      "en": "Optimus Prime!",
+      "page": 13
+    },
+    {
+      "id": "s2e39-0105",
+      "speaker": "SPIKE",
+      "en": "We're gonna crash!!",
+      "page": 13
+    },
+    {
+      "id": "s2e39-0106",
+      "speaker": "CARLY",
+      "en": "The emergency jet packs!",
+      "page": 14
+    },
+    {
+      "id": "s2e39-0107",
+      "speaker": "SPIKE",
+      "en": "Here, Powerglide! Use your jet pack!!",
+      "page": 14
+    },
+    {
+      "id": "s2e39-0108",
+      "speaker": "CARLY",
+      "en": "Good work, Spike!",
+      "page": 14
+    },
+    {
+      "id": "s2e39-0109",
+      "speaker": "SPIKE",
+      "en": "Thanks!",
+      "page": 14
+    },
+    {
+      "id": "s2e39-0110",
+      "speaker": "MEGATRON",
+      "en": "Earthlings, I will return your airwaves to you... for a price. Listen carefully... I want all of your energy reserves! I want your coal, your oil, your gas, electricity, of it! And only then will I return your airwaves to you",
+      "page": 14
+    },
+    {
+      "id": "s2e39-0111",
+      "speaker": "SPIKE",
+      "en": "It's Blaster!",
+      "page": 15
+    },
+    {
+      "id": "s2e39-0112",
+      "speaker": "CARLY",
+      "en": "But from where? It's coming from the moon!",
+      "page": 15
+    },
+    {
+      "id": "s2e39-0113",
+      "speaker": "SPIKE",
+      "en": "Powerglide, can you make it to the moon?",
+      "page": 15
+    },
+    {
+      "id": "s2e39-0114",
+      "speaker": "POWERGLIDE",
+      "en": "Hey, I'm a plane -- not a starship! But first things first... Hold on, big guy!",
+      "page": 15
+    },
+    {
+      "id": "s2e39-0115",
+      "speaker": "POWERGLIDE",
+      "en": "Spike, Carly! The jet pack is out of fuel!",
+      "page": 15
+    },
+    {
+      "id": "s2e39-0116",
+      "speaker": "SPIKE",
+      "en": "But we've got to get PRime to headquarters!",
+      "page": 15
+    },
+    {
+      "id": "s2e39-0117",
+      "speaker": "POWERGLIDE",
+      "en": "It's too far -- I'm changing course",
+      "page": 15
+    },
+    {
+      "id": "s2e39-0118",
+      "speaker": "RATCHET",
+      "en": "It's Blaster!",
+      "page": 15
+    },
+    {
+      "id": "s2e39-0119",
+      "speaker": "TRAILBREAKER",
+      "en": "Why that son of an eight- track",
+      "page": 15
+    },
+    {
+      "id": "s2e39-0120",
+      "speaker": "RATCHET",
+      "en": ". We gotta get these humans to safety-- fast!",
+      "page": 15
+    },
+    {
+      "id": "s2e39-0121",
+      "speaker": "SPIKE",
+      "en": "We sure could use Ratchet's expertise right now..",
+      "page": 16
+    },
+    {
+      "id": "s2e39-0122",
+      "speaker": "CARLY",
+      "en": "You bet... but maybe these emergency transistors might reactivate him for awhile.",
+      "page": 16
+    },
+    {
+      "id": "s2e39-0123",
+      "speaker": "POWERGLIDE",
+      "en": "If Blaster's on the moon, then maybe Megatron's there, too -- using him to foul up Earth's communications systems!",
+      "page": 16
+    },
+    {
+      "id": "s2e39-0124",
+      "speaker": "OMEGA SUPREME",
+      "en": "Must rescue our Autobot comrades!",
+      "page": 16
+    },
+    {
+      "id": "s2e39-0125",
+      "speaker": "POWERGLIDE",
+      "en": "Maybe you have enough energy for a trip to the moon, Omega, but what about Prime and the rest of us?",
+      "page": 16
+    },
+    {
+      "id": "s2e39-0126",
+      "speaker": "SPIKE",
+      "en": "We can't even contact Teletraan I! And without help, Prime could be finished!",
+      "page": 16
+    },
+    {
+      "id": "s2e39-0127",
+      "speaker": "OMEGA SUPREME",
+      "en": "We must go together... enter now",
+      "page": 16
+    },
+    {
+      "id": "s2e39-0128",
+      "speaker": "CARLY",
+      "en": "I've never been to the moon before!",
+      "page": 17
+    },
+    {
+      "id": "s2e39-0129",
+      "speaker": "SPIKE",
+      "en": "First time for everything, Carly!",
+      "page": 17
+    },
+    {
+      "id": "s2e39-0130",
+      "speaker": "POWERGLIDE",
+      "en": "Bang, zoom -- to the moon",
+      "page": 17
+    },
+    {
+      "id": "s2e39-0131",
+      "speaker": "MEGATRON",
+      "en": "And if my demands are not met, Earthlings.",
+      "page": 17
+    },
+    {
+      "id": "s2e39-0132",
+      "speaker": "MEGATRON",
+      "en": "What was that? Don't play with me, fool!",
+      "page": 17
+    },
+    {
+      "id": "s2e39-0133",
+      "speaker": "MEGATRON",
+      "en": "Equalize this! Autobots! Stop them!",
+      "page": 17
+    },
+    {
+      "id": "s2e39-0134",
+      "speaker": "OMEGA SUPREME",
+      "en": "Omega Supreme preparing for battle... passengers: disembark Release Autobots: Megatron!",
+      "page": 18
+    },
+    {
+      "id": "s2e39-0135",
+      "speaker": "MEGATRON",
+      "en": "Never!",
+      "page": 18
+    },
+    {
+      "id": "s2e39-0136",
+      "speaker": "OMEGA SUPREME",
+      "en": "Release them!",
+      "page": 18
+    },
+    {
+      "id": "s2e39-0137",
+      "speaker": "SPIKE / CARLY",
+      "en": "Go, Omega! Give it to him!!",
+      "page": 18
+    },
+    {
+      "id": "s2e39-0138",
+      "speaker": "ASTROTRAIN",
+      "en": "Looks like the big boy needs a little training!",
+      "page": 18
+    },
+    {
+      "id": "s2e39-0139",
+      "speaker": "OMEGA SUPREME",
+      "en": "Who challenges Omega Supreme?",
+      "page": 18
+    },
+    {
+      "id": "s2e39-0140",
+      "speaker": "THREE",
+      "en": "Yaaayyyy",
+      "page": 18
+    },
+    {
+      "id": "s2e39-0141",
+      "speaker": "MEGATRON",
+      "en": "Parting is such sweet sorrow.",
+      "page": 18
+    },
+    {
+      "id": "s2e39-0142",
+      "speaker": "SPIKE",
+      "en": "Megatron! No!",
+      "page": 18
+    },
+    {
+      "id": "s2e39-0143",
+      "speaker": "SPIKE / CARLY",
+      "en": "Optimus Prime! You're alive!",
+      "page": 19
+    },
+    {
+      "id": "s2e39-0144",
+      "speaker": "MEGATRON",
+      "en": "But not for long!",
+      "page": 19
+    },
+    {
+      "id": "s2e39-0145",
+      "speaker": "BLASTER",
+      "en": "Now to inject some feedback...",
+      "page": 19
+    },
+    {
+      "id": "s2e39-0146",
+      "speaker": "COSMOS",
+      "en": "How 'bout a little power boost, Blaster?!",
+      "page": 19
+    },
+    {
+      "id": "s2e39-0147",
+      "speaker": "BLASTER",
+      "en": "Hey, that oughta clear the airwaves!",
+      "page": 19
+    },
+    {
+      "id": "s2e39-0148",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I may be low on energy... but Istill have enough to conquer you!",
+      "page": 19
+    },
+    {
+      "id": "s2e39-0149",
+      "speaker": "MEGATRON",
+      "en": "Oooooof!",
+      "page": 19
+    },
+    {
+      "id": "s2e39-0150",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Don't move, Megatron!",
+      "page": 19
+    },
+    {
+      "id": "s2e39-0151",
+      "speaker": "ASTROTRAIN",
+      "en": "Face it, Omega -~ you're too outdated to catch me! Yaaaaaa...!",
+      "page": 19
+    },
+    {
+      "id": "s2e39-0152",
+      "speaker": "MEGATRON",
+      "en": "very well, Prime! You have won... for now!",
+      "page": 19
+    },
+    {
+      "id": "s2e39-0153",
+      "speaker": "POWERGLIDE",
+      "en": "Hurry! WE gotta save Blaster and Cosmos!",
+      "page": 20
+    },
+    {
+      "id": "s2e39-0154",
+      "speaker": "BLASTER",
+      "en": "Say, Prime, whadda ya say we turn this place into radio moon, with a loony lunar lineup of hip hits",
+      "page": 20
+    },
+    {
+      "id": "s2e39-0155",
+      "speaker": "COSMOS",
+      "en": "Yeah! Give me some company out here!",
+      "page": 20
+    },
+    {
+      "id": "s2e39-0156",
+      "speaker": "BLASTER",
+      "en": "Hey how 'bout it Prime. I did save the day.",
+      "page": 20
+    },
+    {
+      "id": "s2e39-0157",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Yes, Blaster. But remember, your volume ~- like any capability -- is also a responsibility... You must decide when is the right time -- and the wrong time -- to use it.",
+      "page": 20
+    },
+    {
+      "id": "s2e39-0158",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Blaster!",
+      "page": 20
+    },
+    {
+      "id": "s2e39-0159",
+      "speaker": "BLASTER",
+      "en": "Hey, Prime, dig the decibels!",
+      "page": 20
+    }
+  ]
+}

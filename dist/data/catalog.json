@@ -254,6 +254,96 @@
       "lines": 141,
       "pages": 20,
       "file": "data/episodes/s2e30.json"
+    },
+    {
+      "id": "s2e31",
+      "number": 31,
+      "season": 2,
+      "title": "Dinobot Island, part 2",
+      "lines": 132,
+      "pages": 15,
+      "file": "data/episodes/s2e31.json"
+    },
+    {
+      "id": "s2e32",
+      "number": 32,
+      "season": 2,
+      "title": "The Master Builders",
+      "lines": 166,
+      "pages": 17,
+      "file": "data/episodes/s2e32.json"
+    },
+    {
+      "id": "s2e33",
+      "number": 33,
+      "season": 2,
+      "title": "Auto Berserk",
+      "lines": 212,
+      "pages": 24,
+      "file": "data/episodes/s2e33.json"
+    },
+    {
+      "id": "s2e34",
+      "number": 34,
+      "season": 2,
+      "title": "Microbots",
+      "lines": 179,
+      "pages": 15,
+      "file": "data/episodes/s2e34.json"
+    },
+    {
+      "id": "s2e35",
+      "number": 35,
+      "season": 2,
+      "title": "Megatron's Master Plan, part 1",
+      "lines": 173,
+      "pages": 16,
+      "file": "data/episodes/s2e35.json"
+    },
+    {
+      "id": "s2e36",
+      "number": 36,
+      "season": 2,
+      "title": "Megatron's Master Plan, part 2",
+      "lines": 163,
+      "pages": 18,
+      "file": "data/episodes/s2e36.json"
+    },
+    {
+      "id": "s2e37",
+      "number": 37,
+      "season": 2,
+      "title": "Desertion of the Dinobots, part 1",
+      "lines": 204,
+      "pages": 27,
+      "file": "data/episodes/s2e37.json"
+    },
+    {
+      "id": "s2e38",
+      "number": 38,
+      "season": 2,
+      "title": "Desertion of the Dinobots, part 2",
+      "lines": 195,
+      "pages": 19,
+      "file": "data/episodes/s2e38.json"
+    },
+    {
+      "id": "s2e39",
+      "number": 39,
+      "season": 2,
+      "title": "Blaster Blues",
+      "lines": 159,
+      "pages": 20,
+      "file": "data/episodes/s2e39.json"
+    },
+    {
+      "id": "s2e40",
+      "number": 40,
+      "season": 2,
+      "title": "A Decepticon Raider in King Arthur's Court",
+      "lines": 238,
+      "pages": 37,
+      "file": "data/episodes/s2e40.json"
     }
   ]
 }

@@ -1,0 +1,1250 @@
+{
+  "id": "s2e37",
+  "number": 37,
+  "season": 2,
+  "title": "Desertion of the Dinobots, part 1",
+  "lines": 204,
+  "pages": 27,
+  "file": "data/episodes/s2e37.json",
+  "source": "37 Desertion of the Dinobots, part 1 - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "37 Desertion of the Dinobots, part 1 - Dialogue script.pdf",
+      "bytes": 1198068,
+      "sha256": "59685ab0b63be7d691cfd3da4fff4777c175ce2e902d2f71b50dc5d38d8cb348",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections"
+  },
+  "dialogue": [
+    {
+      "id": "s2e37-0001",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Very impressive, Professor Greene",
+      "page": 1
+    },
+    {
+      "id": "s2e37-0002",
+      "speaker": "GREENE",
+      "en": "The Autobots have saved this planet from the Decepticons many times Now we might be able to return the favor.",
+      "page": 1
+    },
+    {
+      "id": "s2e37-0003",
+      "speaker": "BLASTER",
+      "en": "Going some place rat cat?!",
+      "page": 1
+    },
+    {
+      "id": "s2e37-0004",
+      "speaker": "SOUNDWAVE",
+      "en": "Ultra plane completed...",
+      "page": 1
+    },
+    {
+      "id": "s2e37-0005",
+      "speaker": "STARSCREAM",
+      "en": "I'll blast it to dust.",
+      "page": 1
+    },
+    {
+      "id": "s2e37-0006",
+      "speaker": "MEGATRON",
+      "en": "No! We must be more discrete... Use this.",
+      "page": 1
+    },
+    {
+      "id": "s2e37-0007",
+      "speaker": "STARSCREAM",
+      "en": "Since when has discression mattered to us? Perhaps you're getting weak, Megatron.",
+      "page": 1
+    },
+    {
+      "id": "s2e37-0008",
+      "speaker": "IRONHIDE",
+      "en": "Hey, what's going on back there?",
+      "page": 2
+    },
+    {
+      "id": "s2e37-0009",
+      "speaker": "BLASTER",
+      "en": "Just rockin' and rollin' with savage Ravage.",
+      "page": 2
+    },
+    {
+      "id": "s2e37-0010",
+      "speaker": "IRONHIDE",
+      "en": "Decepticons? We'd better notify Prime!",
+      "page": 2
+    },
+    {
+      "id": "s2e37-0011",
+      "speaker": "OPTIMUS PRIME",
+      "en": "One more pass and I'll land the plane!",
+      "page": 2
+    },
+    {
+      "id": "s2e37-0012",
+      "speaker": "IRONHIDE",
+      "en": "Hey, Optimus...",
+      "page": 2
+    },
+    {
+      "id": "s2e37-0013",
+      "speaker": "GREENE",
+      "en": "What happened?",
+      "page": 2
+    },
+    {
+      "id": "s2e37-0014",
+      "speaker": "BLASTER",
+      "en": "The Decepticons are on to us. I just went three rounds with Ravage!",
+      "page": 2
+    },
+    {
+      "id": "s2e37-0015",
+      "speaker": "IRONHIDE",
+      "en": "And Soundwave was here, too!",
+      "page": 2
+    },
+    {
+      "id": "s2e37-0016",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hmmm... Let's inspect the wreckage. Autobots...transform and roll out!",
+      "page": 2
+    },
+    {
+      "id": "s2e37-0017",
+      "speaker": "MEGATRON",
+      "en": "Now... while they're distracted... Surrender the fighter blueprints, and we will not harm you.",
+      "page": 2
+    },
+    {
+      "id": "s2e37-0018",
+      "speaker": "MEGATRON",
+      "en": "Surrender the Fighter blueprints and we will not hurt you",
+      "page": 3
+    },
+    {
+      "id": "s2e37-0019",
+      "speaker": "STARSCREAM",
+      "en": "No reason to be soft with the flesh creatures. Give us the plans, or be vaporized!",
+      "page": 3
+    },
+    {
+      "id": "s2e37-0020",
+      "speaker": "SOUNDWAVE",
+      "en": "Six feet of tungsten steel,",
+      "page": 3
+    },
+    {
+      "id": "s2e37-0021",
+      "speaker": "MEGATRON",
+      "en": "I'll be through in no time!",
+      "page": 3
+    },
+    {
+      "id": "s2e37-0022",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You're through now, Megatron!",
+      "page": 3
+    },
+    {
+      "id": "s2e37-0023",
+      "speaker": "MEGATRON",
+      "en": "Optimus Prime!",
+      "page": 3
+    },
+    {
+      "id": "s2e37-0024",
+      "speaker": "JAZZ",
+      "en": "Hey, guys, how 'bout some tunes.",
+      "page": 3
+    },
+    {
+      "id": "s2e37-0025",
+      "speaker": "BLASTER",
+      "en": "Dig it!",
+      "page": 3
+    },
+    {
+      "id": "s2e37-0026",
+      "speaker": "STARSCREAM",
+      "en": "What's going on?",
+      "page": 3
+    },
+    {
+      "id": "s2e37-0027",
+      "speaker": "MEGATRON",
+      "en": "So the mighty Starscream is disabled by a little sound and light show...",
+      "page": 3
+    },
+    {
+      "id": "s2e37-0028",
+      "speaker": "MEGATRON",
+      "en": "What??",
+      "page": 4
+    },
+    {
+      "id": "s2e37-0029",
+      "speaker": "MIRAGE",
+      "en": "Was that a better diversion?",
+      "page": 4
+    },
+    {
+      "id": "s2e37-0030",
+      "speaker": "SOUNDWAVE",
+      "en": "Megatron is retreating!",
+      "page": 4
+    },
+    {
+      "id": "s2e37-0031",
+      "speaker": "STARSCREAM",
+      "en": "So what else is new?",
+      "page": 4
+    },
+    {
+      "id": "s2e37-0032",
+      "speaker": "JAZZ",
+      "en": "Hey, I thought Megatron split!",
+      "page": 4
+    },
+    {
+      "id": "s2e37-0033",
+      "speaker": "HOUND",
+      "en": "Amazing what you can do with a little hologram!",
+      "page": 4
+    },
+    {
+      "id": "s2e37-0034",
+      "speaker": "JAZZ",
+      "en": "Now there's a sight I never get tired of.",
+      "page": 4
+    },
+    {
+      "id": "s2e37-0035",
+      "speaker": "BUMBLEBEE",
+      "en": "Is this supposed to be fun?",
+      "page": 4
+    },
+    {
+      "id": "s2e37-0036",
+      "speaker": "CARLY",
+      "en": "You'll see, Bumblebee,",
+      "page": 4
+    },
+    {
+      "id": "s2e37-0037",
+      "speaker": "BUMBLEBEE",
+      "en": "Whooooaaaah!",
+      "page": 4
+    },
+    {
+      "id": "s2e37-0038",
+      "speaker": "SPIKE",
+      "en": "What'd you do?",
+      "page": 4
+    },
+    {
+      "id": "s2e37-0039",
+      "speaker": "CARLY",
+      "en": "I switched off his equilibrium circuits!",
+      "page": 5
+    },
+    {
+      "id": "s2e37-0040",
+      "speaker": "SPIKE",
+      "en": "We should be right on time to pick up Dad at the airport.",
+      "page": 5
+    },
+    {
+      "id": "s2e37-0041",
+      "speaker": "CARLY",
+      "en": "Why don't you go without me, Spike, I look terrible,",
+      "page": 5
+    },
+    {
+      "id": "s2e37-0042",
+      "speaker": "SPIKE",
+      "en": "You look fine.",
+      "page": 5
+    },
+    {
+      "id": "s2e37-0043",
+      "speaker": "CARLY",
+      "en": "There's paint under my nails. You're father's going to think I haven't washed my hands in a week.",
+      "page": 5
+    },
+    {
+      "id": "s2e37-0044",
+      "speaker": "SPIKE",
+      "en": "That looks like Bumblebee's paint!",
+      "page": 5
+    },
+    {
+      "id": "s2e37-0045",
+      "speaker": "BUMBLEBEE",
+      "en": "That's strange. The paint is fused to our hulls It's not supposed to come off that easily!",
+      "page": 5
+    },
+    {
+      "id": "s2e37-0046",
+      "speaker": "SPIKE",
+      "en": "Welcome home, Dad.",
+      "page": 5
+    },
+    {
+      "id": "s2e37-0047",
+      "speaker": "SPARKPLUG",
+      "en": "It's good to be here, son!",
+      "page": 5
+    },
+    {
+      "id": "s2e37-0048",
+      "speaker": "SPIKE",
+      "en": "Bumblebee, look!",
+      "page": 6
+    },
+    {
+      "id": "s2e37-0049",
+      "speaker": "SPIKE",
+      "en": "What are military jets doing at a commercial airport?",
+      "page": 6
+    },
+    {
+      "id": "s2e37-0050",
+      "speaker": "BUMBLEBEE",
+      "en": "We better check this Sizzlin' Cybertron. Bumblebee to Optimus Prime. Bumblebee to Optimus Prime. Decepticons at airport. We need you badly!",
+      "page": 6
+    },
+    {
+      "id": "s2e37-0051",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We're too far away, Spike, I'll contact headquarters. Bumblebee needs help at the airport.",
+      "page": 6
+    },
+    {
+      "id": "s2e37-0052",
+      "speaker": "WHEELJACK",
+      "en": "Well, we're understaffed here, Prime,",
+      "page": 6
+    },
+    {
+      "id": "s2e37-0053",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then send the dinobots",
+      "page": 6
+    },
+    {
+      "id": "s2e37-0054",
+      "speaker": "WHEELJACK",
+      "en": "Dinobots... We've got a job for you",
+      "page": 6
+    },
+    {
+      "id": "s2e37-0055",
+      "speaker": "GRIMLOCK",
+      "en": "Me, Grimlock, no like orders@",
+      "page": 6
+    },
+    {
+      "id": "s2e37-0056",
+      "speaker": "SLAG",
+      "en": "Me, Slag, no like anything!",
+      "page": 6
+    },
+    {
+      "id": "s2e37-0057",
+      "speaker": "WHEELJACK",
+      "en": "We really need your help! Why won't you give us a hand?",
+      "page": 7
+    },
+    {
+      "id": "s2e37-0058",
+      "speaker": "GRIMLOCK",
+      "en": "Me don't know why not... So we help... This time!",
+      "page": 7
+    },
+    {
+      "id": "s2e37-0059",
+      "speaker": "WHEELJACK",
+      "en": "I've got to work on their personality circuits!",
+      "page": 7
+    },
+    {
+      "id": "s2e37-0060",
+      "speaker": "BUMBLEBEE",
+      "en": "The Decepticons are in that hangar",
+      "page": 7
+    },
+    {
+      "id": "s2e37-0061",
+      "speaker": "SLUDGE",
+      "en": "We fix!",
+      "page": 7
+    },
+    {
+      "id": "s2e37-0062",
+      "speaker": "MEGATRON",
+      "en": "We must return to the lab and destroy those plans!",
+      "page": 7
+    },
+    {
+      "id": "s2e37-0063",
+      "speaker": "STARSCREAM",
+      "en": "If you hadn't retreated in the first place... So much for your secret hideout, Megatron. Even the moronic Dinobots found it,",
+      "page": 7
+    },
+    {
+      "id": "s2e37-0064",
+      "speaker": "SPIKE",
+      "en": "Behind you, Bumblebee!",
+      "page": 8
+    },
+    {
+      "id": "s2e37-0065",
+      "speaker": "RUMBLE",
+      "en": "All right, clown -- we'll tumble, Rumble-style!",
+      "page": 8
+    },
+    {
+      "id": "s2e37-0066",
+      "speaker": "MEGATRON",
+      "en": "Get off me, you fool!",
+      "page": 8
+    },
+    {
+      "id": "s2e37-0067",
+      "speaker": "THRUST",
+      "en": "What's the matter?",
+      "page": 8
+    },
+    {
+      "id": "s2e37-0068",
+      "speaker": "THUNDERCRACKER",
+      "en": "We too fast for your rusty motors?",
+      "page": 8
+    },
+    {
+      "id": "s2e37-0069",
+      "speaker": "THRUST",
+      "en": "Let's make 'em extinct!",
+      "page": 8
+    },
+    {
+      "id": "s2e37-0070",
+      "speaker": "MEGATRON",
+      "en": "Decepticons. Charge!",
+      "page": 8
+    },
+    {
+      "id": "s2e37-0071",
+      "speaker": "BUMBLEBEE",
+      "en": "Sizzling Cybertron! It almost seemed... too easy!",
+      "page": 8
+    },
+    {
+      "id": "s2e37-0072",
+      "speaker": "SPIKE / CARLY / SPARKPLUG",
+      "en": "Hooray! Good work Dinobots.",
+      "page": 9
+    },
+    {
+      "id": "s2e37-0073",
+      "speaker": "GRIMLOCK",
+      "en": "Me, Grimlock, greatest warrior!",
+      "page": 9
+    },
+    {
+      "id": "s2e37-0074",
+      "speaker": "MEGATRON",
+      "en": "Now, Skywarp! They're vulnerable in their robot modes! Fire!",
+      "page": 9
+    },
+    {
+      "id": "s2e37-0075",
+      "speaker": "SKYWARP",
+      "en": "This'll teach you to trust a Decepticon!",
+      "page": 9
+    },
+    {
+      "id": "s2e37-0076",
+      "speaker": "MEGATRON",
+      "en": "So much for the mighty Dinobots!",
+      "page": 10
+    },
+    {
+      "id": "s2e37-0077",
+      "speaker": "BUMBLEBEE",
+      "en": "It looks like they've had it!",
+      "page": 10
+    },
+    {
+      "id": "s2e37-0078",
+      "speaker": "SPARKPLUG",
+      "en": "Here come Red Alert, Hoist and INferno!",
+      "page": 10
+    },
+    {
+      "id": "s2e37-0079",
+      "speaker": "RED ALERT",
+      "en": "I warned you guys there was trouble!",
+      "page": 10
+    },
+    {
+      "id": "s2e37-0080",
+      "speaker": "HOIST",
+      "en": "You always say there's trouble, Red!",
+      "page": 10
+    },
+    {
+      "id": "s2e37-0081",
+      "speaker": "HOIST",
+      "en": "How dreadful. What happened?",
+      "page": 10
+    },
+    {
+      "id": "s2e37-0082",
+      "speaker": "JAZZ",
+      "en": "Maybe somebody tried to teach 'em to dance.",
+      "page": 10
+    },
+    {
+      "id": "s2e37-0083",
+      "speaker": "HOIST",
+      "en": "Your humor will be more palatable when they have been properly repaired.",
+      "page": 10
+    },
+    {
+      "id": "s2e37-0084",
+      "speaker": "RED ALERT",
+      "en": "I warned you there was trouble,",
+      "page": 11
+    },
+    {
+      "id": "s2e37-0085",
+      "speaker": "JAZZ",
+      "en": "They've been at it for six hours already! And no results!",
+      "page": 11
+    },
+    {
+      "id": "s2e37-0086",
+      "speaker": "SPIKE",
+      "en": "If anyone can repair the Dinobots, Ratchet, Wheeljack and Hoist can!",
+      "page": 11
+    },
+    {
+      "id": "s2e37-0087",
+      "speaker": "RATCHET",
+      "en": "Yikes! We'd have a better chance if we didn't have to work with these primitive tools!",
+      "page": 11
+    },
+    {
+      "id": "s2e37-0088",
+      "speaker": "HOIST",
+      "en": "The tools on Cybertron were vastly superior,",
+      "page": 11
+    },
+    {
+      "id": "s2e37-0089",
+      "speaker": "MIRAGE",
+      "en": "Everything was better on Cybertron!",
+      "page": 11
+    },
+    {
+      "id": "s2e37-0090",
+      "speaker": "MIRAGE",
+      "en": "I still feel a power surge when I think about home. Earth has its good points, but there's only one Cybertron!",
+      "page": 11
+    },
+    {
+      "id": "s2e37-0091",
+      "speaker": "IRONHIDE",
+      "en": "You all set, Powerglide?",
+      "page": 11
+    },
+    {
+      "id": "s2e37-0092",
+      "speaker": "POWERGLIDE",
+      "en": "Almost, Ironhide. Load me up, Grapple! Careful! Don't bang the bod!",
+      "page": 12
+    },
+    {
+      "id": "s2e37-0093",
+      "speaker": "GRAPPLE",
+      "en": "I am an artist.",
+      "page": 12
+    },
+    {
+      "id": "s2e37-0094",
+      "speaker": "POWERGLIDE",
+      "en": "Okay, Ironhide... let 'er rip!",
+      "page": 12
+    },
+    {
+      "id": "s2e37-0095",
+      "speaker": "OPTIMUS PRIME",
+      "en": "How's the repair work coming?",
+      "page": 12
+    },
+    {
+      "id": "s2e37-0096",
+      "speaker": "GRAPPLE",
+      "en": "Soon's they finish this wall, I'll put the roof on.",
+      "page": 12
+    },
+    {
+      "id": "s2e37-0097",
+      "speaker": "POWERGLIDE",
+      "en": "Okay, Grapple, \"top\" that!",
+      "page": 12
+    },
+    {
+      "id": "s2e37-0098",
+      "speaker": "OPTIMUS PRIME",
+      "en": "A little this way... now back a bit... just a hair more",
+      "page": 12
+    },
+    {
+      "id": "s2e37-0099",
+      "speaker": "GRAPPLE",
+      "en": "I don't need your help. My precision is uncanny. Whoops!",
+      "page": 12
+    },
+    {
+      "id": "s2e37-0100",
+      "speaker": "POWERGLIDE",
+      "en": "Tin-canny is more like it",
+      "page": 12
+    },
+    {
+      "id": "s2e37-0101",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Don't worry, Grapple... We all make mistakes.",
+      "page": 13
+    },
+    {
+      "id": "s2e37-0102",
+      "speaker": "GRAPPLE",
+      "en": "Not me! Not like this!",
+      "page": 13
+    },
+    {
+      "id": "s2e37-0103",
+      "speaker": "MEGATRON",
+      "en": "Soundwave, explain this!",
+      "page": 13
+    },
+    {
+      "id": "s2e37-0104",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage ejected... Reason unknown!",
+      "page": 13
+    },
+    {
+      "id": "s2e37-0105",
+      "speaker": "STARSCREAM",
+      "en": "Yaaaaahhhhh!",
+      "page": 13
+    },
+    {
+      "id": "s2e37-0106",
+      "speaker": "MEGATRON",
+      "en": "Rumble?! What do you think you're doing!??",
+      "page": 13
+    },
+    {
+      "id": "s2e37-0107",
+      "speaker": "RUMBLE",
+      "en": "Megatron... I can't stop myself!",
+      "page": 13
+    },
+    {
+      "id": "s2e37-0108",
+      "speaker": "MEGATRON",
+      "en": "I am going to get to the bottom of this.",
+      "page": 14
+    },
+    {
+      "id": "s2e37-0109",
+      "speaker": "WHEELJACK",
+      "en": "Okay, Swoop, transform!",
+      "page": 14
+    },
+    {
+      "id": "s2e37-0110",
+      "speaker": "WHEELJACK",
+      "en": "Ratchet, re-calibrate the resistance rating. Try it now, Swoop! Well, boys, we did it!",
+      "page": 14
+    },
+    {
+      "id": "s2e37-0111",
+      "speaker": "SPIKE",
+      "en": "Guess I won't need a haircut",
+      "page": 14
+    },
+    {
+      "id": "s2e37-0112",
+      "speaker": "OPTIMUS PRIME",
+      "en": "How are the Dinobots, Wheeljack?",
+      "page": 14
+    },
+    {
+      "id": "s2e37-0113",
+      "speaker": "WHEELJACK",
+      "en": "They're all set to go!",
+      "page": 14
+    },
+    {
+      "id": "s2e37-0114",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Not a moment too soon, The Decepticons are on the rampage again. Dinobots... transform,",
+      "page": 14
+    },
+    {
+      "id": "s2e37-0115",
+      "speaker": "GRIMLOCK",
+      "en": "No!! Dinobots no go! Me, Grimlock, no take orders never!",
+      "page": 15
+    },
+    {
+      "id": "s2e37-0116",
+      "speaker": "SLAG",
+      "en": "Yes, yes, no. Me, Slag, agree!",
+      "page": 15
+    },
+    {
+      "id": "s2e37-0117",
+      "speaker": "SWOOP",
+      "en": "Me Swoop, no listen to Optimus Prime. Grimlock our leader.",
+      "page": 15
+    },
+    {
+      "id": "s2e37-0118",
+      "speaker": "GRIMLOCK",
+      "en": "Yes! Dinobots follow Grimlock!",
+      "page": 15
+    },
+    {
+      "id": "s2e37-0119",
+      "speaker": "WHEELJACK",
+      "en": "But you love to fight!",
+      "page": 15
+    },
+    {
+      "id": "s2e37-0120",
+      "speaker": "GRIMLOCK",
+      "en": "Us fight when us want to! Now goodbye!",
+      "page": 15
+    },
+    {
+      "id": "s2e37-0121",
+      "speaker": "MEGATRON",
+      "en": "Perhaps bad energon has disrupted our systems. Refuel now!",
+      "page": 15
+    },
+    {
+      "id": "s2e37-0122",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots... transform!",
+      "page": 15
+    },
+    {
+      "id": "s2e37-0123",
+      "speaker": "JAZZ",
+      "en": "Hey, I'm stuck I can't transform! Hey, I'm stuck! I can't transform! Ow! Thanks... I think!",
+      "page": 16
+    },
+    {
+      "id": "s2e37-0124",
+      "speaker": "MEGATRON",
+      "en": "It's the Augoblogg...",
+      "page": 16
+    },
+    {
+      "id": "s2e37-0125",
+      "speaker": "MEGATRON",
+      "en": "Agle blagle!",
+      "page": 16
+    },
+    {
+      "id": "s2e37-0126",
+      "speaker": "STARSCREAM",
+      "en": "Too bad! He's blown his vocal components! I guess that makes me the new leader!",
+      "page": 16
+    },
+    {
+      "id": "s2e37-0127",
+      "speaker": "IRONHIDE",
+      "en": "Some liquid nitrogen will cool 'em off! Uh, oh, my hand won't retract!",
+      "page": 16
+    },
+    {
+      "id": "s2e37-0128",
+      "speaker": "MIRAGE",
+      "en": "Fortunately, I can still become invisible.",
+      "page": 16
+    },
+    {
+      "id": "s2e37-0129",
+      "speaker": "MIRAGE",
+      "en": "Now how did he know I was there?",
+      "page": 16
+    },
+    {
+      "id": "s2e37-0130",
+      "speaker": "SOUNDWAVE",
+      "en": "Ravage, eject!",
+      "page": 16
+    },
+    {
+      "id": "s2e37-0131",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Thanks for transforming!",
+      "page": 17
+    },
+    {
+      "id": "s2e37-0132",
+      "speaker": "JAZZ",
+      "en": "My sound and light show will mix 'em up!",
+      "page": 17
+    },
+    {
+      "id": "s2e37-0133",
+      "speaker": "JAZZ",
+      "en": "Hey, what gives?!",
+      "page": 17
+    },
+    {
+      "id": "s2e37-0134",
+      "speaker": "BLITZWING",
+      "en": "I do! Ungh! Shift or be smashed!",
+      "page": 17
+    },
+    {
+      "id": "s2e37-0135",
+      "speaker": "STARSCREAM",
+      "en": "Go ahead, leader do something",
+      "page": 17
+    },
+    {
+      "id": "s2e37-0136",
+      "speaker": "MEGATRON",
+      "en": "If only to spite you. I never miss at this range!",
+      "page": 17
+    },
+    {
+      "id": "s2e37-0137",
+      "speaker": "STARSCREAM",
+      "en": "Good-bye, Optimus Prime!",
+      "page": 18
+    },
+    {
+      "id": "s2e37-0138",
+      "speaker": "MEGATRON",
+      "en": "Decepticons, retreat.",
+      "page": 18
+    },
+    {
+      "id": "s2e37-0139",
+      "speaker": "IRONHIDE",
+      "en": "What's...what's happening to us?",
+      "page": 18
+    },
+    {
+      "id": "s2e37-0140",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I don't know, Ironhide",
+      "page": 18
+    },
+    {
+      "id": "s2e37-0141",
+      "speaker": "WHEELJACK",
+      "en": "I wish I could help you.",
+      "page": 18
+    },
+    {
+      "id": "s2e37-0142",
+      "speaker": "SPARKPLUG",
+      "en": "Shut up and save your energy, Wheeljack, or I'll have to turn off your power supply!",
+      "page": 18
+    },
+    {
+      "id": "s2e37-0143",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Any idea what's going on, Perceptor?",
+      "page": 18
+    },
+    {
+      "id": "s2e37-0144",
+      "speaker": "PERCEPTOR",
+      "en": "Fortunately, I am stuck in microscope mode, and I think I have deduced the problem.",
+      "page": 18
+    },
+    {
+      "id": "s2e37-0145",
+      "speaker": "PERCEPTOR",
+      "en": "After millions of years of being exposed to Earth's atmosphere an element that's essential to our mechanical oepration is deteriorating.",
+      "page": 18
+    },
+    {
+      "id": "s2e37-0146",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then we must replace it!",
+      "page": 19
+    },
+    {
+      "id": "s2e37-0147",
+      "speaker": "PERCEPTOR",
+      "en": "If only we could. The element is Cybertonium, and it doesn't exist on Earth!",
+      "page": 19
+    },
+    {
+      "id": "s2e37-0148",
+      "speaker": "WHEELJACK",
+      "en": "He's right. The only place to get the Cybertronium is on Cybertron.",
+      "page": 19
+    },
+    {
+      "id": "s2e37-0149",
+      "speaker": "BUMBLEBEE",
+      "en": "And the only way we can get to Cybertron is over the Decepticons' space bridge.",
+      "page": 19
+    },
+    {
+      "id": "s2e37-0150",
+      "speaker": "JAZZ",
+      "en": "And I'd be mighty surprised if they let us use it...",
+      "page": 19
+    },
+    {
+      "id": "s2e37-0151",
+      "speaker": "SPIKE",
+      "en": "Prime! Just intercepted a transmission. Shockwave is sending a shipment of something... called, uh",
+      "page": 20
+    },
+    {
+      "id": "s2e37-0152",
+      "speaker": "CARLY",
+      "en": "...Cybertonium He's sending it to Earth over the space bridge! That mean anything to you?",
+      "page": 20
+    },
+    {
+      "id": "s2e37-0153",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Everything, Carly... everything!",
+      "page": 20
+    },
+    {
+      "id": "s2e37-0154",
+      "speaker": "POWERGLIDE",
+      "en": "If I can pull myself together, 1I'11l rush teh space bridge and grab some Cybertonium for us!",
+      "page": 20
+    },
+    {
+      "id": "s2e37-0155",
+      "speaker": "OPTIMUS PRIME",
+      "en": "No. It's too dangerous.",
+      "page": 20
+    },
+    {
+      "id": "s2e37-0156",
+      "speaker": "SPIKE",
+      "en": "But if the Decepticons get the Cybertonium and fix themselves...",
+      "page": 20
+    },
+    {
+      "id": "s2e37-0157",
+      "speaker": "CARLY",
+      "en": "Spike... what about the Dinobots?",
+      "page": 20
+    },
+    {
+      "id": "s2e37-0158",
+      "speaker": "SPIKE",
+      "en": "What about them?",
+      "page": 21
+    },
+    {
+      "id": "s2e37-0159",
+      "speaker": "CARLY",
+      "en": "They were built here on Earth. And there isn't any Cybertonium on Earth",
+      "page": 21
+    },
+    {
+      "id": "s2e37-0160",
+      "speaker": "SPIKE",
+      "en": "So.",
+      "page": 21
+    },
+    {
+      "id": "s2e37-0161",
+      "speaker": "CARLY",
+      "en": "Don't be so thick... Come on Wheeljack, the Dinobots don't have any Cybertonium in them, do they?",
+      "page": 21
+    },
+    {
+      "id": "s2e37-0162",
+      "speaker": "WHEELJACK",
+      "en": "That's true. They should still be operating at full strength.",
+      "page": 21
+    },
+    {
+      "id": "s2e37-0163",
+      "speaker": "CARLY",
+      "en": "They could go to the space bridge and intercept the Cybertonium!",
+      "page": 21
+    },
+    {
+      "id": "s2e37-0164",
+      "speaker": "SPARKPLUG",
+      "en": "Great idea, -- if they'll cooperate!",
+      "page": 21
+    },
+    {
+      "id": "s2e37-0165",
+      "speaker": "SPIKE",
+      "en": "Can Teletraan I find them?",
+      "page": 21
+    },
+    {
+      "id": "s2e37-0166",
+      "speaker": "SPARKPLUG",
+      "en": "We'll sure try That's the metal monsters! They're about forty miles away.",
+      "page": 22
+    },
+    {
+      "id": "s2e37-0167",
+      "speaker": "CARLY",
+      "en": "Come on. We can take my car Here, Mr. Witwicky, you drive.",
+      "page": 22
+    },
+    {
+      "id": "s2e37-0168",
+      "speaker": "SPARKPLUG",
+      "en": "I've been riding with the Autobots so long now, I hope I still know how to drive.",
+      "page": 22
+    },
+    {
+      "id": "s2e37-0169",
+      "speaker": "SPIKE",
+      "en": "We must be getting close",
+      "page": 22
+    },
+    {
+      "id": "s2e37-0170",
+      "speaker": "SPARKPLUG",
+      "en": "Too close!",
+      "page": 22
+    },
+    {
+      "id": "s2e37-0171",
+      "speaker": "GRIMLOCK",
+      "en": "You follow us... Make trouble! Me, Grimlock, crush you!",
+      "page": 22
+    },
+    {
+      "id": "s2e37-0172",
+      "speaker": "SPARKPLUG",
+      "en": "Grimlock! We need your brilliant help!",
+      "page": 22
+    },
+    {
+      "id": "s2e37-0173",
+      "speaker": "SWOOP",
+      "en": "Me, Swoop, want to hear brilliant part!",
+      "page": 22
+    },
+    {
+      "id": "s2e37-0174",
+      "speaker": "SPARKPLUG",
+      "en": "The Autobots are dying and only you can save them",
+      "page": 23
+    },
+    {
+      "id": "s2e37-0175",
+      "speaker": "GRIMLOCK",
+      "en": "No care about Autobots. Me Grimlock... Dinobot",
+      "page": 23
+    },
+    {
+      "id": "s2e37-0176",
+      "speaker": "SPIKE",
+      "en": "If you don't help, the Decepticons will get all the Cybertonium they need!",
+      "page": 23
+    },
+    {
+      "id": "s2e37-0177",
+      "speaker": "GRIMLOCK",
+      "en": "Cybertron... Cybertron, Okay, us do it!",
+      "page": 23
+    },
+    {
+      "id": "s2e37-0178",
+      "speaker": "DINOBOTS",
+      "en": "No! Us no want to! What he say?",
+      "page": 23
+    },
+    {
+      "id": "s2e37-0179",
+      "speaker": "GRIMLOCK",
+      "en": "Me Grimlock Me leader!! Me say us do it!",
+      "page": 23
+    },
+    {
+      "id": "s2e37-0180",
+      "speaker": "GRIMLOCK",
+      "en": "Me, Grimlock, stop Constructicons!",
+      "page": 23
+    },
+    {
+      "id": "s2e37-0181",
+      "speaker": "SCRAPPER",
+      "en": "Stop those Dinobots!! Constructicons... transform and merge into... Devestator!",
+      "page": 24
+    },
+    {
+      "id": "s2e37-0182",
+      "speaker": "SHOCKWAVE",
+      "en": "Stowaway s? Stand back!",
+      "page": 24
+    },
+    {
+      "id": "s2e37-0183",
+      "speaker": "GRIMLOCK",
+      "en": "We no stand back!",
+      "page": 24
+    },
+    {
+      "id": "s2e37-0184",
+      "speaker": "SPARKPLUG",
+      "en": "What happened to the Dinobots?! Come in, Grimlock!",
+      "page": 24
+    },
+    {
+      "id": "s2e37-0185",
+      "speaker": "GRIMLOCK",
+      "en": "Who call my name?! Who call Grimlock on Cybertron?",
+      "page": 24
+    },
+    {
+      "id": "s2e37-0186",
+      "speaker": "SPARKPLUG",
+      "en": "Cybertron?! You didn't have to go to Cybertron, You better get back while the space bridge is still open!",
+      "page": 25
+    },
+    {
+      "id": "s2e37-0187",
+      "speaker": "GRIMLOCK",
+      "en": "Grimlock no come back Dinobots never ever get back to bossy Autobots!",
+      "page": 25
+    },
+    {
+      "id": "s2e37-0188",
+      "speaker": "SPIKE",
+      "en": "How do you like that? They're gonna stay on Cybertron!",
+      "page": 25
+    },
+    {
+      "id": "s2e37-0189",
+      "speaker": "CARLY",
+      "en": "Then we've got no choice. We've got to go to Cybertron and bring back more Cybertonium!",
+      "page": 25
+    },
+    {
+      "id": "s2e37-0190",
+      "speaker": "SPIKE",
+      "en": "What??",
+      "page": 25
+    },
+    {
+      "id": "s2e37-0191",
+      "speaker": "CARLY",
+      "en": "And hopefully the Dinobots, too!",
+      "page": 25
+    },
+    {
+      "id": "s2e37-0192",
+      "speaker": "SPIKE",
+      "en": "But, Optimus Prime will never agree to something that dangerous!",
+      "page": 25
+    },
+    {
+      "id": "s2e37-0193",
+      "speaker": "CARLY",
+      "en": "I know, but he can't stop us, either",
+      "page": 26
+    },
+    {
+      "id": "s2e37-0194",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's too... risky.",
+      "page": 26
+    },
+    {
+      "id": "s2e37-0195",
+      "speaker": "SPARKPLUG",
+      "en": "Hold up your thumb, Spike! Wheeljack supplied this two-way communication device! To keep in contact with me, all you have to do it talk into it!",
+      "page": 26
+    },
+    {
+      "id": "s2e37-0196",
+      "speaker": "SPIKE",
+      "en": "I feel kind of stupid talking into my thumb.",
+      "page": 26
+    },
+    {
+      "id": "s2e37-0197",
+      "speaker": "SPARKPLUG",
+      "en": "Take care, son.",
+      "page": 26
+    },
+    {
+      "id": "s2e37-0198",
+      "speaker": "SPIKE",
+      "en": "Yeah.",
+      "page": 26
+    },
+    {
+      "id": "s2e37-0199",
+      "speaker": "SPARKPLUG",
+      "en": "You, too, Carly!",
+      "page": 26
+    },
+    {
+      "id": "s2e37-0200",
+      "speaker": "CARLY",
+      "en": "Thanks, Sparkplug",
+      "page": 27
+    },
+    {
+      "id": "s2e37-0201",
+      "speaker": "SPIKE",
+      "en": "We'll never get by him!",
+      "page": 27
+    },
+    {
+      "id": "s2e37-0202",
+      "speaker": "CARLY",
+      "en": "Oh, yeah? Just watch me! Okay, big guy -- we're coming through!!",
+      "page": 27
+    },
+    {
+      "id": "s2e37-0203",
+      "speaker": "SPIKE",
+      "en": "Carly -- no",
+      "page": 27
+    },
+    {
+      "id": "s2e37-0204",
+      "speaker": "SHOCKWAVE",
+      "en": "Shockwave to Megatron! Sensors report more stowaways on space bridge! This time we will be ready!",
+      "page": 27
+    }
+  ]
+}

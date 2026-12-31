@@ -1,0 +1,1298 @@
+{
+  "id": "s2e33",
+  "number": 33,
+  "season": 2,
+  "title": "Auto Berserk",
+  "lines": 212,
+  "pages": 24,
+  "file": "data/episodes/s2e33.json",
+  "source": "33 Auto Berserk - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "33 Auto Berserk - Dialogue script.pdf",
+      "bytes": 1130436,
+      "sha256": "e7a7959f4b7a2d07bab65061c055a9d803f939e29e085438266d3698bb63787a",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections"
+  },
+  "dialogue": [
+    {
+      "id": "s2e33-0001",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Five...four...three...two...one... Activate!",
+      "page": 1
+    },
+    {
+      "id": "s2e33-0002",
+      "speaker": "IRONHIDE",
+      "en": "Well, I'll be! The Negavator works!",
+      "page": 1
+    },
+    {
+      "id": "s2e33-0003",
+      "speaker": "WHEELJACK",
+      "en": "And very well, too! If I do say so myself!",
+      "page": 1
+    },
+    {
+      "id": "s2e33-0004",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Satisfied, gentlemen?",
+      "page": 1
+    },
+    {
+      "id": "s2e33-0005",
+      "speaker": "OFFICER #1",
+      "en": "Absolutely, we'll report the test results at once!",
+      "page": 1
+    },
+    {
+      "id": "s2e33-0006",
+      "speaker": "OFFICER #2",
+      "en": "Don't forget your tape recorder!",
+      "page": 1
+    },
+    {
+      "id": "s2e33-0007",
+      "speaker": "HOIST",
+      "en": "Great job, Wheeljack!",
+      "page": 1
+    },
+    {
+      "id": "s2e33-0008",
+      "speaker": "SMOKESCREEN",
+      "en": "You're a genius!",
+      "page": 1
+    },
+    {
+      "id": "s2e33-0009",
+      "speaker": "GRAPPLE",
+      "en": "Just don't point that thing at anything I built!",
+      "page": 1
+    },
+    {
+      "id": "s2e33-0010",
+      "speaker": "RED ALERT",
+      "en": "I don't w...we've had \"suver-weapons\" before and Megatron's still around! Decepticons...prepare for attack!",
+      "page": 1
+    },
+    {
+      "id": "s2e33-0011",
+      "speaker": "OFFICER #1",
+      "en": "What the...",
+      "page": 2
+    },
+    {
+      "id": "s2e33-0012",
+      "speaker": "OFFICER #2",
+      "en": "Move it!",
+      "page": 2
+    },
+    {
+      "id": "s2e33-0013",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Soundwave! Red Alert -- Guard the bunker! Autobots...transform!",
+      "page": 2
+    },
+    {
+      "id": "s2e33-0014",
+      "speaker": "RED ALERT",
+      "en": "Not so fast, Inferno. I need back- up!",
+      "page": 2
+    },
+    {
+      "id": "s2e33-0015",
+      "speaker": "INFERNO",
+      "en": "Aw, not again...I wanna fight!",
+      "page": 2
+    },
+    {
+      "id": "s2e33-0016",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We can't let Megatron get the Negavator!",
+      "page": 2
+    },
+    {
+      "id": "s2e33-0017",
+      "speaker": "SOUNDWAVE",
+      "en": "Eject: Rumble -~ Frenzy -- Ravage Buzzsaw! Destroy Autobots!",
+      "page": 2
+    },
+    {
+      "id": "s2e33-0018",
+      "speaker": "FRENZY",
+      "en": "With pleasure! We'll turn that bunker into a burial mound!",
+      "page": 2
+    },
+    {
+      "id": "s2e33-0019",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots...Transform",
+      "page": 3
+    },
+    {
+      "id": "s2e33-0020",
+      "speaker": "IRONHIDE",
+      "en": "Huh! It takes more than that to stop Autobots!",
+      "page": 3
+    },
+    {
+      "id": "s2e33-0021",
+      "speaker": "RUMBLE",
+      "en": "This'1ll give them a splittin' headache!",
+      "page": 3
+    },
+    {
+      "id": "s2e33-0022",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Back! The heat will cook our databanks!",
+      "page": 3
+    },
+    {
+      "id": "s2e33-0023",
+      "speaker": "GRAPPLE",
+      "en": "My beautiful bunker's rubble!",
+      "page": 3
+    },
+    {
+      "id": "s2e33-0024",
+      "speaker": "WHEELJACK",
+      "en": "And Soundwave's got a clean run at the Negavator!",
+      "page": 3
+    },
+    {
+      "id": "s2e33-0025",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Not necessarily! Red Alert! Come in!",
+      "page": 3
+    },
+    {
+      "id": "s2e33-0026",
+      "speaker": "SOUNDWAVE",
+      "en": "Objective accomplished!",
+      "page": 3
+    },
+    {
+      "id": "s2e33-0027",
+      "speaker": "RED ALERT",
+      "en": "Come on Soundwave -- Make my day!",
+      "page": 3
+    },
+    {
+      "id": "s2e33-0028",
+      "speaker": "INFERNO",
+      "en": "Those guys could use a hand up there.",
+      "page": 3
+    },
+    {
+      "id": "s2e33-0029",
+      "speaker": "RED ALERT",
+      "en": "Stay here, Inferno",
+      "page": 4
+    },
+    {
+      "id": "s2e33-0030",
+      "speaker": "HOIST",
+      "en": "We'll dig our way out, Optimus!",
+      "page": 4
+    },
+    {
+      "id": "s2e33-0031",
+      "speaker": "GRAPPLE",
+      "en": "Someday I want to build something that doesn't get trashed!",
+      "page": 4
+    },
+    {
+      "id": "s2e33-0032",
+      "speaker": "SOUNDWAVE",
+      "en": "Capture the Negavator!",
+      "page": 4
+    },
+    {
+      "id": "s2e33-0033",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots! Transform and attack!",
+      "page": 4
+    },
+    {
+      "id": "s2e33-0034",
+      "speaker": "GRAPPLE",
+      "en": "This'll teach you to bomb my buildings!",
+      "page": 4
+    },
+    {
+      "id": "s2e33-0035",
+      "speaker": "RED ALERT",
+      "en": "I can't get a good shot -- Optimus is in the way.",
+      "page": 4
+    },
+    {
+      "id": "s2e33-0036",
+      "speaker": "INFERNO",
+      "en": "I'm gonna help him",
+      "page": 4
+    },
+    {
+      "id": "s2e33-0037",
+      "speaker": "RED ALERT",
+      "en": "No! Stay and guard the bunker!",
+      "page": 4
+    },
+    {
+      "id": "s2e33-0038",
+      "speaker": "SOUNDWAVE",
+      "en": "Rumble! Eliminate resistance!",
+      "page": 4
+    },
+    {
+      "id": "s2e33-0039",
+      "speaker": "RUMBLE",
+      "en": "I'm trying, Soundwave! But...",
+      "page": 4
+    },
+    {
+      "id": "s2e33-0040",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Oocooofff!",
+      "page": 5
+    },
+    {
+      "id": "s2e33-0041",
+      "speaker": "RUMBLE",
+      "en": "Pop him one for me, Frenzy. Now let's see what this baby can really do!",
+      "page": 5
+    },
+    {
+      "id": "s2e33-0042",
+      "speaker": "FRENZY",
+      "en": "Wait! Not yet!",
+      "page": 5
+    },
+    {
+      "id": "s2e33-0043",
+      "speaker": "INFERNO",
+      "en": "That put out your fire, eh, Rumble?",
+      "page": 5
+    },
+    {
+      "id": "s2e33-0044",
+      "speaker": "IRONHIDE",
+      "en": "Here we are",
+      "page": 5
+    },
+    {
+      "id": "s2e33-0045",
+      "speaker": "WHEELJACK",
+      "en": "And there they go!",
+      "page": 5
+    },
+    {
+      "id": "s2e33-0046",
+      "speaker": "SOUNDWAVE",
+      "en": "Decepticons...retreat!",
+      "page": 5
+    },
+    {
+      "id": "s2e33-0047",
+      "speaker": "RUMBLE",
+      "en": "Not without leavin' 'em a little going-away present!",
+      "page": 5
+    },
+    {
+      "id": "s2e33-0048",
+      "speaker": "RED ALERT",
+      "en": "Inferno? Is that...? Inferno. Help me, Inferno!",
+      "page": 5
+    },
+    {
+      "id": "s2e33-0049",
+      "speaker": "HOIST",
+      "en": "Grapple is going to blow a fuse when he sees this",
+      "page": 5
+    },
+    {
+      "id": "s2e33-0050",
+      "speaker": "RED ALERT",
+      "en": "Inferno! Where are you?!",
+      "page": 6
+    },
+    {
+      "id": "s2e33-0051",
+      "speaker": "HOIST",
+      "en": "It's Red Alert! Hang on, Red! Take it easy.",
+      "page": 6
+    },
+    {
+      "id": "s2e33-0052",
+      "speaker": "RED ALERT",
+      "en": "Wait till I get my hands on Inferno!",
+      "page": 6
+    },
+    {
+      "id": "s2e33-0053",
+      "speaker": "HOIST",
+      "en": "Oh don't overcharge... It wasn't his fault.",
+      "page": 6
+    },
+    {
+      "id": "s2e33-0054",
+      "speaker": "INFERNO",
+      "en": "Red! You're okay! I was worried about you!",
+      "page": 6
+    },
+    {
+      "id": "s2e33-0055",
+      "speaker": "RED ALERT",
+      "en": "If you'd stayed where you were supposed to... you could have spared yourself the concern.",
+      "page": 6
+    },
+    {
+      "id": "s2e33-0056",
+      "speaker": "INFERNO",
+      "en": "Huh?",
+      "page": 6
+    },
+    {
+      "id": "s2e33-0057",
+      "speaker": "HOIST",
+      "en": "Aw, you know Red... He's like that.",
+      "page": 6
+    },
+    {
+      "id": "s2e33-0058",
+      "speaker": "RED ALERT",
+      "en": "I'll put it to you straight, Optimus. Inferno betrayed me!",
+      "page": 6
+    },
+    {
+      "id": "s2e33-0059",
+      "speaker": "OPTIMUS PRIME",
+      "en": "He acted bravely to save Negavator, Red, nothing more,",
+      "page": 7
+    },
+    {
+      "id": "s2e33-0060",
+      "speaker": "RED ALERT",
+      "en": "Why can't anyone see it? Inferno wants my job!",
+      "page": 7
+    },
+    {
+      "id": "s2e33-0061",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You better let Hoist check you out. Then get some rest...",
+      "page": 7
+    },
+    {
+      "id": "s2e33-0062",
+      "speaker": "RED ALERT",
+      "en": "I'm fine! It's just an electro- glitch that comes and goes.",
+      "page": 7
+    },
+    {
+      "id": "s2e33-0063",
+      "speaker": "OPTIMUS PRIME",
+      "en": "All right, Red. But get ready to return to Autobot HQ It's too dangerous to remain here",
+      "page": 7
+    },
+    {
+      "id": "s2e33-0064",
+      "speaker": "RED ALERT",
+      "en": "Too dangerous?! Huh! Now Optimus wants me out of the way, too! It's a plot! Aaaaahhh!",
+      "page": 7
+    },
+    {
+      "id": "s2e33-0065",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots...transform! You, too, Red... Let's go!",
+      "page": 7
+    },
+    {
+      "id": "s2e33-0066",
+      "speaker": "MEGATRON",
+      "en": "You incompetent fools! I must have the Negavator!",
+      "page": 8
+    },
+    {
+      "id": "s2e33-0067",
+      "speaker": "STARSCREAM",
+      "en": "Allow me, Megatron. I shall succeed where others have failed!",
+      "page": 8
+    },
+    {
+      "id": "s2e33-0068",
+      "speaker": "MEGATRON",
+      "en": "Rumble, you clumsy oaf! Red Alert! Analyze that noise! Noise...what noise?",
+      "page": 8
+    },
+    {
+      "id": "s2e33-0069",
+      "speaker": "MEGATRON",
+      "en": "Crush them!",
+      "page": 8
+    },
+    {
+      "id": "s2e33-0070",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Avalanche! Trans.",
+      "page": 8
+    },
+    {
+      "id": "s2e33-0071",
+      "speaker": "MEGATRON",
+      "en": "Decepticons! Attack!",
+      "page": 8
+    },
+    {
+      "id": "s2e33-0072",
+      "speaker": "HOIST",
+      "en": "We have to save Optimus and Ironhide",
+      "page": 8
+    },
+    {
+      "id": "s2e33-0073",
+      "speaker": "GRAPPLE",
+      "en": "Watch it!",
+      "page": 8
+    },
+    {
+      "id": "s2e33-0074",
+      "speaker": "MEGATRON",
+      "en": "The Negavator is mine!",
+      "page": 8
+    },
+    {
+      "id": "s2e33-0075",
+      "speaker": "SMOKESCREEN",
+      "en": "He can't steal what he can't see!",
+      "page": 9
+    },
+    {
+      "id": "s2e33-0076",
+      "speaker": "MEGATRON",
+      "en": "You'll have to do better than that! Oooooof! At last!",
+      "page": 9
+    },
+    {
+      "id": "s2e33-0077",
+      "speaker": "THRUST",
+      "en": "The smoke is sticking to us! I can't see!",
+      "page": 9
+    },
+    {
+      "id": "s2e33-0078",
+      "speaker": "STARSCREAM",
+      "en": "Stop whining and use your radar!",
+      "page": 9
+    },
+    {
+      "id": "s2e33-0079",
+      "speaker": "SMOKESCREEN",
+      "en": "Yeah, go ahead and try!",
+      "page": 9
+    },
+    {
+      "id": "s2e33-0080",
+      "speaker": "THRUST",
+      "en": "Hey! My circuits electric blew just out!",
+      "page": 9
+    },
+    {
+      "id": "s2e33-0081",
+      "speaker": "SKYWARP",
+      "en": "Too mine! I'm blind flying!",
+      "page": 9
+    },
+    {
+      "id": "s2e33-0082",
+      "speaker": "STARSCREAM",
+      "en": "Away move! Before we collide. It's clearing -- I can see! No!!!!",
+      "page": 9
+    },
+    {
+      "id": "s2e33-0083",
+      "speaker": "RAMJET",
+      "en": "If I crash, I'll take an Autobot with me!",
+      "page": 10
+    },
+    {
+      "id": "s2e33-0084",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Quickly -- the Negavator!",
+      "page": 10
+    },
+    {
+      "id": "s2e33-0085",
+      "speaker": "MEGATRON",
+      "en": "You're too late, Prime! Next stop...oblivion! I've got morons on my team! Retreat!",
+      "page": 10
+    },
+    {
+      "id": "s2e33-0086",
+      "speaker": "RAMJET",
+      "en": "What about Starscream?",
+      "page": 10
+    },
+    {
+      "id": "s2e33-0087",
+      "speaker": "MEGATRON",
+      "en": "Leave him... We have more important things to worry about!",
+      "page": 10
+    },
+    {
+      "id": "s2e33-0088",
+      "speaker": "HOIST",
+      "en": "It'll take days to clear this rockpile!",
+      "page": 10
+    },
+    {
+      "id": "s2e33-0089",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Red Alert! Why didn't you warn us?!",
+      "page": 10
+    },
+    {
+      "id": "s2e33-0090",
+      "speaker": "RED ALERT",
+      "en": "You want to get rid of me...just like the others do!",
+      "page": 10
+    },
+    {
+      "id": "s2e33-0091",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hmmmm. You're more damaged than I thought!",
+      "page": 11
+    },
+    {
+      "id": "s2e33-0092",
+      "speaker": "RED ALERT",
+      "en": "There's nothing wrong with me",
+      "page": 11
+    },
+    {
+      "id": "s2e33-0093",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Red Alert needs a complete overhaul!",
+      "page": 11
+    },
+    {
+      "id": "s2e33-0094",
+      "speaker": "HOIST",
+      "en": "Your logic and reason circuits are fried!",
+      "page": 11
+    },
+    {
+      "id": "s2e33-0095",
+      "speaker": "INFERNO",
+      "en": "You need immediate repairs!",
+      "page": 11
+    },
+    {
+      "id": "s2e33-0096",
+      "speaker": "RED ALERT",
+      "en": "Don't give me any of that! You just want to disassemble me for spare parts! Never! I won't let you!",
+      "page": 11
+    },
+    {
+      "id": "s2e33-0097",
+      "speaker": "INFERNO",
+      "en": "Red -- wait!",
+      "page": 11
+    },
+    {
+      "id": "s2e33-0098",
+      "speaker": "HOIST",
+      "en": "We're your friends!",
+      "page": 11
+    },
+    {
+      "id": "s2e33-0099",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Quickly... We must rescve him before he makes his condition worse!",
+      "page": 11
+    },
+    {
+      "id": "s2e33-0100",
+      "speaker": "STARSCREAM",
+      "en": "Megatron will regret",
+      "page": 11
+    },
+    {
+      "id": "s2e33-0101",
+      "speaker": "HOIST",
+      "en": "Red -- come back! You need help!",
+      "page": 12
+    },
+    {
+      "id": "s2e33-0102",
+      "speaker": "IRONHIDE",
+      "en": "Aw, c'mon Red, ol' buddy.",
+      "page": 12
+    },
+    {
+      "id": "s2e33-0103",
+      "speaker": "HOIST",
+      "en": "Where could he be hiding?!!!",
+      "page": 12
+    },
+    {
+      "id": "s2e33-0104",
+      "speaker": "OPTIMUS PRIME",
+      "en": "There!",
+      "page": 12
+    },
+    {
+      "id": "s2e33-0105",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Catch him! Hurry!",
+      "page": 12
+    },
+    {
+      "id": "s2e33-0106",
+      "speaker": "HOIST",
+      "en": "Oh, -no!",
+      "page": 12
+    },
+    {
+      "id": "s2e33-0107",
+      "speaker": "IRONHIDE",
+      "en": "I see him!",
+      "page": 12
+    },
+    {
+      "id": "s2e33-0108",
+      "speaker": "IRONHIDE",
+      "en": "C'mon Red. We'll take care of ya! What's the matter? Can't you transform?",
+      "page": 12
+    },
+    {
+      "id": "s2e33-0109",
+      "speaker": "FIRE CHIEF",
+      "en": "Hey! That's my car Put it back where you found it!",
+      "page": 12
+    },
+    {
+      "id": "s2e33-0110",
+      "speaker": "IRONHIDE",
+      "en": "Sorry, Chief! It looked like a friend of mine!",
+      "page": 13
+    },
+    {
+      "id": "s2e33-0111",
+      "speaker": "FIRE CHIEF",
+      "en": "No two ways about it. I gotta take that vacation.",
+      "page": 13
+    },
+    {
+      "id": "s2e33-0112",
+      "speaker": "HOIST",
+      "en": "He gave us the slip!",
+      "page": 13
+    },
+    {
+      "id": "s2e33-0113",
+      "speaker": "OPTIMUS PRIME",
+      "en": "For his sake, I just hope we find him!",
+      "page": 13
+    },
+    {
+      "id": "s2e33-0114",
+      "speaker": "STARSCREAM",
+      "en": "Red. Red Alert! You can hide in here.",
+      "page": 13
+    },
+    {
+      "id": "s2e33-0115",
+      "speaker": "RED ALERT",
+      "en": "It's you!!",
+      "page": 13
+    },
+    {
+      "id": "s2e33-0116",
+      "speaker": "RED ALERT",
+      "en": "Starscream!!",
+      "page": 14
+    },
+    {
+      "id": "s2e33-0117",
+      "speaker": "STARSCREAM",
+      "en": "Quiet! Or we'll both be caught!",
+      "page": 14
+    },
+    {
+      "id": "s2e33-0118",
+      "speaker": "RED ALERT",
+      "en": "You are...the enemy!",
+      "page": 14
+    },
+    {
+      "id": "s2e33-0119",
+      "speaker": "STARSCREAM",
+      "en": "Am I? I could have blasted you in the back! We need each other..",
+      "page": 14
+    },
+    {
+      "id": "s2e33-0120",
+      "speaker": "RED ALERT",
+      "en": "I'll never join the Decepticons!",
+      "page": 14
+    },
+    {
+      "id": "s2e33-0121",
+      "speaker": "STARSCREAM",
+      "en": "So who's asking you to?",
+      "page": 14
+    },
+    {
+      "id": "s2e33-0122",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Oh, we can't search endlessly. We must take the Negavator back to the bunker.",
+      "page": 14
+    },
+    {
+      "id": "s2e33-0123",
+      "speaker": "HOIST",
+      "en": "But Red's circuits will explode if we don't repair him soon.",
+      "page": 14
+    },
+    {
+      "id": "s2e33-0124",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We have no choice... Our energy level's too low to withstand another attack out here!",
+      "page": 14
+    },
+    {
+      "id": "s2e33-0125",
+      "speaker": "STARSCREAM",
+      "en": "I know exactly how you feel. Megatron and the other Decepticons envy my superiority too!",
+      "page": 15
+    },
+    {
+      "id": "s2e33-0126",
+      "speaker": "RED ALERT",
+      "en": "That's why Megatron left you behind?",
+      "page": 15
+    },
+    {
+      "id": "s2e33-0127",
+      "speaker": "STARSCREAM",
+      "en": "Yes. He's afraid I'd make a better leader.",
+      "page": 15
+    },
+    {
+      "id": "s2e33-0128",
+      "speaker": "RED ALERT",
+      "en": "Maybe that's why the Autobots are jealous of me!",
+      "page": 15
+    },
+    {
+      "id": "s2e33-0129",
+      "speaker": "STARSCREAM",
+      "en": "If we had control of the Negavator., Optimus and Megatron would be forced to admit our superiority.",
+      "page": 15
+    },
+    {
+      "id": "s2e33-0130",
+      "speaker": "RED ALERT",
+      "en": "That would show Inferno and the others I'm just as good as they are.",
+      "page": 15
+    },
+    {
+      "id": "s2e33-0131",
+      "speaker": "STARSCREAM",
+      "en": "Better",
+      "page": 15
+    },
+    {
+      "id": "s2e33-0132",
+      "speaker": "RED ALERT",
+      "en": "I would be 'in charge! Me!",
+      "page": 15
+    },
+    {
+      "id": "s2e33-0133",
+      "speaker": "STARSCREAM",
+      "en": "Of course, Red. You would be supreme!",
+      "page": 15
+    },
+    {
+      "id": "s2e33-0134",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'll feel safer when the Negavator's on Level 9, Hurry, Hoist.",
+      "page": 16
+    },
+    {
+      "id": "s2e33-0135",
+      "speaker": "STARSCREAM",
+      "en": "We'll never reach the Negavator at this rate!",
+      "page": 16
+    },
+    {
+      "id": "s2e33-0136",
+      "speaker": "RED ALERT",
+      "en": "This will speed us up!",
+      "page": 16
+    },
+    {
+      "id": "s2e33-0137",
+      "speaker": "STARSCREAM",
+      "en": "Perfect! How did you know about it?",
+      "page": 16
+    },
+    {
+      "id": "s2e33-0138",
+      "speaker": "RED ALERT",
+      "en": "As Security Director, I know all the secret entrances, Prime should have considered that before he betrayed me!",
+      "page": 16
+    },
+    {
+      "id": "s2e33-0139",
+      "speaker": "STARSCREAM",
+      "en": "Yes, he should have.",
+      "page": 16
+    },
+    {
+      "id": "s2e33-0140",
+      "speaker": "MEGATRON",
+      "en": "So, Starscream is engaged in some private enterprise with an Autobot!",
+      "page": 16
+    },
+    {
+      "id": "s2e33-0141",
+      "speaker": "THRUST",
+      "en": "Just give the order, Megatron and I'll weld the traitor to the wall!",
+      "page": 17
+    },
+    {
+      "id": "s2e33-0142",
+      "speaker": "RAMJET",
+      "en": "You're so brave now. Too bad your courage does not hold up under fire!",
+      "page": 17
+    },
+    {
+      "id": "s2e33-0143",
+      "speaker": "MEGATRON",
+      "en": "Silence! We'll let them do the dirty work. Then we'll seize the reward!",
+      "page": 17
+    },
+    {
+      "id": "s2e33-0144",
+      "speaker": "WHEELJACK",
+      "en": "Don't worry, Optimus. If Red Alert is out there, I'll find him.",
+      "page": 17
+    },
+    {
+      "id": "s2e33-0145",
+      "speaker": "SMOKESCREEN",
+      "en": "I just hope we find him before his circuits explode!",
+      "page": 17
+    },
+    {
+      "id": "s2e33-0146",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You can do it! Good luck!",
+      "page": 17
+    },
+    {
+      "id": "s2e33-0147",
+      "speaker": "RED ALERT",
+      "en": "All clear...follow me! Quickly... before the tunnel drone gets here!",
+      "page": 17
+    },
+    {
+      "id": "s2e33-0148",
+      "speaker": "STARSCREAM",
+      "en": "The what?",
+      "page": 17
+    },
+    {
+      "id": "s2e33-0149",
+      "speaker": "RED ALERT",
+      "en": "The tunnel drone is unstoppable Not even I can deactivate it!",
+      "page": 17
+    },
+    {
+      "id": "s2e33-0150",
+      "speaker": "RED ALERT",
+      "en": "If we don't get out of here fast we'll be atomized!",
+      "page": 18
+    },
+    {
+      "id": "s2e33-0151",
+      "speaker": "STARSCREAM",
+      "en": "I don't want to die!",
+      "page": 18
+    },
+    {
+      "id": "s2e33-0152",
+      "speaker": "RED ALERT",
+      "en": "No! The alarms!",
+      "page": 18
+    },
+    {
+      "id": "s2e33-0153",
+      "speaker": "STARSCREAM",
+      "en": "I'll worry about 'em later! Get off me you...The Negavator!",
+      "page": 18
+    },
+    {
+      "id": "s2e33-0154",
+      "speaker": "IRONHIDE",
+      "en": "Intruders on level 9!? No way!",
+      "page": 18
+    },
+    {
+      "id": "s2e33-0155",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We can't risk it! Let's go!",
+      "page": 18
+    },
+    {
+      "id": "s2e33-0156",
+      "speaker": "RED ALERT",
+      "en": "They've changed the combination! They never trusted me!",
+      "page": 18
+    },
+    {
+      "id": "s2e33-0157",
+      "speaker": "STARSCREAM",
+      "en": "I don't blame them! Now we'll never get it out.",
+      "page": 18
+    },
+    {
+      "id": "s2e33-0158",
+      "speaker": "RED ALERT",
+      "en": "Yes, we will!",
+      "page": 18
+    },
+    {
+      "id": "s2e33-0159",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Decepticons!",
+      "page": 19
+    },
+    {
+      "id": "s2e33-0160",
+      "speaker": "IRONHIDE",
+      "en": "Stand aside, Red, 'ol buddy. You're safe now.",
+      "page": 19
+    },
+    {
+      "id": "s2e33-0161",
+      "speaker": "INFERNO",
+      "en": "And Starscream is dust!",
+      "page": 19
+    },
+    {
+      "id": "s2e33-0162",
+      "speaker": "RED ALERT",
+      "en": "Not so fast...Starscream's my partner!",
+      "page": 19
+    },
+    {
+      "id": "s2e33-0163",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Red... You need help!",
+      "page": 19
+    },
+    {
+      "id": "s2e33-0164",
+      "speaker": "HOIST",
+      "en": "Let me fix you.",
+      "page": 19
+    },
+    {
+      "id": "s2e33-0165",
+      "speaker": "RED ALERT",
+      "en": "Get back! I know just how you want to fix me!",
+      "page": 19
+    },
+    {
+      "id": "s2e33-0166",
+      "speaker": "STARSCREAM",
+      "en": "You heard him. Now, move away from the elevator!",
+      "page": 19
+    },
+    {
+      "id": "s2e33-0167",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We can't let you take the Negavator, Red Alert!",
+      "page": 19
+    },
+    {
+      "id": "s2e33-0168",
+      "speaker": "STARSCREAM",
+      "en": "Blast them while you have the chance!",
+      "page": 19
+    },
+    {
+      "id": "s2e33-0169",
+      "speaker": "RED ALERT",
+      "en": "That was a warning...Stay away!",
+      "page": 20
+    },
+    {
+      "id": "s2e33-0170",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Now, Red... I know you... You won't fire at me.",
+      "page": 20
+    },
+    {
+      "id": "s2e33-0171",
+      "speaker": "MEGATRON",
+      "en": "But I will!",
+      "page": 20
+    },
+    {
+      "id": "s2e33-0172",
+      "speaker": "STARSCREAM",
+      "en": "Megatron!",
+      "page": 20
+    },
+    {
+      "id": "s2e33-0173",
+      "speaker": "MEGATRON",
+      "en": "Very good, Starscream. You remembered who I am... ---your leader!!",
+      "page": 20
+    },
+    {
+      "id": "s2e33-0174",
+      "speaker": "STARSCREAM",
+      "en": "You misunderstand. I... I was just",
+      "page": 20
+    },
+    {
+      "id": "s2e33-0175",
+      "speaker": "MEGATRON",
+      "en": "You were just about to deliver the Negavator to me. Correct?",
+      "page": 20
+    },
+    {
+      "id": "s2e33-0176",
+      "speaker": "STARSCREAM",
+      "en": "Er... yes. Yes, of course!",
+      "page": 20
+    },
+    {
+      "id": "s2e33-0177",
+      "speaker": "RED ALERT",
+      "en": "No!",
+      "page": 20
+    },
+    {
+      "id": "s2e33-0178",
+      "speaker": "RED ALERT",
+      "en": "It is mine!",
+      "page": 20
+    },
+    {
+      "id": "s2e33-0179",
+      "speaker": "MEGATRON",
+      "en": "Don't interfere Prime!",
+      "page": 21
+    },
+    {
+      "id": "s2e33-0180",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Red Alert's going to explode!",
+      "page": 21
+    },
+    {
+      "id": "s2e33-0181",
+      "speaker": "STARSCREAM",
+      "en": "Freeze!",
+      "page": 21
+    },
+    {
+      "id": "s2e33-0182",
+      "speaker": "RED ALERT",
+      "en": "My logic chips.. What...what's happening?",
+      "page": 21
+    },
+    {
+      "id": "s2e33-0183",
+      "speaker": "MEGATRON",
+      "en": "What's happening is that you are going to test the Negavator on the Autobots.",
+      "page": 21
+    },
+    {
+      "id": "s2e33-0184",
+      "speaker": "STARSCREAM",
+      "en": "Or we'll use it on you, \"partner!\"",
+      "page": 21
+    },
+    {
+      "id": "s2e33-0185",
+      "speaker": "IRONHIDE",
+      "en": "He's not really gonna do it?!",
+      "page": 21
+    },
+    {
+      "id": "s2e33-0186",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'm not sure, but I think Starscream's null ray stabilized his circuits for the moment.",
+      "page": 21
+    },
+    {
+      "id": "s2e33-0187",
+      "speaker": "STARSCREAM",
+      "en": "Hey! He's messing with the controls!",
+      "page": 21
+    },
+    {
+      "id": "s2e33-0188",
+      "speaker": "RED ALERT",
+      "en": "The Negatron is set to self- destruct!",
+      "page": 21
+    },
+    {
+      "id": "s2e33-0189",
+      "speaker": "MEGATRON",
+      "en": "You're bluffing, Autobot!",
+      "page": 22
+    },
+    {
+      "id": "s2e33-0190",
+      "speaker": "STARSCREAM",
+      "en": "Can we afford to take that chance?!",
+      "page": 22
+    },
+    {
+      "id": "s2e33-0191",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Now, Autobots!",
+      "page": 22
+    },
+    {
+      "id": "s2e33-0192",
+      "speaker": "GRAPPLE",
+      "en": "So you're the ones who like to demolish my creations, huh?",
+      "page": 22
+    },
+    {
+      "id": "s2e33-0193",
+      "speaker": "MEGATRON",
+      "en": "Attack!!!",
+      "page": 22
+    },
+    {
+      "id": "s2e33-0194",
+      "speaker": "DIRGE",
+      "en": "Forget it! The Negavator's going to blow!",
+      "page": 22
+    },
+    {
+      "id": "s2e33-0195",
+      "speaker": "MEGATRON",
+      "en": "One day, Prime.",
+      "page": 22
+    },
+    {
+      "id": "s2e33-0196",
+      "speaker": "STARSCREAM",
+      "en": "Save the oration!",
+      "page": 22
+    },
+    {
+      "id": "s2e33-0197",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Take cover!",
+      "page": 22
+    },
+    {
+      "id": "s2e33-0198",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Where's Red?",
+      "page": 22
+    },
+    {
+      "id": "s2e33-0199",
+      "speaker": "IRONHIDE",
+      "en": "He's gonna be a pool of molten metal if we don't get him out!",
+      "page": 22
+    },
+    {
+      "id": "s2e33-0200",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's too dangerous...I'll go!",
+      "page": 23
+    },
+    {
+      "id": "s2e33-0201",
+      "speaker": "INFERNO",
+      "en": "No... This job has my name on it! Red...Red! Can you hear me?!",
+      "page": 23
+    },
+    {
+      "id": "s2e33-0202",
+      "speaker": "INFERNO",
+      "en": "Hold on, Red... I'm coming!",
+      "page": 23
+    },
+    {
+      "id": "s2e33-0203",
+      "speaker": "RED ALERT",
+      "en": "Inferno... Save yourself. I don't deserve to be an Autobot.",
+      "page": 23
+    },
+    {
+      "id": "s2e33-0204",
+      "speaker": "RED ALERT",
+      "en": "Thanks.",
+      "page": 23
+    },
+    {
+      "id": "s2e33-0205",
+      "speaker": "INFERNO",
+      "en": "What are friends for, Red?!",
+      "page": 23
+    },
+    {
+      "id": "s2e33-0206",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I should have gone myself.",
+      "page": 23
+    },
+    {
+      "id": "s2e33-0207",
+      "speaker": "HOIST",
+      "en": "Hey, look!",
+      "page": 23
+    },
+    {
+      "id": "s2e33-0208",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Red! You're safe!",
+      "page": 23
+    },
+    {
+      "id": "s2e33-0209",
+      "speaker": "RED ALERT",
+      "en": "And feeling better Optimus! Sorry about.",
+      "page": 23
+    },
+    {
+      "id": "s2e33-0210",
+      "speaker": "OPTIMUS PRIME",
+      "en": "No, it was my insistence on testing the Negavator that started our problems. We're just glad to have you back!",
+      "page": 23
+    },
+    {
+      "id": "s2e33-0211",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Both you and Inferno have shown great bravery today!",
+      "page": 24
+    },
+    {
+      "id": "s2e33-0212",
+      "speaker": "RED ALERT",
+      "en": "With friends like these -- real friends... it's easy to be brave!",
+      "page": 24
+    }
+  ]
+}

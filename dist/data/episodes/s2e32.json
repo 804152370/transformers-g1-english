@@ -1,0 +1,1022 @@
+{
+  "id": "s2e32",
+  "number": 32,
+  "season": 2,
+  "title": "The Master Builders",
+  "lines": 166,
+  "pages": 17,
+  "file": "data/episodes/s2e32.json",
+  "source": "32 The Master Builders - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "32 The Master Builders - Dialogue script.pdf",
+      "bytes": 1191176,
+      "sha256": "f437541b1c9d2564a44e5037d4cb180adba679445b5344423397d615202909d2",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections"
+  },
+  "dialogue": [
+    {
+      "id": "s2e32-0001",
+      "speaker": "POWERGLIDE",
+      "en": "Move over, blue skies, here comes ol' Powerglide... King of the cloud chasers...Sultan of the stratosphere...Ace of the air... Uh oh! Somebody's aimin' to ruin my day and my paint job. But no Decepticon jet's got the zip to zap me!",
+      "page": 1
+    },
+    {
+      "id": "s2e32-0002",
+      "speaker": "STARSCREAM",
+      "en": "What goes up, must come down! And the harder the better,",
+      "page": 1
+    },
+    {
+      "id": "s2e32-0003",
+      "speaker": "GRAPPLE",
+      "en": "One more connection hoist, any my solar tower model will be finished Here comes the sun!!!",
+      "page": 1
+    },
+    {
+      "id": "s2e32-0004",
+      "speaker": "HOIST",
+      "en": "Amazing, Grapple! A magnificent scientific accomplishment!",
+      "page": 1
+    },
+    {
+      "id": "s2e32-0005",
+      "speaker": "GRAPPLE",
+      "en": "But will Optimus Prime like it!",
+      "page": 1
+    },
+    {
+      "id": "s2e32-0006",
+      "speaker": "HOIST",
+      "en": "I'm sure hell be impressed",
+      "page": 1
+    },
+    {
+      "id": "s2e32-0007",
+      "speaker": "GRAPPLE",
+      "en": "Well, if he's not impressed, I'll be depressed",
+      "page": 1
+    },
+    {
+      "id": "s2e32-0008",
+      "speaker": "HOIST",
+      "en": "Don't worry about it. Now come on, I'll help you present it.",
+      "page": 1
+    },
+    {
+      "id": "s2e32-0009",
+      "speaker": "WHEELJACK",
+      "en": "A-okay, Grapple -- with a capital VAN!",
+      "page": 2
+    },
+    {
+      "id": "s2e32-0010",
+      "speaker": "SPIKE",
+      "en": "Try to keep me from taking the ball...",
+      "page": 2
+    },
+    {
+      "id": "s2e32-0011",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Alright, Spike... Am I \"drooling\" correctly?",
+      "page": 2
+    },
+    {
+      "id": "s2e32-0012",
+      "speaker": "SPIKE",
+      "en": "The word is \"dribbling\", Optimus!",
+      "page": 2
+    },
+    {
+      "id": "s2e32-0013",
+      "speaker": "HOIST",
+      "en": "Look at this.",
+      "page": 2
+    },
+    {
+      "id": "s2e32-0014",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Here, Spike -- compute quickly",
+      "page": 2
+    },
+    {
+      "id": "s2e32-0015",
+      "speaker": "SPIKE",
+      "en": "Wow! Did you guys make that slick doo-hickey?",
+      "page": 2
+    },
+    {
+      "id": "s2e32-0016",
+      "speaker": "OPTIMUS PRIME",
+      "en": "And just what does you \"doo- hickey\" do?",
+      "page": 2
+    },
+    {
+      "id": "s2e32-0017",
+      "speaker": "GRAPPLE",
+      "en": "Nothing really, it's just a model of a solar power tower",
+      "page": 2
+    },
+    {
+      "id": "s2e32-0018",
+      "speaker": "HOIST",
+      "en": "Don't be so modest, Grapple. The real tower'll create giga-watts of energy and it'll...",
+      "page": 2
+    },
+    {
+      "id": "s2e32-0019",
+      "speaker": "GRAPPLE",
+      "en": "Cool it, Hoist!",
+      "page": 2
+    },
+    {
+      "id": "s2e32-0020",
+      "speaker": "GRAPPLE",
+      "en": "Prime, we want to construct a full sized tower. The energy benefits would be enormous!",
+      "page": 2
+    },
+    {
+      "id": "s2e32-0021",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I agree completely...but how do you intend to protect it from the Decepticons?",
+      "page": 3
+    },
+    {
+      "id": "s2e32-0022",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Perhaps you didn't consider that.",
+      "page": 3
+    },
+    {
+      "id": "s2e32-0023",
+      "speaker": "GRAPPLE",
+      "en": "No, Optimus...I'm afraid I didn't",
+      "page": 3
+    },
+    {
+      "id": "s2e32-0024",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then I must regretfully withhold approval of the tower, If it ever fell into Megatron's hands...",
+      "page": 3
+    },
+    {
+      "id": "s2e32-0025",
+      "speaker": "TELETRAAN I",
+      "en": "Condition Magenta Powerglide shot down by enemy fire in sector three! Emergency! Emergency!",
+      "page": 3
+    },
+    {
+      "id": "s2e32-0026",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Powerglide needs help!",
+      "page": 3
+    },
+    {
+      "id": "s2e32-0027",
+      "speaker": "HOIST",
+      "en": "Say no more, Prime! Let's go, Grapple! The action will do us a world of good.",
+      "page": 3
+    },
+    {
+      "id": "s2e32-0028",
+      "speaker": "GRAPPLE",
+      "en": "Yeah. I suppose you're right, Hoist, I should give up solar architecture and become a grease- monkey! Then my genius might be appreciated!",
+      "page": 3
+    },
+    {
+      "id": "s2e32-0029",
+      "speaker": "HOIST",
+      "en": "There! That ought to do it.",
+      "page": 3
+    },
+    {
+      "id": "s2e32-0030",
+      "speaker": "POWERGLIDE",
+      "en": "Hey hey ho -- Airborne is reborn! Thanks a zillion! And away we go!",
+      "page": 3
+    },
+    {
+      "id": "s2e32-0031",
+      "speaker": "GRAPPLE",
+      "en": "You see the value of my power tower, don't you, Hoist?",
+      "page": 4
+    },
+    {
+      "id": "s2e32-0032",
+      "speaker": "HOIST",
+      "en": "Of 'course I do.",
+      "page": 4
+    },
+    {
+      "id": "s2e32-0033",
+      "speaker": "GRAPPLE",
+      "en": "Well, then let's build it, you and I!",
+      "page": 4
+    },
+    {
+      "id": "s2e32-0034",
+      "speaker": "HOIST",
+      "en": "What?!",
+      "page": 4
+    },
+    {
+      "id": "s2e32-0035",
+      "speaker": "GRAPPLE",
+      "en": "I said why don't we...",
+      "page": 4
+    },
+    {
+      "id": "s2e32-0036",
+      "speaker": "HOIST",
+      "en": "I heard you the first time! But you must have a glitch in your circuits! Optimus Prime said no!!!",
+      "page": 4
+    },
+    {
+      "id": "s2e32-0037",
+      "speaker": "GRAPPLE",
+      "en": "We can't let the Decepticons intimidate us! Think of the energy it would create!",
+      "page": 4
+    },
+    {
+      "id": "s2e32-0038",
+      "speaker": "HOIST",
+      "en": "Think of the energy it would take to build it! Two of us can't do it alone!",
+      "page": 4
+    },
+    {
+      "id": "s2e32-0039",
+      "speaker": "GRAPPLE",
+      "en": "Yes...I guess you're right...1I suppose it is a selfish dream... But someday, somehow, my solar tower is going to become a reality...",
+      "page": 4
+    },
+    {
+      "id": "s2e32-0040",
+      "speaker": "HOIST",
+      "en": "Uh, grapple...I don't like the vibrations here. Let's roll.",
+      "page": 4
+    },
+    {
+      "id": "s2e32-0041",
+      "speaker": "GRAPPLE",
+      "en": "Constructicons!!",
+      "page": 4
+    },
+    {
+      "id": "s2e32-0042",
+      "speaker": "HOIST",
+      "en": "Quick...reverse!",
+      "page": 4
+    },
+    {
+      "id": "s2e32-0043",
+      "speaker": "GRAPPLE",
+      "en": "We're trapped!",
+      "page": 4
+    },
+    {
+      "id": "s2e32-0044",
+      "speaker": "SCRAPPER",
+      "en": "Hold your fire, Autobots!",
+      "page": 5
+    },
+    {
+      "id": "s2e32-0045",
+      "speaker": "HOIST",
+      "en": "And miss a chance to nail you? Never!",
+      "page": 5
+    },
+    {
+      "id": "s2e32-0046",
+      "speaker": "GRAPPLE",
+      "en": "Hoist! Landslide!!",
+      "page": 5
+    },
+    {
+      "id": "s2e32-0047",
+      "speaker": "GRAPPLE",
+      "en": "We're stuck!!",
+      "page": 6
+    },
+    {
+      "id": "s2e32-0048",
+      "speaker": "SCRAPPER",
+      "en": "Relax, Grapple and Hoist! We're not your enemies.",
+      "page": 6
+    },
+    {
+      "id": "s2e32-0049",
+      "speaker": "SCRAPPER",
+      "en": "Megatron knows nothing of our meeting with you.",
+      "page": 6
+    },
+    {
+      "id": "s2e32-0050",
+      "speaker": "GRAPPLE",
+      "en": "Wait...let's hear what the Constructicon has to say",
+      "page": 6
+    },
+    {
+      "id": "s2e32-0051",
+      "speaker": "SCRAPPER",
+      "en": "It's simple...if we had wanted to destroy you. You'd be ten feet under by now.",
+      "page": 6
+    },
+    {
+      "id": "s2e32-0052",
+      "speaker": "BONECRUSHER",
+      "en": "And, we could still finish the job",
+      "page": 6
+    },
+    {
+      "id": "s2e32-0053",
+      "speaker": "SCRAPPER",
+      "en": "None of that, Bonecrusher! We've got no grievances against these two",
+      "page": 6
+    },
+    {
+      "id": "s2e32-0054",
+      "speaker": "GRAPPLE",
+      "en": "Hmmmm...what do you want from us...exactly.",
+      "page": 6
+    },
+    {
+      "id": "s2e32-0055",
+      "speaker": "SCRAPPER",
+      "en": "We've left Megatron. He took us for granted...ignored our potential.",
+      "page": 6
+    },
+    {
+      "id": "s2e32-0056",
+      "speaker": "SCRAPPER",
+      "en": "Back on Cybertron, we all admired your buildings, Grapple. Thev were works of art... So why can't we pool our skills now.",
+      "page": 6
+    },
+    {
+      "id": "s2e32-0057",
+      "speaker": "STARSCREAM",
+      "en": "Those traitors should be de- constructed at once, Mighty Megatron!",
+      "page": 7
+    },
+    {
+      "id": "s2e32-0058",
+      "speaker": "MEGATRON",
+      "en": "Leave them to me, Starscream",
+      "page": 7
+    },
+    {
+      "id": "s2e32-0059",
+      "speaker": "GRAPPLE",
+      "en": "Imagine, Hoist! With their help we could build the power tower easily!",
+      "page": 7
+    },
+    {
+      "id": "s2e32-0060",
+      "speaker": "HOIST",
+      "en": "But they're Decepticons, Grapple! Could we ever trust them completely?",
+      "page": 7
+    },
+    {
+      "id": "s2e32-0061",
+      "speaker": "SCRAPPER",
+      "en": "IMPATIENTLY I must have your decision!",
+      "page": 7
+    },
+    {
+      "id": "s2e32-0062",
+      "speaker": "GRAPPLE",
+      "en": "And we must have proof that you're telling the truth!",
+      "page": 7
+    },
+    {
+      "id": "s2e32-0063",
+      "speaker": "HOIST",
+      "en": "This feels dangerous, Grapple...",
+      "page": 7
+    },
+    {
+      "id": "s2e32-0064",
+      "speaker": "SCRAPPER",
+      "en": "You shall have the proof you require!",
+      "page": 7
+    },
+    {
+      "id": "s2e32-0065",
+      "speaker": "MEGATRON",
+      "en": "Ah, my \"loyal\" Constructicons -- you are loyal, aren't you? No You're traitors!!",
+      "page": 7
+    },
+    {
+      "id": "s2e32-0066",
+      "speaker": "MEGATRON",
+      "en": "And you can't deny it!",
+      "page": 7
+    },
+    {
+      "id": "s2e32-0067",
+      "speaker": "SCRAPPER",
+      "en": "Megatron, you're got it all wrong",
+      "page": 7
+    },
+    {
+      "id": "s2e32-0068",
+      "speaker": "HOOK",
+      "en": "We're still workin' for you, and for the glory of the Decepticons.",
+      "page": 7
+    },
+    {
+      "id": "s2e32-0069",
+      "speaker": "BONECRUSHER",
+      "en": "You see, we eavesdropped on their plans...",
+      "page": 7
+    },
+    {
+      "id": "s2e32-0070",
+      "speaker": "LONG HAUL",
+      "en": "Plans to build a whopper solar tower...",
+      "page": 8
+    },
+    {
+      "id": "s2e32-0071",
+      "speaker": "SCAVENGER",
+      "en": "That'd produce megawatts of energy...",
+      "page": 8
+    },
+    {
+      "id": "s2e32-0072",
+      "speaker": "MIXMASTER",
+      "en": "Energy we could use to destroy the Autobots! Get it? Get it? Huh?",
+      "page": 8
+    },
+    {
+      "id": "s2e32-0073",
+      "speaker": "MEGATRON",
+      "en": "Perhaps this can be used to our advantage. But be warned! Do not betray me!!",
+      "page": 8
+    },
+    {
+      "id": "s2e32-0074",
+      "speaker": "SCAVENGER",
+      "en": "We won't, Megatron! Not us!",
+      "page": 8
+    },
+    {
+      "id": "s2e32-0075",
+      "speaker": "SCRAPPER",
+      "en": "But we need proof of our \"good faith\" to convince Grapple, oh noble Megatron,",
+      "page": 8
+    },
+    {
+      "id": "s2e32-0076",
+      "speaker": "MEGATRON",
+      "en": "Then you must give him my most precious possession!",
+      "page": 8
+    },
+    {
+      "id": "s2e32-0077",
+      "speaker": "HOIST",
+      "en": "What if this is a trick?",
+      "page": 8
+    },
+    {
+      "id": "s2e32-0078",
+      "speaker": "GRAPPLE",
+      "en": "We've got to risk it!",
+      "page": 8
+    },
+    {
+      "id": "s2e32-0079",
+      "speaker": "SCRAPPER",
+      "en": "You asked for proof...",
+      "page": 8
+    },
+    {
+      "id": "s2e32-0080",
+      "speaker": "GRAPPLE",
+      "en": "Yes, I did! Where is it?",
+      "page": 8
+    },
+    {
+      "id": "s2e32-0081",
+      "speaker": "SCRAPPER",
+      "en": "There!",
+      "page": 8
+    },
+    {
+      "id": "s2e32-0082",
+      "speaker": "HOOK",
+      "en": "Energon cubes!!!",
+      "page": 8
+    },
+    {
+      "id": "s2e32-0083",
+      "speaker": "SCRAPPER",
+      "en": "We stole them from Megatron. Is that proof enough?",
+      "page": 8
+    },
+    {
+      "id": "s2e32-0084",
+      "speaker": "HOIST",
+      "en": "It's energy enough to build your tower!",
+      "page": 8
+    },
+    {
+      "id": "s2e32-0085",
+      "speaker": "GRAPPLE",
+      "en": "Yes...my dream is coming true!",
+      "page": 9
+    },
+    {
+      "id": "s2e32-0086",
+      "speaker": "FOREMAN",
+      "en": "Move it! We're behind schedule... Wait a minute...I didn't send for any more trucks Turn this rig around and...HUH? Where's the driver?!",
+      "page": 9
+    },
+    {
+      "id": "s2e32-0087",
+      "speaker": "MIXMASTER",
+      "en": "Right here, buster! Stand aside!",
+      "page": 9
+    },
+    {
+      "id": "s2e32-0088",
+      "speaker": "SCRAPPER",
+      "en": "We got work to do!",
+      "page": 9
+    },
+    {
+      "id": "s2e32-0089",
+      "speaker": "HOOK",
+      "en": "And we need your building materials to do it!!",
+      "page": 9
+    },
+    {
+      "id": "s2e32-0090",
+      "speaker": "BONECRUSHER",
+      "en": "we'll just help ourselves, if you don't mind!",
+      "page": 9
+    },
+    {
+      "id": "s2e32-0091",
+      "speaker": "LONG HAUL",
+      "en": "Or even if you do!",
+      "page": 9
+    },
+    {
+      "id": "s2e32-0092",
+      "speaker": "FOREMAN",
+      "en": "Me mind? Why should I?",
+      "page": 9
+    },
+    {
+      "id": "s2e32-0093",
+      "speaker": "SCRAPPER",
+      "en": "Now that's what I call a masterpiece!",
+      "page": 9
+    },
+    {
+      "id": "s2e32-0094",
+      "speaker": "GRAPPLE",
+      "en": "As soon as my power tower is finished, I must find a place to sign my name...in very large letters!",
+      "page": 9
+    },
+    {
+      "id": "s2e32-0095",
+      "speaker": "OPTIMUS PRIME",
+      "en": "He shoots! He scores! What a star! Watch out, Spike... I'm driving for a lay-off!",
+      "page": 9
+    },
+    {
+      "id": "s2e32-0096",
+      "speaker": "SPIKE",
+      "en": "It's called a lay up, Prime and watch out for Tracks! Oh oh...sounds like it's time for a maintenance check, Tracks!",
+      "page": 9
+    },
+    {
+      "id": "s2e32-0097",
+      "speaker": "TRACKS",
+      "en": "Absolutely, Prime, but I'm having a deuce of a time getting an appointment with Hoist.",
+      "page": 10
+    },
+    {
+      "id": "s2e32-0098",
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's not like Hoist. I'll call him in for a talk...",
+      "page": 10
+    },
+    {
+      "id": "s2e32-0099",
+      "speaker": "SPIKE",
+      "en": "He's not here, Prime. He and Grapple have been gone all day.",
+      "page": 10
+    },
+    {
+      "id": "s2e32-0100",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then maybe Powerglide ought to go search for them",
+      "page": 10
+    },
+    {
+      "id": "s2e32-0101",
+      "speaker": "GRAPPLE",
+      "en": "What do you mean you don't understand how to weld the joints?! Follow my plans.",
+      "page": 10
+    },
+    {
+      "id": "s2e32-0102",
+      "speaker": "SCAVENGER",
+      "en": "You drew them neat, but when I do them, they come our Sloppy... Maybe I just don't have the knack!",
+      "page": 10
+    },
+    {
+      "id": "s2e32-0103",
+      "speaker": "GRAPPLE",
+      "en": "The secret is temperature and timing, Scavenger. See?",
+      "page": 10
+    },
+    {
+      "id": "s2e32-0104",
+      "speaker": "SCAVENGER",
+      "en": "Temperature and timing! You're something else!",
+      "page": 10
+    },
+    {
+      "id": "s2e32-0105",
+      "speaker": "HOOK",
+      "en": "We need you topside, Grapple! Got a panel problem,",
+      "page": 10
+    },
+    {
+      "id": "s2e32-0106",
+      "speaker": "GRAPPLE",
+      "en": "See? It's not a problem, Hook This swivel allows the panel to track the sun.",
+      "page": 11
+    },
+    {
+      "id": "s2e32-0107",
+      "speaker": "HOOK",
+      "en": "Fabulous! But you'd better do a couple more of them. I don't think I've got it just yet More panels, Long Haul, and be quick about it!!",
+      "page": 11
+    },
+    {
+      "id": "s2e32-0108",
+      "speaker": "LONG HAUL",
+      "en": "Get this...bring that! I thought I was finally going to build something",
+      "page": 11
+    },
+    {
+      "id": "s2e32-0109",
+      "speaker": "GRAPPLE",
+      "en": "You are! You're guilding my greatest creation! I'm so excited I'm shorting my own circuits!",
+      "page": 11
+    },
+    {
+      "id": "s2e32-0110",
+      "speaker": "HOIST",
+      "en": "Monumental, Grapple!",
+      "page": 11
+    },
+    {
+      "id": "s2e32-0111",
+      "speaker": "GRAPPLE",
+      "en": "Yes! It's amazing what friends can do together",
+      "page": 11
+    },
+    {
+      "id": "s2e32-0112",
+      "speaker": "POWERGLIDE",
+      "en": "Hey, Optimus -- get on the horn! Ol' Powerglide just spotted your lost Sheepacrons!",
+      "page": 11
+    },
+    {
+      "id": "s2e32-0113",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I read you, Powerglide...where are they?",
+      "page": 11
+    },
+    {
+      "id": "s2e32-0114",
+      "speaker": "POWERGLIDE",
+      "en": "I'm zooming down for a closer Eyeball Whooo... I'm afraid you're not going to like it when you see it",
+      "page": 12
+    },
+    {
+      "id": "s2e32-0115",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Patch me in!",
+      "page": 12
+    },
+    {
+      "id": "s2e32-0116",
+      "speaker": "POWERGLIDE",
+      "en": "You got it, big fellah! Grapple and Hoist... with some Constructicons!",
+      "page": 12
+    },
+    {
+      "id": "s2e32-0117",
+      "speaker": "OPTIMUS PRIME",
+      "en": "They'd better have an explanation... Disaster code blue! Assemble strike force. Now!",
+      "page": 12
+    },
+    {
+      "id": "s2e32-0118",
+      "speaker": "GRAPPLE",
+      "en": "My power tower will be powerless. Unless we can get the sun focusing sphere up there! Oh, why didn't I see this predicament before?",
+      "page": 12
+    },
+    {
+      "id": "s2e32-0119",
+      "speaker": "HOIST",
+      "en": "No Autobot's perfect, Grapple. But, don't fret...we'll get the sphere up there somehow.",
+      "page": 12
+    },
+    {
+      "id": "s2e32-0120",
+      "speaker": "SCRAPPER",
+      "en": "I think we can help. Merge into...",
+      "page": 12
+    },
+    {
+      "id": "s2e32-0121",
+      "speaker": "CONSTRUCTICONS",
+      "en": "Devastator!",
+      "page": 12
+    },
+    {
+      "id": "s2e32-0122",
+      "speaker": "GRAPPLE",
+      "en": "Hoist!",
+      "page": 12
+    },
+    {
+      "id": "s2e32-0123",
+      "speaker": "GRAPPLE / HOIST",
+      "en": "Hey! / What --?!",
+      "page": 13
+    },
+    {
+      "id": "s2e32-0124",
+      "speaker": "MEGATRON",
+      "en": "And we're done with you... Autobots fools! Magnificent! Now the gullible twosome shall perish in their own tower",
+      "page": 13
+    },
+    {
+      "id": "s2e32-0125",
+      "speaker": "MEGATRON",
+      "en": "Report, Scrapper!",
+      "page": 14
+    },
+    {
+      "id": "s2e32-0126",
+      "speaker": "SCRAPPER",
+      "en": "Four hundred energon cubes fully charged and more on the way",
+      "page": 14
+    },
+    {
+      "id": "s2e32-0127",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots -- battle formation -- roll!",
+      "page": 14
+    },
+    {
+      "id": "s2e32-0128",
+      "speaker": "SPIKE",
+      "en": "Man! That'a so tall the top is in a different time zone than the bottom!",
+      "page": 14
+    },
+    {
+      "id": "s2e32-0129",
+      "speaker": "OPTIMUS PRIME",
+      "en": "No sign of Grapple or Hoist.",
+      "page": 14
+    },
+    {
+      "id": "s2e32-0130",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Their liaison with the Decepticons may have had an unexpected twist... Autobots... attack!",
+      "page": 14
+    },
+    {
+      "id": "s2e32-0131",
+      "speaker": "SCRAPPER",
+      "en": "Megatron!! Autobots!!",
+      "page": 14
+    },
+    {
+      "id": "s2e32-0132",
+      "speaker": "MEGATRON",
+      "en": "Fall back and regroup! Regroup, I say!",
+      "page": 14
+    },
+    {
+      "id": "s2e32-0133",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Pursue them!",
+      "page": 14
+    },
+    {
+      "id": "s2e32-0134",
+      "speaker": "MEGATRON",
+      "en": "Constructicons -- you know what to do!",
+      "page": 14
+    },
+    {
+      "id": "s2e32-0135",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Careful... It could be a trap!",
+      "page": 14
+    },
+    {
+      "id": "s2e32-0136",
+      "speaker": "DEVASTATOR",
+      "en": "A trap it is, Optimus Prime! And no way out!",
+      "page": 15
+    },
+    {
+      "id": "s2e32-0137",
+      "speaker": "CLIFFJUMPER",
+      "en": "A shot of glass gas should freeze him up!",
+      "page": 15
+    },
+    {
+      "id": "s2e32-0138",
+      "speaker": "DEVASTATOR",
+      "en": "I will not be stopped, especially not by Autobots.",
+      "page": 15
+    },
+    {
+      "id": "s2e32-0139",
+      "speaker": "POWERGLIDE",
+      "en": "Okay, fight fans...get ready for the ol' Powerglide POW!!!",
+      "page": 15
+    },
+    {
+      "id": "s2e32-0140",
+      "speaker": "MEGATRON",
+      "en": "Ramjet, intercept!",
+      "page": 15
+    },
+    {
+      "id": "s2e32-0141",
+      "speaker": "RAMJET",
+      "en": "Right, Megatron! [I'll knock that flying scrap-heap right off his after- burners!",
+      "page": 15
+    },
+    {
+      "id": "s2e32-0142",
+      "speaker": "POWERGLIDE",
+      "en": "Yoooow! Goin' in to lay a bomb on his chin!",
+      "page": 15
+    },
+    {
+      "id": "s2e32-0143",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Powerglide -- Decepticon on your tail!",
+      "page": 15
+    },
+    {
+      "id": "s2e32-0144",
+      "speaker": "POWERGLIDE",
+      "en": "Better you than me, Ramjet -- much better!",
+      "page": 15
+    },
+    {
+      "id": "s2e32-0145",
+      "speaker": "WARPATH",
+      "en": "Whack! Zack! JZorch!",
+      "page": 15
+    },
+    {
+      "id": "s2e32-0146",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We have to turn Devastator's strength to our advantage -- Smokescreen, head toward the tower, but don't let Devastator see you!",
+      "page": 15
+    },
+    {
+      "id": "s2e32-0147",
+      "speaker": "SMOKESCREEN",
+      "en": "Just call me the Autobot who isn't there!",
+      "page": 15
+    },
+    {
+      "id": "s2e32-0148",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Now let him know you are there!",
+      "page": 16
+    },
+    {
+      "id": "s2e32-0149",
+      "speaker": "SMOKESCREEN",
+      "en": "Hey! Here I am, you scrap metal meatball!",
+      "page": 16
+    },
+    {
+      "id": "s2e32-0150",
+      "speaker": "DEVASTATOR",
+      "en": "Huh huh! we'll both get a kick out of this.",
+      "page": 16
+    },
+    {
+      "id": "s2e32-0151",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Smokescreen...burn rubber!! Fire!!!",
+      "page": 16
+    },
+    {
+      "id": "s2e32-0152",
+      "speaker": "MEGATRON",
+      "en": "My magnificent tower -- nothing but junk!! You Autobots shall pay for this!",
+      "page": 16
+    },
+    {
+      "id": "s2e32-0153",
+      "speaker": "SCRAPPER",
+      "en": "Megatron! Come back!",
+      "page": 16
+    },
+    {
+      "id": "s2e32-0154",
+      "speaker": "SPIKE",
+      "en": "You're worried about Grapple and Hoist...right?",
+      "page": 16
+    },
+    {
+      "id": "s2e32-0155",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Right! Autobots... Clear this debris away. Our friends might be underneath!",
+      "page": 16
+    },
+    {
+      "id": "s2e32-0156",
+      "speaker": "BRAWN",
+      "en": "Optimus...does this look familiar?",
+      "page": 16
+    },
+    {
+      "id": "s2e32-0157",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Keep searching! If Hoist and Grapple are here we must find them.",
+      "page": 16
+    },
+    {
+      "id": "s2e32-0158",
+      "speaker": "BRAWN",
+      "en": "What's this?",
+      "page": 16
+    },
+    {
+      "id": "s2e32-0159",
+      "speaker": "IRONHIDE",
+      "en": "Hey, anybody want some economy sized wall plaques?",
+      "page": 16
+    },
+    {
+      "id": "s2e32-0160",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Get those two out of there! Fast! I don't suppose these fancy doors were in your original plans, either, eh? Grapple?",
+      "page": 16
+    },
+    {
+      "id": "s2e32-0161",
+      "speaker": "GRAPPLE",
+      "en": "Oh, Optimus, I'm so ashamed",
+      "page": 17
+    },
+    {
+      "id": "s2e32-0162",
+      "speaker": "HOIST",
+      "en": "Me too.",
+      "page": 17
+    },
+    {
+      "id": "s2e32-0163",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Apologies accepted! Now we better get to headquarters for repairs! After which you'll return here to clean up this rubble -- by yourselves! Autobots...transform and move out!",
+      "page": 17
+    },
+    {
+      "id": "s2e32-0164",
+      "speaker": "HOIST",
+      "en": "There'll be other towers to design and build, Grapple.",
+      "page": 17
+    },
+    {
+      "id": "s2e32-0165",
+      "speaker": "GRAPPLE",
+      "en": "It was magnificent...for a little while...wasn't it, Hoist?",
+      "page": 17
+    },
+    {
+      "id": "s2e32-0166",
+      "speaker": "HOIST",
+      "en": "Incredible, absolutely incredible!",
+      "page": 17
+    }
+  ]
+}

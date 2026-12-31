@@ -1,0 +1,1100 @@
+{
+  "id": "s2e34",
+  "number": 34,
+  "season": 2,
+  "title": "Microbots",
+  "lines": 179,
+  "pages": 15,
+  "file": "data/episodes/s2e34.json",
+  "source": "34 Microbots - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "34 Microbots - Dialogue script.pdf",
+      "bytes": 1024788,
+      "sha256": "819e7e17b99319adbc368137e347ca4385dc265ae558659a6934f849a5965cfe",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections"
+  },
+  "dialogue": [
+    {
+      "id": "s2e34-0001",
+      "speaker": "MERRICK",
+      "en": "Jose! El cepillo! Rapido -- Hurry! I found something, Joan! You owe me ten bucks!",
+      "page": 1
+    },
+    {
+      "id": "s2e34-0002",
+      "speaker": "JOAN",
+      "en": "Oh, probably just a souvenir some tourist left behind!",
+      "page": 1
+    },
+    {
+      "id": "s2e34-0003",
+      "speaker": "MERRICK",
+      "en": "No way! It's at least thirteen-hundred years old!",
+      "page": 1
+    },
+    {
+      "id": "s2e34-0004",
+      "speaker": "JOAN",
+      "en": "Don't let it go to your head! Sooner or later I'll find.. There is something very weird down here...",
+      "page": 1
+    },
+    {
+      "id": "s2e34-0005",
+      "speaker": "MERRICK",
+      "en": "Metal?! Impossible!",
+      "page": 1
+    },
+    {
+      "id": "s2e34-0006",
+      "speaker": "JOAN",
+      "en": "I hate to say this... But it looks like some sort of spacecraft!",
+      "page": 1
+    },
+    {
+      "id": "s2e34-0007",
+      "speaker": "MERRICK",
+      "en": "The Mayas didn't have spacecrafts!",
+      "page": 1
+    },
+    {
+      "id": "s2e34-0008",
+      "speaker": "JOAN",
+      "en": "I know that, but look at the strata! This thing's been here longer than the hill! It could be millions of years old!",
+      "page": 1
+    },
+    {
+      "id": "s2e34-0009",
+      "speaker": "SOUNDWAVE",
+      "en": "Megatron -- attention!",
+      "page": 1
+    },
+    {
+      "id": "s2e34-0010",
+      "speaker": "NEWSCASTER",
+      "en": "...-the team of archaeologists believes that the strange object may be part of a spaceship which crash landed on Earth 4 million years ago,",
+      "page": 1
+    },
+    {
+      "id": "s2e34-0011",
+      "speaker": "MEGATRON",
+      "en": "It's a Decepticon ship, and you know what is inside of it... I must have it!",
+      "page": 2
+    },
+    {
+      "id": "s2e34-0012",
+      "speaker": "PERCEPTOR",
+      "en": "Well, little micro-chip...what seems to be the matter with you today? Let me get a closer look... Hmmm, a blocked linkage...",
+      "page": 2
+    },
+    {
+      "id": "s2e34-0013",
+      "speaker": "IRONHIDE",
+      "en": "Quit talkin' to that circuit and fix it! I can't remember a thing without",
+      "page": 2
+    },
+    {
+      "id": "s2e34-0014",
+      "speaker": "BRAWN",
+      "en": "Yeah, Perceptor. There's xeal work to be done around here!",
+      "page": 2
+    },
+    {
+      "id": "s2e34-0015",
+      "speaker": "PERCEPTOR",
+      "en": "This is real work, Brawn.",
+      "page": 2
+    },
+    {
+      "id": "s2e34-0016",
+      "speaker": "BRAWN",
+      "en": "Real work is crushing Decepticons, not fussing with Chips.",
+      "page": 2
+    },
+    {
+      "id": "s2e34-0017",
+      "speaker": "PERCEPTOR",
+      "en": "If I didn't fuss with Chips, you couldn't crush Decepticons,",
+      "page": 2
+    },
+    {
+      "id": "s2e34-0018",
+      "speaker": "BRAWN",
+      "en": "Oh, baaah!",
+      "page": 2
+    },
+    {
+      "id": "s2e34-0019",
+      "speaker": "BUMBLEBEE",
+      "en": "Hey! Lay off, Brawn! Perceptor's as important as any of us!",
+      "page": 2
+    },
+    {
+      "id": "s2e34-0020",
+      "speaker": "BRAWN",
+      "en": "So where is he when we're fighting?",
+      "page": 2
+    },
+    {
+      "id": "s2e34-0021",
+      "speaker": "PERCEPTOR",
+      "en": "It takes more than muscle to fight",
+      "page": 2
+    },
+    {
+      "id": "s2e34-0022",
+      "speaker": "BRAWN",
+      "en": "Yeah! It takes courage! Or maybe that word's not in your fancy vocabulary!",
+      "page": 2
+    },
+    {
+      "id": "s2e34-0023",
+      "speaker": "BUMBLEBEE",
+      "en": "Leave him alone, Brawn, or you're gonna tangle with me!",
+      "page": 3
+    },
+    {
+      "id": "s2e34-0024",
+      "speaker": "BRAWN",
+      "en": "Oh, I'm shakin' in my proton boots,",
+      "page": 3
+    },
+    {
+      "id": "s2e34-0025",
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's enough, all of you! Brawn! Bumblebee! We're rolling out! Perceptor, finish repairing Ironhide and then both of join us.",
+      "page": 3
+    },
+    {
+      "id": "s2e34-0026",
+      "speaker": "PERCEPTOR",
+      "en": "But Prime, I can't go. I've got too much to do here,",
+      "page": 3
+    },
+    {
+      "id": "s2e34-0027",
+      "speaker": "BRAWN",
+      "en": "Ha... That's a good one!",
+      "page": 3
+    },
+    {
+      "id": "s2e34-0028",
+      "speaker": "OPTIMUS PRIME",
+      "en": "All right, Perceptor. Stay here.",
+      "page": 3
+    },
+    {
+      "id": "s2e34-0029",
+      "speaker": "BRAWN",
+      "en": "So long... hero!",
+      "page": 3
+    },
+    {
+      "id": "s2e34-0030",
+      "speaker": "RATCHET",
+      "en": "What's up, Prime?",
+      "page": 3
+    },
+    {
+      "id": "s2e34-0031",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Something's been discovered in South America. Something Megatron wants! And if he wants it, we don't want him to get it!",
+      "page": 3
+    },
+    {
+      "id": "s2e34-0032",
+      "speaker": "MEGATRON",
+      "en": "Faster Faster!",
+      "page": 3
+    },
+    {
+      "id": "s2e34-0033",
+      "speaker": "RUMBLE",
+      "en": "Nice scenery!",
+      "page": 3
+    },
+    {
+      "id": "s2e34-0034",
+      "speaker": "SCAVENGER",
+      "en": "Yeah... Let's waste it. I hate nice things.",
+      "page": 3
+    },
+    {
+      "id": "s2e34-0035",
+      "speaker": "RUMBLE",
+      "en": "Good shot, Starscream!",
+      "page": 3
+    },
+    {
+      "id": "s2e34-0036",
+      "speaker": "STARSCREAM",
+      "en": "Shut up or I'll blast you, punk!",
+      "page": 3
+    },
+    {
+      "id": "s2e34-0037",
+      "speaker": "RUMBLE",
+      "en": "Hey, hold that pose! I wanna remember you that way!",
+      "page": 3
+    },
+    {
+      "id": "s2e34-0038",
+      "speaker": "STARSCREAM",
+      "en": "Arrrrgh! Help! Get this thing off me...",
+      "page": 3
+    },
+    {
+      "id": "s2e34-0039",
+      "speaker": "RUMBLE",
+      "en": "I think it looks \"stunning\" on -",
+      "page": 4
+    },
+    {
+      "id": "s2e34-0040",
+      "speaker": "STARSCREAM",
+      "en": "Enough of this! Let's fly..",
+      "page": 4
+    },
+    {
+      "id": "s2e34-0041",
+      "speaker": "MEGATRON",
+      "en": "No We must remain on the ground to avoid satellite detection",
+      "page": 4
+    },
+    {
+      "id": "s2e34-0042",
+      "speaker": "OPTIMUS PRIME",
+      "en": "This jungle's too thick. We'll have to hoof it! Autobots...transform!",
+      "page": 4
+    },
+    {
+      "id": "s2e34-0043",
+      "speaker": "BRAWN",
+      "en": "Why don't we just blast our way through all these weeds?!",
+      "page": 4
+    },
+    {
+      "id": "s2e34-0044",
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's not our style, Brawn.",
+      "page": 4
+    },
+    {
+      "id": "s2e34-0045",
+      "speaker": "IRONHIDE",
+      "en": "And besides, we don't have to. Look!",
+      "page": 4
+    },
+    {
+      "id": "s2e34-0046",
+      "speaker": "OPTIMUS PRIME",
+      "en": "The Decepticons blazed a trail for us Autobots...transform But watch your sensors. It might be a trap...",
+      "page": 4
+    },
+    {
+      "id": "s2e34-0047",
+      "speaker": "SCAVENGER",
+      "en": "I'm pickin' up traces of Cybertroid Alloy. The stardrive is nearby!",
+      "page": 4
+    },
+    {
+      "id": "s2e34-0048",
+      "speaker": "JOAN",
+      "en": "there's no radiation. Let's open it...",
+      "page": 4
+    },
+    {
+      "id": "s2e34-0049",
+      "speaker": "MEGATRON",
+      "en": "Don't touch that!",
+      "page": 4
+    },
+    {
+      "id": "s2e34-0050",
+      "speaker": "MERRICK",
+      "en": "Says who?",
+      "page": 4
+    },
+    {
+      "id": "s2e34-0051",
+      "speaker": "MEGATRON",
+      "en": "Decepticons, introduce yourselves..",
+      "page": 4
+    },
+    {
+      "id": "s2e34-0052",
+      "speaker": "MERRICK",
+      "en": "Run!",
+      "page": 4
+    },
+    {
+      "id": "s2e34-0053",
+      "speaker": "MEGATRON",
+      "en": "Cut it open.",
+      "page": 4
+    },
+    {
+      "id": "s2e34-0054",
+      "speaker": "MEGATRON",
+      "en": "After millions of years, it's mine! Hook! Your cyber-forceps! The Heart of Cybertron! This tiny energy-maximizer powered our ship all the way from Cybertron to this miserable planet!",
+      "page": 5
+    },
+    {
+      "id": "s2e34-0055",
+      "speaker": "HOOK",
+      "en": "And what will you do with it now?",
+      "page": 5
+    },
+    {
+      "id": "s2e34-0056",
+      "speaker": "MEGATRON",
+      "en": "Implant it inside me!",
+      "page": 5
+    },
+    {
+      "id": "s2e34-0057",
+      "speaker": "HOOK",
+      "en": "It is done, Megatron.",
+      "page": 5
+    },
+    {
+      "id": "s2e34-0058",
+      "speaker": "MEGATRON",
+      "en": "I know! For already the power courses through my circuits.",
+      "page": 5
+    },
+    {
+      "id": "s2e34-0059",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You'll need every bit of it, Megatron! Autobots...attack!",
+      "page": 5
+    },
+    {
+      "id": "s2e34-0060",
+      "speaker": "RATCHET",
+      "en": "Prime!!",
+      "page": 5
+    },
+    {
+      "id": "s2e34-0061",
+      "speaker": "MEGATRON",
+      "en": "Come on, Autobots! Follow your leader's orders and attack..",
+      "page": 5
+    },
+    {
+      "id": "s2e34-0062",
+      "speaker": "RATCHET",
+      "en": "He'll blow us away if we attack!",
+      "page": 6
+    },
+    {
+      "id": "s2e34-0063",
+      "speaker": "CLIFFJUMPER",
+      "en": "He'll blow us away if we just stand here! Charge!!",
+      "page": 6
+    },
+    {
+      "id": "s2e34-0064",
+      "speaker": "IRONHIDE",
+      "en": "Brawn! Look out!",
+      "page": 6
+    },
+    {
+      "id": "s2e34-0065",
+      "speaker": "HUFFER",
+      "en": "Hope I get lucky...",
+      "page": 6
+    },
+    {
+      "id": "s2e34-0066",
+      "speaker": "SMOKESCREEN",
+      "en": "Prime! Can you hear me?",
+      "page": 6
+    },
+    {
+      "id": "s2e34-0067",
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'll be okay. Wh-what happened...? No...! Megatron must have gotten the Heart of Cybertron! We'll be slaughtered Smokescreen...buy us some time!!!",
+      "page": 6
+    },
+    {
+      "id": "s2e34-0068",
+      "speaker": "SMOKESCREEN",
+      "en": "He'll never know what hit him!",
+      "page": 6
+    },
+    {
+      "id": "s2e34-0069",
+      "speaker": "MEGATRON",
+      "en": "Arrrgh! Can't see!",
+      "page": 6
+    },
+    {
+      "id": "s2e34-0070",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Give him everything you've got!",
+      "page": 6
+    },
+    {
+      "id": "s2e34-0071",
+      "speaker": "MEGATRON",
+      "en": "You will suffer for this!",
+      "page": 6
+    },
+    {
+      "id": "s2e34-0072",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Now blast the hill! That should hold them for a while... Damage report...",
+      "page": 6
+    },
+    {
+      "id": "s2e34-0073",
+      "speaker": "BRAWN",
+      "en": "Five of us are functional.",
+      "page": 6
+    },
+    {
+      "id": "s2e34-0074",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hoist! Grapple! Ratchet! Get the wounded out of here!",
+      "page": 7
+    },
+    {
+      "id": "s2e34-0075",
+      "speaker": "SPARKPLUG",
+      "en": "Good grief!",
+      "page": 7
+    },
+    {
+      "id": "s2e34-0076",
+      "speaker": "PERCEPTOR",
+      "en": "What happened?!",
+      "page": 7
+    },
+    {
+      "id": "s2e34-0077",
+      "speaker": "SPARKPLUG",
+      "en": "It'll take days to put them all back together...!",
+      "page": 7
+    },
+    {
+      "id": "s2e34-0078",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Start with Wheeljack I need him",
+      "page": 7
+    },
+    {
+      "id": "s2e34-0079",
+      "speaker": "BRAWN",
+      "en": "Funny. You don't have a scratch on you.",
+      "page": 7
+    },
+    {
+      "id": "s2e34-0080",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Brawn! Lay off Perceptor. If I hear one more word against him you'll answer to me!",
+      "page": 7
+    },
+    {
+      "id": "s2e34-0081",
+      "speaker": "TELETRAAN I",
+      "en": "According to the data, a forcefield will not stop Megatron for long.",
+      "page": 7
+    },
+    {
+      "id": "s2e34-0082",
+      "speaker": "OPTIMUS PRIME",
+      "en": "It will be better than nothing. PRoceed!",
+      "page": 7
+    },
+    {
+      "id": "s2e34-0083",
+      "speaker": "HOOK",
+      "en": "All Decepticons present and accounted for,",
+      "page": 7
+    },
+    {
+      "id": "s2e34-0084",
+      "speaker": "MEGATRON",
+      "en": "It was clever of Prime to collapse this hill on us... But he only succeeded in postponing the inevitable,",
+      "page": 7
+    },
+    {
+      "id": "s2e34-0085",
+      "speaker": "PERCEPTOR",
+      "en": "There, Powerglide. Good as new. What the...!",
+      "page": 7
+    },
+    {
+      "id": "s2e34-0086",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Sorry, Perceptor. We're diverting all power to the forcefield generator now!",
+      "page": 8
+    },
+    {
+      "id": "s2e34-0087",
+      "speaker": "PERCEPTOR",
+      "en": "But that's absurd!",
+      "page": 8
+    },
+    {
+      "id": "s2e34-0088",
+      "speaker": "BRAWN",
+      "en": "Do you have any better ideas?! Or is your intelligence as fleeting as your courage?",
+      "page": 8
+    },
+    {
+      "id": "s2e34-0089",
+      "speaker": "PERCEPTOR",
+      "en": "As a matter of fact, I do. Get inside Megatron and disconnect the Heart of Cybertron!",
+      "page": 8
+    },
+    {
+      "id": "s2e34-0090",
+      "speaker": "BRAWN",
+      "en": "Are you defective? How're we gonna do that?",
+      "page": 8
+    },
+    {
+      "id": "s2e34-0091",
+      "speaker": "PERCEPTOR",
+      "en": "Simple... We use my transmat reduction beam to shrink down to microscopic size. Then we crawl into Megatron and rip the blasted heart out!",
+      "page": 8
+    },
+    {
+      "id": "s2e34-0092",
+      "speaker": "OPTIMUS PRIME",
+      "en": "What do you think of his intelligence now, Brawn?",
+      "page": 8
+    },
+    {
+      "id": "s2e34-0093",
+      "speaker": "BRAWN",
+      "en": "I reserve judgment...",
+      "page": 8
+    },
+    {
+      "id": "s2e34-0094",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You and Bumblebee go with him. Powerglide, can you fly?",
+      "page": 8
+    },
+    {
+      "id": "s2e34-0095",
+      "speaker": "POWERGLIDE",
+      "en": "Like a bird.",
+      "page": 8
+    },
+    {
+      "id": "s2e34-0096",
+      "speaker": "PERCEPTOR",
+      "en": "Now we'll show Megatron that bad things come in small packages!",
+      "page": 8
+    },
+    {
+      "id": "s2e34-0097",
+      "speaker": "OPTIMUS PRIME",
+      "en": "You three ready?",
+      "page": 8
+    },
+    {
+      "id": "s2e34-0098",
+      "speaker": "PERCEPTOR",
+      "en": "Ready and waiting.",
+      "page": 8
+    },
+    {
+      "id": "s2e34-0099",
+      "speaker": "SPARKPLUG",
+      "en": "All set, Powerglide!",
+      "page": 9
+    },
+    {
+      "id": "s2e34-0100",
+      "speaker": "POWERGLIDE",
+      "en": "Then awa~a-a-y we go!",
+      "page": 9
+    },
+    {
+      "id": "s2e34-0101",
+      "speaker": "MEGATRON",
+      "en": "Decepticons -- a toast! To the imminent destruction of the accursed Autobots!",
+      "page": 9
+    },
+    {
+      "id": "s2e34-0102",
+      "speaker": "STARSCREAM",
+      "en": "Energy! We won't need to conserve it after tomorrow... We can bleed this planet dry.",
+      "page": 9
+    },
+    {
+      "id": "s2e34-0103",
+      "speaker": "RUMBLE",
+      "en": "Boy, those are Good! I needed to refuel! Energy!",
+      "page": 9
+    },
+    {
+      "id": "s2e34-0104",
+      "speaker": "THUNDERCRACKER",
+      "en": "This stuff's the greatest! Oops!",
+      "page": 9
+    },
+    {
+      "id": "s2e34-0105",
+      "speaker": "MEGATRON",
+      "en": "Those were the good old days, back on Cybertron! Didn't have to sneak around in these ugly Earth disguises!",
+      "page": 9
+    },
+    {
+      "id": "s2e34-0106",
+      "speaker": "POWERGLIDE",
+      "en": "Time to cut the jets and glide! What in the world?",
+      "page": 9
+    },
+    {
+      "id": "s2e34-0107",
+      "speaker": "MEGATRON",
+      "en": "Good ol' Cybertron... Land of the metal moon.",
+      "page": 9
+    },
+    {
+      "id": "s2e34-0108",
+      "speaker": "POWERGLIDE",
+      "en": "Looks like then over-energized! Now's our chance!",
+      "page": 9
+    },
+    {
+      "id": "s2e34-0109",
+      "speaker": "MEGATRON",
+      "en": "Huh...?",
+      "page": 10
+    },
+    {
+      "id": "s2e34-0110",
+      "speaker": "PERCEPTOR",
+      "en": "Get us out of here fast, Brawn! Run!",
+      "page": 10
+    },
+    {
+      "id": "s2e34-0111",
+      "speaker": "MEGATRON",
+      "en": "What the...? Autobots! Decepticons! Attack! I don't believe it...! No matter.",
+      "page": 10
+    },
+    {
+      "id": "s2e34-0112",
+      "speaker": "MEGATRON",
+      "en": "I'll finish the Autobots myself!",
+      "page": 10
+    },
+    {
+      "id": "s2e34-0113",
+      "speaker": "PERCEPTOR",
+      "en": "The Heart of Cybertron must be in Megatron's chest. And we've got less than two hours to get to it.",
+      "page": 10
+    },
+    {
+      "id": "s2e34-0114",
+      "speaker": "BUMBLEBEE",
+      "en": "Why's that?",
+      "page": 10
+    },
+    {
+      "id": "s2e34-0115",
+      "speaker": "PERCEPTOR",
+      "en": "Because the reductor beam will wear off and we'll return to normal size!",
+      "page": 10
+    },
+    {
+      "id": "s2e34-0116",
+      "speaker": "BRAWN",
+      "en": "Now, you tell us. Yeah, and Megatron ain't big enough for the three of us! What's that?!",
+      "page": 10
+    },
+    {
+      "id": "s2e34-0117",
+      "speaker": "BRAWN",
+      "en": "What are they?!",
+      "page": 10
+    },
+    {
+      "id": "s2e34-0118",
+      "speaker": "PERCEPTOR",
+      "en": "Electro-sanitizers! They're protecting Megatron's body from microscopic impurities -- and we're the impurities!!",
+      "page": 10
+    },
+    {
+      "id": "s2e34-0119",
+      "speaker": "BRAWN",
+      "en": "Let's move! I'm sick of hiding! Stand clear and watch how a real Autobot handles those things! That's it! Come to papa!",
+      "page": 11
+    },
+    {
+      "id": "s2e34-0120",
+      "speaker": "PERCEPTOR",
+      "en": "Brawn -- look out!",
+      "page": 11
+    },
+    {
+      "id": "s2e34-0121",
+      "speaker": "BRAWN",
+      "en": "Follow me!",
+      "page": 11
+    },
+    {
+      "id": "s2e34-0122",
+      "speaker": "BUMBLEBEE",
+      "en": "Where are we...?",
+      "page": 11
+    },
+    {
+      "id": "s2e34-0123",
+      "speaker": "PERCEPTOR",
+      "en": "Megatron's shoulder-joint!",
+      "page": 11
+    },
+    {
+      "id": "s2e34-0124",
+      "speaker": "PERCEPTOR",
+      "en": "His chest must be around here somewhere!",
+      "page": 11
+    },
+    {
+      "id": "s2e34-0125",
+      "speaker": "BRAWN",
+      "en": "I'm glad you told us... I never could have figured that out myself.",
+      "page": 11
+    },
+    {
+      "id": "s2e34-0126",
+      "speaker": "PERCEPTOR",
+      "en": "Just hope he doesn't make any sudden moves!",
+      "page": 11
+    },
+    {
+      "id": "s2e34-0127",
+      "speaker": "BUMBLEBEE",
+      "en": "Jump, Perceptor!",
+      "page": 11
+    },
+    {
+      "id": "s2e34-0128",
+      "speaker": "BRAWN",
+      "en": "Some hero, Next time, stay home!",
+      "page": 11
+    },
+    {
+      "id": "s2e34-0129",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Intelligence reports Megatron within one hundred miles and closing. ETA: ten minutes.",
+      "page": 11
+    },
+    {
+      "id": "s2e34-0130",
+      "speaker": "PERCEPTOR",
+      "en": "We're somewhere in Megatron's neck. But it's hard to tell which way we're moving -- he's horizontal! ul",
+      "page": 11
+    },
+    {
+      "id": "s2e34-0131",
+      "speaker": "BRAWN",
+      "en": "You mean he's asleep?",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0132",
+      "speaker": "PERCEPTOR",
+      "en": "Asleep, nothing He's flying",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0133",
+      "speaker": "BRAWN",
+      "en": "And that's bad news for the Autobots!",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0134",
+      "speaker": "BUMBLEBEE",
+      "en": "Look!",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0135",
+      "speaker": "PERCEPTOR",
+      "en": "Megatron's brain",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0136",
+      "speaker": "BRAWN",
+      "en": "How come it's so quiet?",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0137",
+      "speaker": "PERCEPTOR",
+      "en": "Because he isn't engaging any of his main brain-functions.",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0138",
+      "speaker": "BRAWN",
+      "en": "Then I got a honey of an idea. Let's bash brain!",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0139",
+      "speaker": "PERCEPTOR",
+      "en": "No, Brawn, It's too dangerous.",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0140",
+      "speaker": "BUMBLEBEE",
+      "en": "Listen to Perceptor! He's right",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0141",
+      "speaker": "WHEELJACK",
+      "en": "There. The forcefield's all set to go -- but it'll only hold up for five minutes against Megatron,",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0142",
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's five minutes more than we'd have without it.",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0143",
+      "speaker": "RATCHET",
+      "en": "There he is...",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0144",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ratchet! We've got to buy Perceptor more time! Have all available Autobots ready to move out!",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0145",
+      "speaker": "PERCEPTOR",
+      "en": "If you destroy his brain he'll fall! The impact could detonate the Heart of Cybertron!",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0146",
+      "speaker": "BRAWN",
+      "en": "It's our only chance!",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0147",
+      "speaker": "BRAWN",
+      "en": "What are they?! Il",
+      "page": 12
+    },
+    {
+      "id": "s2e34-0148",
+      "speaker": "PERCEPTOR",
+      "en": "Brain impulses... evil brain impulses!",
+      "page": 13
+    },
+    {
+      "id": "s2e34-0149",
+      "speaker": "BUMBLEBEE",
+      "en": "He-e-e-e-lp!!",
+      "page": 13
+    },
+    {
+      "id": "s2e34-0150",
+      "speaker": "PERCEPTOR",
+      "en": "Got itt! That's Megatron's data base conveying orders to the Heart of Cybertron! If we can hitch a ride it'll lead us straight to it!",
+      "page": 13
+    },
+    {
+      "id": "s2e34-0151",
+      "speaker": "BUMBLEBEE",
+      "en": "Here comes one!",
+      "page": 13
+    },
+    {
+      "id": "s2e34-0152",
+      "speaker": "PERCEPTOR",
+      "en": "Grab it! There it is! Jump!",
+      "page": 13
+    },
+    {
+      "id": "s2e34-0153",
+      "speaker": "BRAWN",
+      "en": "Let's rip the wires and get outta here!",
+      "page": 13
+    },
+    {
+      "id": "s2e34-0154",
+      "speaker": "PERCEPTOR",
+      "en": "No! This thing's like a hyperbomb! One wrong move and the whole planet is rubble,",
+      "page": 13
+    },
+    {
+      "id": "s2e34-0155",
+      "speaker": "MEGATRON",
+      "en": "Do you think a mere force shield can stop me?",
+      "page": 13
+    },
+    {
+      "id": "s2e34-0156",
+      "speaker": "PERCEPTOR",
+      "en": "Thanks, Bumblebee!",
+      "page": 13
+    },
+    {
+      "id": "s2e34-0157",
+      "speaker": "BRAWN",
+      "en": "Perceptor, look out!! He must be pounding the living daylights out of the Autobots!",
+      "page": 13
+    },
+    {
+      "id": "s2e34-0158",
+      "speaker": "PERCEPTOR",
+      "en": "One last wire... Can't -- make it!",
+      "page": 13
+    },
+    {
+      "id": "s2e34-0159",
+      "speaker": "RATCHET",
+      "en": "The forcefield's down!",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0160",
+      "speaker": "PERCEPTOR",
+      "en": "Got to... disconnect it...!",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0161",
+      "speaker": "MEGATRON",
+      "en": "It's all over, Prime...",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0162",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Not until every Autobot program is erased, Megatron!",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0163",
+      "speaker": "MEGATRON",
+      "en": "You're finished! What??",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0164",
+      "speaker": "RATCHET",
+      "en": "Perceptor did it!!",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0165",
+      "speaker": "BUMBLEBEE",
+      "en": "Is it my imagination or is this tunnel getting tighter?",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0166",
+      "speaker": "PERCEPTOR",
+      "en": "It's us. We're returning to our normal size! We've got to get out of here!",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0167",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Now we'll see who's finished!",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0168",
+      "speaker": "BRAWN",
+      "en": "Whoal!",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0169",
+      "speaker": "BUMBLEBEE",
+      "en": "Er, 'scuse us!",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0170",
+      "speaker": "MEGATRON",
+      "en": "You filthy retro-rats!",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0171",
+      "speaker": "WHEELJACK",
+      "en": "He's gettin away! Stop him!",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0172",
+      "speaker": "PERCEPTOR",
+      "en": "No, wait! We've got the Heart of Cybertron! But it's destabilizing It could explode at any second!",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0173",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Track it, Perceptor!",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0174",
+      "speaker": "PERCEPTOR",
+      "en": "I'm on it! One thousand miles...fifteen-hundred miles...! Two thousand miles!",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0175",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Sharp shooting, Perceptor!",
+      "page": 14
+    },
+    {
+      "id": "s2e34-0176",
+      "speaker": "RATCHET",
+      "en": "Do you realize that we just saved Megatron's life?!",
+      "page": 15
+    },
+    {
+      "id": "s2e34-0177",
+      "speaker": "BRAWN",
+      "en": "Somebody saved all our lives!",
+      "page": 15
+    },
+    {
+      "id": "s2e34-0178",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Who, Brawn?",
+      "page": 15
+    },
+    {
+      "id": "s2e34-0179",
+      "speaker": "BRAWN",
+      "en": "Ask my buddy here about it. And ask him polite, 'cause anyone who doesn't think he's a hero is gonna have to answer to me!",
+      "page": 15
+    }
+  ]
+}

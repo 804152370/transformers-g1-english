@@ -1,0 +1,1454 @@
+{
+  "id": "s2e40",
+  "number": 40,
+  "season": 2,
+  "title": "A Decepticon Raider in King Arthur's Court",
+  "lines": 238,
+  "pages": 37,
+  "file": "data/episodes/s2e40.json",
+  "source": "40 A Decepticon Raider in King Arthur's Court - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "40 A Decepticon Raider in King Arthur's Court - Dialogue script.pdf",
+      "bytes": 1686520,
+      "sha256": "910f9428dded2858d6ee70c13fdce7176ec2ee518e627d9533dd0c162c7c7078",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections"
+  },
+  "dialogue": [
+    {
+      "id": "s2e40-0001",
+      "speaker": "STARSCREAM",
+      "en": "That fool Megatron's done it again! No energy to steal -- and the Autobots on our tail! Wonderful! I don't have enough energy left to short circuit a servo-mechanism!",
+      "page": 1
+    },
+    {
+      "id": "s2e40-0002",
+      "speaker": "RAMJET",
+      "en": "Maybe not, but I can still ram!",
+      "page": 1
+    },
+    {
+      "id": "s2e40-0003",
+      "speaker": "WARPATH",
+      "en": "Wham, bang... Warpath's on the roll!",
+      "page": 1
+    },
+    {
+      "id": "s2e40-0004",
+      "speaker": "RAMJET",
+      "en": "Oooooh! I just changed heads last week!",
+      "page": 1
+    },
+    {
+      "id": "s2e40-0005",
+      "speaker": "STARSCREAM",
+      "en": "Let's grab a jetstream and get outta here!",
+      "page": 1
+    },
+    {
+      "id": "s2e40-0006",
+      "speaker": "RUMBLE",
+      "en": "Wait a minute! There's energy!",
+      "page": 1
+    },
+    {
+      "id": "s2e40-0007",
+      "speaker": "STARSCREAM / RAMJET",
+      "en": "Energy?",
+      "page": 1
+    },
+    {
+      "id": "s2e40-0008",
+      "speaker": "RUMBLE",
+      "en": "Yeah! It's comin' from these stones!",
+      "page": 2
+    },
+    {
+      "id": "s2e40-0009",
+      "speaker": "STARSCREAM",
+      "en": "Follow Ravage! My sensors indicate the energy's stronger inside!",
+      "page": 2
+    },
+    {
+      "id": "s2e40-0010",
+      "speaker": "WARPATH",
+      "en": "Bam! Gotcha! Wooosh! Bang",
+      "page": 2
+    },
+    {
+      "id": "s2e40-0011",
+      "speaker": "HOIST",
+      "en": "You idiot... that looks like a historic monument you just blasted!",
+      "page": 2
+    },
+    {
+      "id": "s2e40-0012",
+      "speaker": "WARPATH",
+      "en": "Then let's get down there and Bammm those Decepticons into history!",
+      "page": 2
+    },
+    {
+      "id": "s2e40-0013",
+      "speaker": "RUMBLE",
+      "en": "What is this joint, anyway?",
+      "page": 2
+    },
+    {
+      "id": "s2e40-0014",
+      "speaker": "STARSCREAM",
+      "en": "Our tomb. The Autobots have us trapped like robo-rats!",
+      "page": 2
+    },
+    {
+      "id": "s2e40-0015",
+      "speaker": "RUMBLE",
+      "en": "Not quite, Starscream. Your sensors were right...",
+      "page": 3
+    },
+    {
+      "id": "s2e40-0016",
+      "speaker": "RUMBLE",
+      "en": "There is energy in here!",
+      "page": 3
+    },
+    {
+      "id": "s2e40-0017",
+      "speaker": "STARSCREAM",
+      "en": "Out of the way, Rumble! It could be dangerous! As your leader, I must take the risk! Anyway, I'm lower on energy than you!",
+      "page": 3
+    },
+    {
+      "id": "s2e40-0018",
+      "speaker": "WARPATH",
+      "en": "C'mon Hoist! You take any longer and Bam!, I'm in!",
+      "page": 3
+    },
+    {
+      "id": "s2e40-0019",
+      "speaker": "RUMBLE",
+      "en": "Stop hogging it all for yourself!",
+      "page": 3
+    },
+    {
+      "id": "s2e40-0020",
+      "speaker": "RAMJET",
+      "en": "Look! It is not blocked any more!",
+      "page": 3
+    },
+    {
+      "id": "s2e40-0021",
+      "speaker": "STARSCREAM",
+      "en": "And the Autobots are gone!",
+      "page": 3
+    },
+    {
+      "id": "s2e40-0022",
+      "speaker": "RUMBLE",
+      "en": "I just hope there's some energy here somewhere for guys who didn't get to charge inside!",
+      "page": 4
+    },
+    {
+      "id": "s2e40-0023",
+      "speaker": "NIMUE",
+      "en": "Giant armored knights? From the dragon mound?",
+      "page": 4
+    },
+    {
+      "id": "s2e40-0024",
+      "speaker": "STARSCREAM",
+      "en": "There's something strange about == countryside, but I just can't pute sensor on it...",
+      "page": 4
+    },
+    {
+      "id": "s2e40-0025",
+      "speaker": "RUMBLE",
+      "en": "Starscream... Robots ahead!",
+      "page": 4
+    },
+    {
+      "id": "s2e40-0026",
+      "speaker": "RAMJET",
+      "en": "Could be trouble",
+      "page": 4
+    },
+    {
+      "id": "s2e40-0027",
+      "speaker": "RUMBLE",
+      "en": "You'd better believe it! They've some kinda weird lookin' Autobots... And they're attackin'... me!",
+      "page": 4
+    },
+    {
+      "id": "s2e40-0028",
+      "speaker": "SIR WIGEND",
+      "en": "A spy from the Red Knight! Charge! Eee-gads! \"wt Giants!!!",
+      "page": 4
+    },
+    {
+      "id": "s2e40-0029",
+      "speaker": "SIR WULF",
+      "en": "We're doomed!!!",
+      "page": 5
+    },
+    {
+      "id": "s2e40-0030",
+      "speaker": "RAMJET",
+      "en": "MHunh! Inferior construction, even for an Autobot! One good whack, it breaks right in two!",
+      "page": 5
+    },
+    {
+      "id": "s2e40-0031",
+      "speaker": "STARSCREAM",
+      "en": "Not Autobots, but humans pretending to be robots!",
+      "page": 5
+    },
+    {
+      "id": "s2e40-0032",
+      "speaker": "SIR WIGEND",
+      "en": "Sir Wigend of Blackthorne pretends to nothing! Who art thou?",
+      "page": 5
+    },
+    {
+      "id": "s2e40-0033",
+      "speaker": "STARSCREAM",
+      "en": "Courageous little pipsqueak, aren't I am Starscream of Cybertron'",
+      "page": 5
+    },
+    {
+      "id": "s2e40-0034",
+      "speaker": "SIR WIGEND",
+      "en": "I never heard of the Court of Cybertron. But thou art magnificent knights!",
+      "page": 5
+    },
+    {
+      "id": "s2e40-0035",
+      "speaker": "RUMBLE",
+      "en": "Ha! You ain't seen nuthing yet! Right, Ramjet?",
+      "page": 5
+    },
+    {
+      "id": "s2e40-0036",
+      "speaker": "RAMJET",
+      "en": "Right!",
+      "page": 6
+    },
+    {
+      "id": "s2e40-0037",
+      "speaker": "SIR WIGEND",
+      "en": "By Wodin! They're shape changing magicians, as well!",
+      "page": 6
+    },
+    {
+      "id": "s2e40-0038",
+      "speaker": "RAMJET",
+      "en": "Ohhh... That took more energy than I've got to spare!",
+      "page": 6
+    },
+    {
+      "id": "s2e40-0039",
+      "speaker": "WULF",
+      "en": "When Beorht gets back to his tower, he won't be happy.",
+      "page": 6
+    },
+    {
+      "id": "s2e40-0040",
+      "speaker": "WIGEND",
+      "en": "Forget that ne'er do well wizard! What would I not give to see these fellows arrayed against Sir Aetheling the Red!",
+      "page": 6
+    },
+    {
+      "id": "s2e40-0041",
+      "speaker": "RUMBLE",
+      "en": "You could probably use the help. Interesting technology, but not very modern.",
+      "page": 6
+    },
+    {
+      "id": "s2e40-0042",
+      "speaker": "WIGEND",
+      "en": "What means thou? It was made this year..",
+      "page": 6
+    },
+    {
+      "id": "s2e40-0043",
+      "speaker": "RUMBLE",
+      "en": "What year's that.",
+      "page": 7
+    },
+    {
+      "id": "s2e40-0044",
+      "speaker": "WIGEND",
+      "en": "543 anno Domini.",
+      "page": 7
+    },
+    {
+      "id": "s2e40-0045",
+      "speaker": "STARSCREAM",
+      "en": "Then that stone room must have been a time transporter! Human, it suits my purpose to help you defeat your enemy... the Red something or another.",
+      "page": 7
+    },
+    {
+      "id": "s2e40-0046",
+      "speaker": "NIMUE",
+      "en": "Ah, those magical knights against my father? I must warn him!",
+      "page": 7
+    },
+    {
+      "id": "s2e40-0047",
+      "speaker": "STARSCREAM",
+      "en": "What is it, Ravage?",
+      "page": 7
+    },
+    {
+      "id": "s2e40-0048",
+      "speaker": "WIGEND",
+      "en": "A spy! After him!",
+      "page": 7
+    },
+    {
+      "id": "s2e40-0049",
+      "speaker": "STARSCREAM",
+      "en": "Stay! Let Ravage get the spy. What's more important is that we have 1,451 years to go before we have to worry about the Autobots and that bungler Megatron. €1 And by the time they do, Lord Starscream will be ruler of the entire Earth!",
+      "page": 7
+    },
+    {
+      "id": "s2e40-0050",
+      "speaker": "SPIKE",
+      "en": "Hey! What's the matter?",
+      "page": 8
+    },
+    {
+      "id": "s2e40-0051",
+      "speaker": "WARPATH",
+      "en": "Guess I just Boom! ruined his day!",
+      "page": 8
+    },
+    {
+      "id": "s2e40-0052",
+      "speaker": "SPIKE",
+      "en": "Don't worry! You're all right now.",
+      "page": 8
+    },
+    {
+      "id": "s2e40-0053",
+      "speaker": "NIMUE",
+      "en": "Come... we must get away from here before the dragon returns...",
+      "page": 8
+    },
+    {
+      "id": "s2e40-0054",
+      "speaker": "WARPATH",
+      "en": "She must mean Starscream, and believe me, he'll be Bom! draggin' when we get through with him!",
+      "page": 9
+    },
+    {
+      "id": "s2e40-0055",
+      "speaker": "HOIST",
+      "en": "My dear girl, I find it hard to believe but my data bank dates your costume to 542 A.D.!",
+      "page": 9
+    },
+    {
+      "id": "s2e40-0056",
+      "speaker": "SPIKE",
+      "en": "You mean",
+      "page": 9
+    },
+    {
+      "id": "s2e40-0057",
+      "speaker": "NIMUE",
+      "en": "Fashion is always a year behind camelot out here in the countryside...",
+      "page": 9
+    },
+    {
+      "id": "s2e40-0058",
+      "speaker": "SPIKE",
+      "en": "Camelot...",
+      "page": 9
+    },
+    {
+      "id": "s2e40-0059",
+      "speaker": "NIMUE",
+      "en": "And when we get to my father's castle thou must tell me everything! By the way, my name's Nimue.",
+      "page": 9
+    },
+    {
+      "id": "s2e40-0060",
+      "speaker": "SPIKE",
+      "en": "Ubhhh... I'm Spike.",
+      "page": 9
+    },
+    {
+      "id": "s2e40-0061",
+      "speaker": "NIMUE",
+      "en": "Wilst thou help us against the other giant knights?",
+      "page": 9
+    },
+    {
+      "id": "s2e40-0062",
+      "speaker": "WARPATH",
+      "en": "We'd like nothin' better! Lead on.",
+      "page": 9
+    },
+    {
+      "id": "s2e40-0063",
+      "speaker": "NIMUE",
+      "en": "But thou hast no horses?",
+      "page": 10
+    },
+    {
+      "id": "s2e40-0064",
+      "speaker": "WARPATH",
+      "en": "Don't worry, little lady... between Sir Hoist and me here, we've got more than a thousand of tem...",
+      "page": 10
+    },
+    {
+      "id": "s2e40-0065",
+      "speaker": "HOIST",
+      "en": "But they're all under our hoods!",
+      "page": 10
+    },
+    {
+      "id": "s2e40-0066",
+      "speaker": "WARPATH",
+      "en": "Ya!",
+      "page": 10
+    },
+    {
+      "id": "s2e40-0067",
+      "speaker": "NIMUE",
+      "en": "Magicians as well as knights! Father will be so pleased!",
+      "page": 10
+    },
+    {
+      "id": "s2e40-0068",
+      "speaker": "HOIST",
+      "en": "Sir Aetheling, if your daughter thinks the Decepticons are aiding...",
+      "page": 10
+    },
+    {
+      "id": "s2e40-0069",
+      "speaker": "HOIST",
+      "en": "Sir Wigend of Blackthorne... You're going to need help!",
+      "page": 10
+    },
+    {
+      "id": "s2e40-0070",
+      "speaker": "SPIKE",
+      "en": "Hoist... I need some help, too. Well, Nimue says I need armor to be in the tournament tomorrow...",
+      "page": 10
+    },
+    {
+      "id": "s2e40-0071",
+      "speaker": "HOIST",
+      "en": "I'll do what I can Sir Aetheling, why are you and Sir Wigend feuding?",
+      "page": 11
+    },
+    {
+      "id": "s2e40-0072",
+      "speaker": "AETHELING",
+      "en": "Cows, Sir Hoist. They wandered through a break in his fence and devoured my garden.",
+      "page": 11
+    },
+    {
+      "id": "s2e40-0073",
+      "speaker": "AETHELING",
+      "en": "I told the young hothead I'd keep 'em until he fixed the fence; whereupon he accused me of stealing and... Claimed my land's really his, even though I've got a royal deed to prove him wrong! The tournament is simply an excuse to get him here to settle things peacefully. I hope. My word... that is incredible!",
+      "page": 11
+    },
+    {
+      "id": "s2e40-0074",
+      "speaker": "HOIST",
+      "en": "I just hope it fits!",
+      "page": 12
+    },
+    {
+      "id": "s2e40-0075",
+      "speaker": "SPIKE",
+      "en": "Hoist! What's wrong? Gettin' low on energy. I expect we'll be seeing Starscream tomorrow. I hope I can convince him none of us belong here, so we can all return home. Well, how do I look?",
+      "page": 12
+    },
+    {
+      "id": "s2e40-0076",
+      "speaker": "NIMUE",
+      "en": "Just wonderful, Sir Spike! Take this. Thou shalt be my champion on the field of honor.",
+      "page": 12
+    },
+    {
+      "id": "s2e40-0077",
+      "speaker": "HOIST",
+      "en": "Tomorrow's gonna be a big day!",
+      "page": 12
+    },
+    {
+      "id": "s2e40-0078",
+      "speaker": "NIMUE",
+      "en": "Oh father, this is so exciting!",
+      "page": 12
+    },
+    {
+      "id": "s2e40-0079",
+      "speaker": "AETHELING",
+      "en": "I just hope I can make Sir Wigend see reason.",
+      "page": 12
+    },
+    {
+      "id": "s2e40-0080",
+      "speaker": "WARPATH",
+      "en": "Okay kiddo, now aim for the center of the guy's shield and Clang!!! hang on to your norsei",
+      "page": 12
+    },
+    {
+      "id": "s2e40-0081",
+      "speaker": "SPIKE",
+      "en": "I'll do my best!",
+      "page": 13
+    },
+    {
+      "id": "s2e40-0082",
+      "speaker": "HOIST",
+      "en": "That's your call!",
+      "page": 13
+    },
+    {
+      "id": "s2e40-0083",
+      "speaker": "NIMUE",
+      "en": "Sir Spike! My champion!",
+      "page": 13
+    },
+    {
+      "id": "s2e40-0084",
+      "speaker": "NIMUE",
+      "en": "Go, Spike! Get him!",
+      "page": 13
+    },
+    {
+      "id": "s2e40-0085",
+      "speaker": "NIMUE",
+      "en": "Some champion. Alas.",
+      "page": 13
+    },
+    {
+      "id": "s2e40-0086",
+      "speaker": "SPIKE",
+      "en": "AT least I hung on to my horse.",
+      "page": 13
+    },
+    {
+      "id": "s2e40-0087",
+      "speaker": "AETHELING",
+      "en": "Sir Wigend! I bid thou welcome!",
+      "page": 13
+    },
+    {
+      "id": "s2e40-0088",
+      "speaker": "WIGEND",
+      "en": "And I bid thee hold thou tongue... Unless thou art willing to settle our dispute in battle!",
+      "page": 13
+    },
+    {
+      "id": "s2e40-0089",
+      "speaker": "AETHELING",
+      "en": "I'd hoped for peace. But if that's thy will... so be it.",
+      "page": 14
+    },
+    {
+      "id": "s2e40-0090",
+      "speaker": "WIGEND",
+      "en": "It is... with the winner declared rightful lord over this entire countryside.",
+      "page": 14
+    },
+    {
+      "id": "s2e40-0091",
+      "speaker": "AETHELING",
+      "en": "So be it. I'll meet thee at arms.",
+      "page": 14
+    },
+    {
+      "id": "s2e40-0092",
+      "speaker": "WIGEND",
+      "en": "Correction. Thou shalt meet my champions..",
+      "page": 14
+    },
+    {
+      "id": "s2e40-0093",
+      "speaker": "WIGEND",
+      "en": "Sir Rumble and Sir Ramjet!",
+      "page": 14
+    },
+    {
+      "id": "s2e40-0094",
+      "speaker": "WARPATH",
+      "en": "Hoist, old buddy... I think it's time we Bammm!! joined the party!",
+      "page": 14
+    },
+    {
+      "id": "s2e40-0095",
+      "speaker": "RUMBLE",
+      "en": "Whatcha waitin' for Red Knight? Doncha wanna rumble with Rumble?",
+      "page": 14
+    },
+    {
+      "id": "s2e40-0096",
+      "speaker": "WARPATH",
+      "en": "Hop on, Sir Aetheling! No laser power left, but we're still gonna Woosh clean their clocks!",
+      "page": 14
+    },
+    {
+      "id": "s2e40-0097",
+      "speaker": "STARSCREAM",
+      "en": "No! It's impossible! The Autobots can't have followed us here! This is my world to conquer... ming!",
+      "page": 15
+    },
+    {
+      "id": "s2e40-0098",
+      "speaker": "HOIST",
+      "en": "This world belongs to none of us, Starscream! Please, we're all dangerously low on energy,- let's just go home!",
+      "page": 15
+    },
+    {
+      "id": "s2e40-0099",
+      "speaker": "STARSCREAM",
+      "en": "So! You're running low on energy, too? No fire power either? Rumble, Ramjet... Warpath must be dead on his treads! Attack and DESTROY!",
+      "page": 15
+    },
+    {
+      "id": "s2e40-0100",
+      "speaker": "RAMJET",
+      "en": "My nose! You've ruined my nose!",
+      "page": 15
+    },
+    {
+      "id": "s2e40-0101",
+      "speaker": "NIMUE",
+      "en": "Way to go, father. You triumphed! Sir Wigend, your champions lost Now try to act noble even if thou aren't and tell my father thou art sorry!",
+      "page": 15
+    },
+    {
+      "id": "s2e40-0102",
+      "speaker": "STARSCREAM",
+      "en": "I've had enough of this chivalrous nonsense! Red Knight, surrender your kingdom to me, within 24 hours. Or never see your daughter again!",
+      "page": 16
+    },
+    {
+      "id": "s2e40-0103",
+      "speaker": "NIMUE",
+      "en": "Help!!!",
+      "page": 16
+    },
+    {
+      "id": "s2e40-0104",
+      "speaker": "AETHELING",
+      "en": "Nimue!!! No!",
+      "page": 16
+    },
+    {
+      "id": "s2e40-0105",
+      "speaker": "SPIKE",
+      "en": "Don't let Starscream get away!",
+      "page": 17
+    },
+    {
+      "id": "s2e40-0106",
+      "speaker": "NIMUE",
+      "en": "Prithy help!!!",
+      "page": 17
+    },
+    {
+      "id": "s2e40-0107",
+      "speaker": "RUMBLE",
+      "en": "C'mon! Let's get outta here!",
+      "page": 17
+    },
+    {
+      "id": "s2e40-0108",
+      "speaker": "RAMJET",
+      "en": "How come Starscream's still got enough energy to fly?",
+      "page": 17
+    },
+    {
+      "id": "s2e40-0109",
+      "speaker": "RUMBLE",
+      "en": "He doesn't! Look!",
+      "page": 17
+    },
+    {
+      "id": "s2e40-0110",
+      "speaker": "WARPATH",
+      "en": "I'm getting so low on energy, Hoist, I can't even stay transformed!",
+      "page": 17
+    },
+    {
+      "id": "s2e40-0111",
+      "speaker": "HOIST",
+      "en": "WE1L1, we'd better do something fast Or the 6th century will never be the same!",
+      "page": 17
+    },
+    {
+      "id": "s2e40-0112",
+      "speaker": "BEORHT",
+      "en": "Solomon! What an unexpected pleasure! Care for a rat's tail?",
+      "page": 18
+    },
+    {
+      "id": "s2e40-0113",
+      "speaker": "BEORHT",
+      "en": "Giant knights, thou saith? Ruined my tower and kidnapped the fair Nimue? Make some idiot 20 feet tall, and he thinks he rules the Earth! Thou who playest with fire might find himself singed by the dragon's breath",
+      "page": 18
+    },
+    {
+      "id": "s2e40-0114",
+      "speaker": "NIMUE",
+      "en": "Just wait till my father gets here! Thou shalt get cuirrasses cracked, thy breastplates bashed, and thy chain mail kicked from here to Camelot!",
+      "page": 18
+    },
+    {
+      "id": "s2e40-0115",
+      "speaker": "WIGEND",
+      "en": "What's the meaning of this? Kidnapping Nimue was stupid enough, but keeping her prisoner in my castle...",
+      "page": 19
+    },
+    {
+      "id": "s2e40-0116",
+      "speaker": "STARSCREAM",
+      "en": "_ I give the orders now and this is my castle, as it will soon be.. My world.",
+      "page": 19
+    },
+    {
+      "id": "s2e40-0117",
+      "speaker": "RUMBLE",
+      "en": "Starscream... if we don't find some energy to steal pretty soon...",
+      "page": 19
+    },
+    {
+      "id": "s2e40-0118",
+      "speaker": "STARSCREAM",
+      "en": "What do you mean steal?",
+      "page": 19
+    },
+    {
+      "id": "s2e40-0119",
+      "speaker": "WULF",
+      "en": "Lord Starscream... Here's the gold jewelry as demanded.",
+      "page": 19
+    },
+    {
+      "id": "s2e40-0120",
+      "speaker": "WIGEND",
+      "en": "Wulf, what art though doing? Those belonged to my grandmother! I was going to give them to",
+      "page": 19
+    },
+    {
+      "id": "s2e40-0121",
+      "speaker": "STARSCREAM",
+      "en": "Your new lord, Starscream? Why, thank you, because I need them, to make wire.. For my new electric dynamo!",
+      "page": 20
+    },
+    {
+      "id": "s2e40-0122",
+      "speaker": "RAMJET",
+      "en": "Real energy!",
+      "page": 20
+    },
+    {
+      "id": "s2e40-0123",
+      "speaker": "RUMBLE",
+      "en": "Let's charge up!",
+      "page": 20
+    },
+    {
+      "id": "s2e40-0124",
+      "speaker": "STARSCREAM",
+      "en": "Wait your turn! I need it more than you!",
+      "page": 20
+    },
+    {
+      "id": "s2e40-0125",
+      "speaker": "RUMBLE",
+      "en": "Well, hurry it up, spark hog!",
+      "page": 20
+    },
+    {
+      "id": "s2e40-0126",
+      "speaker": "STARSCREAM",
+      "en": "Hurry it up? Ha! There's hardly enough to charge my basic life- support systems! Faster, you malingering peasants!",
+      "page": 20
+    },
+    {
+      "id": "s2e40-0127",
+      "speaker": "SPIKE",
+      "en": "It's all my fault, Warpath! I was Nimue's champion. And I shoulda protected her!",
+      "page": 21
+    },
+    {
+      "id": "s2e40-0128",
+      "speaker": "WARPATH",
+      "en": "I feel kinda guilty about it myself. That Sir Wigend's no better than a Decepticon!",
+      "page": 21
+    },
+    {
+      "id": "s2e40-0129",
+      "speaker": "HOIST",
+      "en": "Warpath, come on! We need your help!",
+      "page": 21
+    },
+    {
+      "id": "s2e40-0130",
+      "speaker": "WARPATH",
+      "en": "I gotta go see what Sir Hoist wants...",
+      "page": 21
+    },
+    {
+      "id": "s2e40-0131",
+      "speaker": "WARPATH",
+      "en": "But if you wanna go on ahead an' see what you can do. Just leave some Decepticons for the rest of us Bam!!! Zap!!! Zingo!!",
+      "page": 21
+    },
+    {
+      "id": "s2e40-0132",
+      "speaker": "RUMBLE",
+      "en": "Starscream, aren't you finished yet?",
+      "page": 21
+    },
+    {
+      "id": "s2e40-0133",
+      "speaker": "STARSCREAM",
+      "en": "Okay, okay! I'm done. The charcoal's coming along fine. You can go for the rock salt now. Rumble, Ravage, get outta there! You're going with Sir Wulf for sulphur.",
+      "page": 22
+    },
+    {
+      "id": "s2e40-0134",
+      "speaker": "RUMBLE",
+      "en": "We need potassium nitrate, too. Don't tell me you're gonna fetch it?",
+      "page": 22
+    },
+    {
+      "id": "s2e40-0135",
+      "speaker": "STARSCREAM",
+      "en": "No, Rumble, not il... You can take this barrel and follow those birds... where they roost, you will find \"potassium nitrate\" by the ton.",
+      "page": 22
+    },
+    {
+      "id": "s2e40-0136",
+      "speaker": "RUMBLE",
+      "en": "Me an' my big mouth!",
+      "page": 22
+    },
+    {
+      "id": "s2e40-0137",
+      "speaker": "NIMUE",
+      "en": "Goest from here!",
+      "page": 22
+    },
+    {
+      "id": "s2e40-0138",
+      "speaker": "WIGEND",
+      "en": "Nimue, I want to...",
+      "page": 22
+    },
+    {
+      "id": "s2e40-0139",
+      "speaker": "NIMUE",
+      "en": "I care not. Thou hast done enough already First thou tries to steal my father's castle, and now, these monsters thou calls friends are going to make slaves of us all, and.",
+      "page": 23
+    },
+    {
+      "id": "s2e40-0140",
+      "speaker": "WIGEND",
+      "en": "Thou art right.",
+      "page": 23
+    },
+    {
+      "id": "s2e40-0141",
+      "speaker": "NIMUE",
+      "en": "And then. What?",
+      "page": 23
+    },
+    {
+      "id": "s2e40-0142",
+      "speaker": "WIGEND",
+      "en": "Thou art absolutely right. I've been an idiot, but I'll do my best to change.",
+      "page": 23
+    },
+    {
+      "id": "s2e40-0143",
+      "speaker": "NIMUE",
+      "en": "Thou wilt?",
+      "page": 23
+    },
+    {
+      "id": "s2e40-0144",
+      "speaker": "WIGEND",
+      "en": "Yes. By the way, didst thou know thine eyes are the most beautiful.",
+      "page": 23
+    },
+    {
+      "id": "s2e40-0145",
+      "speaker": "NIMUE",
+      "en": "They are?",
+      "page": 23
+    },
+    {
+      "id": "s2e40-0146",
+      "speaker": "HOIST",
+      "en": "Warpath, you did what?",
+      "page": 24
+    },
+    {
+      "id": "s2e40-0147",
+      "speaker": "WARPATH",
+      "en": "Uh... I just told him to go on ahead to rescue Nimue while you had the rest of us messin' around, with all these silly preparations.",
+      "page": 24
+    },
+    {
+      "id": "s2e40-0148",
+      "speaker": "AETHELING",
+      "en": "Thou sent a boy against the most fearsome giants ever seen in Britain?",
+      "page": 24
+    },
+    {
+      "id": "s2e40-0149",
+      "speaker": "WARPATH",
+      "en": "Well, now that you put it like that",
+      "page": 24
+    },
+    {
+      "id": "s2e40-0150",
+      "speaker": "HOIST",
+      "en": "C'mon, genius, let's move out!",
+      "page": 24
+    },
+    {
+      "id": "s2e40-0151",
+      "speaker": "SPIKE",
+      "en": "Nimue, it's Spike! I'm here to... Rescuuuuueeeee!!",
+      "page": 24
+    },
+    {
+      "id": "s2e40-0152",
+      "speaker": "SPIKE",
+      "en": "Whew",
+      "page": 25
+    },
+    {
+      "id": "s2e40-0153",
+      "speaker": "RUMBLE",
+      "en": "Starscream, lower the drawbridge... I've got your stupid potassium nitrate!",
+      "page": 25
+    },
+    {
+      "id": "s2e40-0154",
+      "speaker": "RAMJET",
+      "en": "Great work, little buddy. We've already got the sulphur, potassium nitrate and charcoal!",
+      "page": 25
+    },
+    {
+      "id": "s2e40-0155",
+      "speaker": "SPIKE",
+      "en": "Charcoal, potassium nitrate, sulphur?",
+      "page": 25
+    },
+    {
+      "id": "s2e40-0156",
+      "speaker": "WIGEND",
+      "en": "We may not have lasers in this world, Decepticons...",
+      "page": 25
+    },
+    {
+      "id": "s2e40-0157",
+      "speaker": "STARSCREAM",
+      "en": "But thanks to the ingredients you've gathered, what we do have is...",
+      "page": 25
+    },
+    {
+      "id": "s2e40-0158",
+      "speaker": "RAMJET / RUMBLE",
+      "en": "Gunpowder!",
+      "page": 25
+    },
+    {
+      "id": "s2e40-0159",
+      "speaker": "STARSCREAM",
+      "en": "I only hope the Autobots are stupid enough to attempt a rescue!",
+      "page": 25
+    },
+    {
+      "id": "s2e40-0160",
+      "speaker": "SPIKE",
+      "en": ". Like I started to say before...",
+      "page": 25
+    },
+    {
+      "id": "s2e40-0161",
+      "speaker": "NIMUE",
+      "en": "Spike, why should i want to be saved from Sir Wigend. When we've just decided to get married?",
+      "page": 26
+    },
+    {
+      "id": "s2e40-0162",
+      "speaker": "SPIKE",
+      "en": "Ohhhh!",
+      "page": 26
+    },
+    {
+      "id": "s2e40-0163",
+      "speaker": "WARPATH",
+      "en": "Alright, Knights! Let's go Blam!!! Zing!!! 'em!",
+      "page": 26
+    },
+    {
+      "id": "s2e40-0164",
+      "speaker": "RUMBLE",
+      "en": "Starscream! They're coming!",
+      "page": 26
+    },
+    {
+      "id": "s2e40-0165",
+      "speaker": "STARSCREAM",
+      "en": "It's about time! Fire!",
+      "page": 26
+    },
+    {
+      "id": "s2e40-0166",
+      "speaker": "KNIGHT",
+      "en": "Against this fiendish magic, we're doomed!",
+      "page": 26
+    },
+    {
+      "id": "s2e40-0167",
+      "speaker": "STARSCREAM",
+      "en": "Fire!",
+      "page": 27
+    },
+    {
+      "id": "s2e40-0168",
+      "speaker": "AETHELING",
+      "en": "Without our seige tower, how will we scale the walls?",
+      "page": 27
+    },
+    {
+      "id": "s2e40-0169",
+      "speaker": "WARPATH",
+      "en": "You've still got us!",
+      "page": 27
+    },
+    {
+      "id": "s2e40-0170",
+      "speaker": "RAMJET",
+      "en": "And so do I! Right in my sights!",
+      "page": 27
+    },
+    {
+      "id": "s2e40-0171",
+      "speaker": "RUMBLE",
+      "en": "Don't worry, Ramjet! I'll get 'em!",
+      "page": 27
+    },
+    {
+      "id": "s2e40-0172",
+      "speaker": "WARPATH",
+      "en": "Ouf, ouch! You'll pay for this, Rumble!",
+      "page": 27
+    },
+    {
+      "id": "s2e40-0173",
+      "speaker": "WIGEND",
+      "en": "Sir Wulf, thou must help me stop this!",
+      "page": 27
+    },
+    {
+      "id": "s2e40-0174",
+      "speaker": "WULF",
+      "en": "Sure I'll help thee! Right into the moat! Lord Starscream just relieved thee of thy command!",
+      "page": 27
+    },
+    {
+      "id": "s2e40-0175",
+      "speaker": "SPIKE",
+      "en": "All right, Wulfie! Now you've got... Sir Spike to deal with!",
+      "page": 28
+    },
+    {
+      "id": "s2e40-0176",
+      "speaker": "WULF",
+      "en": "And that will be a pleasure!",
+      "page": 28
+    },
+    {
+      "id": "s2e40-0177",
+      "speaker": "NIMUE",
+      "en": "Actually, the pleasure was all mine!",
+      "page": 28
+    },
+    {
+      "id": "s2e40-0178",
+      "speaker": "HOIST",
+      "en": "That's it! You've got it! Keep on going!",
+      "page": 28
+    },
+    {
+      "id": "s2e40-0179",
+      "speaker": "WARPATH",
+      "en": "Don't forget about me!",
+      "page": 28
+    },
+    {
+      "id": "s2e40-0180",
+      "speaker": "HOIST",
+      "en": "Ouf! Ouch! Hey, careful!",
+      "page": 28
+    },
+    {
+      "id": "s2e40-0181",
+      "speaker": "RAMJET",
+      "en": "Warpath, you an' I got a score to settle!",
+      "page": 28
+    },
+    {
+      "id": "s2e40-0182",
+      "speaker": "HOIST",
+      "en": "Hang in there, Warpath! ca i I'm on my way up!",
+      "page": 28
+    },
+    {
+      "id": "s2e40-0183",
+      "speaker": "STARSCREAM",
+      "en": "You certainly are! Until you go back down!",
+      "page": 29
+    },
+    {
+      "id": "s2e40-0184",
+      "speaker": "HOIST",
+      "en": "Ouf!",
+      "page": 29
+    },
+    {
+      "id": "s2e40-0185",
+      "speaker": "AETHELING",
+      "en": ". Here! Take my hand!",
+      "page": 29
+    },
+    {
+      "id": "s2e40-0186",
+      "speaker": "WIGEND",
+      "en": "Thank thee, sir, but I fear we're ruined!",
+      "page": 29
+    },
+    {
+      "id": "s2e40-0187",
+      "speaker": "AETHELING",
+      "en": "We? What about the cows?",
+      "page": 29
+    },
+    {
+      "id": "s2e40-0188",
+      "speaker": "WIGEND",
+      "en": "I'll fix that blasted fence tomorrow!",
+      "page": 29
+    },
+    {
+      "id": "s2e40-0189",
+      "speaker": "WARPATH",
+      "en": "Ugh! Guess I needed recharging after",
+      "page": 29
+    },
+    {
+      "id": "s2e40-0190",
+      "speaker": "HOIST",
+      "en": "Energy... without energy, we're done for.",
+      "page": 29
+    },
+    {
+      "id": "s2e40-0191",
+      "speaker": "NIMUE",
+      "en": "Spike! Look out!",
+      "page": 30
+    },
+    {
+      "id": "s2e40-0192",
+      "speaker": "SPIKE",
+      "en": "Oh, no!",
+      "page": 30
+    },
+    {
+      "id": "s2e40-0193",
+      "speaker": "SPIKE",
+      "en": "No!tii!",
+      "page": 30
+    },
+    {
+      "id": "s2e40-0194",
+      "speaker": "HOIST",
+      "en": "En...er...9gy.",
+      "page": 30
+    },
+    {
+      "id": "s2e40-0195",
+      "speaker": "BEORHT",
+      "en": "So these Are the famous giant knights!",
+      "page": 31
+    },
+    {
+      "id": "s2e40-0196",
+      "speaker": "AETHELING",
+      "en": "And also our friends",
+      "page": 31
+    },
+    {
+      "id": "s2e40-0197",
+      "speaker": "WIGEND",
+      "en": "And if they don't get this thing they call energy I fear they'll perish.",
+      "page": 31
+    },
+    {
+      "id": "s2e40-0198",
+      "speaker": "STARSCREAM",
+      "en": "Leaving Lord Starscream. to stand invincible in this primitive world!",
+      "page": 31
+    },
+    {
+      "id": "s2e40-0199",
+      "speaker": "BEORHT",
+      "en": "Not if my magic can help it!",
+      "page": 31
+    },
+    {
+      "id": "s2e40-0200",
+      "speaker": "STARSCREAM",
+      "en": "Foolish human! Magic can never defeat. Science!!!",
+      "page": 31
+    },
+    {
+      "id": "s2e40-0201",
+      "speaker": "BEORHT",
+      "en": "Tyrwas, God of the Sky, I know not of science; but if thou will, bring these giants... Life! Whew!",
+      "page": 32
+    },
+    {
+      "id": "s2e40-0202",
+      "speaker": "WARPATH",
+      "en": "You can say that again... I don't know how you did that, but it sure felt Zing! Zowie!! good!",
+      "page": 32
+    },
+    {
+      "id": "s2e40-0203",
+      "speaker": "STARSCREAM",
+      "en": "No! This can't bei Rumbdie, Ramjet, reactivate the dynamo!",
+      "page": 32
+    },
+    {
+      "id": "s2e40-0204",
+      "speaker": "HOIST",
+      "en": "Warpath! My lasers still don't work, but I can transform again!",
+      "page": 32
+    },
+    {
+      "id": "s2e40-0205",
+      "speaker": "WARPATH",
+      "en": "Then let's go Whamm!! Go get 'em!",
+      "page": 32
+    },
+    {
+      "id": "s2e40-0206",
+      "speaker": "WIGEND",
+      "en": "I never liked that wall anyway! 3c",
+      "page": 32
+    },
+    {
+      "id": "s2e40-0207",
+      "speaker": "AETHELING",
+      "en": "Charge!",
+      "page": 33
+    },
+    {
+      "id": "s2e40-0208",
+      "speaker": "STARSCREAM",
+      "en": "Faster! I must have more energy!",
+      "page": 33
+    },
+    {
+      "id": "s2e40-0209",
+      "speaker": "STARSCREAM / RUMBLE / RAMJET",
+      "en": "Ouf... ouch... ugh!",
+      "page": 33
+    },
+    {
+      "id": "s2e40-0210",
+      "speaker": "WIGEND",
+      "en": "It's not much of a ring but...",
+      "page": 33
+    },
+    {
+      "id": "s2e40-0211",
+      "speaker": "NIMUE",
+      "en": "It's... it's beautiful! Oh, Father! Isn't this wonderful!",
+      "page": 33
+    },
+    {
+      "id": "s2e40-0212",
+      "speaker": "WARPATH",
+      "en": "Better luck next time, pal!",
+      "page": 33
+    },
+    {
+      "id": "s2e40-0213",
+      "speaker": "STARSCREAM",
+      "en": "{WEAKLY} Ener-gy I... need... energy...",
+      "page": 33
+    },
+    {
+      "id": "s2e40-0214",
+      "speaker": "BEORHT",
+      "en": "What will you do with them?",
+      "page": 34
+    },
+    {
+      "id": "s2e40-0215",
+      "speaker": "HOIST",
+      "en": "Take them back with us. That is, if there's a way to get back to our own time!",
+      "page": 34
+    },
+    {
+      "id": "s2e40-0216",
+      "speaker": "BEORHT",
+      "en": "Hear that, Solomon?",
+      "page": 34
+    },
+    {
+      "id": "s2e40-0217",
+      "speaker": "STARSCREAM",
+      "en": "Wait, can't I have just a little more?",
+      "page": 34
+    },
+    {
+      "id": "s2e40-0218",
+      "speaker": "WARPATH",
+      "en": "Get movin;, Starscream, or r'll give you a taste o' my Crack! Zonk! medicine!",
+      "page": 34
+    },
+    {
+      "id": "s2e40-0219",
+      "speaker": "BEORHT",
+      "en": "Hoist said time! These valiant knights...they're time travelers!",
+      "page": 34
+    },
+    {
+      "id": "s2e40-0220",
+      "speaker": "SPIKE",
+      "en": "How come it's called the \"dragon mound\"?",
+      "page": 34
+    },
+    {
+      "id": "s2e40-0221",
+      "speaker": "BEORHT",
+      "en": "Well, I created it to use as a time traveling device... But then a wandering dragon decided to make it his home!",
+      "page": 35
+    },
+    {
+      "id": "s2e40-0222",
+      "speaker": "SPIKE",
+      "en": "We never saw him...",
+      "page": 35
+    },
+    {
+      "id": "s2e40-0223",
+      "speaker": "BEORHT",
+      "en": "That's because he's been out visiting relatives... But he's home now.",
+      "page": 35
+    },
+    {
+      "id": "s2e40-0224",
+      "speaker": "STARSCREAM",
+      "en": "I refuse to go any closer!",
+      "page": 35
+    },
+    {
+      "id": "s2e40-0225",
+      "speaker": "BEORHT",
+      "en": "Don't worry, I've got a full dose of Dragon's Bane! It works every time!",
+      "page": 35
+    },
+    {
+      "id": "s2e40-0226",
+      "speaker": "STARSCREAM",
+      "en": "He's crazy! We can't trust our lives to unscientific superstition!",
+      "page": 35
+    },
+    {
+      "id": "s2e40-0227",
+      "speaker": "WARPATH",
+      "en": "Why not... Beorht's magic's done pretty well by us so far!",
+      "page": 35
+    },
+    {
+      "id": "s2e40-0228",
+      "speaker": "BEORHT",
+      "en": "There's no reason it shouldn't work! I-used_all the normal ingredients..",
+      "page": 35
+    },
+    {
+      "id": "s2e40-0229",
+      "speaker": "BEORHT",
+      "en": "Sulphur, rock salt, sea gull droppings, charcoal...",
+      "page": 36
+    },
+    {
+      "id": "s2e40-0230",
+      "speaker": "WARPATH",
+      "en": "Well all right!",
+      "page": 36
+    },
+    {
+      "id": "s2e40-0231",
+      "speaker": "HOIST",
+      "en": "Looks like Beorht invented gunpowder, too!",
+      "page": 36
+    },
+    {
+      "id": "s2e40-0232",
+      "speaker": "BEORHT",
+      "en": "Godspeed to you all!",
+      "page": 36
+    },
+    {
+      "id": "s2e40-0233",
+      "speaker": "SPIKE",
+      "en": "Good-bye!",
+      "page": 36
+    },
+    {
+      "id": "s2e40-0234",
+      "speaker": "NIMUE",
+      "en": "We'll never forget thee...",
+      "page": 36
+    },
+    {
+      "id": "s2e40-0235",
+      "speaker": "HOIST",
+      "en": "What d'ya think? Are we back?",
+      "page": 36
+    },
+    {
+      "id": "s2e40-0236",
+      "speaker": "STARSCREAM",
+      "en": "Megatron! Hold your fire! It's me, Starscream! We're back! We're back!",
+      "page": 36
+    },
+    {
+      "id": "s2e40-0237",
+      "speaker": "MEGATRON",
+      "en": "Starscream, you fool! You ruined my shot!",
+      "page": 37
+    },
+    {
+      "id": "s2e40-0238",
+      "speaker": "SPIKE",
+      "en": "It's the 20th Century all right! Now let's clear out! What's the matter? Aren't you glad to see us?",
+      "page": 37
+    }
+  ]
+}

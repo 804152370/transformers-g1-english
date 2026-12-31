@@ -1,0 +1,1196 @@
+{
+  "id": "s2e38",
+  "number": 38,
+  "season": 2,
+  "title": "Desertion of the Dinobots, part 2",
+  "lines": 195,
+  "pages": 19,
+  "file": "data/episodes/s2e38.json",
+  "source": "38 Desertion of the Dinobots, part 2 - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "38 Desertion of the Dinobots, part 2 - Dialogue script.pdf",
+      "bytes": 1119618,
+      "sha256": "da40e4712699dcbb3bcd8844494272676edc732da6459818246b4c0cff290682",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections"
+  },
+  "dialogue": [
+    {
+      "id": "s2e38-0001",
+      "speaker": "CARLY",
+      "en": "That was my car, not an Autobot, Decepticreep!",
+      "page": 1
+    },
+    {
+      "id": "s2e38-0002",
+      "speaker": "SPIKE",
+      "en": "I don't think he cares, Carly...! He won't blast one of his own robots!",
+      "page": 1
+    },
+    {
+      "id": "s2e38-0003",
+      "speaker": "CARLY",
+      "en": "Wrong!",
+      "page": 1
+    },
+    {
+      "id": "s2e38-0004",
+      "speaker": "SPIKE",
+      "en": "Quick! Under here!",
+      "page": 1
+    },
+    {
+      "id": "s2e38-0005",
+      "speaker": "SHOCKWAVE",
+      "en": "Miserable glitches.",
+      "page": 1
+    },
+    {
+      "id": "s2e38-0006",
+      "speaker": "CARLY",
+      "en": "Hear that?",
+      "page": 1
+    },
+    {
+      "id": "s2e38-0007",
+      "speaker": "SPIKE",
+      "en": "Hear what?",
+      "page": 1
+    },
+    {
+      "id": "s2e38-0008",
+      "speaker": "CARLY",
+      "en": "That's the point. He didn't fire after us!",
+      "page": 1
+    },
+    {
+      "id": "s2e38-0009",
+      "speaker": "SPIKE",
+      "en": "I wonder why...?",
+      "page": 1
+    },
+    {
+      "id": "s2e38-0010",
+      "speaker": "CARLY",
+      "en": "Maybe he didn't want to damage anything in here.",
+      "page": 1
+    },
+    {
+      "id": "s2e38-0011",
+      "speaker": "CARLY",
+      "en": "Owwww!",
+      "page": 2
+    },
+    {
+      "id": "s2e38-0012",
+      "speaker": "SPIKE",
+      "en": "that's the matter?",
+      "page": 2
+    },
+    {
+      "id": "s2e38-0013",
+      "speaker": "CARLY",
+      "en": "Don't touch -- you'll be electrocuted! You know what we're in?",
+      "page": 2
+    },
+    {
+      "id": "s2e38-0014",
+      "speaker": "SPIKE",
+      "en": "Trouble?",
+      "page": 2
+    },
+    {
+      "id": "s2e38-0015",
+      "speaker": "CARLY",
+      "en": "No! I think we're inside their master computer!",
+      "page": 2
+    },
+    {
+      "id": "s2e38-0016",
+      "speaker": "SPIKE",
+      "en": "Maybe I can contact Teletraan I and find out how to get outta here! I hope this thumb radio really works! Spike calling Teletraan I...",
+      "page": 2
+    },
+    {
+      "id": "s2e38-0017",
+      "speaker": "SPIKE",
+      "en": "Spike calling Teletraan I!",
+      "page": 2
+    },
+    {
+      "id": "s2e38-0018",
+      "speaker": "SPARKPLUG",
+      "en": "Spike...this is your Dad at Autobot Headquarters!",
+      "page": 2
+    },
+    {
+      "id": "s2e38-0019",
+      "speaker": "SPIKE",
+      "en": "Boy, am I glad to hear you!",
+      "page": 2
+    },
+    {
+      "id": "s2e38-0020",
+      "speaker": "SPARKPLUG",
+      "en": "here are you?",
+      "page": 2
+    },
+    {
+      "id": "s2e38-0021",
+      "speaker": "SPIKE",
+      "en": "On Cybertron...we think we're inside the master computer!",
+      "page": 2
+    },
+    {
+      "id": "s2e38-0022",
+      "speaker": "SPARKPLUG",
+      "en": "I see you now.",
+      "page": 3
+    },
+    {
+      "id": "s2e38-0023",
+      "speaker": "SPIKE",
+      "en": "You can? How?",
+      "page": 3
+    },
+    {
+      "id": "s2e38-0024",
+      "speaker": "SPARKPLUG",
+      "en": "Teletraan is constructing a simulated picture of you. You're inside the computer that runs most of what is still functioning up there. You should be able to see the computer's power source at the bottom of the room",
+      "page": 3
+    },
+    {
+      "id": "s2e38-0025",
+      "speaker": "SPIKE",
+      "en": "what are you doing?",
+      "page": 3
+    },
+    {
+      "id": "s2e38-0026",
+      "speaker": "CARLY",
+      "en": "Maybe if I can tie into the computer, we can control the space bridge from here.",
+      "page": 3
+    },
+    {
+      "id": "s2e38-0027",
+      "speaker": "SPIKE",
+      "en": "hey...wait!",
+      "page": 3
+    },
+    {
+      "id": "s2e38-0028",
+      "speaker": "SPIKE",
+      "en": "Carly!! Carly?",
+      "page": 3
+    },
+    {
+      "id": "s2e38-0029",
+      "speaker": "CARLY",
+      "en": "Yeah?",
+      "page": 3
+    },
+    {
+      "id": "s2e38-0030",
+      "speaker": "SPIKE",
+      "en": "You all right?",
+      "page": 3
+    },
+    {
+      "id": "s2e38-0031",
+      "speaker": "CARLY",
+      "en": "I'm okay, I guess.",
+      "page": 4
+    },
+    {
+      "id": "s2e38-0032",
+      "speaker": "CARLY",
+      "en": "Hey, what's this?",
+      "page": 4
+    },
+    {
+      "id": "s2e38-0033",
+      "speaker": "SPIKE",
+      "en": "It's my photon light -- Wheeljack gave it to me. Brighter than any flashlight on Earth. Can you stand up?",
+      "page": 4
+    },
+    {
+      "id": "s2e38-0034",
+      "speaker": "CARLY",
+      "en": "I think so, Coooooh",
+      "page": 4
+    },
+    {
+      "id": "s2e38-0035",
+      "speaker": "SPIKE",
+      "en": "What's wrong?",
+      "page": 4
+    },
+    {
+      "id": "s2e38-0036",
+      "speaker": "CARLY",
+      "en": "I must have twisted my ankle!",
+      "page": 4
+    },
+    {
+      "id": "s2e38-0037",
+      "speaker": "SPIKE",
+      "en": "Wait there",
+      "page": 4
+    },
+    {
+      "id": "s2e38-0038",
+      "speaker": "CARLY",
+      "en": "Spike...no",
+      "page": 4
+    },
+    {
+      "id": "s2e38-0039",
+      "speaker": "CARLY",
+      "en": "Now how are we going to get cut?!",
+      "page": 4
+    },
+    {
+      "id": "s2e38-0040",
+      "speaker": "SPARKPLUG",
+      "en": "Spike...",
+      "page": 4
+    },
+    {
+      "id": "s2e38-0041",
+      "speaker": "SPIKE",
+      "en": "Yeah, Dad?",
+      "page": 4
+    },
+    {
+      "id": "s2e38-0042",
+      "speaker": "SPARKPLUG",
+      "en": "Teletraan says there's a way out at the bottom of the room.",
+      "page": 4
+    },
+    {
+      "id": "s2e38-0043",
+      "speaker": "SPIKE",
+      "en": "Sure enough, there's a ladder here Where did these energon cubes come from? I thought the planet was all out of energy",
+      "page": 4
+    },
+    {
+      "id": "s2e38-0044",
+      "speaker": "SPARKPLUG",
+      "en": "Leave the energon cubes -- the Autobots need Cybertonium!",
+      "page": 5
+    },
+    {
+      "id": "s2e38-0045",
+      "speaker": "MEGATRON",
+      "en": "Shockwave! Transmit the Cybertonium!",
+      "page": 5
+    },
+    {
+      "id": "s2e38-0046",
+      "speaker": "SHOCKWAVE",
+      "en": "I can't! The space bridge is non-functional until the computer is repaired!",
+      "page": 5
+    },
+    {
+      "id": "s2e38-0047",
+      "speaker": "MEGATRON",
+      "en": "And what of the humans?",
+      "page": 5
+    },
+    {
+      "id": "s2e38-0048",
+      "speaker": "SHOCKWAVE",
+      "en": "They...they managed to escape, Megatron!",
+      "page": 5
+    },
+    {
+      "id": "s2e38-0049",
+      "speaker": "MEGATRON",
+      "en": "Find them before they reach the Cybertonium supplies or I'll have you reprogrammed to do maintenance!",
+      "page": 5
+    },
+    {
+      "id": "s2e38-0050",
+      "speaker": "SHOCKWAVE",
+      "en": "I've dispatched the Sentinel to take care of the humans!",
+      "page": 5
+    },
+    {
+      "id": "s2e38-0051",
+      "speaker": "CARLY",
+      "en": "what's that?",
+      "page": 5
+    },
+    {
+      "id": "s2e38-0052",
+      "speaker": "SPIKE",
+      "en": "I don't want to find out.",
+      "page": 5
+    },
+    {
+      "id": "s2e38-0053",
+      "speaker": "CARLY",
+      "en": "Spike! Hold the door open! Hurry! This oughta slow 'em down. C'mon,",
+      "page": 5
+    },
+    {
+      "id": "s2e38-0054",
+      "speaker": "SPIKE",
+      "en": "Where do we go from here, Dad?",
+      "page": 6
+    },
+    {
+      "id": "s2e38-0055",
+      "speaker": "SPARKPLUG",
+      "en": "Wheeljack's old laboratory is nearby...and there's a small stack of Cybertonium stored there. I'll lead you from here.",
+      "page": 6
+    },
+    {
+      "id": "s2e38-0056",
+      "speaker": "SPIKE",
+      "en": "Ready?",
+      "page": 6
+    },
+    {
+      "id": "s2e38-0057",
+      "speaker": "CARLY",
+      "en": "As I'll ever be. Owww! Let me lean on your shoulder. hey, what's the idea?",
+      "page": 6
+    },
+    {
+      "id": "s2e38-0058",
+      "speaker": "SPIKE",
+      "en": "Look, we don't have time for you to hobble along and I'm not gonna leave you here",
+      "page": 6
+    },
+    {
+      "id": "s2e38-0059",
+      "speaker": "CARLY",
+      "en": "Okay, then I won't wear out my new shoes.",
+      "page": 6
+    },
+    {
+      "id": "s2e38-0060",
+      "speaker": "SPARKPLUG",
+      "en": "Make a right, son, then go straight.",
+      "page": 6
+    },
+    {
+      "id": "s2e38-0061",
+      "speaker": "SPIKE",
+      "en": "Gotcha, Dad!",
+      "page": 6
+    },
+    {
+      "id": "s2e38-0062",
+      "speaker": "CARLY",
+      "en": "It's incredible! How they could have ever left this...?",
+      "page": 6
+    },
+    {
+      "id": "s2e38-0063",
+      "speaker": "CARLY",
+      "en": "Spike...stop! There's somebody or something following us!",
+      "page": 7
+    },
+    {
+      "id": "s2e38-0064",
+      "speaker": "SPIKE",
+      "en": "It's not there now.",
+      "page": 7
+    },
+    {
+      "id": "s2e38-0065",
+      "speaker": "CARLY",
+      "en": "I saw something It like a huge shadow.",
+      "page": 7
+    },
+    {
+      "id": "s2e38-0066",
+      "speaker": "SPARKPLUG",
+      "en": "Hang in, kids! You're almost at wheeljack's lab!",
+      "page": 7
+    },
+    {
+      "id": "s2e38-0067",
+      "speaker": "SPIKE",
+      "en": "I'm certainly glad came along! Now, if I were an Autobot, where would I keep my Cybertonium?",
+      "page": 7
+    },
+    {
+      "id": "s2e38-0068",
+      "speaker": "SPARKPLUG",
+      "en": "Wheeljack is too weak to tell me... But there should be some storage bins somewhere.",
+      "page": 7
+    },
+    {
+      "id": "s2e38-0069",
+      "speaker": "SPIKE",
+      "en": "I found 'em, Dad. How'm I gonna get up there?!? Carly...come here! Can you reach it?",
+      "page": 7
+    },
+    {
+      "id": "s2e38-0070",
+      "speaker": "CARLY",
+      "en": "Just a little higher!",
+      "page": 7
+    },
+    {
+      "id": "s2e38-0071",
+      "speaker": "CARLY",
+      "en": "Spike, it's empty",
+      "page": 8
+    },
+    {
+      "id": "s2e38-0072",
+      "speaker": "SPIKE",
+      "en": "Empty??",
+      "page": 8
+    },
+    {
+      "id": "s2e38-0073",
+      "speaker": "CARLY",
+      "en": "What are you looking for?",
+      "page": 8
+    },
+    {
+      "id": "s2e38-0074",
+      "speaker": "SPIKE",
+      "en": "A weapon -- anything!",
+      "page": 8
+    },
+    {
+      "id": "s2e38-0075",
+      "speaker": "CARLY",
+      "en": "Hurry, Spike...hurry!",
+      "page": 8
+    },
+    {
+      "id": "s2e38-0076",
+      "speaker": "SPARKPLUG",
+      "en": "Please let there be something in there!",
+      "page": 8
+    },
+    {
+      "id": "s2e38-0077",
+      "speaker": "SPIKE",
+      "en": "This'll hold 'em off!",
+      "page": 8
+    },
+    {
+      "id": "s2e38-0078",
+      "speaker": "SPIKE",
+      "en": "Carly, help...before it gets in!",
+      "page": 8
+    },
+    {
+      "id": "s2e38-0079",
+      "speaker": "SPARKPLUG",
+      "en": "Carly...Spike...there's a control panel on the wall...you might be able to activate a force field!",
+      "page": 8
+    },
+    {
+      "id": "s2e38-0080",
+      "speaker": "CARLY",
+      "en": "I found it! Here it is!",
+      "page": 8
+    },
+    {
+      "id": "s2e38-0081",
+      "speaker": "SWOOP",
+      "en": "No shoot!",
+      "page": 8
+    },
+    {
+      "id": "s2e38-0082",
+      "speaker": "SPIKE",
+      "en": "Swoop!",
+      "page": 9
+    },
+    {
+      "id": "s2e38-0083",
+      "speaker": "SWOOP",
+      "en": "Me, Swoop, am followed!",
+      "page": 9
+    },
+    {
+      "id": "s2e38-0084",
+      "speaker": "SPIKE",
+      "en": "who would follow you?",
+      "page": 9
+    },
+    {
+      "id": "s2e38-0085",
+      "speaker": "SWOOP",
+      "en": "When us Dinobots come... us capture Decepticon! Guards come. Big fight.",
+      "page": 9
+    },
+    {
+      "id": "s2e38-0086",
+      "speaker": "SWOOP",
+      "en": "Slag!",
+      "page": 9
+    },
+    {
+      "id": "s2e38-0087",
+      "speaker": "SWOOP",
+      "en": "Soon Dinobots captured. But me get away! Other Dinobots taken to Cybertonium pits. Decepticons still look for Swoop!",
+      "page": 9
+    },
+    {
+      "id": "s2e38-0088",
+      "speaker": "CARLY",
+      "en": "We've got to free the Dinobots!",
+      "page": 9
+    },
+    {
+      "id": "s2e38-0089",
+      "speaker": "SPIKE",
+      "en": "But first we've got to find them! Dad?",
+      "page": 9
+    },
+    {
+      "id": "s2e38-0090",
+      "speaker": "SPARKPLUG",
+      "en": "Go ahead, Spike.",
+      "page": 9
+    },
+    {
+      "id": "s2e38-0091",
+      "speaker": "SPIKE",
+      "en": "Can Teletraan I lead us to the Cybertonium pits?",
+      "page": 10
+    },
+    {
+      "id": "s2e38-0092",
+      "speaker": "SPARKPLUG",
+      "en": "Sure can! Stand by for instructions.",
+      "page": 10
+    },
+    {
+      "id": "s2e38-0093",
+      "speaker": "SPIKE",
+      "en": "Carly...your ankle! You're not limping",
+      "page": 10
+    },
+    {
+      "id": "s2e38-0094",
+      "speaker": "CARLY",
+      "en": "I think it's better. The more I see of this planet, the more I like it!",
+      "page": 10
+    },
+    {
+      "id": "s2e38-0095",
+      "speaker": "SPIKE",
+      "en": "The more I see of it, the more tired I get! Hey, thanks for the lift, Swoop!",
+      "page": 10
+    },
+    {
+      "id": "s2e38-0096",
+      "speaker": "CARLY",
+      "en": "Look at this!",
+      "page": 10
+    },
+    {
+      "id": "s2e38-0097",
+      "speaker": "SPIKE",
+      "en": "I guess it's a Cybertronic mass transit system!",
+      "page": 10
+    },
+    {
+      "id": "s2e38-0098",
+      "speaker": "SPARKPLUG",
+      "en": "Teletraan says the coordinates are 3-5-4 Zeta-Alpha-Mark 7.",
+      "page": 10
+    },
+    {
+      "id": "s2e38-0099",
+      "speaker": "CARLY",
+      "en": "Everything is so huge. Like Jack in the Beanstalk.",
+      "page": 10
+    },
+    {
+      "id": "s2e38-0100",
+      "speaker": "SPIKE",
+      "en": "Don't say \"Fee-Fi-Fo- Fum.\"",
+      "page": 10
+    },
+    {
+      "id": "s2e38-0101",
+      "speaker": "SWOOP",
+      "en": "Fo-Fum-Fee-Fi.",
+      "page": 10
+    },
+    {
+      "id": "s2e38-0102",
+      "speaker": "SPIKE",
+      "en": "Are we there?",
+      "page": 10
+    },
+    {
+      "id": "s2e38-0103",
+      "speaker": "CARLY",
+      "en": "Where's there?",
+      "page": 11
+    },
+    {
+      "id": "s2e38-0104",
+      "speaker": "SPIKE",
+      "en": "Roger, Houston, this is Spike.",
+      "page": 11
+    },
+    {
+      "id": "s2e38-0105",
+      "speaker": "SWOOP",
+      "en": "Human stupid, no Houston on Cybertron.",
+      "page": 11
+    },
+    {
+      "id": "s2e38-0106",
+      "speaker": "SPIKE / CARLY",
+      "en": "Aaaaaaaaaggggggghhhhht t",
+      "page": 11
+    },
+    {
+      "id": "s2e38-0107",
+      "speaker": "SWOOP",
+      "en": "Why do you make that noise!",
+      "page": 11
+    },
+    {
+      "id": "s2e38-0108",
+      "speaker": "SPIKE",
+      "en": "Because we left our stomachs back up there... Whoooaaaaaaa!",
+      "page": 11
+    },
+    {
+      "id": "s2e38-0109",
+      "speaker": "SWOOP",
+      "en": "Me glad not to have stomach to leave!",
+      "page": 11
+    },
+    {
+      "id": "s2e38-0110",
+      "speaker": "SPIKE",
+      "en": "What's happening? Are we at the Cybertonium pits?",
+      "page": 11
+    },
+    {
+      "id": "s2e38-0111",
+      "speaker": "SWOOP",
+      "en": "Me no think so...look!",
+      "page": 11
+    },
+    {
+      "id": "s2e38-0112",
+      "speaker": "CARLY",
+      "en": "Well, I guess we're walking the rest of the way.",
+      "page": 11
+    },
+    {
+      "id": "s2e38-0113",
+      "speaker": "SPIKE",
+      "en": "Dad, can you read us? I guess we're too deep into the planet to communicate!",
+      "page": 11
+    },
+    {
+      "id": "s2e38-0114",
+      "speaker": "CARLY",
+      "en": "Then we're on our own",
+      "page": 11
+    },
+    {
+      "id": "s2e38-0115",
+      "speaker": "SWOOP",
+      "en": "Me, Swoop, go this way",
+      "page": 11
+    },
+    {
+      "id": "s2e38-0116",
+      "speaker": "CARLY",
+      "en": "Okay with me. il",
+      "page": 11
+    },
+    {
+      "id": "s2e38-0117",
+      "speaker": "SPIKE",
+      "en": "Let's try this way.",
+      "page": 12
+    },
+    {
+      "id": "s2e38-0118",
+      "speaker": "CARLY",
+      "en": "Wow!!",
+      "page": 12
+    },
+    {
+      "id": "s2e38-0119",
+      "speaker": "SPIKE",
+      "en": "What are all these old robots doing down here?",
+      "page": 12
+    },
+    {
+      "id": "s2e38-0120",
+      "speaker": "CARLY",
+      "en": "I'll bet'cha these were the primitive ancestors of the Autobots! They've sure evolved a lot over the eons. Swoop!! Are you okay?!",
+      "page": 12
+    },
+    {
+      "id": "s2e38-0121",
+      "speaker": "SWOOP",
+      "en": "Me okay.",
+      "page": 12
+    },
+    {
+      "id": "s2e38-0122",
+      "speaker": "SPIKE",
+      "en": "How's your wing?",
+      "page": 12
+    },
+    {
+      "id": "s2e38-0123",
+      "speaker": "SWOOP",
+      "en": "Little stiff...but it okay.",
+      "page": 12
+    },
+    {
+      "id": "s2e38-0124",
+      "speaker": "SPIKE",
+      "en": "there did that thing come from?",
+      "page": 12
+    },
+    {
+      "id": "s2e38-0125",
+      "speaker": "CARLY",
+      "en": "Probably some old automatic defense system that was never deactivated.",
+      "page": 12
+    },
+    {
+      "id": "s2e38-0126",
+      "speaker": "SWOOP",
+      "en": "Must have triggered switch.",
+      "page": 12
+    },
+    {
+      "id": "s2e38-0127",
+      "speaker": "CARLY",
+      "en": "Then let's not trigger any more!",
+      "page": 12
+    },
+    {
+      "id": "s2e38-0128",
+      "speaker": "SPIKE",
+      "en": "How did we set that one off?",
+      "page": 12
+    },
+    {
+      "id": "s2e38-0129",
+      "speaker": "CARLY",
+      "en": "I don't know",
+      "page": 12
+    },
+    {
+      "id": "s2e38-0130",
+      "speaker": "SPIKE",
+      "en": "Then now are we supposed to avoid them?!",
+      "page": 13
+    },
+    {
+      "id": "s2e38-0131",
+      "speaker": "CARLY",
+      "en": "Good point,",
+      "page": 13
+    },
+    {
+      "id": "s2e38-0132",
+      "speaker": "SPIKE",
+      "en": "I think we set off another one!",
+      "page": 13
+    },
+    {
+      "id": "s2e38-0133",
+      "speaker": "SWOOP",
+      "en": "Metal of good old days not so good!",
+      "page": 13
+    },
+    {
+      "id": "s2e38-0134",
+      "speaker": "SPIKE",
+      "en": "Missiles! Hit the deck!",
+      "page": 13
+    },
+    {
+      "id": "s2e38-0135",
+      "speaker": "CARLY",
+      "en": "That was too close!",
+      "page": 13
+    },
+    {
+      "id": "s2e38-0136",
+      "speaker": "SPIKE",
+      "en": "Here come some more!",
+      "page": 13
+    },
+    {
+      "id": "s2e38-0137",
+      "speaker": "SWOOP",
+      "en": "No, same missiles. Heat seeking missiles. They not give up! Me, Swoop, do fancy flying now",
+      "page": 13
+    },
+    {
+      "id": "s2e38-0138",
+      "speaker": "CARLY",
+      "en": "Swoop! that's wrong?!",
+      "page": 13
+    },
+    {
+      "id": "s2e38-0139",
+      "speaker": "SWOOP",
+      "en": "Wing no work...Can't fly!",
+      "page": 13
+    },
+    {
+      "id": "s2e38-0140",
+      "speaker": "SWOOP",
+      "en": "Almost forgot...Me Swoop can transform!",
+      "page": 13
+    },
+    {
+      "id": "s2e38-0141",
+      "speaker": "SPIKE",
+      "en": "I wonder what this place used to be.",
+      "page": 14
+    },
+    {
+      "id": "s2e38-0142",
+      "speaker": "CARLY",
+      "en": "Over here, guys! I'm not sure, but I think this is a viewing room...and I think this is a viewer of some sort! Nothing there... It's showtime!",
+      "page": 14
+    },
+    {
+      "id": "s2e38-0143",
+      "speaker": "NARRATOR",
+      "en": "Millions of years ago, Cybertron was a planet of peace until the Decepticons, lusting for power began a terrible war. Not designed for combat, the Autobots were overwhelmed and subjugated by their evil opponents. While many Autobots fled Cybertron, a few valiant survivors devised new tactics and launched a counteroffensive on their arch foes and thus began a terrible series of wars. Many times, both sides have claimed victory... But this has been short-lived, for the Autobots have overthrown Decepticon tyrants, and likewise, Decepticon treachery has toppled many a peaceful Autobot ruler. And to this day, the war rages on.",
+      "page": 14
+    },
+    {
+      "id": "s2e38-0144",
+      "speaker": "SWOOP",
+      "en": "we not know that before!",
+      "page": 15
+    },
+    {
+      "id": "s2e38-0145",
+      "speaker": "CARLY",
+      "en": "Swoop!",
+      "page": 15
+    },
+    {
+      "id": "s2e38-0146",
+      "speaker": "HEAD GUARD",
+      "en": "Shockwave, we've captured the humans!",
+      "page": 15
+    },
+    {
+      "id": "s2e38-0147",
+      "speaker": "SHOCKWAVE",
+      "en": "Take them to the Cybertonium pits along with the foreign robot!",
+      "page": 15
+    },
+    {
+      "id": "s2e38-0148",
+      "speaker": "SPIKE",
+      "en": "Look there!",
+      "page": 15
+    },
+    {
+      "id": "s2e38-0149",
+      "speaker": "HEAD GUARD",
+      "en": "The prisoners are in the pit as you ordered!",
+      "page": 15
+    },
+    {
+      "id": "s2e38-0150",
+      "speaker": "SHOCKWAVE",
+      "en": "Good! We can ship the next load of Cybertonium to Megatron!",
+      "page": 15
+    },
+    {
+      "id": "s2e38-0151",
+      "speaker": "SPIKE",
+      "en": "Dad...come in, Dad can you read us?",
+      "page": 15
+    },
+    {
+      "id": "s2e38-0152",
+      "speaker": "CARLY",
+      "en": "It's no use.",
+      "page": 15
+    },
+    {
+      "id": "s2e38-0153",
+      "speaker": "SPIKE",
+      "en": "Grimlock, why don't you transform and we'll break out of here!",
+      "page": 15
+    },
+    {
+      "id": "s2e38-0154",
+      "speaker": "GRIMLOCK",
+      "en": "Me, Grimlock, cannot transform.",
+      "page": 15
+    },
+    {
+      "id": "s2e38-0155",
+      "speaker": "SNARL",
+      "en": "Me, Snarl, can't either.",
+      "page": 16
+    },
+    {
+      "id": "s2e38-0156",
+      "speaker": "SLAG",
+      "en": "No want to leave",
+      "page": 16
+    },
+    {
+      "id": "s2e38-0157",
+      "speaker": "SLUDGE",
+      "en": "Us work for Decepticons!",
+      "page": 16
+    },
+    {
+      "id": "s2e38-0158",
+      "speaker": "SWOOP",
+      "en": "Something wrong. Dinobots not work for anybody, anytime!",
+      "page": 16
+    },
+    {
+      "id": "s2e38-0159",
+      "speaker": "CARLY",
+      "en": "Swoop, let me check your circuits Just as I thought The Decepticons by-passed their memory circuits!",
+      "page": 16
+    },
+    {
+      "id": "s2e38-0160",
+      "speaker": "SPIKE",
+      "en": "Can you fix them?",
+      "page": 16
+    },
+    {
+      "id": "s2e38-0161",
+      "speaker": "CARLY",
+      "en": "Can an Autobot roll? That's it. They should be back to normal.",
+      "page": 16
+    },
+    {
+      "id": "s2e38-0162",
+      "speaker": "SWOOP",
+      "en": "Me want to thank Carly for fixing Dinobots.",
+      "page": 16
+    },
+    {
+      "id": "s2e38-0163",
+      "speaker": "SLUDGE",
+      "en": "Me, Sludge, thank you, too.",
+      "page": 16
+    },
+    {
+      "id": "s2e38-0164",
+      "speaker": "SNARL / SLUDGE",
+      "en": "Me, thank you two, too, too.",
+      "page": 16
+    },
+    {
+      "id": "s2e38-0165",
+      "speaker": "GRIMLOCK",
+      "en": "Me, Grimlock, guess helping others okay.",
+      "page": 16
+    },
+    {
+      "id": "s2e38-0166",
+      "speaker": "CARLY",
+      "en": "So how do we get out of here?!",
+      "page": 16
+    },
+    {
+      "id": "s2e38-0167",
+      "speaker": "SPIKE",
+      "en": "I've got an idea!",
+      "page": 16
+    },
+    {
+      "id": "s2e38-0168",
+      "speaker": "GRIMLOCK",
+      "en": "No...me hate you!",
+      "page": 17
+    },
+    {
+      "id": "s2e38-0169",
+      "speaker": "SPIKE",
+      "en": "Well, I'm not nuts about you, either!",
+      "page": 17
+    },
+    {
+      "id": "s2e38-0170",
+      "speaker": "GRIMLOCK",
+      "en": "Me not do what you say!",
+      "page": 17
+    },
+    {
+      "id": "s2e38-0171",
+      "speaker": "SPIKE",
+      "en": "You lumpy bag of bolts! You can' do anything",
+      "page": 17
+    },
+    {
+      "id": "s2e38-0172",
+      "speaker": "HEAD GUARD",
+      "en": "keep working down there!",
+      "page": 17
+    },
+    {
+      "id": "s2e38-0173",
+      "speaker": "GRIMLOCK",
+      "en": "Dinobot no work with humans!",
+      "page": 17
+    },
+    {
+      "id": "s2e38-0174",
+      "speaker": "HEAD GUARD",
+      "en": "Shockwave, the Dinobots are refusing to work with the humans!",
+      "page": 17
+    },
+    {
+      "id": "s2e38-0175",
+      "speaker": "SHOCKWAVE",
+      "en": "Then remove the humans! WE need that Cybertonium immediately!",
+      "page": 17
+    },
+    {
+      "id": "s2e38-0176",
+      "speaker": "HEAD GUARD",
+      "en": "What...?! GCoooof!!",
+      "page": 17
+    },
+    {
+      "id": "s2e38-0177",
+      "speaker": "SPIKE",
+      "en": "Now which way?",
+      "page": 17
+    },
+    {
+      "id": "s2e38-0178",
+      "speaker": "CARLY",
+      "en": "It's too far to go back the way we came!",
+      "page": 17
+    },
+    {
+      "id": "s2e38-0179",
+      "speaker": "GRIMLOCK",
+      "en": "Me, Grimlock, me know way! Follow!",
+      "page": 17
+    },
+    {
+      "id": "s2e38-0180",
+      "speaker": "SPIKE",
+      "en": "Another tube?! But there's no car!",
+      "page": 17
+    },
+    {
+      "id": "s2e38-0181",
+      "speaker": "GRIMLOCK",
+      "en": "Grimlock need no car!",
+      "page": 17
+    },
+    {
+      "id": "s2e38-0182",
+      "speaker": "SPARKPLUG",
+      "en": "Spike, do you read me? We've linked into the Decepticon computer and reset the space bridge to open near Autobot Headquarters! This is your only chance to escape! hurry!",
+      "page": 17
+    },
+    {
+      "id": "s2e38-0183",
+      "speaker": "SHOCKWAVE",
+      "en": "The Cybertonium is ready for shipment, Megatron. But I have lost control of the space bridge destination... Intruders!",
+      "page": 18
+    },
+    {
+      "id": "s2e38-0184",
+      "speaker": "SPARKPLUG",
+      "en": "You made it! You're back!",
+      "page": 18
+    },
+    {
+      "id": "s2e38-0185",
+      "speaker": "SPIKE",
+      "en": "And with the Dinobots' help... We brought back enough Cybertonium to repair all the Autobots!",
+      "page": 18
+    },
+    {
+      "id": "s2e38-0186",
+      "speaker": "SWOOP",
+      "en": "You forget Cybertron, Mirage. Cybertron not nice anymore!",
+      "page": 18
+    },
+    {
+      "id": "s2e38-0187",
+      "speaker": "SPIKE",
+      "en": "You guys should be happy you have a place like Earth to live!",
+      "page": 18
+    },
+    {
+      "id": "s2e38-0188",
+      "speaker": "GRIMLOCK",
+      "en": "Me, Grimlock, agree!",
+      "page": 18
+    },
+    {
+      "id": "s2e38-0189",
+      "speaker": "OPTIMUS PRIME",
+      "en": "Spike, Carly...he owe you our lives! And to show our appreciation...",
+      "page": 18
+    },
+    {
+      "id": "s2e38-0190",
+      "speaker": "OPTIMUS PRIME",
+      "en": "We'd like to make you honorary Autobots!",
+      "page": 19
+    },
+    {
+      "id": "s2e38-0191",
+      "speaker": "CARLY",
+      "en": "Thanks, Optimus, it's a real honor. And thanks, Spike. It was fun.",
+      "page": 19
+    },
+    {
+      "id": "s2e38-0192",
+      "speaker": "OPTIMUS PRIME",
+      "en": "And as for you, Dinobots. Excellent job!",
+      "page": 19
+    },
+    {
+      "id": "s2e38-0193",
+      "speaker": "SLAG",
+      "en": "Even though Dinobots not like it...",
+      "page": 19
+    },
+    {
+      "id": "s2e38-0194",
+      "speaker": "SNARL",
+      "en": "We take orders from you now!",
+      "page": 19
+    },
+    {
+      "id": "s2e38-0195",
+      "speaker": "GRIMLOCK",
+      "en": "Until next time, me, Grimlock, no feel like it.",
+      "page": 19
+    }
+  ]
+}
