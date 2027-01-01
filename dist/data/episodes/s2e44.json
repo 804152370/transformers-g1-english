@@ -1,0 +1,1238 @@
+{
+  "id": "s2e44",
+  "number": 44,
+  "season": 2,
+  "title": "Child's Play",
+  "lines": 202,
+  "pages": 28,
+  "file": "data/episodes/s2e44.json",
+  "source": "44 Child's Play - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "44 Child's Play - Dialogue script.pdf",
+      "bytes": 1200900,
+      "sha256": "78cfc1e83165260bf4b5a9a405181d9ea1d53af2395020bb472877188c3e3c74",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "STADIUM ANN.",
+      "en": "As general manager of this stadium, I respectfully request that you allow us to play ball",
+      "page": 1,
+      "id": "s2e44-0001"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Since the humans are so eager to \"play\" this stadium will make a perfect space bridge. Why don't you accommodate them?",
+      "page": 1,
+      "id": "s2e44-0002"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "How about batting practice? See if you can hit some of my fast balls!",
+      "page": 1,
+      "id": "s2e44-0003"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Skywarp... think fast!",
+      "page": 1,
+      "id": "s2e44-0004"
+    },
+    {
+      "speaker": "PLAYER",
+      "en": "Help... Leave me alone... Stop!!",
+      "page": 1,
+      "id": "s2e44-0005"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Still in the mood for baseball?!",
+      "page": 2,
+      "id": "s2e44-0006"
+    },
+    {
+      "speaker": "HUMANS",
+      "en": "Help us..!! Put us down..!!",
+      "page": 2,
+      "id": "s2e44-0007"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Okay, Decepticons... it's our turn at bat!",
+      "page": 2,
+      "id": "s2e44-0008"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Autobots!",
+      "page": 2,
+      "id": "s2e44-0009"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "How about a game of \"catch\", Autobots?!",
+      "page": 2,
+      "id": "s2e44-0010"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Strike one, Decepticons!",
+      "page": 2,
+      "id": "s2e44-0011"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Strike two!!",
+      "page": 2,
+      "id": "s2e44-0012"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Try my \"rocket-ball\", shorty!",
+      "page": 2,
+      "id": "s2e44-0013"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Time for a pinch hitter!",
+      "page": 2,
+      "id": "s2e44-0014"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Now that's what I call a grand slam!",
+      "page": 2,
+      "id": "s2e44-0015"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Batter -up!",
+      "page": 2,
+      "id": "s2e44-0016"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "I got him.",
+      "page": 3,
+      "id": "s2e44-0017"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Strike three, Megatron, you're outl!!",
+      "page": 3,
+      "id": "s2e44-0018"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "If I can deduce the schematical configurations, we can deactivate the Spacebridge! Noooo! It can't be!!! My energon cubes are gone!",
+      "page": 3,
+      "id": "s2e44-0019"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Another Decepticon trick!",
+      "page": 3,
+      "id": "s2e44-0020"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "You mean an Autobot trick! So where are we?!",
+      "page": 3,
+      "id": "s2e44-0021"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Evidently the space bridge transported us to this alien planet! Be very cautious, Autobots!",
+      "page": 3,
+      "id": "s2e44-0022"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Get this thing off me!",
+      "page": 4,
+      "id": "s2e44-0023"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "That sphere... Is it mechanical?",
+      "page": 4,
+      "id": "s2e44-0024"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "I don't think it's even self motivating. Whatever it is, I hope it's friendly!",
+      "page": 4,
+      "id": "s2e44-0025"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Well?!",
+      "page": 4,
+      "id": "s2e44-0026"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Well, what?",
+      "page": 4,
+      "id": "s2e44-0027"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Get this thing off of me.",
+      "page": 4,
+      "id": "s2e44-0028"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Alert! Alert!",
+      "page": 4,
+      "id": "s2e44-0029"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Assistance required!!!",
+      "page": 4,
+      "id": "s2e44-0030"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "One of my missiles can stop anything! Don't come near me! Get away!! Ravage, do something, quick!",
+      "page": 5,
+      "id": "s2e44-0031"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "It looks like the Decepticons have their hands full",
+      "page": 5,
+      "id": "s2e44-0032"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Good, let's load the energon cubes into my trailer and get out of here.",
+      "page": 5,
+      "id": "s2e44-0033"
+    },
+    {
+      "speaker": "DECEPTICONS",
+      "en": "Do something!! You can't leave us... Get us out of here...",
+      "page": 6,
+      "id": "s2e44-0034"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots... Transform and roll out!",
+      "page": 6,
+      "id": "s2e44-0035"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "The entire bridge is going to...",
+      "page": 6,
+      "id": "s2e44-0036"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Thar she blows!",
+      "page": 6,
+      "id": "s2e44-0037"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Come on,let's get back to Teletraan I, and try to figure out what happened to Prime and the others. Autobots... transform!",
+      "page": 6,
+      "id": "s2e44-0038"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Look, Optimus, a building!",
+      "page": 6,
+      "id": "s2e44-0039"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "It's completely deserted!!!",
+      "page": 6,
+      "id": "s2e44-0040"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "And it appears to be extremely shoddy construction.",
+      "page": 6,
+      "id": "s2e44-0041"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I don't think we'll find any answers here.",
+      "page": 6,
+      "id": "s2e44-0042"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "You're not going to believe this...",
+      "page": 6,
+      "id": "s2e44-0043"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Nooooo! Don't come near me, you monster!!",
+      "page": 7,
+      "id": "s2e44-0044"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Release me or I'll.",
+      "page": 8,
+      "id": "s2e44-0045"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Big talker!",
+      "page": 8,
+      "id": "s2e44-0046"
+    },
+    {
+      "speaker": "VOICE",
+      "en": "Ouch!",
+      "page": 8,
+      "id": "s2e44-0047"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Get off me, you oaf!",
+      "page": 8,
+      "id": "s2e44-0048"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "It's a giant boy!",
+      "page": 8,
+      "id": "s2e44-0049"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Well, actually, it's all a matter of perspective... We're miniature robots to him!",
+      "page": 9,
+      "id": "s2e44-0050"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "And breakfast to his pet!",
+      "page": 9,
+      "id": "s2e44-0051"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Don't make a sound.",
+      "page": 9,
+      "id": "s2e44-0052"
+    },
+    {
+      "speaker": "BOY",
+      "en": "Do you like our new toys, Nitro?",
+      "page": 9,
+      "id": "s2e44-0053"
+    },
+    {
+      "speaker": "BOY",
+      "en": "What's the matter?",
+      "page": 9,
+      "id": "s2e44-0054"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Hang on to your stabilizers!",
+      "page": 9,
+      "id": "s2e44-0055"
+    },
+    {
+      "speaker": "BOY",
+      "en": "Nitro!! Get away from that building set...",
+      "page": 9,
+      "id": "s2e44-0056"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Here we go again!",
+      "page": 10,
+      "id": "s2e44-0057"
+    },
+    {
+      "speaker": "BOY",
+      "en": "Owww! That wasn't very nice!",
+      "page": 10,
+      "id": "s2e44-0058"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "I've had enough of this",
+      "page": 10,
+      "id": "s2e44-0059"
+    },
+    {
+      "speaker": "BOY",
+      "en": "Come back here! You're mine! There! Nitro, get him!!",
+      "page": 10,
+      "id": "s2e44-0060"
+    },
+    {
+      "speaker": "BOY",
+      "en": "There... now you can fly all you want!!",
+      "page": 10,
+      "id": "s2e44-0061"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "You think a little piece of string will stop me?!",
+      "page": 10,
+      "id": "s2e44-0062"
+    },
+    {
+      "speaker": "BOY",
+      "en": "Good work, Nitro. I'll put you someplace where you can't run away Just the spot...",
+      "page": 10,
+      "id": "s2e44-0063"
+    },
+    {
+      "speaker": "BOY",
+      "en": "Here's a friend for you booper.",
+      "page": 11,
+      "id": "s2e44-0064"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Every robot for himself!",
+      "page": 11,
+      "id": "s2e44-0065"
+    },
+    {
+      "speaker": "BOY",
+      "en": "Gotcha!",
+      "page": 11,
+      "id": "s2e44-0066"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Release me, or...",
+      "page": 11,
+      "id": "s2e44-0067"
+    },
+    {
+      "speaker": "BOY",
+      "en": "Now where could that funny-looking one be?",
+      "page": 11,
+      "id": "s2e44-0068"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Autobots!",
+      "page": 11,
+      "id": "s2e44-0069"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Starscream! Why, you...",
+      "page": 11,
+      "id": "s2e44-0070"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Everybody out! And get these energon cubes of here, before they all explode!",
+      "page": 11,
+      "id": "s2e44-0071"
+    },
+    {
+      "speaker": "BOY",
+      "en": "Oh, no!!",
+      "page": 12,
+      "id": "s2e44-0072"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Let me handle this!",
+      "page": 12,
+      "id": "s2e44-0073"
+    },
+    {
+      "speaker": "BOY",
+      "en": "That was very, very bad! You saved my building set. Thank you!",
+      "page": 12,
+      "id": "s2e44-0074"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "All in the line of duty! Hey, wait!",
+      "page": 12,
+      "id": "s2e44-0075"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Be careful! We are extremely fragile creatures!",
+      "page": 12,
+      "id": "s2e44-0076"
+    },
+    {
+      "speaker": "BOY",
+      "en": "My name is Aron. What are your names?",
+      "page": 12,
+      "id": "s2e44-0077"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We are called \"Autobots\" I'm Optimus Prime, leader of the Autobots. This is Perceptor, Bumblebee, and Inferno",
+      "page": 13,
+      "id": "s2e44-0078"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "And the others are Decepticons! Be careful of them!",
+      "page": 13,
+      "id": "s2e44-0079"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Aron, can you tell us where we are?",
+      "page": 13,
+      "id": "s2e44-0080"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Sure, you're...",
+      "page": 13,
+      "id": "s2e44-0081"
+    },
+    {
+      "speaker": "FATHER",
+      "en": "Aron.",
+      "page": 13,
+      "id": "s2e44-0082"
+    },
+    {
+      "speaker": "MOTHER",
+      "en": "Aron, you're not playing with fire, are you?",
+      "page": 13,
+      "id": "s2e44-0083"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Ah, not me, Mom. It was the Decepticons",
+      "page": 13,
+      "id": "s2e44-0084"
+    },
+    {
+      "speaker": "FATHER",
+      "en": "Aren't you a little old to be making imaginary things like this?",
+      "page": 13,
+      "id": "s2e44-0085"
+    },
+    {
+      "speaker": "ARON",
+      "en": "I didn't make them up, look.",
+      "page": 13,
+      "id": "s2e44-0086"
+    },
+    {
+      "speaker": "MOM",
+      "en": "Ow, get that discusting creature out of my face!",
+      "page": 13,
+      "id": "s2e44-0087"
+    },
+    {
+      "speaker": "ARON",
+      "en": "There's more! This one was a robot but he turned into a plane. You see... Now he's a robot again! Wasn't that great, Dad? They all can do that!",
+      "page": 14,
+      "id": "s2e44-0088"
+    },
+    {
+      "speaker": "FATHER",
+      "en": "That's fine, son. But we better put them away before... What... another one? Don't let them get away...!!",
+      "page": 14,
+      "id": "s2e44-0089"
+    },
+    {
+      "speaker": "MOM",
+      "en": "There they go!",
+      "page": 14,
+      "id": "s2e44-0090"
+    },
+    {
+      "speaker": "DAD",
+      "en": "Come back here!",
+      "page": 14,
+      "id": "s2e44-0091"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Don't worry, Autobots. I won't let them get you!",
+      "page": 14,
+      "id": "s2e44-0092"
+    },
+    {
+      "speaker": "FATHER",
+      "en": "There! Got ‘em!",
+      "page": 14,
+      "id": "s2e44-0093"
+    },
+    {
+      "speaker": "ARON",
+      "en": "You forgot one! Oh, wow!!! Look what I found!",
+      "page": 14,
+      "id": "s2e44-0094"
+    },
+    {
+      "speaker": "FATHER",
+      "en": "Hand it over, son. Owww! It bit me! Is that all, Aron?",
+      "page": 14,
+      "id": "s2e44-0095"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Um... er... y-ya... That's all of the Decepticons!",
+      "page": 15,
+      "id": "s2e44-0096"
+    },
+    {
+      "speaker": "MOTHER",
+      "en": "Tell the truth, Aron. We don't know where these creatures might have been. They may be very dangerous.",
+      "page": 15,
+      "id": "s2e44-0097"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Get away from there, Nitro! Aron, where did you get these?",
+      "page": 15,
+      "id": "s2e44-0098"
+    },
+    {
+      "speaker": "ARON",
+      "en": "They're the Autobots, and they are my friends That fire engine saved my building set from burning! You should have seen it, Mom, it was great!",
+      "page": 15,
+      "id": "s2e44-0099"
+    },
+    {
+      "speaker": "MOTHER",
+      "en": "Ahhh! It's alive!!! don't know what's going on here, but I'm calling the police.",
+      "page": 15,
+      "id": "s2e44-0100"
+    },
+    {
+      "speaker": "CHIP",
+      "en": "Still no sign of the Autobots! Teletraan I can't seem to determine their location",
+      "page": 15,
+      "id": "s2e44-0101"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "If they could only reach us somehow...",
+      "page": 16,
+      "id": "s2e44-0102"
+    },
+    {
+      "speaker": "CHIP",
+      "en": "How? From where? I've already contacted Cybertron, and they're not there. To tell you the truth... I have no idea where they are.",
+      "page": 16,
+      "id": "s2e44-0103"
+    },
+    {
+      "speaker": "ARON",
+      "en": "The Authorities won't hurt my friends, will they mom?",
+      "page": 16,
+      "id": "s2e44-0104"
+    },
+    {
+      "speaker": "MOTHER",
+      "en": "That's enough, Aron. I'm sure they'll take good care of them.",
+      "page": 16,
+      "id": "s2e44-0105"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Get away from me, you green-faced fool!",
+      "page": 16,
+      "id": "s2e44-0106"
+    },
+    {
+      "speaker": "SCIENTIST",
+      "en": "Feisty little creatures, aren't they?!",
+      "page": 16,
+      "id": "s2e44-0107"
+    },
+    {
+      "speaker": "FATHER",
+      "en": "What are they? Where did they come from?!",
+      "page": 16,
+      "id": "s2e44-0108"
+    },
+    {
+      "speaker": "SCIENTIST",
+      "en": "Well, we don't know. I think we'll have to dissect them to find out!",
+      "page": 17,
+      "id": "s2e44-0109"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Dissect them? You mean cut them open??",
+      "page": 17,
+      "id": "s2e44-0110"
+    },
+    {
+      "speaker": "SCIENTIST",
+      "en": "That's right... We have to find out what makes them tick! Get those creatures in the cage out here, too...and we'll get to work.",
+      "page": 17,
+      "id": "s2e44-0111"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Noooo! Leave them alone! Give ‘em to me!",
+      "page": 18,
+      "id": "s2e44-0112"
+    },
+    {
+      "speaker": "MOTHER",
+      "en": "Aron, wait!!!",
+      "page": 18,
+      "id": "s2e44-0113"
+    },
+    {
+      "speaker": "FATHER",
+      "en": "Come back, Aron!",
+      "page": 18,
+      "id": "s2e44-0114"
+    },
+    {
+      "speaker": "SCIENTIST",
+      "en": "We must examine them! He's around here somewhere! Come on!",
+      "page": 18,
+      "id": "s2e44-0115"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Boy, are we in trouble now...",
+      "page": 18,
+      "id": "s2e44-0116"
+    },
+    {
+      "speaker": "MARTY",
+      "en": "Hey Aron, wait up!",
+      "page": 18,
+      "id": "s2e44-0117"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Ah, hi Marty.",
+      "page": 18,
+      "id": "s2e44-0118"
+    },
+    {
+      "speaker": "MARTY",
+      "en": "What ya got behind your back?",
+      "page": 18,
+      "id": "s2e44-0119"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Nothing, Marty.",
+      "page": 18,
+      "id": "s2e44-0120"
+    },
+    {
+      "speaker": "MARTY",
+      "en": "Come on, Goosehead. I saw you hiding it from me. Look, hand it over before rearrange your face.",
+      "page": 18,
+      "id": "s2e44-0121"
+    },
+    {
+      "speaker": "ARON",
+      "en": "It's nothing, Marty.",
+      "page": 19,
+      "id": "s2e44-0122"
+    },
+    {
+      "speaker": "MARTY",
+      "en": "Says you. Hand it over",
+      "page": 19,
+      "id": "s2e44-0123"
+    },
+    {
+      "speaker": "AUTOBOT",
+      "en": "Yuck. What a dump.",
+      "page": 19,
+      "id": "s2e44-0124"
+    },
+    {
+      "speaker": "MARTY",
+      "en": "One last chance, airhead. Give it to me or I'll break your nose. Mmmmmm. Looks like your bird flew the coop. I can't blame him, being around a nerd like you",
+      "page": 19,
+      "id": "s2e44-0125"
+    },
+    {
+      "speaker": "ARON",
+      "en": "You guys OK in there?",
+      "page": 19,
+      "id": "s2e44-0126"
+    },
+    {
+      "speaker": "AUTOBOT",
+      "en": "Ah, a little sticky, but OK.",
+      "page": 19,
+      "id": "s2e44-0127"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Boy, are you lucky. That guy would have stepped on you for sure. Martys' the meanest guy in the universe.",
+      "page": 19,
+      "id": "s2e44-0128"
+    },
+    {
+      "speaker": "AUTOBOT",
+      "en": "He never met up with Megatron.",
+      "page": 19,
+      "id": "s2e44-0129"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Who's Megatron?",
+      "page": 19,
+      "id": "s2e44-0130"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Finally! Now let's go before we lose the Autobots completely",
+      "page": 19,
+      "id": "s2e44-0131"
+    },
+    {
+      "speaker": "ARON",
+      "en": "We're just a block from my house. When we get there, I'll hide you where no one will ever find you",
+      "page": 20,
+      "id": "s2e44-0132"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Aron, I'm afraid we can't stay, We belong on Earth!",
+      "page": 20,
+      "id": "s2e44-0133"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Earth? Where's Earth?",
+      "page": 20,
+      "id": "s2e44-0134"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "It;s the third planet from the sun.",
+      "page": 20,
+      "id": "s2e44-0135"
+    },
+    {
+      "speaker": "ARON",
+      "en": "The sun?",
+      "page": 20,
+      "id": "s2e44-0136"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "It's one of the stars you see in the sky at night!",
+      "page": 20,
+      "id": "s2e44-0137"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Exactly!",
+      "page": 20,
+      "id": "s2e44-0138"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Like the ones I look at through my dad's big telescope?",
+      "page": 20,
+      "id": "s2e44-0139"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's right, Aron.",
+      "page": 20,
+      "id": "s2e44-0140"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Optimus! If that telescope is powerful enough, we may have just found our ticket home!",
+      "page": 20,
+      "id": "s2e44-0141"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Then let's hurry, before somebody finds us!",
+      "page": 21,
+      "id": "s2e44-0142"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Too late!",
+      "page": 21,
+      "id": "s2e44-0143"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Good work, Soundwave.",
+      "page": 21,
+      "id": "s2e44-0144"
+    },
+    {
+      "speaker": "AUTHORITY",
+      "en": "There he is! Grab him!!!",
+      "page": 21,
+      "id": "s2e44-0145"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Hide, Autobots! Meet me at my house.",
+      "page": 21,
+      "id": "s2e44-0146"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Autobots located!",
+      "page": 21,
+      "id": "s2e44-0147"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "This water is filthy!!",
+      "page": 21,
+      "id": "s2e44-0148"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Starscream!",
+      "page": 22,
+      "id": "s2e44-0149"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I see you are right where you belong Optimus Prime.",
+      "page": 22,
+      "id": "s2e44-0150"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "You'll pay for that, Starscream!",
+      "page": 22,
+      "id": "s2e44-0151"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Quiet! Before I turn you into spare parts,",
+      "page": 22,
+      "id": "s2e44-0152"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "You make me burn, Starscream!",
+      "page": 22,
+      "id": "s2e44-0153"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "I'll take over, Optimus... he's my size!",
+      "page": 22,
+      "id": "s2e44-0154"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "The pen is mightier that the staff, Soundwave!",
+      "page": 22,
+      "id": "s2e44-0155"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Prime... help me!",
+      "page": 22,
+      "id": "s2e44-0156"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Don't move, Perceptor...",
+      "page": 22,
+      "id": "s2e44-0157"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Hang on, buddy! I'11l save you!",
+      "page": 23,
+      "id": "s2e44-0158"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "But who will save you?",
+      "page": 23,
+      "id": "s2e44-0159"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Me!",
+      "page": 23,
+      "id": "s2e44-0160"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Thanks for the lift, Inferno!",
+      "page": 23,
+      "id": "s2e44-0161"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Anytime, Bumble, Hold it, guys... It looks like surf's up!",
+      "page": 23,
+      "id": "s2e44-0162"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Decepticons! Up through the grate fast!",
+      "page": 23,
+      "id": "s2e44-0163"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Climb in! Let's ride this wave to shore! Now let's get to Aron's house --",
+      "page": 23,
+      "id": "s2e44-0164"
+    },
+    {
+      "speaker": "FATHER",
+      "en": "Aron, you shouldn't have helped those creatures escape",
+      "page": 23,
+      "id": "s2e44-0165"
+    },
+    {
+      "speaker": "MOTHER",
+      "en": "They look nice enough, but they could have germs.",
+      "page": 23,
+      "id": "s2e44-0166"
+    },
+    {
+      "speaker": "ARON",
+      "en": "But they were my friends... and they were nice to me!",
+      "page": 24,
+      "id": "s2e44-0167"
+    },
+    {
+      "speaker": "FATHER",
+      "en": "It's time to go to sleep, son. We'll talk about it in the morning.",
+      "page": 24,
+      "id": "s2e44-0168"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "The creature lives in this vicinity. Let's grab the energon cubes and find our way off this planet!",
+      "page": 24,
+      "id": "s2e44-0169"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "This is it. Now all we need is a way to get inside.. And I think we just found it! Here kitty, kitty...!",
+      "page": 24,
+      "id": "s2e44-0170"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Autobots! You made it!",
+      "page": 24,
+      "id": "s2e44-0171"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Thanks to Nitro!",
+      "page": 24,
+      "id": "s2e44-0172"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Utilizing the energon cubes, I can modify my light cannon into a transport beam, amplifying the rays through this telescope...",
+      "page": 25,
+      "id": "s2e44-0173"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Don't tell us about it, just do it.",
+      "page": 25,
+      "id": "s2e44-0174"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "But where are the cubes?",
+      "page": 25,
+      "id": "s2e44-0175"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Are these what you mean?",
+      "page": 25,
+      "id": "s2e44-0176"
+    },
+    {
+      "speaker": "AUTOBOTS",
+      "en": "All right, Aron! Yeah! Excellent, my friend!",
+      "page": 25,
+      "id": "s2e44-0177"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Once activated... the beam will only remain for a short time!",
+      "page": 25,
+      "id": "s2e44-0178"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "It worked!",
+      "page": 25,
+      "id": "s2e44-0179"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Now climb onto the light beam and we'll be home in seconds!",
+      "page": 25,
+      "id": "s2e44-0180"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Thank you, Perceptor! But we're taking this ride back to Earth! Stand back, Autobots, or I'll blast him into silicon dust!",
+      "page": 26,
+      "id": "s2e44-0181"
+    },
+    {
+      "speaker": "ARON",
+      "en": "I'll stop him, Optimus Prime!",
+      "page": 26,
+      "id": "s2e44-0182"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "No, Aron! Let them go. We can't risk Bumblebee!",
+      "page": 26,
+      "id": "s2e44-0183"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Very wise, Prime!",
+      "page": 26,
+      "id": "s2e44-0184"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Thanks, Nitro!",
+      "page": 26,
+      "id": "s2e44-0185"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "But now we're really stuck!",
+      "page": 26,
+      "id": "s2e44-0186"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Empty... we've failed.",
+      "page": 26,
+      "id": "s2e44-0187"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "And the Decepticons are back on Earth!",
+      "page": 26,
+      "id": "s2e44-0188"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "This isn't the type of welcome I had in mind!",
+      "page": 26,
+      "id": "s2e44-0189"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Who cares, as long as there aren't any green monsters around! Yeow!! Get this thing off me!!!",
+      "page": 27,
+      "id": "s2e44-0190"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "As long as we stay here, we'll never be safe!",
+      "page": 27,
+      "id": "s2e44-0191"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Hey! I've got an idea... Yah! Here it is! It's really neat... It flies all around my room, up to the ceiling and everything!",
+      "page": 27,
+      "id": "s2e44-0192"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "A rocket ship!",
+      "page": 27,
+      "id": "s2e44-0193"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "A toy rocket ship.",
+      "page": 27,
+      "id": "s2e44-0194"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Well, anything's worth a try. With some modifications, to the propulsion core...",
+      "page": 27,
+      "id": "s2e44-0195"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Perceptor, just do it!",
+      "page": 27,
+      "id": "s2e44-0196"
+    },
+    {
+      "speaker": "ARON",
+      "en": "You were the best. I'11l miss you!",
+      "page": 27,
+      "id": "s2e44-0197"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Every time you look through your telescope at the stars, you'll know that your friends are out there!",
+      "page": 28,
+      "id": "s2e44-0198"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "I... uh... I feel the same way about you, Nitro!",
+      "page": 28,
+      "id": "s2e44-0199"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Countdown... 5, 4, 3, 2, 1... liftoff!!!",
+      "page": 28,
+      "id": "s2e44-0200"
+    },
+    {
+      "speaker": "ARON",
+      "en": "Goodbye, Autobots!",
+      "page": 28,
+      "id": "s2e44-0201"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Farewell, Aron... and thanks!",
+      "page": 28,
+      "id": "s2e44-0202"
+    }
+  ]
+}

@@ -1,0 +1,1088 @@
+{
+  "id": "s2e51",
+  "number": 51,
+  "season": 2,
+  "title": "Prime Target",
+  "lines": 177,
+  "pages": 25,
+  "file": "data/episodes/s2e51.json",
+  "source": "51 Prime Target - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "51 Prime Target - Dialogue script.pdf",
+      "bytes": 1292553,
+      "sha256": "e6c2413d23a2a91257151020edabc02e02a0fc50c55aee8c9c8c94f6e5b9b143",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "PILOT",
+      "en": "October Guard One to base. Am receiving a sonar reading from beneath the ice. Probable submarine, C--c--comrades! I've been struck! Damage critical! Am ejecting!",
+      "page": 1,
+      "id": "s2e51-0001"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "She is a lovely specimen, Chumley, but there's a frightful international row brewing over it!",
+      "page": 1,
+      "id": "s2e51-0002"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Harumph! These things blow over Remember the Boer War?",
+      "page": 1,
+      "id": "s2e51-0003"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "Painfully, sir",
+      "page": 1,
+      "id": "s2e51-0004"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Yes. Well, everybody else has forgotten it! Bagged ‘er with one shot, eh wot Just one more trophy and my collection will be complete!",
+      "page": 2,
+      "id": "s2e51-0005"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "The space shuttle, sir?",
+      "page": 2,
+      "id": "s2e51-0006"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Tut-tut! No sport there. a",
+      "page": 2,
+      "id": "s2e51-0007"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "An aircraft carrier, perhaps?",
+      "page": 2,
+      "id": "s2e51-0008"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Bagged one in the big war. No Dinsmore, I want the ultimate trophy... The head of the Autobot, Optimus Prime!",
+      "page": 2,
+      "id": "s2e51-0009"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "Oh dear!",
+      "page": 2,
+      "id": "s2e51-0010"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Dinsmore, may I have some tea?",
+      "page": 2,
+      "id": "s2e51-0011"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Very insightful of Optimus Prime to send me on this supply run -- to show the humans that Autobots not only have strength, but refinement as well!",
+      "page": 2,
+      "id": "s2e51-0012"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Not to mention humility!",
+      "page": 3,
+      "id": "s2e51-0013"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Bumblebee, I fear some of us have much to be humble about! I suppose we'll be mobbed by my adoring public...",
+      "page": 3,
+      "id": "s2e51-0014"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Yeah...They can hardly resist you, Tracks!",
+      "page": 3,
+      "id": "s2e51-0015"
+    },
+    {
+      "speaker": "REPORTER",
+      "en": "Tension between.the U.S. and the Soviet Union reached its highest point today since the Cuban Missile Crisis. The Soviets accuse the U.S. of using a submarine to steal a top-secret Russian jet fighter. While the U.S. denies the charge, both nations have placed their armed forces on full alert!",
+      "page": 3,
+      "id": "s2e51-0016"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Decepticons!",
+      "page": 3,
+      "id": "s2e51-0017"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Blitzwing and Astrotrain! So much for my new wax job! I must need an overhaul -~ I can't mateabh thant",
+      "page": 3,
+      "id": "s2e51-0018"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "A dead end! -- very dead...! We're gonna get dusted!",
+      "page": 4,
+      "id": "s2e51-0019"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Let me handle this. Please do not force me to resort to violence!",
+      "page": 4,
+      "id": "s2e51-0020"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Huh??!",
+      "page": 4,
+      "id": "s2e51-0021"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Holograms!",
+      "page": 4,
+      "id": "s2e51-0022"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "I hope that truck is a hologram! I suspect we've been lured into a -- G--g--get help!",
+      "page": 4,
+      "id": "s2e51-0023"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Let me out of here!",
+      "page": 4,
+      "id": "s2e51-0024"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "Trapped neat and clean, Lord Chumley! Your holographic projection rifle is working as well as ever!",
+      "page": 4,
+      "id": "s2e51-0025"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Jolly good show! More fun than a snipe hunt at Lake Tanganyika!",
+      "page": 4,
+      "id": "s2e51-0026"
+    },
+    {
+      "speaker": "OLDER WOMAN",
+      "en": "So you see, my dear, if Donna is having an affair with Gordon, Jack doesn't know that Sheryl hid the real will, naming Katy as Bob's heir.",
+      "page": 5,
+      "id": "s2e51-0027"
+    },
+    {
+      "speaker": "YOUNGER WOMAN",
+      "en": "Who's Bob?",
+      "page": 5,
+      "id": "s2e51-0028"
+    },
+    {
+      "speaker": "ANNOUNCER",
+      "en": "We interrupt 'As The Kitchen Sinks' for this special news bulletin...",
+      "page": 5,
+      "id": "s2e51-0029"
+    },
+    {
+      "speaker": "GRAPPLE",
+      "en": "Just when it was getting good!",
+      "page": 5,
+      "id": "s2e51-0030"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Is that the latest news report?",
+      "page": 5,
+      "id": "s2e51-0031"
+    },
+    {
+      "speaker": "ANNOUNCER",
+      "en": "An emergency session of the U.N Security Council has been convened to discuss. --the increasing tensions between the U.S. and the Soviet Union over the capture of a Russian jet!",
+      "page": 5,
+      "id": "s2e51-0032"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "You think the Decepticons are behind this, Optimus?",
+      "page": 5,
+      "id": "s2e51-0033"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I don't know why, but I doubt And Tracks and Bumblebee haven't reported in!",
+      "page": 6,
+      "id": "s2e51-0034"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "You think they're missing?",
+      "page": 6,
+      "id": "s2e51-0035"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Knowing Tracks, he's hangin' out at a body show or a car wash",
+      "page": 6,
+      "id": "s2e51-0036"
+    },
+    {
+      "speaker": "GRAPPLE",
+      "en": "--or up to his hubcaps in trouble!",
+      "page": 6,
+      "id": "s2e51-0037"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Whatever the case, we must find them! Autobots... -~transform!",
+      "page": 6,
+      "id": "s2e51-0038"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "All right, Autobots -- let's get trackin'! * Blaster, you check out the main drag... Beachcomber ~- take the tollway out of town —- see if they got lost Grapple, check out the local shops.",
+      "page": 6,
+      "id": "s2e51-0039"
+    },
+    {
+      "speaker": "GRAPPLE",
+      "en": "If Warpath finds Tracks goofing off, I'm afraid he'll need one!",
+      "page": 6,
+      "id": "s2e51-0040"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "I'll check the car washes! L've seen every car wash, shower head, and garden hose in this. city... but no sign of Tracks or Bumblebee! Hey! Where'd that come from?! 'Free Wax and Polish?! Tracks wouldn't pass this up! Hey, there! Don't get pushy!",
+      "page": 7,
+      "id": "s2e51-0041"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "I say, this is ripping!",
+      "page": 7,
+      "id": "s2e51-0042"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "Perhaps we should make a day of it, Sir! I'm bushed!",
+      "page": 7,
+      "id": "s2e51-0043"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Dinsmore! Where is your spirit? Our hunt has just begun!",
+      "page": 7,
+      "id": "s2e51-0044"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots! Scour the city. The others are here somewhere. And be careful!",
+      "page": 8,
+      "id": "s2e51-0045"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "Hey, don't be greedy! I'm not giving you one penny more than --Let go of me!",
+      "page": 8,
+      "id": "s2e51-0046"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Marvelous! Snared like a Javanese tiger!",
+      "page": 8,
+      "id": "s2e51-0047"
+    },
+    {
+      "speaker": "GRAPPLE",
+      "en": "Hey, you up there... I'm looking for some friends of mine... Come back here! And look at me when I'm talking to you!",
+      "page": 8,
+      "id": "s2e51-0048"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Well, by jove. You shall see them sooner than you think!",
+      "page": 8,
+      "id": "s2e51-0049"
+    },
+    {
+      "speaker": "GRAPPLE",
+      "en": "Hey! Who designed this rat-trap?!",
+      "page": 8,
+      "id": "s2e51-0050"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "How perceptive!",
+      "page": 8,
+      "id": "s2e51-0051"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "Fantastic, Lord Chumley!!! your tribal instincts theory has proven true!",
+      "page": 9,
+      "id": "s2e51-0052"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Comes from years of studying the Kibolaroo tribe in Lower Songtanka. Or was it the Songtanka tribe in Lower Kibolaroo?",
+      "page": 9,
+      "id": "s2e51-0053"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Prime, this is Blaster blastin' at you from billboard row. Nothing funny goin' on here, but stay tuned Hey! Hands off! Don't touch that dial!",
+      "page": 9,
+      "id": "s2e51-0054"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Ah! A little travelling music, Dinsmore!",
+      "page": 9,
+      "id": "s2e51-0055"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Inferno to the rescue!!! Lie down, kid -- until I get there! Didn't you hear me?! What the...??? Prime, this is Inferno -- I've been suckered into...",
+      "page": 9,
+      "id": "s2e51-0056"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Amazing tr!",
+      "page": 10,
+      "id": "s2e51-0057"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "What's that, sir? s",
+      "page": 10,
+      "id": "s2e51-0058"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "I don't believe I've ever seen a species so unafraid of fire!",
+      "page": 10,
+      "id": "s2e51-0059"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots, this is Prime. Abrupt change in plans --Return to headquarters immediately!",
+      "page": 10,
+      "id": "s2e51-0060"
+    },
+    {
+      "speaker": "WINDCHARGER",
+      "en": "Uh-oh...!",
+      "page": 10,
+      "id": "s2e51-0061"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Drat! Dash! Doubledrat!",
+      "page": 10,
+      "id": "s2e51-0062"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Attention, Autobots! Repeat: Return to headquarters at once!",
+      "page": 10,
+      "id": "s2e51-0063"
+    },
+    {
+      "speaker": "HUFFER",
+      "en": "This is Huffer... Message received----with pleasure!",
+      "page": 10,
+      "id": "s2e51-0064"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "No cooperation. No cooperation at all!",
+      "page": 10,
+      "id": "s2e51-0065"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Our fellow Autobots are missing, and we don't have a clue as to where they are.",
+      "page": 11,
+      "id": "s2e51-0066"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "I say we got out and BANG! --Nail some Decepticon hide!!",
+      "page": 11,
+      "id": "s2e51-0067"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We have no proof that the Decepticons are behind this.",
+      "page": 11,
+      "id": "s2e51-0068"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Alert! Cosmos is broadcasting on the emergency frequency!",
+      "page": 11,
+      "id": "s2e51-0069"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Optimus! I have spotted something most disturbing -- relaying video pickup to headquarters...",
+      "page": 11,
+      "id": "s2e51-0070"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "One wrong move and poor Beachcomber's finished!",
+      "page": 11,
+      "id": "s2e51-0071"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "He'll be fine as long as he keeps his motor hopping. But-Grapple's already beginning to fade! What kind of monster would build such devices?! And for what purpose?!! Cosmos, send Teletraan I your exact coordinates! Cosmos Right away, Prime!",
+      "page": 11,
+      "id": "s2e51-0072"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Greetings, Optimus Prime. Forgive the interruption, but you see your friends can't wait for your arrival.",
+      "page": 12,
+      "id": "s2e51-0073"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Who are you, and what do you want?",
+      "page": 12,
+      "id": "s2e51-0074"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Chumley's the name... and hunting's my game! I'm offering you a sporting chance to rescue your companions!",
+      "page": 12,
+      "id": "s2e51-0075"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Torture isn't sport... But I accept your challenge.",
+      "page": 12,
+      "id": "s2e51-0076"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Oh! Good show, Mr. Prime! Directions will be forthcoming. I can't wait to begin!",
+      "page": 12,
+      "id": "s2e51-0077"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Fine! Then let's begin now!",
+      "page": 12,
+      "id": "s2e51-0078"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "He does have a temper on him, doesn't he, Dinsmore?",
+      "page": 12,
+      "id": "s2e51-0079"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "Quite a temper, I'd say. Quite a temper.",
+      "page": 13,
+      "id": "s2e51-0080"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "Let's get in there and BAM! -- kick some tail!",
+      "page": 13,
+      "id": "s2e51-0081"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "No Warpath, I'm going in there myself. He wants a one-to-one battle, and he's going to get it!",
+      "page": 13,
+      "id": "s2e51-0082"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Whoever he is, he's brilliant for a flesh creature",
+      "page": 13,
+      "id": "s2e51-0083"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Especially since he has done more in two days than you have in two years!",
+      "page": 13,
+      "id": "s2e51-0084"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "My patience for you wears thin, Starscream. Summon the triple changers.",
+      "page": 13,
+      "id": "s2e51-0085"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Yes, Megatron.",
+      "page": 13,
+      "id": "s2e51-0086"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Awaiting your orders! MP7@98-58/pg14",
+      "page": 13,
+      "id": "s2e51-0087"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "To you, I entrust the ultimate mission. You will make contact with this fearless hunter... With his help, we shall finish off the Autobots once and for all!",
+      "page": 14,
+      "id": "s2e51-0088"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "What's the matter, Megatron? Afraid to do it yourself?!",
+      "page": 14,
+      "id": "s2e51-0089"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Ah! Here comes the robot now dressed as a semi-truck. How very punctual!",
+      "page": 14,
+      "id": "s2e51-0090"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "Perhaps you would prefer to watch his approach on the alternate monitor, sir",
+      "page": 14,
+      "id": "s2e51-0091"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Monitors, harrumph! You lose the immediacy of the sport!",
+      "page": 14,
+      "id": "s2e51-0092"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots, this is Prime. I have arrived in the target area",
+      "page": 14,
+      "id": "s2e51-0093"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "Remember, Optimus, don't hesitate to call me to -- BAM!! -- break you outta there!",
+      "page": 14,
+      "id": "s2e51-0094"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Thanks, Warpath.",
+      "page": 14,
+      "id": "s2e51-0095"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Good day, Optimus Prime!!! trust you're feeling hail and hearty.",
+      "page": 15,
+      "id": "s2e51-0096"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Why don't you come out where I can see you?",
+      "page": 15,
+      "id": "s2e51-0097"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "I made that mistake with a rhino in the veldt one time. Remember that Dinsmore...?",
+      "page": 15,
+      "id": "s2e51-0098"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "Oh, right, sir! It was in sixty-seven. I'll never forget it. Four tons of charging",
+      "page": 15,
+      "id": "s2e51-0099"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Skip the color commentary, Chumley. Where are the Autobots?",
+      "page": 15,
+      "id": "s2e51-0100"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "I have them hidden somewhere in this well researched mock-up of Cybertron. Your task is to find them before something rather unpleasant happens.",
+      "page": 15,
+      "id": "s2e51-0101"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "You better hope I find them before I find you!",
+      "page": 15,
+      "id": "s2e51-0102"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Beautiful creature, isn't he, Prime? The object of years of patient stalking through the uncharted Fs interior of Borneo!",
+      "page": 16,
+      "id": "s2e51-0103"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Bravo! Bravo! Magnificent Creature, isn't he?",
+      "page": 16,
+      "id": "s2e51-0104"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "Oh, absolutely, sir! Too bad he fell into the drink!",
+      "page": 16,
+      "id": "s2e51-0105"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "I'm referring to Optimus Prime! Ah, well... Enough of this sport! I think it's high time we bagged our game, Dinsmore Release the net! So, you think a simple net is all you need to 'bag' me? You'll have to do better than that, Lord Chumley! You hear me, Chumley...? No!!!]",
+      "page": 16,
+      "id": "s2e51-0106"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Unless you can do better than that, you're finished, Chunley!",
+      "page": 17,
+      "id": "s2e51-0107"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Smashing! Simply smashing! salute you, Optimus Prime, you are a magnificent beast!",
+      "page": 17,
+      "id": "s2e51-0108"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Look! Optimus Prime!",
+      "page": 17,
+      "id": "s2e51-0109"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Let's gut-stomp him!",
+      "page": 17,
+      "id": "s2e51-0110"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "No! We'll take him by surprise! Clumsy fool!",
+      "page": 17,
+      "id": "s2e51-0111"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Go on...save her...save her!",
+      "page": 17,
+      "id": "s2e51-0112"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "I say, that's not quite cricket, is it, sir?",
+      "page": 17,
+      "id": "s2e51-0113"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Harrumph! All's fair in love and big game hunting.",
+      "page": 17,
+      "id": "s2e51-0114"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Not today, Chumley. Not today",
+      "page": 18,
+      "id": "s2e51-0115"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Drat! Out smarted by a lorry! I am disgraced.",
+      "page": 18,
+      "id": "s2e51-0116"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Why didn't Optimus Prime save her?!",
+      "page": 18,
+      "id": "s2e51-0117"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Unless...",
+      "page": 18,
+      "id": "s2e51-0118"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Stop your cryin'!!",
+      "page": 18,
+      "id": "s2e51-0119"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Blitzwing! No! It's",
+      "page": 18,
+      "id": "s2e51-0120"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Astrotrain! Help -- mmmph!",
+      "page": 18,
+      "id": "s2e51-0121"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Where did he come from?! That blasted fool!",
+      "page": 18,
+      "id": "s2e51-0122"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "You blasted fool!",
+      "page": 18,
+      "id": "s2e51-0123"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Hang on --",
+      "page": 18,
+      "id": "s2e51-0124"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Amazing. A booby-trap that actually catches boobies!",
+      "page": 19,
+      "id": "s2e51-0125"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Bah! Impenetrable! Blitzwing, how do you get into these messes?",
+      "page": 19,
+      "id": "s2e51-0126"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "I'll have to go to the castle to free you!",
+      "page": 19,
+      "id": "s2e51-0127"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Decepticons! Trust them to spoil a hunt.",
+      "page": 19,
+      "id": "s2e51-0128"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "Yes, sir. Just like the Humane Society, in a way.",
+      "page": 19,
+      "id": "s2e51-0129"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "I say, Prime. I shall take great pride in having you for a trophy.",
+      "page": 19,
+      "id": "s2e51-0130"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Chumley, you're one royal pain in the diode! Well, get on with it!",
+      "page": 19,
+      "id": "s2e51-0131"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "En garde, Optimus Prime!",
+      "page": 19,
+      "id": "s2e51-0132"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "I'm sorry, Sir, but6 I have to notify you of my resignation effective immediately. I can't take the excitement!",
+      "page": 20,
+      "id": "s2e51-0133"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Drat! It is so difficult to find loyal help these days. At least stay until I find your replacement.",
+      "page": 20,
+      "id": "s2e51-0134"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "Very well, sir. Least I can do.",
+      "page": 20,
+      "id": "s2e51-0135"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "A perfect shot!",
+      "page": 20,
+      "id": "s2e51-0136"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ungh!",
+      "page": 20,
+      "id": "s2e51-0137"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "No! He was mine! Mine!",
+      "page": 20,
+      "id": "s2e51-0138"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Greetings from the Decepticons! We'd like to help you rid the world of Autobots!",
+      "page": 20,
+      "id": "s2e51-0139"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Help my machine to its feet, old sport...",
+      "page": 20,
+      "id": "s2e51-0140"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Certainly. Arrggh!",
+      "page": 20,
+      "id": "s2e51-0141"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Bad show, you cursed scrap~heap! You cheated me of the savor of victory!",
+      "page": 21,
+      "id": "s2e51-0142"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "Maybe you could make a nice coffee table out of him, sir!",
+      "page": 21,
+      "id": "s2e51-0143"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Bah! He's worthless now. I've defused your energy weapons.",
+      "page": 21,
+      "id": "s2e51-0144"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Fool human! We came to help!",
+      "page": 21,
+      "id": "s2e51-0145"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "I would sooner have the help of an aardvark! You two blundering oafs robbed me of the head of Optimus Prime! You have not heard the end of this!",
+      "page": 21,
+      "id": "s2e51-0146"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "If I can just...",
+      "page": 21,
+      "id": "s2e51-0147"
+    },
+    {
+      "speaker": "GRAPPLE",
+      "en": "Good work, Bumblebee!",
+      "page": 21,
+      "id": "s2e51-0148"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Thanks! But I'm still left holding the bag!",
+      "page": 21,
+      "id": "s2e51-0149"
+    },
+    {
+      "speaker": "GRAPPLE",
+      "en": "We have done nothing to you. Release us from these bonds!",
+      "page": 21,
+      "id": "s2e51-0150"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "The bargain --1l",
+      "page": 22,
+      "id": "s2e51-0151"
+    },
+    {
+      "speaker": "GRAPPLE",
+      "en": "We struck no bargain!",
+      "page": 22,
+      "id": "s2e51-0152"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "No good changing. the rules now. You must pay price of failure, old sport!",
+      "page": 22,
+      "id": "s2e51-0153"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "I gotta send Prime a message!",
+      "page": 22,
+      "id": "s2e51-0154"
+    },
+    {
+      "speaker": "GRAPPLE",
+      "en": "Don't... exhaust...your energy!",
+      "page": 22,
+      "id": "s2e51-0155"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "What have I got to save it for? Bumblebee to Optimus Prime -- come in, please! Come in, Optimus -- ya gotta!",
+      "page": 22,
+      "id": "s2e51-0156"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Bumblebee...?",
+      "page": 22,
+      "id": "s2e51-0157"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Yes, Prime. We can't hold out much longer!",
+      "page": 22,
+      "id": "s2e51-0158"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Give...give me a...homing signal.",
+      "page": 22,
+      "id": "s2e51-0159"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "The question is how, precisely, I shall dispose of you.",
+      "page": 22,
+      "id": "s2e51-0160"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "May I suggest molten lava, sir?",
+      "page": 23,
+      "id": "s2e51-0161"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "What? Incredible! He's still advancing! Good show! I'll still win my trophy! Caught in my web, Opt:imus Prime! You have made my life complete!",
+      "page": 23,
+      "id": "s2e51-0162"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We'll see who's caught... What a shame... Don't you know it's dangerous to play with poison, Mrs Black Widow?! If that was your best shot, Chumley, you're in d-e-e-e-p trouble!",
+      "page": 23,
+      "id": "s2e51-0163"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "It was my best shot ---but not my last!",
+      "page": 23,
+      "id": "s2e51-0164"
+    },
+    {
+      "speaker": "DINSMORE",
+      "en": "This will make a frightful ruin of your trophy, Lord Chumley!",
+      "page": 23,
+      "id": "s2e51-0165"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Perhaps. But as the latest in modern sculpture, it will be smashing!",
+      "page": 24,
+      "id": "s2e51-0166"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Impossible!",
+      "page": 24,
+      "id": "s2e51-0167"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Neither impossible...nor impassable!",
+      "page": 24,
+      "id": "s2e51-0168"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "Say, old chaps. If I free you, will you fight Optimus Prime?",
+      "page": 24,
+      "id": "s2e51-0169"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Trust us!",
+      "page": 24,
+      "id": "s2e51-0170"
+    },
+    {
+      "speaker": "CHUMLEY",
+      "en": "There he is, lads. Give him a good thrashing! But you said --",
+      "page": 24,
+      "id": "s2e51-0171"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Never trust Decepticons, flesh Creature!",
+      "page": 24,
+      "id": "s2e51-0172"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "See how you like being hunted! Look out! The Autobots are free! ss",
+      "page": 24,
+      "id": "s2e51-0173"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "And we have no weapons!",
+      "page": 24,
+      "id": "s2e51-0174"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "No point in chasing after them --Here's the trophy I want!",
+      "page": 25,
+      "id": "s2e51-0175"
+    },
+    {
+      "speaker": "GUARD",
+      "en": "Comrade colonel! Comrade colonel!",
+      "page": 25,
+      "id": "s2e51-0176"
+    },
+    {
+      "speaker": "ANNOUNCER",
+      "en": "Global tension has declined sharply today with the revelation that the lost Soviet jet was stolen by a big game hunter and World Leaders have praised Autobot leader, Optimus Prime for returning Earth from the brink of water!",
+      "page": 25,
+      "id": "s2e51-0177"
+    }
+  ]
+}

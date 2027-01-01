@@ -37,6 +37,7 @@ async function openEpisode(id){
   try{
     const data=await json(item.file);if(ticket!==requestId)return;
     if(data.id!==id||!Array.isArray(data.dialogue)||data.dialogue.some(line=>typeof line.en!=='string'||typeof line.id!=='string'))throw Error('台词文件格式不正确');
+    if(data.contentReview?.sourceCompleteness==='incomplete')$('#episode-title').textContent=item.title+' · 台词源不完整';
     episode=data;progress=migrateEpisodeProgress(episodeState(state,id),data);
     if(!data.dialogue.some(line=>line.id===progress.cursor))progress.cursor=data.dialogue[0]?.id||'';
     const index=data.dialogue.findIndex(line=>line.id===progress.cursor);page=Math.floor(Math.max(0,index)/12);
@@ -46,7 +47,7 @@ async function openEpisode(id){
 function updateMeta(){if(!episode)return;const read=new Set(progress.read.filter(id=>episode.dialogue.some(line=>line.id===id))).size;$('#episode-meta').textContent=`${episode.dialogue.length} 段对白 · 已读 ${read} 段 · 英文原稿`;$('#episode-progress-bar').style.width=`${Math.round(read/episode.dialogue.length*100)}%`;$('#resume-button').hidden=!progress.cursor||progress.cursor===episode.dialogue[0]?.id;$('#wordbook-count').textContent=state.words.length;renderEpisodes();}
 function words(text){return tokenize(text).map(token=>token.word?`<button type="button" class="word-token" data-word="${e(token.text)}" aria-label="查看 ${e(token.text)} 的释义" aria-expanded="false">${e(token.text)}</button>`:e(token.text)).join('');}
 function speaker(line,index){return `<div class="speaker-tag ${faction(line.speaker)}"><span class="speaker-identity"><span lang="en">${e(line.speaker)}</span>${portraitMarkup(line.speaker)}</span><span class="line-number">${String(index+1).padStart(3,'0')}</span></div>`;}
-function referenceMarkup(id){const label=!reference?'参考译文 · 非官方字幕':reference.kind==='reviewed-reference'?'复核参考译文 · 非官方字幕' :reference.kind==='script-reference'?'剧本参考译文 · 非官方字幕':'机器参考译文 · 非官方字幕';const note=reference?.lineNotes?.[id];return `<small class="translation-meta">${label}</small><p>${reference?e(reference.lines[id]||'该句暂无参考译文'):'正在读取参考译文…'}</p>${note?`<p class="dictionary-note">注：${e(note)}</p>`:''}`;}
+function referenceMarkup(id){const label=!reference?'参考译文 · 非官方字幕':reference.translationStatus==='draft'?'机器辅助初稿 · 待精校':reference.kind==='reviewed-reference'?'复核参考译文 · 非官方字幕' :reference.kind==='script-reference'?'剧本参考译文 · 非官方字幕':'机器参考译文 · 非官方字幕';const note=reference?.lineNotes?.[id];return `<small class="translation-meta">${label}</small><p>${reference?e(reference.lines[id]||'该句暂无参考译文'):'正在读取参考译文…'}</p>${note?`<p class="dictionary-note">注：${e(note)}</p>`:''}`;}
 function dialogueText(line){return line.lineType==='vocalization'?`<em>[${words(line.en)}]</em>`:words(line.en);}
 function translationBox(line){if(!expanded.has(line.id))return '';return `<div class="translation-box" data-translation="${line.id}">${referenceMarkup(line.id)}</div>`;}
 function mode(){const practice=state.mode==='practice';$('#read-mode').classList.toggle('active',!practice);$('#practice-mode').classList.toggle('active',practice);$('#read-mode').setAttribute('aria-pressed',String(!practice));$('#practice-mode').setAttribute('aria-pressed',String(practice));$('#reader-heading').textContent=practice?'先写出你的理解':'原文阅读';$('#bookmark-filter').hidden=practice;$('.line-search').hidden=practice;}

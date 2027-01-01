@@ -1,0 +1,782 @@
+{
+  "id": "s2e41",
+  "number": 41,
+  "season": 2,
+  "title": "The Golden Lagoon",
+  "lines": 126,
+  "pages": 20,
+  "file": "data/episodes/s2e41.json",
+  "source": "41 The Golden Lagoon - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "41 The Golden Lagoon - Dialogue script.pdf",
+      "bytes": 759409,
+      "sha256": "dedbc3cdb199a885fc9408c8cf8af3a63213ccb5c2a851c9a63a3cc12a6bd6bb",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Manual Chinese translation against OCR; audio not checked"
+  },
+  "dialogue": [
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Hold it! I've discovered something!",
+      "page": 1,
+      "id": "s2e41-0001"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Big deal! A rock!",
+      "page": 1,
+      "id": "s2e41-0002"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Not just any rock, Powerglide. This specimen has traces of gold and silver... See?",
+      "page": 1,
+      "id": "s2e41-0003"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "So what do we care about wow! Gold and zowie! Silver?",
+      "page": 1,
+      "id": "s2e41-0004"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Transform, and attack!",
+      "page": 1,
+      "id": "s2e41-0005"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Decepticons!",
+      "page": 1,
+      "id": "s2e41-0006"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Looks like he needs a flying lesson.",
+      "page": 1,
+      "id": "s2e41-0007"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "Enough! Transform. We need all the blam! firepower we can zingo! get!",
+      "page": 1,
+      "id": "s2e41-0008"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Warpath.",
+      "page": 1,
+      "id": "s2e41-0009"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "Blitzwing!",
+      "page": 2,
+      "id": "s2e41-0010"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Barbarians! Beachcomber, follow me! Beachcomber Where are you?",
+      "page": 2,
+      "id": "s2e41-0011"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "Oh... my... It's paradise!",
+      "page": 2,
+      "id": "s2e41-0012"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "Let's see if I can learn your language...",
+      "page": 2,
+      "id": "s2e41-0013"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "Hmmmm. How do I say, \"it's a beautiful day.\"",
+      "page": 2,
+      "id": "s2e41-0014"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "I guess I said something wrong... Uh...",
+      "page": 3,
+      "id": "s2e41-0015"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "Great Maximus! Electrum!",
+      "page": 4,
+      "id": "s2e41-0016"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Whoooaaaaa! Oh my head!",
+      "page": 4,
+      "id": "s2e41-0017"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "Shoot me in the back, will you?! Well, zam Zap!",
+      "page": 4,
+      "id": "s2e41-0018"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "We can't let anyone find out about the electrum... W-What?!",
+      "page": 4,
+      "id": "s2e41-0019"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Thrust, my man, you're about to become Number One Decepticon! Hahahahahah!",
+      "page": 4,
+      "id": "s2e41-0020"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "Perceptor! Perceptor!",
+      "page": 5,
+      "id": "s2e41-0021"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Where were you?",
+      "page": 5,
+      "id": "s2e41-0022"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "Oh, nowhere. Get out of here!",
+      "page": 5,
+      "id": "s2e41-0023"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Surprise!",
+      "page": 5,
+      "id": "s2e41-0024"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Outta the way.",
+      "page": 5,
+      "id": "s2e41-0025"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "What's that? A tickle torture?",
+      "page": 5,
+      "id": "s2e41-0026"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Bye-bye, braggart!",
+      "page": 5,
+      "id": "s2e41-0027"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Disengage and retreat, Beachcomber! Something most peculiar is occurring.",
+      "page": 5,
+      "id": "s2e41-0028"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Hot and cold blasts! That'll crack him!",
+      "page": 5,
+      "id": "s2e41-0029"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "We gotta zoom!!",
+      "page": 5,
+      "id": "s2e41-0030"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "What about the others?",
+      "page": 6,
+      "id": "s2e41-0031"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "We'll need help.",
+      "page": 6,
+      "id": "s2e41-0032"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "The brilliant scientist, Perceptor... and the naval tactician, Seaspray! I'm certain you have many Autobot secrets to tell us",
+      "page": 6,
+      "id": "s2e41-0033"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "You'll extract no information from us, Megatron, I promise you.",
+      "page": 6,
+      "id": "s2e41-0034"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "How naive. Take them away!",
+      "page": 6,
+      "id": "s2e41-0035"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Megatron, I discovered a fountain of Electrum.",
+      "page": 6,
+      "id": "s2e41-0036"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "We will be invulnerable.",
+      "page": 6,
+      "id": "s2e41-0037"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Personally... I need proof!",
+      "page": 6,
+      "id": "s2e41-0038"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Personally, I don't care what you need. Starscream, why don't you test the Electrum for me.",
+      "page": 7,
+      "id": "s2e41-0039"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "What? Me?! No!",
+      "page": 7,
+      "id": "s2e41-0040"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Don't you want to be invulnerable, like Thrust here? See? Not a mark on him.",
+      "page": 7,
+      "id": "s2e41-0041"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Y-you're sure it works for all of us? Not just him...",
+      "page": 7,
+      "id": "s2e41-0042"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Go! I will enjoy this",
+      "page": 7,
+      "id": "s2e41-0043"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "N-no! Megatron! It works!",
+      "page": 7,
+      "id": "s2e41-0044"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Let's go!",
+      "page": 7,
+      "id": "s2e41-0045"
+    },
+    {
+      "speaker": "OTHERS",
+      "en": "Yaaaay!",
+      "page": 7,
+      "id": "s2e41-0046"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Hahaha! You see?",
+      "page": 7,
+      "id": "s2e41-0047"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Nothing can stop us now! The Autobots are finished!",
+      "page": 8,
+      "id": "s2e41-0048"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "I'm glad I'm goin' on the mission. Blam! I want another crack at 'em. Kazowee!",
+      "page": 9,
+      "id": "s2e41-0049"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Easy, kid -- This is supposed to be a rescue operation, not the Charge of the Light Brigade!",
+      "page": 9,
+      "id": "s2e41-0050"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "What's with our geologist friend?",
+      "page": 9,
+      "id": "s2e41-0051"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "Beachcomber? Aw, he's a thinker, not a fighter!",
+      "page": 9,
+      "id": "s2e41-0052"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Mmmmmm. Just wish I knew what he was thinking about.",
+      "page": 9,
+      "id": "s2e41-0053"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "Okay, guys. Transform and zoom! move out! Let's Blam! those Decepticons!",
+      "page": 9,
+      "id": "s2e41-0054"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Sure wish Mirage was here. We could use",
+      "page": 10,
+      "id": "s2e41-0055"
+    },
+    {
+      "speaker": "MIRAGE",
+      "en": "Your wish is granted!",
+      "page": 10,
+      "id": "s2e41-0056"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Huh? Wha...?",
+      "page": 10,
+      "id": "s2e41-0057"
+    },
+    {
+      "speaker": "MIRAGE",
+      "en": "I've been here for ten minutes",
+      "page": 10,
+      "id": "s2e41-0058"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "All right! Let's get 'em",
+      "page": 10,
+      "id": "s2e41-0059"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Decepticons... Attack!!! Destroy!",
+      "page": 10,
+      "id": "s2e41-0060"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Bullseye! What??",
+      "page": 10,
+      "id": "s2e41-0061"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "I don't get it!",
+      "page": 10,
+      "id": "s2e41-0062"
+    },
+    {
+      "speaker": "MIRAGE",
+      "en": "Something's very wrong! I'm going back for reinforcements!",
+      "page": 10,
+      "id": "s2e41-0063"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "See you around!",
+      "page": 11,
+      "id": "s2e41-0064"
+    },
+    {
+      "speaker": "MIRAGE",
+      "en": "Oh, no you won't!",
+      "page": 11,
+      "id": "s2e41-0065"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Just shoot up the whole cloud! He's in there somewhere! Bring on the rest. Hahahahah.",
+      "page": 11,
+      "id": "s2e41-0066"
+    },
+    {
+      "speaker": "MIRAGE",
+      "en": "Sunstreaker! Our weapons don't seem to have any effect on them!",
+      "page": 11,
+      "id": "s2e41-0067"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "I'll blast a few big D's for you, and you'll see what a difference a pro makes!",
+      "page": 11,
+      "id": "s2e41-0068"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Show no mercy!",
+      "page": 11,
+      "id": "s2e41-0069"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Did we ever?",
+      "page": 11,
+      "id": "s2e41-0070"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "Starscream! Let's see you take this What the...?",
+      "page": 11,
+      "id": "s2e41-0071"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "No! It's not possible! They found the Golden Lagoon!",
+      "page": 11,
+      "id": "s2e41-0072"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Over ten thousand electron bursts hit me dead on and it felt like a soft breeze! Hahahahah!",
+      "page": 12,
+      "id": "s2e41-0073"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Ahhh... Our entertainment, gentlemen! They will fight each other to the finish, courtesy of me, Starscream, Ace of the Air!",
+      "page": 12,
+      "id": "s2e41-0074"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Megatron must be informed of this.",
+      "page": 12,
+      "id": "s2e41-0075"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Who cares? We need a little amusement!",
+      "page": 12,
+      "id": "s2e41-0076"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Megatron must be informed!",
+      "page": 12,
+      "id": "s2e41-0077"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I said fight!",
+      "page": 12,
+      "id": "s2e41-0078"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "You're our only hope, Omega.",
+      "page": 13,
+      "id": "s2e41-0079"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Failure: impossible.",
+      "page": 13,
+      "id": "s2e41-0080"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Report on Starscream's activity completed!",
+      "page": 13,
+      "id": "s2e41-0081"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "Megatron!",
+      "page": 13,
+      "id": "s2e41-0082"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Megatron! Look what I caught!",
+      "page": 13,
+      "id": "s2e41-0083"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Ready? Prepared Then go for it!! Blast it open!!",
+      "page": 13,
+      "id": "s2e41-0084"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Going somewhere?! You fool! They almost escaped! We attack Omega Supreme at once! You will lead the first wave!",
+      "page": 13,
+      "id": "s2e41-0085"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "O-Omega Supreme?",
+      "page": 13,
+      "id": "s2e41-0086"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Enemy armada, dead ahead!",
+      "page": 14,
+      "id": "s2e41-0087"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Information: unnecessary Results: disappointing.",
+      "page": 14,
+      "id": "s2e41-0088"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Let me finish him off personally! Rearm to attack Autobot headquarters!",
+      "page": 14,
+      "id": "s2e41-0089"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Omega Supreme -- defeated??!",
+      "page": 15,
+      "id": "s2e41-0090"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Unbelievable!",
+      "page": 15,
+      "id": "s2e41-0091"
+    },
+    {
+      "speaker": "MIRAGE",
+      "en": "But true! Omega didn't even dent them.",
+      "page": 15,
+      "id": "s2e41-0092"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Optimus! Teletraan I computes the word \"Electrum!\" Mean anything to you?",
+      "page": 15,
+      "id": "s2e41-0093"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Electrum? Yes! Send out survey teams at once. If there's Electrum out there, we've got to find it! Before Megatron strikes again!",
+      "page": 15,
+      "id": "s2e41-0094"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Made it! I'll make repairs in a jiffy and... What's that? So that's their secret! Wait'll Prime hears about this!",
+      "page": 15,
+      "id": "s2e41-0095"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "We'll be ready to attack Autobot headquarters within the hour. What about the prisoners?",
+      "page": 16,
+      "id": "s2e41-0096"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "They're at your disposal.",
+      "page": 16,
+      "id": "s2e41-0097"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I am honored, Megatron.",
+      "page": 16,
+      "id": "s2e41-0098"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I thought you would be.",
+      "page": 16,
+      "id": "s2e41-0099"
+    },
+    {
+      "speaker": "SKYWARP",
+      "en": "All right, Beachcomber, outta there! Starscream's got a surprise for you He's gone!",
+      "page": 16,
+      "id": "s2e41-0100"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "Come on!",
+      "page": 17,
+      "id": "s2e41-0101"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Hang on, guys!",
+      "page": 17,
+      "id": "s2e41-0102"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "Full speed ahead, Seaspray!",
+      "page": 17,
+      "id": "s2e41-0103"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Decepticons! Our moment of total victory over the Autobots is here!",
+      "page": 17,
+      "id": "s2e41-0104"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Cut the oration, Megatron. We already heard it.",
+      "page": 17,
+      "id": "s2e41-0105"
+    },
+    {
+      "speaker": "SKYWARP",
+      "en": "Yeah. Let's talk about victory after we've got it.",
+      "page": 17,
+      "id": "s2e41-0106"
+    },
+    {
+      "speaker": "LONG HAUL",
+      "en": "Fill up the drums with that gold stuff. I'm goin' off to the main force",
+      "page": 17,
+      "id": "s2e41-0107"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "You're leaving me alone to guard the electrum.",
+      "page": 17,
+      "id": "s2e41-0108"
+    },
+    {
+      "speaker": "LONG HAUL",
+      "en": "That's right, Dirge! See you later!",
+      "page": 17,
+      "id": "s2e41-0109"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Thanks for nothing, Long...",
+      "page": 17,
+      "id": "s2e41-0110"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Well, looks like we all found out about this place at the same time.",
+      "page": 18,
+      "id": "s2e41-0111"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "Come on in! The Electrum's fine!",
+      "page": 18,
+      "id": "s2e41-0112"
+    },
+    {
+      "speaker": "AUTOBOTS",
+      "en": "Yaaay! All right! Me first! Okay!!",
+      "page": 18,
+      "id": "s2e41-0113"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Megatron! Optimus Prime is not here!",
+      "page": 18,
+      "id": "s2e41-0114"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "What?!",
+      "page": 18,
+      "id": "s2e41-0115"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Megatron, they're dummies The entire base is empty!",
+      "page": 18,
+      "id": "s2e41-0116"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Quick! To the Golden Lagoon! Attack! Destroy them!",
+      "page": 18,
+      "id": "s2e41-0117"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "The Decepticon's color is fading!",
+      "page": 19,
+      "id": "s2e41-0118"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Arg! What... went... wrong?!",
+      "page": 19,
+      "id": "s2e41-0119"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "What the --? No! It can't be!",
+      "page": 19,
+      "id": "s2e41-0120"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Prime! Observe how their Electrum is wearing off.",
+      "page": 19,
+      "id": "s2e41-0121"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then we've got them!",
+      "page": 19,
+      "id": "s2e41-0122"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Obliterate the lagoon! If we can't have it, nobody can!",
+      "page": 19,
+      "id": "s2e41-0123"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "No!!",
+      "page": 19,
+      "id": "s2e41-0124"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Retreat! Return to base! Retreat!",
+      "page": 20,
+      "id": "s2e41-0125"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "-~ We won...",
+      "page": 20,
+      "id": "s2e41-0126"
+    }
+  ]
+}

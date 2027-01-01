@@ -1,0 +1,1040 @@
+{
+  "id": "s2e42",
+  "number": 42,
+  "season": 2,
+  "title": "The God Gambit",
+  "lines": 169,
+  "pages": 24,
+  "file": "data/episodes/s2e42.json",
+  "source": "42 The God Gambit - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "42 The God Gambit - Dialogue script.pdf",
+      "bytes": 1084024,
+      "sha256": "867bf60110c6508fa91a19c74373058157b865dafe560e6bbed2e7194af00eb4",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Manual Chinese translation against OCR; audio not checked"
+  },
+  "dialogue": [
+    {
+      "speaker": "JERO",
+      "en": "Hurry! They're almost here! If the god isn't ready, you'll scrub the temple floor... with your tongues! Behold the Sky God! Look ye on his might and despair He demands your harvest offerings! Call this an offering?",
+      "page": 1,
+      "id": "s2e42-0001"
+    },
+    {
+      "speaker": "SCRAWNEY",
+      "en": "Please! My family starves...",
+      "page": 1,
+      "id": "s2e42-0002"
+    },
+    {
+      "speaker": "JERO",
+      "en": "The SKy Gods will show no mercy!",
+      "page": 1,
+      "id": "s2e42-0003"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "Follow me!",
+      "page": 1,
+      "id": "s2e42-0004"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "Jero! Your \"sky gods\" are an excuse for high taxes and harsh laws!",
+      "page": 1,
+      "id": "s2e42-0005"
+    },
+    {
+      "speaker": "JERO",
+      "en": "You will be punished for your blasphemy, Talaria!",
+      "page": 1,
+      "id": "s2e42-0006"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "Try your superstitious drivel elsewhere, Jero! I believe in reason and common sense! There are no \"sky gods!\"",
+      "page": 2,
+      "id": "s2e42-0007"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Yeow! Cosmos to Autobot Base! Come in, Optimus Prime! I got energy data on my tapes and ASTROTRAIN on my tail!",
+      "page": 2,
+      "id": "s2e42-0008"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "The Decepticons will do anything to gain access to that information!",
+      "page": 2,
+      "id": "s2e42-0009"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Cosmos! Beam us the data..",
+      "page": 2,
+      "id": "s2e42-0010"
+    },
+    {
+      "speaker": "RED ALERT",
+      "en": "Too dangerous, Prime! Don't, Cosmos! If the Decepticons interrupt it...",
+      "page": 2,
+      "id": "s2e42-0011"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Read you, Red Alert! I'll deliver my message in person!",
+      "page": 3,
+      "id": "s2e42-0012"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Astrotrain! You're runnin' outta energy!",
+      "page": 3,
+      "id": "s2e42-0013"
+    },
+    {
+      "speaker": "VOICE",
+      "en": "Silence, Thrust! I'm in complete control!",
+      "page": 3,
+      "id": "s2e42-0014"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Complete control!",
+      "page": 3,
+      "id": "s2e42-0015"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Ugh! Tonic blast!",
+      "page": 3,
+      "id": "s2e42-0016"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Cosmos! Come in!",
+      "page": 3,
+      "id": "s2e42-0017"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "Jero and Astrologer-Priests use false gods to enslave and rob you!",
+      "page": 3,
+      "id": "s2e42-0018"
+    },
+    {
+      "speaker": "SCRAWNEY",
+      "en": "No! The Sky Gods are real! They reward us for our sacrifices!",
+      "page": 3,
+      "id": "s2e42-0019"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "How? By keeping us in a land where food is scarce and children starve?",
+      "page": 3,
+      "id": "s2e42-0020"
+    },
+    {
+      "speaker": "JERO",
+      "en": "The Sky Gods forbid us to move to another land -- that's why the chasms were formed!",
+      "page": 4,
+      "id": "s2e42-0021"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "\"They\" forbid? Or you forbid, Jero? Show me a \"sky god\" so I may ask him!",
+      "page": 4,
+      "id": "s2e42-0022"
+    },
+    {
+      "speaker": "JERO",
+      "en": "It appears the Sky Gods have designed to answer your challenge, Talaria!",
+      "page": 4,
+      "id": "s2e42-0023"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Here's the church, here's the steeple, Open the doors and where are the people?",
+      "page": 4,
+      "id": "s2e42-0024"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Stop your ranting, Starscream! We will...",
+      "page": 4,
+      "id": "s2e42-0025"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "There are the people!",
+      "page": 4,
+      "id": "s2e42-0026"
+    },
+    {
+      "speaker": "JERO",
+      "en": "Behold the Sky God@",
+      "page": 5,
+      "id": "s2e42-0027"
+    },
+    {
+      "speaker": "REBEL 1",
+      "en": "It's true! The Sky Gods exist!",
+      "page": 5,
+      "id": "s2e42-0028"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "Get up! This is one of Jero's tricks!",
+      "page": 5,
+      "id": "s2e42-0029"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Those fools worship Transformers! If I claim to be their supreme god, they will bow to the Decepticons!",
+      "page": 5,
+      "id": "s2e42-0030"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Why should you be the supreme god? a much better choice -- ack!",
+      "page": 5,
+      "id": "s2e42-0031"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Quiet, Starscream ~- I've got a coronation to attend!",
+      "page": 5,
+      "id": "s2e42-0032"
+    },
+    {
+      "speaker": "JERO",
+      "en": "Bow down. Worship the true gods!",
+      "page": 5,
+      "id": "s2e42-0033"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "You'll need more than this to convince me!",
+      "page": 5,
+      "id": "s2e42-0034"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "I am Astrotrain, mightiest of all gods! Fall down and worship new master, worms!",
+      "page": 6,
+      "id": "s2e42-0035"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "I won't bow down to a sham! Tell your acolytes to climb out, Jero! We will not worship another puppet!",
+      "page": 6,
+      "id": "s2e42-0036"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Look, Astrotrain. An insect is crawling on your leg!",
+      "page": 6,
+      "id": "s2e42-0037"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "From this day forward, all who defy me... die! Prop up that hunk of junk there!",
+      "page": 6,
+      "id": "s2e42-0038"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Why do we do all the work?",
+      "page": 6,
+      "id": "s2e42-0039"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Because Astrotrain will vaporize us if we don't!",
+      "page": 6,
+      "id": "s2e42-0040"
+    },
+    {
+      "speaker": "ACOLYTE",
+      "en": "What is the God AStrotrain doing?",
+      "page": 6,
+      "id": "s2e42-0041"
+    },
+    {
+      "speaker": "JERO",
+      "en": "Silence, fool! Isn't it obvious? He's making an idol to worship!",
+      "page": 7,
+      "id": "s2e42-0042"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Here is Cosmos's precious energy data. And here is what immobilized him! What a pity, Cosmos. Reconnect one little wire and you could call for help!",
+      "page": 7,
+      "id": "s2e42-0043"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Speaking of help... you burned up most of your energy chasing Cosmos! Better call Megatron.",
+      "page": 7,
+      "id": "s2e42-0044"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "No! I am in control here.",
+      "page": 7,
+      "id": "s2e42-0045"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Then we're stuck on this mudball?",
+      "page": 7,
+      "id": "s2e42-0046"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Only until I break Cosmos' code.",
+      "page": 7,
+      "id": "s2e42-0047"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Cosmos! What happened? We've been trying to reach you for hours!",
+      "page": 8,
+      "id": "s2e42-0048"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "The one you call Cosmos is hurt!",
+      "page": 8,
+      "id": "s2e42-0049"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Quick! What planet are you on?",
+      "page": 8,
+      "id": "s2e42-0050"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "Planet? I don't know the word..",
+      "page": 8,
+      "id": "s2e42-0051"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Never mind... you should see a glowing red light! Touch it and you'll send a signal beacon! We'll do the rest!",
+      "page": 8,
+      "id": "s2e42-0052"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "That's Cosmos's signal beacon! She has lead the Autobots here!",
+      "page": 8,
+      "id": "s2e42-0053"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "But she will not live to see them!",
+      "page": 8,
+      "id": "s2e42-0054"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Going somewhere?",
+      "page": 9,
+      "id": "s2e42-0055"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "We wouldn't hear of it!",
+      "page": 9,
+      "id": "s2e42-0056"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Decepticons!",
+      "page": 9,
+      "id": "s2e42-0057"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Cosmos is reactivated!",
+      "page": 9,
+      "id": "s2e42-0058"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Coward! His damages render him harmless!",
+      "page": 9,
+      "id": "s2e42-0059"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "To reach Titan: Energy output... 97%. Once there: transformation impossible.",
+      "page": 9,
+      "id": "s2e42-0060"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's why two Autobots will ride with you -~ to rescue Cosmos and find energy for you! I will be one of them and --",
+      "page": 9,
+      "id": "s2e42-0061"
+    },
+    {
+      "speaker": "RED ALERT",
+      "en": "Hold it, Optimus! We can't risk losing you.",
+      "page": 10,
+      "id": "s2e42-0062"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "That's were we come in.",
+      "page": 10,
+      "id": "s2e42-0063"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "I'm the only one capable of deciphering Cosmos' data.",
+      "page": 10,
+      "id": "s2e42-0064"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "An' me, I just like kickin’ Decepticon cans!",
+      "page": 10,
+      "id": "s2e42-0065"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Talk: excessive. Time: limited.",
+      "page": 10,
+      "id": "s2e42-0066"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Let's hope it's not just a one-way trip.",
+      "page": 10,
+      "id": "s2e42-0067"
+    },
+    {
+      "speaker": "JERO",
+      "en": "Here, oh mighty Astrotrain. The Fire-God's Lair I told you of!",
+      "page": 10,
+      "id": "s2e42-0068"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Look at this! I've never seen crystals so rich in energy! A perfect power source for Decepticons!",
+      "page": 10,
+      "id": "s2e42-0069"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "This must be what Cosmos discovered.",
+      "page": 11,
+      "id": "s2e42-0070"
+    },
+    {
+      "speaker": "ACOLYTE",
+      "en": "Jero! The crystals are taboo! The ancient tablets say. Taboo? To a god? Lord Astrotrain may do with them as he wishes!",
+      "page": 11,
+      "id": "s2e42-0071"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "What is your energy reserve status, Omega Supreme?",
+      "page": 11,
+      "id": "s2e42-0072"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "You can do it, Omega! Go baby, go!",
+      "page": 11,
+      "id": "s2e42-0073"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Crash: -inevitable.",
+      "page": 11,
+      "id": "s2e42-0074"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Wow! You stopped just in time!",
+      "page": 11,
+      "id": "s2e42-0075"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Indeed! Another meter or so, and have perished!",
+      "page": 12,
+      "id": "s2e42-0076"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "We'll pull you back off the edge.",
+      "page": 12,
+      "id": "s2e42-0077"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "No. Strength's insufficient Cosmos required,",
+      "page": 12,
+      "id": "s2e42-0078"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "We'll find Cosmos and his energy source, then come back for you Just don't move!",
+      "page": 12,
+      "id": "s2e42-0079"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Sarcasm: Not appreciated Situation: critical",
+      "page": 12,
+      "id": "s2e42-0080"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Faster, maggots! I want all these crystals stockpiled!",
+      "page": 12,
+      "id": "s2e42-0081"
+    },
+    {
+      "speaker": "JERO",
+      "en": "You fool! These crystals are sacred! Treat them with respect or we all die!",
+      "page": 12,
+      "id": "s2e42-0082"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "He's right. The crystal matrix is extremely unstable.",
+      "page": 12,
+      "id": "s2e42-0083"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Jero! See there are not mistakes!",
+      "page": 13,
+      "id": "s2e42-0084"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "We been searchin’ for hours!",
+      "page": 13,
+      "id": "s2e42-0085"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Not the slightest sign of Cosmos. But there is a native in that tree shooting arrows at us.",
+      "page": 13,
+      "id": "s2e42-0086"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "As long as I breathe, Titans will not worship false gods",
+      "page": 13,
+      "id": "s2e42-0087"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "False gods?",
+      "page": 13,
+      "id": "s2e42-0088"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "To hazard a guess, the Decepticons arrived before we did.",
+      "page": 13,
+      "id": "s2e42-0089"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "Yet you are impervious to my arrows! Nothing I do affects you! Go on, destroy me!",
+      "page": 13,
+      "id": "s2e42-0090"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "If you'd stop shootin’ and start talkin', maybe we could work something out",
+      "page": 13,
+      "id": "s2e42-0091"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "There's the temple... Your friend is held prisoner inside! Not for long!",
+      "page": 14,
+      "id": "s2e42-0092"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "There he is!",
+      "page": 14,
+      "id": "s2e42-0093"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "This is terrible!",
+      "page": 14,
+      "id": "s2e42-0094"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Cosmos has been in worse predicaments",
+      "page": 14,
+      "id": "s2e42-0095"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "No! I mean worshippin' him like he's some kinda god! We're not gods, we're just fancy machines, Talaria.",
+      "page": 14,
+      "id": "s2e42-0096"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Faster! Faster! To the Temple! Musn't anger your gods, hmmm? Autobots!",
+      "page": 14,
+      "id": "s2e42-0097"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Right you are... and here's something for you!",
+      "page": 15,
+      "id": "s2e42-0098"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Th-there's two of 'em! I'd better warn Astrotrain!",
+      "page": 15,
+      "id": "s2e42-0099"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Stand and fight, coward!!!!",
+      "page": 15,
+      "id": "s2e42-0100"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Pretty good odds -- two against two!",
+      "page": 15,
+      "id": "s2e42-0101"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Face it, Starscream -- this time you just ain't gonna win!",
+      "page": 15,
+      "id": "s2e42-0102"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Thrust! Help me!",
+      "page": 15,
+      "id": "s2e42-0103"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Astrotrain -- Autobots! They're trying to rescue Cosmos!",
+      "page": 15,
+      "id": "s2e42-0104"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Autobots?! Hit the false gods with your crystals!",
+      "page": 15,
+      "id": "s2e42-0105"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Hold on! I'm on your side!",
+      "page": 15,
+      "id": "s2e42-0106"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Slay them!",
+      "page": 16,
+      "id": "s2e42-0107"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Hey!",
+      "page": 16,
+      "id": "s2e42-0108"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Use larger crystals!",
+      "page": 16,
+      "id": "s2e42-0109"
+    },
+    {
+      "speaker": "ACOLYTE",
+      "en": "N-n-no! It's dangerous!",
+      "page": 16,
+      "id": "s2e42-0110"
+    },
+    {
+      "speaker": "JERO",
+      "en": "Obey your. god!",
+      "page": 16,
+      "id": "s2e42-0111"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Jazz! What's transpiring out here?",
+      "page": 16,
+      "id": "s2e42-0112"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Keep firing, worms! The cowards fled!",
+      "page": 16,
+      "id": "s2e42-0113"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "Jazz? Perceptor? Nooo!!!!",
+      "page": 16,
+      "id": "s2e42-0114"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "A heretic! What more fitting end than to be sacrificed",
+      "page": 16,
+      "id": "s2e42-0115"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Bah! No sign of them!",
+      "page": 18,
+      "id": "s2e42-0116"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "We better be careful -- they may be lurking in ambush!",
+      "page": 18,
+      "id": "s2e42-0117"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Nonsense! The crystals chased them off for good! Titan is ours!",
+      "page": 18,
+      "id": "s2e42-0118"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Or us! Circle 'round the volcano and see where they got those crystals!",
+      "page": 18,
+      "id": "s2e42-0119"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "How dare you cease working?!",
+      "page": 18,
+      "id": "s2e42-0120"
+    },
+    {
+      "speaker": "JERO",
+      "en": "They are lazy insects, oh mighty Astrotrain. Shall I punish them?",
+      "page": 18,
+      "id": "s2e42-0121"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "No. Let them see the sacrifice, That will renew their vigor!",
+      "page": 18,
+      "id": "s2e42-0122"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Look at this!",
+      "page": 18,
+      "id": "s2e42-0123"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Highly unstable crystalized energy!",
+      "page": 18,
+      "id": "s2e42-0124"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "If the Decepticons rule Titan, they've beaten us Autobots! We've got to refuel Omega Supreme!",
+      "page": 19,
+      "id": "s2e42-0125"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Don't! Set off one crystal and a chain reaction.,.",
+      "page": 19,
+      "id": "s2e42-0126"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "«+-... will blow us all up.",
+      "page": 19,
+      "id": "s2e42-0127"
+    },
+    {
+      "speaker": "ACOLYTE",
+      "en": "Indeed! We worshipped you -- but all you bring is death and sorrow! You have destroyed our faith... now destroy us!",
+      "page": 19,
+      "id": "s2e42-0128"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Hang on a minute, Jack! We ain't gods and never claimed to be@",
+      "page": 19,
+      "id": "s2e42-0129"
+    },
+    {
+      "speaker": "ACOLYTE",
+      "en": "But Lord Astrotrain...",
+      "page": 19,
+      "id": "s2e42-0130"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "... lied to you.",
+      "page": 19,
+      "id": "s2e42-0131"
+    },
+    {
+      "speaker": "REBEL 1",
+      "en": "If we had listened to Talaria we wouldn't be in this mess... and she wouldn't be sacrificed!",
+      "page": 19,
+      "id": "s2e42-0132"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "What? Sacrificed?!",
+      "page": 19,
+      "id": "s2e42-0133"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Quick... is there another entrance to the temple?",
+      "page": 20,
+      "id": "s2e42-0134"
+    },
+    {
+      "speaker": "ACOLYTE",
+      "en": "There is the floor of the Temple. And there is the pool that leads to the chasm surrounding our Plateau,",
+      "page": 20,
+      "id": "s2e42-0135"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Electric lava. The same substance as the crystals.",
+      "page": 20,
+      "id": "s2e42-0136"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "You take some crystals and refuel Omega Supreme. I'm gonna rescue Talaria!",
+      "page": 20,
+      "id": "s2e42-0137"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "Put me down!",
+      "page": 20,
+      "id": "s2e42-0138"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Omega Supreme! Where are you?",
+      "page": 20,
+      "id": "s2e42-0139"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Quiet! Vibrations: terminal.",
+      "page": 20,
+      "id": "s2e42-0140"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "There are no gods save Decepticons! Worship and live -- defy and die!",
+      "page": 20,
+      "id": "s2e42-0141"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Careful!",
+      "page": 21,
+      "id": "s2e42-0142"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "I'm trying!",
+      "page": 21,
+      "id": "s2e42-0143"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Jero! Begin the sacrificial ceremony!",
+      "page": 21,
+      "id": "s2e42-0144"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Situation: Irreversible. Destruction inevitable.",
+      "page": 21,
+      "id": "s2e42-0145"
+    },
+    {
+      "speaker": "JERO",
+      "en": "Accept our sacrifice, oh mighty Astrotrain!",
+      "page": 21,
+      "id": "s2e42-0146"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Sorry to bust up your revival, but the lady ain't got her heart in it!",
+      "page": 21,
+      "id": "s2e42-0147"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Destroy the Autobot!",
+      "page": 21,
+      "id": "s2e42-0148"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Circle around! They musn't escape!",
+      "page": 21,
+      "id": "s2e42-0149"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "I'll hold 'em off as long as I can!",
+      "page": 21,
+      "id": "s2e42-0150"
+    },
+    {
+      "speaker": "SCRAWNEY",
+      "en": "Look!",
+      "page": 22,
+      "id": "s2e42-0151"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Are the two of you all right?",
+      "page": 22,
+      "id": "s2e42-0152"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Just fine, but we better do somethin’ about Cosmos!",
+      "page": 22,
+      "id": "s2e42-0153"
+    },
+    {
+      "speaker": "JERO",
+      "en": "Lord Astrotrain, who are these false gods?!",
+      "page": 22,
+      "id": "s2e42-0154"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Silence, maggot!",
+      "page": 22,
+      "id": "s2e42-0155"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "We can't fight Omega Supreme!",
+      "page": 22,
+      "id": "s2e42-0156"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Then we won't try. If we can't have the energy crystals... no one will!",
+      "page": 22,
+      "id": "s2e42-0157"
+    },
+    {
+      "speaker": "JERO",
+      "en": "Lord Astrotrain! What about me?",
+      "page": 22,
+      "id": "s2e42-0158"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Die like the worm you are!",
+      "page": 22,
+      "id": "s2e42-0159"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Astrotrain is boogiein' outta here!",
+      "page": 22,
+      "id": "s2e42-0160"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "They started a chain reaction!",
+      "page": 23,
+      "id": "s2e42-0161"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Don'tcha just hate sore losers? We get to the edge of the plateau!",
+      "page": 23,
+      "id": "s2e42-0162"
+    },
+    {
+      "speaker": "ACOLYTE",
+      "en": "Spare us and we will worship you!",
+      "page": 23,
+      "id": "s2e42-0163"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "We ain't gods... but we will save you. Omega Supreme, do your thing! C'mon, gang! Boogie on over!",
+      "page": 23,
+      "id": "s2e42-0164"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Let's go!",
+      "page": 23,
+      "id": "s2e42-0165"
+    },
+    {
+      "speaker": "TALARIA",
+      "en": "We lost our old home, but thanks to you, we gained a new one...",
+      "page": 23,
+      "id": "s2e42-0166"
+    },
+    {
+      "speaker": "ACOLYTE",
+      "en": "We have much to be thankful for!",
+      "page": 23,
+      "id": "s2e42-0167"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "I fixed him! He's working again!",
+      "page": 24,
+      "id": "s2e42-0168"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Jazz? Perceptor? Omega Supreme? What happened while I was out? Where's you guys come from?",
+      "page": 24,
+      "id": "s2e42-0169"
+    }
+  ]
+}

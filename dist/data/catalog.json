@@ -344,6 +344,231 @@
       "lines": 240,
       "pages": 37,
       "file": "data/episodes/s2e40.json"
+    },
+    {
+      "id": "s2e41",
+      "number": 41,
+      "season": 2,
+      "title": "The Golden Lagoon",
+      "lines": 126,
+      "pages": 20,
+      "file": "data/episodes/s2e41.json"
+    },
+    {
+      "id": "s2e42",
+      "number": 42,
+      "season": 2,
+      "title": "The God Gambit",
+      "lines": 169,
+      "pages": 24,
+      "file": "data/episodes/s2e42.json"
+    },
+    {
+      "id": "s2e43",
+      "number": 43,
+      "season": 2,
+      "title": "Make Tracks",
+      "lines": 190,
+      "pages": 28,
+      "file": "data/episodes/s2e43.json"
+    },
+    {
+      "id": "s2e44",
+      "number": 44,
+      "season": 2,
+      "title": "Child's Play",
+      "lines": 202,
+      "pages": 28,
+      "file": "data/episodes/s2e44.json"
+    },
+    {
+      "id": "s2e45",
+      "number": 45,
+      "season": 2,
+      "title": "Quest for Survival",
+      "lines": 174,
+      "pages": 14,
+      "file": "data/episodes/s2e45.json"
+    },
+    {
+      "id": "s2e46",
+      "number": 46,
+      "season": 2,
+      "title": "The Secret of Omega Supreme",
+      "lines": 160,
+      "pages": 25,
+      "file": "data/episodes/s2e46.json"
+    },
+    {
+      "id": "s2e47",
+      "number": 47,
+      "season": 2,
+      "title": "The Gambler",
+      "lines": 155,
+      "pages": 28,
+      "file": "data/episodes/s2e47.json"
+    },
+    {
+      "id": "s2e48",
+      "number": 48,
+      "season": 2,
+      "title": "Kremzeek!",
+      "lines": 179,
+      "pages": 29,
+      "file": "data/episodes/s2e48.json"
+    },
+    {
+      "id": "s2e49",
+      "number": 49,
+      "season": 2,
+      "title": "Sea Change",
+      "lines": 185,
+      "pages": 26,
+      "file": "data/episodes/s2e49.json"
+    },
+    {
+      "id": "s2e50",
+      "number": 50,
+      "season": 2,
+      "title": "Triple Takeover",
+      "lines": 132,
+      "pages": 12,
+      "file": "data/episodes/s2e50.json"
+    },
+    {
+      "id": "s2e51",
+      "number": 51,
+      "season": 2,
+      "title": "Prime Target",
+      "lines": 177,
+      "pages": 25,
+      "file": "data/episodes/s2e51.json"
+    },
+    {
+      "id": "s2e52",
+      "number": 52,
+      "season": 2,
+      "title": "Auto-Bop (Autobot)",
+      "lines": 168,
+      "pages": 18,
+      "file": "data/episodes/s2e52.json"
+    },
+    {
+      "id": "s2e53",
+      "number": 53,
+      "season": 2,
+      "title": "The Search for Alpha Trion",
+      "lines": 180,
+      "pages": 15,
+      "file": "data/episodes/s2e53.json"
+    },
+    {
+      "id": "s2e54",
+      "number": 54,
+      "season": 2,
+      "title": "The Girl Who Loved Powerglide",
+      "lines": 192,
+      "pages": 20,
+      "file": "data/episodes/s2e54.json"
+    },
+    {
+      "id": "s2e55",
+      "number": 55,
+      "season": 2,
+      "title": "Hoist Goes Hollywood",
+      "lines": 200,
+      "pages": 30,
+      "file": "data/episodes/s2e55.json"
+    },
+    {
+      "id": "s2e56",
+      "number": 56,
+      "season": 2,
+      "title": "The Key to Vector Sigma, part 1",
+      "lines": 186,
+      "pages": 27,
+      "file": "data/episodes/s2e56.json"
+    },
+    {
+      "id": "s2e57",
+      "number": 57,
+      "season": 2,
+      "title": "The Key to Vector Sigma, part 2 (Fury of the Aerialbots)",
+      "lines": 209,
+      "pages": 32,
+      "file": "data/episodes/s2e57.json"
+    },
+    {
+      "id": "s2e58",
+      "number": 58,
+      "season": 2,
+      "title": "Aerial Assault",
+      "lines": 168,
+      "pages": 24,
+      "file": "data/episodes/s2e58.json"
+    },
+    {
+      "id": "s2e59",
+      "number": 59,
+      "season": 2,
+      "title": "War Dawn",
+      "lines": 208,
+      "pages": 28,
+      "file": "data/episodes/s2e59.json"
+    },
+    {
+      "id": "s2e60",
+      "number": 60,
+      "season": 2,
+      "title": "Trans-Europe Express",
+      "lines": 200,
+      "pages": 30,
+      "file": "data/episodes/s2e60.json"
+    },
+    {
+      "id": "s2e61",
+      "number": 61,
+      "season": 2,
+      "title": "Cosmic Rust",
+      "lines": 186,
+      "pages": 29,
+      "file": "data/episodes/s2e61.json"
+    },
+    {
+      "id": "s2e62",
+      "number": 62,
+      "season": 2,
+      "title": "Starscream's Brigade",
+      "lines": 147,
+      "pages": 22,
+      "file": "data/episodes/s2e62.json"
+    },
+    {
+      "id": "s2e63",
+      "number": 63,
+      "season": 2,
+      "title": "The Revenge of Bruticus",
+      "lines": 165,
+      "pages": 23,
+      "file": "data/episodes/s2e63.json"
+    },
+    {
+      "id": "s2e64",
+      "number": 64,
+      "season": 2,
+      "title": "Masquerade",
+      "lines": 199,
+      "pages": 27,
+      "file": "data/episodes/s2e64.json"
+    },
+    {
+      "id": "s2e65",
+      "number": 65,
+      "season": 2,
+      "title": "B.O.T.",
+      "lines": 194,
+      "pages": 26,
+      "file": "data/episodes/s2e65.json"
     }
   ]
 }

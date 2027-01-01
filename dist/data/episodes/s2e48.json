@@ -1,0 +1,1102 @@
+{
+  "id": "s2e48",
+  "number": 48,
+  "season": 2,
+  "title": "Kremzeek!",
+  "lines": 179,
+  "pages": 29,
+  "file": "data/episodes/s2e48.json",
+  "source": "48 Kremzeek! - Dialogue script (incomplete).pdf",
+  "sources": [
+    {
+      "filename": "48 Kremzeek! - Dialogue script (incomplete).pdf",
+      "bytes": 988092,
+      "sha256": "446117ba0470e1572a123aeb600a20ad8939090ee2b778280edbbad438be6266",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending",
+    "sourceCompleteness": "incomplete",
+    "sourceWarning": "原文件标注 incomplete。首张转录页后直接接原稿第4页，未补写缺失的原稿第2～3页。"
+  },
+  "dialogue": [
+    {
+      "speaker": "STARSCREAM",
+      "en": "Have you finished yet? We need those electrodes for the energy magnet.",
+      "page": 1,
+      "id": "s2e48-0001"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Silence!",
+      "page": 1,
+      "id": "s2e48-0002"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kremzeek!",
+      "page": 1,
+      "id": "s2e48-0003"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Attention! Attention! Systems malfunctioning.",
+      "page": 1,
+      "id": "s2e48-0004"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Fascinating",
+      "page": 1,
+      "id": "s2e48-0005"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Fascinating? You better do something before he---",
+      "page": 1,
+      "id": "s2e48-0006"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kreemzeek, Kreemzeek",
+      "page": 1,
+      "id": "s2e48-0007"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Yes, Kremzeek. You will be my ultimate weapon against the Autobots.",
+      "page": 1,
+      "id": "s2e48-0008"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kremzeek, Kremzeek, Kremzeek, Kremzeek. Kremzeek, Kremzeek.",
+      "page": 1,
+      "id": "s2e48-0009"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "This circuit trap should hold him for awhile. Thrust, prepare for flight.",
+      "page": 1,
+      "id": "s2e48-0010"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Jargle",
+      "page": 1,
+      "id": "s2e48-0011"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Soon my little friend. Soon you will be released.",
+      "page": 1,
+      "id": "s2e48-0012"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Autobot Headquarters dead ahead.",
+      "page": 1,
+      "id": "s2e48-0013"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kremzeek, Kremzeek, Kremzeek, Kremzeek.",
+      "page": 1,
+      "id": "s2e48-0014"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Alert! Sensors detect intruder in main entrance.",
+      "page": 1,
+      "id": "s2e48-0015"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Give me a visual Teletran I. What in the world...?",
+      "page": 1,
+      "id": "s2e48-0016"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kremzeek.",
+      "page": 1,
+      "id": "s2e48-0017"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "What the hec’s that?",
+      "page": 1,
+      "id": "s2e48-0018"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Maybe this will slow him down so we can find out.",
+      "page": 1,
+      "id": "s2e48-0019"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "That thing's scrambled their circuits!",
+      "page": 2,
+      "id": "s2e48-0020"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Just keep it away from me!",
+      "page": 2,
+      "id": "s2e48-0021"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Leggo!",
+      "page": 2,
+      "id": "s2e48-0022"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "Boy! Never fool around with electricity! That's it!",
+      "page": 3,
+      "id": "s2e48-0023"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Get back!! Kremzeek!!",
+      "page": 3,
+      "id": "s2e48-0024"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "No!! Arrgh!",
+      "page": 3,
+      "id": "s2e48-0025"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kremzeek!",
+      "page": 3,
+      "id": "s2e48-0026"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Cut... it... out!!",
+      "page": 3,
+      "id": "s2e48-0027"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Hey, Smokescreen... cool it with the smoke!",
+      "page": 4,
+      "id": "s2e48-0028"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "It's not me... it's him!! Arrrgh!!",
+      "page": 4,
+      "id": "s2e48-0029"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Him? Him who?!",
+      "page": 4,
+      "id": "s2e48-0030"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kremzeek!",
+      "page": 4,
+      "id": "s2e48-0031"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Oh, no...!",
+      "page": 4,
+      "id": "s2e48-0032"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "Prime!",
+      "page": 4,
+      "id": "s2e48-0033"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "This isn't the time for jokes, Sparkplug!",
+      "page": 4,
+      "id": "s2e48-0034"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "What joke?! I'm saving you! It's an insulating compound. It'll keep that little creep out of your circuits!",
+      "page": 4,
+      "id": "s2e48-0035"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Let's see how well it works!",
+      "page": 4,
+      "id": "s2e48-0036"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kremzeek! Kremzeek!! Kremzeek!!!",
+      "page": 5,
+      "id": "s2e48-0037"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Got you!",
+      "page": 5,
+      "id": "s2e48-0038"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "How're we ever gonna catch that guy?",
+      "page": 5,
+      "id": "s2e48-0039"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Worry about it later. First we've got to insulate the other Autobots! Bumblebee, Blaster, Inferno... we're the only ones left to stop that thing... whatever it is! Spread out and search the whole compound! It's here somewhere. And remember... it likes electricity!",
+      "page": 5,
+      "id": "s2e48-0040"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "What I wanna know is, where'd it come from?",
+      "page": 5,
+      "id": "s2e48-0041"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Are you kidding? It's practically Megatron's fingerprints all over it!",
+      "page": 6,
+      "id": "s2e48-0042"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kremzeek!! Kremzeek!!",
+      "page": 6,
+      "id": "s2e48-0043"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Aw, what's the use! You can't catch the thing... you can't hold it... you can't shoot it!",
+      "page": 6,
+      "id": "s2e48-0044"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "And it's wrecked just about all our gear!",
+      "page": 6,
+      "id": "s2e48-0045"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "At least we've still got.",
+      "page": 6,
+      "id": "s2e48-0046"
+    },
+    {
+      "speaker": "ALL",
+      "en": "Teletraan I!!!",
+      "page": 6,
+      "id": "s2e48-0047"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Two-point-nine-nine equals pi-R squared plus two blueberry muffins!",
+      "page": 6,
+      "id": "s2e48-0048"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Shut it down!",
+      "page": 7,
+      "id": "s2e48-0049"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Alert! Alert! Evil Martian Phlengoes have invaded supermarkets across the planet...! They have come to steal Earth's ammonia!",
+      "page": 7,
+      "id": "s2e48-0050"
+    },
+    {
+      "speaker": "RADIOMAN",
+      "en": "What in the world...?",
+      "page": 7,
+      "id": "s2e48-0051"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Choco=rations down two grams! Double-plus un-good!",
+      "page": 7,
+      "id": "s2e48-0052"
+    },
+    {
+      "speaker": "OFFICER",
+      "en": "Where's it coming from?",
+      "page": 7,
+      "id": "s2e48-0053"
+    },
+    {
+      "speaker": "RADIOMAN",
+      "en": "It's on the Autobots' wavelength!",
+      "page": 7,
+      "id": "s2e48-0054"
+    },
+    {
+      "speaker": "OFFICER",
+      "en": "Have they all gone nuts?",
+      "page": 7,
+      "id": "s2e48-0055"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Oh, no",
+      "page": 7,
+      "id": "s2e48-0056"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "He jumped into the screen... and it was like he just went there!",
+      "page": 8,
+      "id": "s2e48-0057"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Say what?",
+      "page": 8,
+      "id": "s2e48-0058"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "He could have ridden Sky Spy's transmission beam straight to whatever place it's observing!",
+      "page": 8,
+      "id": "s2e48-0059"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Where did he go?",
+      "page": 8,
+      "id": "s2e48-0060"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Offhand, I'd say... Japan!",
+      "page": 8,
+      "id": "s2e48-0061"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Rocket mode, Omega Supreme!",
+      "page": 9,
+      "id": "s2e48-0062"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Rocket mode: ready.",
+      "page": 9,
+      "id": "s2e48-0063"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We'll handle this. You see if you can get any of the Autobots reactivated. Get us to Japan... fast!",
+      "page": 9,
+      "id": "s2e48-0064"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "All transmissions from Autobot Headquarters... have ceased!",
+      "page": 9,
+      "id": "s2e48-0065"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "My little Kremzeek must have blown the bits out of them! It's time to ready the energy magnet!",
+      "page": 9,
+      "id": "s2e48-0066"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "This is it! This is where I saw him go.",
+      "page": 10,
+      "id": "s2e48-0067"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Now all we have to do is find the little...",
+      "page": 10,
+      "id": "s2e48-0068"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kremzeek!!",
+      "page": 10,
+      "id": "s2e48-0069"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Omega Supreme! He's not protected! Now!",
+      "page": 10,
+      "id": "s2e48-0070"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kuh-REMzeek!",
+      "page": 10,
+      "id": "s2e48-0071"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "We'll fix you, Omega, as soon as we can.",
+      "page": 11,
+      "id": "s2e48-0072"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Choo-choo!!",
+      "page": 11,
+      "id": "s2e48-0073"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "That guy's starting to get on my nerves!",
+      "page": 11,
+      "id": "s2e48-0074"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Grab on!",
+      "page": 11,
+      "id": "s2e48-0075"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Yo, Prime! Whadda we do when we catch that weirdo?!",
+      "page": 11,
+      "id": "s2e48-0076"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We'll worry about that when we catch him!",
+      "page": 11,
+      "id": "s2e48-0077"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "You mean you don't have a plan?!",
+      "page": 11,
+      "id": "s2e48-0078"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Who's had time to think up a plan?? Hang on!",
+      "page": 11,
+      "id": "s2e48-0079"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Faster, Prime! Faster!",
+      "page": 12,
+      "id": "s2e48-0080"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Yeow!",
+      "page": 12,
+      "id": "s2e48-0081"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Slower, Prime! Slower!! Wait for me!",
+      "page": 12,
+      "id": "s2e48-0082"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Seascraper in position!",
+      "page": 12,
+      "id": "s2e48-0083"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "And the energy magnet?",
+      "page": 12,
+      "id": "s2e48-0084"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Fully operational!",
+      "page": 12,
+      "id": "s2e48-0085"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Then let's test it out!",
+      "page": 12,
+      "id": "s2e48-0086"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ouch!",
+      "page": 12,
+      "id": "s2e48-0087"
+    },
+    {
+      "speaker": "JAPANESE WOMAN",
+      "en": "Chotto kiyo tsuketeyo!",
+      "page": 13,
+      "id": "s2e48-0088"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Where'd he go now?",
+      "page": 13,
+      "id": "s2e48-0089"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kremzeek! Kremzeek!",
+      "page": 13,
+      "id": "s2e48-0090"
+    },
+    {
+      "speaker": "BUSINESSMAN",
+      "en": "Aaiiiiieeee! Wokuman ga idaretazo!!",
+      "page": 13,
+      "id": "s2e48-0091"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "There!",
+      "page": 13,
+      "id": "s2e48-0092"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kremzeek!!",
+      "page": 13,
+      "id": "s2e48-0093"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Go!!",
+      "page": 13,
+      "id": "s2e48-0094"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Whoopie!! Kremzeek!! Pachinko! Kremzeek!!",
+      "page": 14,
+      "id": "s2e48-0095"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Oh, brother...!",
+      "page": 14,
+      "id": "s2e48-0096"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "After him!",
+      "page": 14,
+      "id": "s2e48-0097"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Come on outta there, you short circuit! Whuh-oh!",
+      "page": 14,
+      "id": "s2e48-0098"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "\"Shibuya Manufacturing Corporation\"!",
+      "page": 14,
+      "id": "s2e48-0099"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Talk about bul chi shop!",
+      "page": 15,
+      "id": "s2e48-0100"
+    },
+    {
+      "speaker": "YOSHIKAWA",
+      "en": "What's going on here?! So! The Autobots! I am Doctor Soji Yoshikawa, chief engineer. Very honored. You did this?",
+      "page": 16,
+      "id": "s2e48-0101"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "No, no, Doctor! There's a creature... made of pure energy... in there!",
+      "page": 16,
+      "id": "s2e48-0102"
+    },
+    {
+      "speaker": "YOSHIKAWA",
+      "en": "You crazy?!",
+      "page": 16,
+      "id": "s2e48-0103"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Look. It's real simple.",
+      "page": 16,
+      "id": "s2e48-0104"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We've got to stop it before it turns your wh ‘te factory into a junkyard!",
+      "page": 16,
+      "id": "s2e48-0105"
+    },
+    {
+      "speaker": "YOSHIKAWA",
+      "en": "Hmmm. Maybe radiowaves will affect him. But.",
+      "page": 16,
+      "id": "s2e48-0106"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Radiowaves're my department, Doc. Just tune me to the right frequency!",
+      "page": 17,
+      "id": "s2e48-0107"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kremzeek no-no!",
+      "page": 17,
+      "id": "s2e48-0108"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Hey! What's he doin'!",
+      "page": 17,
+      "id": "s2e48-0109"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Get... outta... there!!! Got you now...",
+      "page": 17,
+      "id": "s2e48-0110"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Blaster! What are you doing?!",
+      "page": 17,
+      "id": "s2e48-0111"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "I'm gonna fry the little creep with my own juice!",
+      "page": 18,
+      "id": "s2e48-0112"
+    },
+    {
+      "speaker": "YOSHIKAWA",
+      "en": "Good thinking! No! Bad thinking!! Stop!!",
+      "page": 18,
+      "id": "s2e48-0113"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Whadja do that for?!",
+      "page": 18,
+      "id": "s2e48-0114"
+    },
+    {
+      "speaker": "YOSHIKAWA",
+      "en": "Your power will only feed the creature! Make him stronger!",
+      "page": 18,
+      "id": "s2e48-0115"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Uh, oh... Kremzeek! Kremzeek! Kremzeek! Kremzeek!",
+      "page": 18,
+      "id": "s2e48-0116"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Oh, here comes that sinking feeling!",
+      "page": 19,
+      "id": "s2e48-0117"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Oh, man...",
+      "page": 19,
+      "id": "s2e48-0118"
+    },
+    {
+      "speaker": "KREMZEEKS",
+      "en": "Kremzeek!!!",
+      "page": 19,
+      "id": "s2e48-0119"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kremzeek! Kremzeek! Kremzeek! Kremzeek! Kremzeek! Kremzeek!",
+      "page": 19,
+      "id": "s2e48-0120"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "No way we're ever gonna stop all of them Kremzeeks!",
+      "page": 19,
+      "id": "s2e48-0121"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Yoshikawa-san... is there any way we could get them reunited?",
+      "page": 20,
+      "id": "s2e48-0122"
+    },
+    {
+      "speaker": "YOSHIKAWA",
+      "en": "Perhaps yes. But how to convince them to do it?",
+      "page": 20,
+      "id": "s2e48-0123"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Convince them... That's it! Yoshikawa-san... take us to the nearest power station!",
+      "page": 20,
+      "id": "s2e48-0124"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Ready to commence test!",
+      "page": 20,
+      "id": "s2e48-0125"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Activate the energy magnet!",
+      "page": 20,
+      "id": "s2e48-0126"
+    },
+    {
+      "speaker": "PILOT",
+      "en": "The engines're cutting out! We're just drifting!",
+      "page": 20,
+      "id": "s2e48-0127"
+    },
+    {
+      "speaker": "CAPTAIN",
+      "en": "What the devil...",
+      "page": 20,
+      "id": "s2e48-0128"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Sensors indicate all ships are now without power.",
+      "page": 21,
+      "id": "s2e48-0129"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "And that power is now stored in our undersea batteries. WE will drain this planet dry!",
+      "page": 21,
+      "id": "s2e48-0130"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Flip the switch! There! If that doesn't get their attention, nothing will!",
+      "page": 21,
+      "id": "s2e48-0131"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kremzeek! Kremzeek!",
+      "page": 21,
+      "id": "s2e48-0132"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Here they come! Oh no...",
+      "page": 21,
+      "id": "s2e48-0133"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Cut the power!",
+      "page": 22,
+      "id": "s2e48-0134"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Maybe this wasn't such a good idea...",
+      "page": 22,
+      "id": "s2e48-0135"
+    },
+    {
+      "speaker": "MALE MOVIE PATRON",
+      "en": "Konna baka mitai na eiga mitakoto naiyo!",
+      "page": 22,
+      "id": "s2e48-0136"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Maybe we can force him out of the city! Hit him with all you've got, Inferno!",
+      "page": 22,
+      "id": "s2e48-0137"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Well, that worked like a charm!",
+      "page": 22,
+      "id": "s2e48-0138"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Prepare for a longer-range test!",
+      "page": 23,
+      "id": "s2e48-0139"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Tests,| tests, tests! Let's light this candle!",
+      "page": 23,
+      "id": "s2e48-0140"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "After him...",
+      "page": 23,
+      "id": "s2e48-0141"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "‘Getting low... on power!",
+      "page": 23,
+      "id": "s2e48-0142"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "So's everything else!",
+      "page": 23,
+      "id": "s2e48-0143"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Suddenly this makes sense...! Megatron must have created that creature to keep us| busy.",
+      "page": 23,
+      "id": "s2e48-0144"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "While he built some kind of energy| magnet.",
+      "page": 23,
+      "id": "s2e48-0145"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Blaster... can you get a fix on it?",
+      "page": 23,
+      "id": "s2e48-0146"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "It's two hundred miles offshore",
+      "page": 24,
+      "id": "s2e48-0147"
+    },
+    {
+      "speaker": "YOSHIKAWA",
+      "en": "If we could get there in time",
+      "page": 24,
+      "id": "s2e48-0148"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We don't have any time!",
+      "page": 24,
+      "id": "s2e48-0149"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "We've been beatin’ pur brains out fighting that critter. Hey, why not let Megatron deal with him for a change?",
+      "page": 24,
+      "id": "s2e48-0150"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Yeah, but how?",
+      "page": 24,
+      "id": "s2e48-0151"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Over there! Let's zap him straight to the energy magnet w'*h th * *enna,",
+      "page": 24,
+      "id": "s2e48-0152"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Blaster... you finally came up with a plan!",
+      "page": 25,
+      "id": "s2e48-0153"
+    },
+    {
+      "speaker": "GIANT KREMZEEK",
+      "en": "Sleepy.",
+      "page": 25,
+      "id": "s2e48-0154"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Come on! Come on!",
+      "page": 25,
+      "id": "s2e48-0155"
+    },
+    {
+      "speaker": "GIANT KREMZEEK",
+      "en": "Kremzeek...",
+      "page": 25,
+      "id": "s2e48-0156"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "All tuned in, Prime!",
+      "page": 25,
+      "id": "s2e48-0157"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Here he comes! Hit it, Blaster!",
+      "page": 25,
+      "id": "s2e48-0158"
+    },
+    {
+      "speaker": "GIANT KREMZEEK",
+      "en": "Kremze-e-e~e-e-eeek!!",
+      "page": 25,
+      "id": "s2e48-0159"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Soon, all this wretched planet's power will be mine! And nothing can stop me!!",
+      "page": 25,
+      "id": "s2e48-0160"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Escape!!!",
+      "page": 26,
+      "id": "s2e48-0161"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I think it worked!",
+      "page": 26,
+      "id": "s2e48-0162"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "There it is! Looks like the Deceps have already split",
+      "page": 26,
+      "id": "s2e48-0163"
+    },
+    {
+      "speaker": "YOSHIKAWA",
+      "en": "Yes, it can be done|with this equipment,",
+      "page": 26,
+      "id": "s2e48-0164"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "What can be done?",
+      "page": 26,
+      "id": "s2e48-0165"
+    },
+    {
+      "speaker": "YOSHIKAWA",
+      "en": "That thing's made of energy. And although energy can{t be destroyed, it can be...ah...dispersed{",
+      "page": 26,
+      "id": "s2e48-0166"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "But he's kinda... |cute.",
+      "page": 27,
+      "id": "s2e48-0167"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Cute?!? Nuts! We'|ve got to get rid of him!",
+      "page": 27,
+      "id": "s2e48-0168"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Affirmative, he's too dangerous!",
+      "page": 27,
+      "id": "s2e48-0169"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "But...!",
+      "page": 27,
+      "id": "s2e48-0170"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "He doesn't belong in this world, Bumblebee. It has to be done. All right. Let's get this over with quickly.",
+      "page": 27,
+      "id": "s2e48-0171"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "I can't look! He's... he's gone, isn't he...?",
+      "page": 27,
+      "id": "s2e48-0172"
+    },
+    {
+      "speaker": "YOSHIKAWA",
+      "en": "I will help you reactivate your friend Omega Supreme.",
+      "page": 28,
+      "id": "s2e48-0173"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We're very grateful, Yoshikawa-san.",
+      "page": 28,
+      "id": "s2e48-0174"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Yeah... now that that little creep is out of our hair| Maybe we can start getting things back to normal!",
+      "page": 28,
+      "id": "s2e48-0175"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "He may have been a |little creep but, y'know what...? I can't help missing him somehow! What th....?!",
+      "page": 28,
+      "id": "s2e48-0176"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kremzeek!!",
+      "page": 28,
+      "id": "s2e48-0177"
+    },
+    {
+      "speaker": "ALL",
+      "en": "Oh, no!!!",
+      "page": 28,
+      "id": "s2e48-0178"
+    },
+    {
+      "speaker": "KREMZEEK",
+      "en": "Kremzeek! Kremzeek! Kremzeek!",
+      "page": 29,
+      "id": "s2e48-0179"
+    }
+  ]
+}

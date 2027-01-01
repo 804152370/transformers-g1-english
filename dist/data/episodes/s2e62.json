@@ -1,0 +1,908 @@
+{
+  "id": "s2e62",
+  "number": 62,
+  "season": 2,
+  "title": "Starscream's Brigade",
+  "lines": 147,
+  "pages": 22,
+  "file": "data/episodes/s2e62.json",
+  "source": "62 Starscream's Brigade - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "62 Starscream's Brigade - Dialogue script.pdf",
+      "bytes": 1183888,
+      "sha256": "73250ba86f163f29b3b2b761a20be72bae6139d02c65284dadf48679d9be9183",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "STARSCREAM",
+      "en": "Shockwave this! Shockwave that! All I ever hear about is how great Shockwave is!",
+      "page": 1,
+      "id": "s2e62-0001"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Shockwave is an ideal soldier. He's both humble and respectful",
+      "page": 1,
+      "id": "s2e62-0002"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Shockwave has much to be humble about. Who can respect a leader who cannot so much as defeat the Autobots.",
+      "page": 1,
+      "id": "s2e62-0003"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You'll never understand Starscream. You lack the ability to see your own faults.",
+      "page": 1,
+      "id": "s2e62-0004"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Nobody turns his back on me!",
+      "page": 1,
+      "id": "s2e62-0005"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Aaahhh!!",
+      "page": 1,
+      "id": "s2e62-0006"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Decepticons.... feast your eyes on your new leader! What?? What the...! Megatron! You're... you're dead! I terminated you!",
+      "page": 2,
+      "id": "s2e62-0007"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Fool! I cannot be terminated by a single blast from your puny weapon! I am sick of your endless quest for power... Especially at the cost of losing mine",
+      "page": 2,
+      "id": "s2e62-0008"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Don't just stand there! Do something! Your new leader orders you to slay Megatron!",
+      "page": 2,
+      "id": "s2e62-0009"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You're a fool if you think anyone will ever follow your orders!",
+      "page": 2,
+      "id": "s2e62-0010"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Just wait, Megatron! One of these days, I will have my revenge!",
+      "page": 2,
+      "id": "s2e62-0011"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You and what army?!",
+      "page": 2,
+      "id": "s2e62-0012"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Aaahhhh!",
+      "page": 2,
+      "id": "s2e62-0013"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Get him out of my sight!",
+      "page": 3,
+      "id": "s2e62-0014"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Laserbeak... eject!",
+      "page": 3,
+      "id": "s2e62-0015"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "What happened?! Yes, Megatron exiled me Me! Starscream! And he made a fool out of me in front of the other Decepticons! They'll never respect me as a leader now! What the... Hmmm...! A wing from an old fighter plane the flesh creatures used in their wars! There must be more of this stuff lying around here! This thing must be huge! Reminds me of that two-faced loud-mouth Blitzwing! Yeah! If Megatron can have his Blitzwing... so can I! “Me and what army?!\" I'll him what army! Out of the way, you microchip morons! I have urgent business on Cybertron!",
+      "page": 3,
+      "id": "s2e62-0016"
+    },
+    {
+      "speaker": "SKYWARP",
+      "en": "We're under strict orders are not to let anyone travel on the spacebridge without proper authorization!",
+      "page": 4,
+      "id": "s2e62-0017"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Here's my authorization!",
+      "page": 4,
+      "id": "s2e62-0018"
+    },
+    {
+      "speaker": "THUNDERCRACKER",
+      "en": "Proceed!",
+      "page": 4,
+      "id": "s2e62-0019"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Activate the space bridge... now! Aha! 217! I know you're in here somewhere! Gotcha! Combaticons... transform! Brawl.. Swindle... Blast Off... Vortex. and Onslaught!",
+      "page": 4,
+      "id": "s2e62-0020"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Who are you?... and what are we doing in these crude carcasses?",
+      "page": 4,
+      "id": "s2e62-0021"
+    },
+    {
+      "speaker": "BLAST OFF",
+      "en": "Yeah, I wouldn't want to be seen by anyone I know in this get-up!",
+      "page": 4,
+      "id": "s2e62-0022"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I am Starscream and I just freed your hides fromthe Decepticon Detention Center on Cybertron",
+      "page": 4,
+      "id": "s2e62-0023"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "In return I command you to assist me in dethroning Megatron!",
+      "page": 5,
+      "id": "s2e62-0024"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "What's to stop us from beating you into scrap iron instead?!",
+      "page": 5,
+      "id": "s2e62-0025"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "The fact I have not equipped you with energy absorbers! Without them, you cannot refuel! No energy, no life.",
+      "page": 5,
+      "id": "s2e62-0026"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "So, do we have a deal?",
+      "page": 5,
+      "id": "s2e62-0027"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Very well. We will obey you... for now!",
+      "page": 6,
+      "id": "s2e62-0028"
+    },
+    {
+      "speaker": "TV REPORTER",
+      "en": "Okay, let's make it a three-shot! You guys ready!",
+      "page": 6,
+      "id": "s2e62-0029"
+    },
+    {
+      "speaker": "TV REPORTER",
+      "en": "Hi! This is Marty Minkler reporting live! Today we are witnessing a historic occasion.",
+      "page": 6,
+      "id": "s2e62-0030"
+    },
+    {
+      "speaker": "TV REPORTER",
+      "en": "I have with me two members of the Autobot team: and Cliffjump...",
+      "page": 6,
+      "id": "s2e62-0031"
+    },
+    {
+      "speaker": "CLIFFJUMPER",
+      "en": "That's Cliffjumper!",
+      "page": 6,
+      "id": "s2e62-0032"
+    },
+    {
+      "speaker": "TV REPORTER",
+      "en": "Ah, yes... Cliffjumper. They have been invited here as guests of honor to officially cut the ribbon at this ceremony dedicating this magnificent statue of the leader of the Autobots, Optimus Prime What the...?!",
+      "page": 6,
+      "id": "s2e62-0033"
+    },
+    {
+      "speaker": "CLIFFJUMPER",
+      "en": "Are they Decepticons?!",
+      "page": 7,
+      "id": "s2e62-0034"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "They must be. Their leader's... Starscream!",
+      "page": 7,
+      "id": "s2e62-0035"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Combaticons... transform",
+      "page": 7,
+      "id": "s2e62-0036"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "Hey, Swindle! LIsten to this!",
+      "page": 7,
+      "id": "s2e62-0037"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "My sonic blaster blows ‘em away!",
+      "page": 7,
+      "id": "s2e62-0038"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "That's hip, Brawl... but check this out! Instant air conditioning!",
+      "page": 7,
+      "id": "s2e62-0039"
+    },
+    {
+      "speaker": "BLAST OFF",
+      "en": "Really! My ionic blaster is much more sophisticated any of your crude weapons!",
+      "page": 7,
+      "id": "s2e62-0040"
+    },
+    {
+      "speaker": "VORTEX",
+      "en": "Hang onto your hats! It's gonna get a little windy!",
+      "page": 7,
+      "id": "s2e62-0041"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Thanks, Vortex! I could use a little target practice!",
+      "page": 7,
+      "id": "s2e62-0042"
+    },
+    {
+      "speaker": "CLIFFJUMPER",
+      "en": "It doesn't look good, Jazz! Maybe you better radio Autobot Headquarters for help!",
+      "page": 8,
+      "id": "s2e62-0043"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Piece o' cake! We can take these...",
+      "page": 8,
+      "id": "s2e62-0044"
+    },
+    {
+      "speaker": "VORTEX",
+      "en": "Hey! Come on up for a spin!",
+      "page": 8,
+      "id": "s2e62-0045"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I won! [I won! The first battle goes to Starscream and his army of Combaticons! And Megatron is next!",
+      "page": 8,
+      "id": "s2e62-0046"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "It's great to return victorious! And any doubts I had about your abilities are a thing of the past!",
+      "page": 9,
+      "id": "s2e62-0047"
+    },
+    {
+      "speaker": "BLAST OFF",
+      "en": "Did you see me out there?! I was magnificent! You might even say stupendous!",
+      "page": 9,
+      "id": "s2e62-0048"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "Why you wimps! Not one of you has the muscle to stand up to those Autobots alone! If I hadn't been there, they'd be picking up your parts with an electro-magnet!",
+      "page": 9,
+      "id": "s2e62-0049"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Nonsense! It was my plan that caused the Autobots' downfall!",
+      "page": 9,
+      "id": "s2e62-0050"
+    },
+    {
+      "speaker": "VORTEX",
+      "en": "Your plan? It was my Vortex that em out of commission!",
+      "page": 9,
+      "id": "s2e62-0051"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Save your energy and your contempt for Megatron!",
+      "page": 10,
+      "id": "s2e62-0052"
+    },
+    {
+      "speaker": "VORTEX",
+      "en": "What about the Autobots' energy absorbers?!",
+      "page": 10,
+      "id": "s2e62-0053"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "What about them?",
+      "page": 10,
+      "id": "s2e62-0054"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "You promised them to us!",
+      "page": 10,
+      "id": "s2e62-0055"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Well, I can't play favorites now, can I? Nobody gets an energy absorber until we capture three more Transformers!",
+      "page": 10,
+      "id": "s2e62-0056"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Shockwave reporting to Megatron. Intruders have liberated personality components of renegade Decepticons!",
+      "page": 10,
+      "id": "s2e62-0057"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "The Autobots! Now they've really done it! They've gone too far this time! I shall crush them once and for all!",
+      "page": 10,
+      "id": "s2e62-0058"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Local. news stations report unidentified robots led by Decepticon STarscream, attacked unveiling ceremonies of Optimus",
+      "page": 10,
+      "id": "s2e62-0059"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Prime memorial. Eyewitnesses say that two Autobots; Jazz and Cliffjumper were abducted.",
+      "page": 11,
+      "id": "s2e62-0060"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Strange. Most of the Decepticon attacks are related to their insatiable need for energy!",
+      "page": 11,
+      "id": "s2e62-0061"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Maybe Starscream has finally gone off his nut and that...",
+      "page": 11,
+      "id": "s2e62-0062"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Man your battle stations!",
+      "page": 11,
+      "id": "s2e62-0063"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Everyone... roll out! Spread out and take cover!!",
+      "page": 11,
+      "id": "s2e62-0064"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Return to me what is mine and I will show you mercy",
+      "page": 11,
+      "id": "s2e62-0065"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "What are you talking about? Return what?!",
+      "page": 11,
+      "id": "s2e62-0066"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "This is your last chance, Optimus! want the personality components of those renegade Decepticons! And I want them now!",
+      "page": 11,
+      "id": "s2e62-0067"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I've got a demand of my own, Megatron! Release Jazz and Cliffjumper!",
+      "page": 12,
+      "id": "s2e62-0068"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Jazz? Cliffjumper? Are Prime's micro-chips messed up?! Wait... maybe it wasn't Prime after all. Maybe?",
+      "page": 12,
+      "id": "s2e62-0069"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Blast you, Optimus! Decepticons! Retreat!",
+      "page": 12,
+      "id": "s2e62-0070"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "What was that all about?",
+      "page": 12,
+      "id": "s2e62-0071"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I don't know, Bumblebee.",
+      "page": 12,
+      "id": "s2e62-0072"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "And what was all that talk about renegade Decepticons?",
+      "page": 12,
+      "id": "s2e62-0073"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I don't know the answer to that either but perhaps Teletraan I does!",
+      "page": 12,
+      "id": "s2e62-0074"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Teletraan I... we need know everything you have on the history of renegade Decepticons",
+      "page": 13,
+      "id": "s2e62-0075"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Renegade Decepticons are political prisoners detained on Cybertron! Under direct orders from Megatron, Shockwave had their personality components removed from their structures. The structures were subsequently destroyed. Until yesterday, the personality components were stored in the Decepticon Detention Center.",
+      "page": 13,
+      "id": "s2e62-0076"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Megatron thinks that we did it!",
+      "page": 13,
+      "id": "s2e62-0077"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "And Starscream must have stolen the components to create his own army",
+      "page": 13,
+      "id": "s2e62-0078"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "So, that's what this is all about! It's a power struggle between Megatron and Starscream Well, their little domestic squabble is none of our concern... but rescuing",
+      "page": 13,
+      "id": "s2e62-0079"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Jazz and Cliffjumper is! Autobots... transform!",
+      "page": 13,
+      "id": "s2e62-0080"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Where is that fool Starscream!",
+      "page": 14,
+      "id": "s2e62-0081"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Right here Megatron! Behind you! This is my army, Megatron... The Combaticons! And with their help this \"fool\" is taking his rightful place Decepticon hierarchy! As of right now!! And there is nothing you can do to stop me!",
+      "page": 14,
+      "id": "s2e62-0082"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Bye-bye, Megatron!",
+      "page": 14,
+      "id": "s2e62-0083"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Nooooo!!",
+      "page": 14,
+      "id": "s2e62-0084"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "So long Megatron. And don't think it hasn't been fun.",
+      "page": 15,
+      "id": "s2e62-0085"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I see incompetence breeds yet even more incompetence!",
+      "page": 15,
+      "id": "s2e62-0086"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "Pipe down, Starscream! We'll save your cowardly hide!",
+      "page": 15,
+      "id": "s2e62-0087"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Re-energization of troops in-complete. Must withdraw.",
+      "page": 15,
+      "id": "s2e62-0088"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Decepticons! Retreat!",
+      "page": 15,
+      "id": "s2e62-0089"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "They're getting away! You idiot! had him dead to rights before you fired!",
+      "page": 15,
+      "id": "s2e62-0090"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "You're the idiot, Starscream!",
+      "page": 16,
+      "id": "s2e62-0091"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Yeah! Soundwave was about to blow a hole in your chassis!",
+      "page": 16,
+      "id": "s2e62-0092"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "You're wearing us out! And ya still haven't given us any energy absorbers!",
+      "page": 16,
+      "id": "s2e62-0093"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Hey, fellows... back off!",
+      "page": 16,
+      "id": "s2e62-0094"
+    },
+    {
+      "speaker": "VORTEX",
+      "en": "Maybe you'd like to go for a whirl!",
+      "page": 16,
+      "id": "s2e62-0095"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Look! Two more Transformers to add to our collection! That brings our energy absorber count to four! Only one more to go... then you can all be recharged!",
+      "page": 16,
+      "id": "s2e62-0096"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Remember... I'm the only one who knows how to install them... and I will... as soon as we defeat Megatron!",
+      "page": 16,
+      "id": "s2e62-0097"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Powerglide, I want you to patrol the area for Starscream and his sidekicks.",
+      "page": 17,
+      "id": "s2e62-0098"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "No sooner said than done! And away we go!!!",
+      "page": 17,
+      "id": "s2e62-0099"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Starscream is a child! Even with an army of thousands... he couldn't lead them in a parade, Let alone against us!",
+      "page": 17,
+      "id": "s2e62-0100"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "We will exterminate him and those who follow him. Summon the other Decepticons. My power must not be usurped!",
+      "page": 17,
+      "id": "s2e62-0101"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Stunticons! Report at once! Megatron commands!",
+      "page": 17,
+      "id": "s2e62-0102"
+    },
+    {
+      "speaker": "DRAGSTRIP",
+      "en": "Tell Megatron to blow it out his exhaust! We're having a demolition derby.",
+      "page": 17,
+      "id": "s2e62-0103"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "This is more like it!",
+      "page": 18,
+      "id": "s2e62-0104"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "You said it! Nothing like getting juiced up on energy!",
+      "page": 18,
+      "id": "s2e62-0105"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "All right, let's go. Megatron will not wait long before he launches his assault on us.",
+      "page": 18,
+      "id": "s2e62-0106"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "It's too late! He's found us!",
+      "page": 18,
+      "id": "s2e62-0107"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Attack!! Starscream... surrender or be destroyed!",
+      "page": 18,
+      "id": "s2e62-0108"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Never, Megatron! [I've taken it this far, I won't stop now. You'll have to do better than that!",
+      "page": 18,
+      "id": "s2e62-0109"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Powerglide to Optimus Prime! Come in, Optimus!",
+      "page": 18,
+      "id": "s2e62-0110"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "This is Prime.",
+      "page": 18,
+      "id": "s2e62-0111"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Have found Starscream and the Combaticons engaged in a firefight with Megatron and the Decepticons",
+      "page": 18,
+      "id": "s2e62-0112"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "They're at the Amalgamated Water and Power plant on the north side.",
+      "page": 19,
+      "id": "s2e62-0113"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Continue monitoring their activities. The Autobots and I will join you momentarily!",
+      "page": 19,
+      "id": "s2e62-0114"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Roger and out!",
+      "page": 19,
+      "id": "s2e62-0115"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots, transform and roll out!",
+      "page": 19,
+      "id": "s2e62-0116"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Enough of thisl Constructicons... merge into... Devastator!",
+      "page": 19,
+      "id": "s2e62-0117"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Leave no trace of their insidious existence!",
+      "page": 19,
+      "id": "s2e62-0118"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I have prepared for this emergency Megatron! Combaticons... merge into Bruticus!",
+      "page": 19,
+      "id": "s2e62-0119"
+    },
+    {
+      "speaker": "BRUTICUS",
+      "en": "You make Bruticus angry! Bruticus devastate Devastator!",
+      "page": 19,
+      "id": "s2e62-0120"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Uh oh!",
+      "page": 19,
+      "id": "s2e62-0121"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Jazz and Cliffjumper appear to be safe! Grappee, Ratchet. Now go get Jazz and Cliffjumper.",
+      "page": 20,
+      "id": "s2e62-0122"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Nothing of you will be left but salvage, Starscream.",
+      "page": 20,
+      "id": "s2e62-0123"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Promises, promises!",
+      "page": 20,
+      "id": "s2e62-0124"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "It's no use! We must retreat!",
+      "page": 20,
+      "id": "s2e62-0125"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "So Megatron, will you kindly Tell the world who the new Decepticon leader is!",
+      "page": 20,
+      "id": "s2e62-0126"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Never!",
+      "page": 20,
+      "id": "s2e62-0127"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Bruticus!",
+      "page": 20,
+      "id": "s2e62-0128"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "No",
+      "page": 20,
+      "id": "s2e62-0129"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Now, Megatron... who is the new Decepticon leader!",
+      "page": 20,
+      "id": "s2e62-0130"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Enough! You are",
+      "page": 21,
+      "id": "s2e62-0131"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I can't hear you!",
+      "page": 21,
+      "id": "s2e62-0132"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You are!",
+      "page": 21,
+      "id": "s2e62-0133"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I am now the leader of all Decepticons!",
+      "page": 21,
+      "id": "s2e62-0134"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "Megatron's in trouble!",
+      "page": 21,
+      "id": "s2e62-0135"
+    },
+    {
+      "speaker": "DEAD END",
+      "en": "Who cares?",
+      "page": 21,
+      "id": "s2e62-0136"
+    },
+    {
+      "speaker": "WILDRIDER",
+      "en": "It looks like Starscream's defeated him.",
+      "page": 21,
+      "id": "s2e62-0137"
+    },
+    {
+      "speaker": "DEAD END",
+      "en": "So?",
+      "page": 21,
+      "id": "s2e62-0138"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "So you think Starscream's gonna stop here?",
+      "page": 21,
+      "id": "s2e62-0139"
+    },
+    {
+      "speaker": "DEAD END",
+      "en": "Good point. He never knows when to quit.",
+      "page": 21,
+      "id": "s2e62-0140"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "Stunticons unite to form a mega-soar!",
+      "page": 21,
+      "id": "s2e62-0141"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Bruticus?",
+      "page": 22,
+      "id": "s2e62-0142"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "No, Starscream, not Bruticus... It's Megatron.. your leader!",
+      "page": 22,
+      "id": "s2e62-0143"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Megatron, don't please!",
+      "page": 22,
+      "id": "s2e62-0144"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "This time it really is. Goodbye, Starscream..",
+      "page": 22,
+      "id": "s2e62-0145"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Astrotrain, Get him... and his giant ally... off this planet! They are banished from Earth. forever!",
+      "page": 22,
+      "id": "s2e62-0146"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "You'll regret you didn't destroy me, Megatron! I shall have my revenge!",
+      "page": 22,
+      "id": "s2e62-0147"
+    }
+  ]
+}

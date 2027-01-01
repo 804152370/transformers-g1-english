@@ -1,0 +1,1142 @@
+{
+  "id": "s2e61",
+  "number": 61,
+  "season": 2,
+  "title": "Cosmic Rust",
+  "lines": 186,
+  "pages": 29,
+  "file": "data/episodes/s2e61.json",
+  "source": "61 Cosmic Rust - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "61 Cosmic Rust - Dialogue script.pdf",
+      "bytes": 1409036,
+      "sha256": "3b0907b8adf990adc5c6c357df30864b69919d1c7de7df7156dab9252446cc5d",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "RUMBLE",
+      "en": "Astrotrain, look out for those asteroids!",
+      "page": 1,
+      "id": "s2e61-0001"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Quite pipsqueak, you're bothering me. Well, fry my heatshield.",
+      "page": 1,
+      "id": "s2e61-0002"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "I'll do more than that if you call me pipsqueak again.",
+      "page": 1,
+      "id": "s2e61-0003"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Get aload of that, pipsqueak. The Autobots' symbol",
+      "page": 1,
+      "id": "s2e61-0004"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "In this part of the galaxy!",
+      "page": 1,
+      "id": "s2e61-0005"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Our sensors show no sign of life.",
+      "page": 1,
+      "id": "s2e61-0006"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Exercise caution. They may be deceiving our sensors!",
+      "page": 1,
+      "id": "s2e61-0007"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "It sure looks like a ghost planet",
+      "page": 2,
+      "id": "s2e61-0008"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Too bad... I was looking forward to blasting a few Autobots!",
+      "page": 2,
+      "id": "s2e61-0009"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "It's not like the Autobots to leave a whole city to decay.",
+      "page": 2,
+      "id": "s2e61-0010"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "What could have happened?",
+      "page": 2,
+      "id": "s2e61-0011"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "I suspect the answer lies ahead...",
+      "page": 2,
+      "id": "s2e61-0012"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "It's covered with inscriptions. Too bad none of us reads ancient Autobot...",
+      "page": 2,
+      "id": "s2e61-0013"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Speak for yourself, illiterate clod! It says the Thirteenth Legion of Autobots arrivedshere the first millenium after the creation of the Autobot Matrix.",
+      "page": 2,
+      "id": "s2e61-0014"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Which would make it about five hundred thousand years before we for earth.",
+      "page": 2,
+      "id": "s2e61-0015"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Starscream Keep your grubby fingers off! It could be a booby trap!",
+      "page": 3,
+      "id": "s2e61-0016"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "What trap! This is a prehistoric communication device you uneducated dolt.",
+      "page": 3,
+      "id": "s2e61-0017"
+    },
+    {
+      "speaker": "ANCIENT AUTOBOT",
+      "en": "If Cybertron be your home, Far away, never roam! Hear my message, Listen and fear! Danger comes, The end is near! Just like us, You soon will rust! All shall be turned to dust!",
+      "page": 3,
+      "id": "s2e61-0018"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Sounds like a c-c-curse!",
+      "page": 3,
+      "id": "s2e61-0019"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "HE's right. The omens are ill.",
+      "page": 3,
+      "id": "s2e61-0020"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Quiet you superstitious fools. It's an obvious trick designed to scare us off.",
+      "page": 3,
+      "id": "s2e61-0021"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Megatron's right. Where there's a curse on the door; there's treasure on the other side.",
+      "page": 4,
+      "id": "s2e61-0022"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Stand back... it may be rigged!",
+      "page": 4,
+      "id": "s2e61-0023"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "How cute! A Lightning Bug!",
+      "page": 4,
+      "id": "s2e61-0024"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "If that's a Lightning Bug, I'd sure hate to meet up with a Dragonfly.",
+      "page": 4,
+      "id": "s2e61-0025"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Let's see if we can make it operate.",
+      "page": 4,
+      "id": "s2e61-0026"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "I'll help you.",
+      "page": 4,
+      "id": "s2e61-0027"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Stand aside, weaklings! There! Oh!",
+      "page": 4,
+      "id": "s2e61-0028"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Vaporized!",
+      "page": 4,
+      "id": "s2e61-0029"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "The sure don't make lightning bugs the way they used to.",
+      "page": 4,
+      "id": "s2e61-0030"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "No. How Ironic. The Autobots will be destroyed with a weapon they created.",
+      "page": 4,
+      "id": "s2e61-0031"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Sure glad we're out of there. That place was giving me the surges.",
+      "page": 5,
+      "id": "s2e61-0032"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Faster, Astrotrain we've got an asteroid on our tail!",
+      "page": 5,
+      "id": "s2e61-0033"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "No problem! I'll shake him off!",
+      "page": 5,
+      "id": "s2e61-0034"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Let's give it a little blast of lightning.",
+      "page": 5,
+      "id": "s2e61-0035"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Owww! I'm hit!! Damage extreme. but holding course!",
+      "page": 5,
+      "id": "s2e61-0036"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I'm hit, too! To Earth, Astrotrain! Activate reverse thrusters, Astrotrain! Hurry!",
+      "page": 5,
+      "id": "s2e61-0037"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "They're... They're... damaged...",
+      "page": 5,
+      "id": "s2e61-0038"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Astrotrain will be laid up for weeks until replacements parts are manufactured!",
+      "page": 5,
+      "id": "s2e61-0039"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Forget Astrotrain, it is me who Must be attended to.",
+      "page": 6,
+      "id": "s2e61-0040"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "That's a nasty tear in your shoulder, Megatron!",
+      "page": 6,
+      "id": "s2e61-0041"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "_ Brilliant observation, Starscream... now get that asteroid chunk out of me!",
+      "page": 6,
+      "id": "s2e61-0042"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Unfortunately, the operation is successful.",
+      "page": 6,
+      "id": "s2e61-0043"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Your humor escapes me. is this on my chest hull?",
+      "page": 6,
+      "id": "s2e61-0044"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "It looks like some sort of rust!",
+      "page": 6,
+      "id": "s2e61-0045"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "That is ridiculous, we are rust proof!!!",
+      "page": 6,
+      "id": "s2e61-0046"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Perhaps you were made of shoddy materials, Megatron.",
+      "page": 6,
+      "id": "s2e61-0047"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "That's absurd, you fool!",
+      "page": 6,
+      "id": "s2e61-0048"
+    },
+    {
+      "speaker": "AWARD PRESENTOR",
+      "en": "Usually our science achievement award hoes to a human being. But this year we're honoring Preceptor, the inventor of Corrostop.",
+      "page": 7,
+      "id": "s2e61-0049"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Thank you very much. This is an honor and a privilige,",
+      "page": 7,
+      "id": "s2e61-0050"
+    },
+    {
+      "speaker": "AWARD PRESENTOR",
+      "en": "Is it true that the Autobots plan to coat all the Earth's great monuments with Corrostop?",
+      "page": 7,
+      "id": "s2e61-0051"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "We'd like to eventually. It will help preserve them forever. As you know, corrostop resists rust corrosion and it's stronger than any known metal. Unfortunately, at this time, we only have enough Corrostop to coat one monument, the Statue of Liberty. It's alloyed from a very rare element. So, of course, we wouldn't want the formula to be discovered by...the Decepticons!",
+      "page": 7,
+      "id": "s2e61-0052"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I've just checked with the repair bay. You replacement part will be ready as soon as they get around to it",
+      "page": 8,
+      "id": "s2e61-0053"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Replacing my chest won't be enough, nor will your minimal knowledge. I need an expert. Order the Stunticons to seize Perceptor and bring him to me.",
+      "page": 8,
+      "id": "s2e61-0054"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "You would allow an Autobot in Decepticon Headquarters?!",
+      "page": 8,
+      "id": "s2e61-0055"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Do as I say!",
+      "page": 8,
+      "id": "s2e61-0056"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "Yahoo! C'mon, Aerialbots...we're gonna spray ol' lady Liberty!",
+      "page": 8,
+      "id": "s2e61-0057"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "That non-functioning robot?",
+      "page": 8,
+      "id": "s2e61-0058"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "She's no robot... she's a hollow statue the Earth humans constructed,",
+      "page": 8,
+      "id": "s2e61-0059"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "Why would they do a think like that? Strange creatures.",
+      "page": 9,
+      "id": "s2e61-0060"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "‘Scuse me, Ma'am!",
+      "page": 9,
+      "id": "s2e61-0061"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Corrostop will keep the Statue of Liberty safe from acid rain,—or anything else that's harmful",
+      "page": 9,
+      "id": "s2e61-0062"
+    },
+    {
+      "speaker": "LADY TV REPORTER",
+      "en": "How did you ever come up with the formula, Perceptor?",
+      "page": 9,
+      "id": "s2e61-0063"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "I must apologize, but I am unable to reveal anything about the compound.",
+      "page": 9,
+      "id": "s2e61-0064"
+    },
+    {
+      "speaker": "DRAG STRIP",
+      "en": "Hey, fellows... catch this wild action!",
+      "page": 9,
+      "id": "s2e61-0065"
+    },
+    {
+      "speaker": "TV REPORTER",
+      "en": "Aahhhhhh!",
+      "page": 9,
+      "id": "s2e61-0066"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Hey, what do you think you're. A Stunticon!",
+      "page": 9,
+      "id": "s2e61-0067"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "You've got it! And here's greetings from Megatron!",
+      "page": 9,
+      "id": "s2e61-0068"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "I'm trapped!",
+      "page": 10,
+      "id": "s2e61-0069"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "You can say that again!",
+      "page": 10,
+      "id": "s2e61-0070"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Help!!! Optimus!",
+      "page": 10,
+      "id": "s2e61-0071"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Well, Ironhide. The job's almost finished",
+      "page": 10,
+      "id": "s2e61-0072"
+    },
+    {
+      "speaker": "TV REPORTER",
+      "en": "Optimus Prime! Hurry! Perceptor's been captured!",
+      "page": 10,
+      "id": "s2e61-0073"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Aerialbots! Perceptor's gone! Transform and find him!",
+      "page": 10,
+      "id": "s2e61-0074"
+    },
+    {
+      "speaker": "DEAD END",
+      "en": "You've got an appointment with Megatron!",
+      "page": 10,
+      "id": "s2e61-0075"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "There's Blitzwing!",
+      "page": 10,
+      "id": "s2e61-0076"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "And I'll bet my tail fin he's got Perceptor! Follow ‘im!",
+      "page": 10,
+      "id": "s2e61-0077"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Great Cybertron! He's flying right into the city!!",
+      "page": 10,
+      "id": "s2e61-0078"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "I never thought I'd say this, but... You guys stay on his tail while I fly above... It's much too low for me!",
+      "page": 11,
+      "id": "s2e61-0079"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "Look out! He's zeroed in on us! We're finished!",
+      "page": 11,
+      "id": "s2e61-0080"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "Lucky that guy can't aim straight.",
+      "page": 12,
+      "id": "s2e61-0081"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Scream to your doom, Aerialbots.",
+      "page": 12,
+      "id": "s2e61-0082"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "Stay on his tail, Skydive! He's Perceptor!!! Whoa!!",
+      "page": 12,
+      "id": "s2e61-0083"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "I don't know why those Autobots complain about city traffic! This is nothing... Well, nothing I can't handle!",
+      "page": 12,
+      "id": "s2e61-0084"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "Watch where you're going, Slingshot, or else... Uh, oh... Whew! That could've been my last maneuver!!",
+      "page": 12,
+      "id": "s2e61-0085"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "Hurry! He's getting away!",
+      "page": 13,
+      "id": "s2e61-0086"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "I thought you guys'd never make it outta there! Blitzwing's far ahead...",
+      "page": 13,
+      "id": "s2e61-0087"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Then let's fly!",
+      "page": 13,
+      "id": "s2e61-0088"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Come in, Megatron! I have Perceptor, but the Aerialbots are following me. Ready air defenses! They're on my tail!",
+      "page": 13,
+      "id": "s2e61-0089"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Duck!!",
+      "page": 13,
+      "id": "s2e61-0090"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Come a little closer, Aerial moths, and get your wings singed!",
+      "page": 13,
+      "id": "s2e61-0091"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Be careful, they've got a new weapon,",
+      "page": 13,
+      "id": "s2e61-0092"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "I've heard that before, let's nail em.",
+      "page": 13,
+      "id": "s2e61-0093"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "Get back! I'll take over now!",
+      "page": 13,
+      "id": "s2e61-0094"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "It's some weird kind of heat ray! And it works! Notify Prime!",
+      "page": 14,
+      "id": "s2e61-0095"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Welcome, Perceptor",
+      "page": 14,
+      "id": "s2e61-0096"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Please dispense with the formalities. You are my mortal enemy, and...",
+      "page": 14,
+      "id": "s2e61-0097"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You have a unique opportunity, Perceptor to gain peace in return for a favor.",
+      "page": 14,
+      "id": "s2e61-0098"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "What sort of favor?",
+      "page": 14,
+      "id": "s2e61-0099"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Solve this little problem of mine!",
+      "page": 14,
+      "id": "s2e61-0100"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "If you're serious about peace, Megatron, then begin by surrendering your new weapon..",
+      "page": 14,
+      "id": "s2e61-0101"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "If you cure me, the weapons is yours! Otherwise. We will be forced to do something desperate... and irrational. Look at it this way Perceptor, if you do what I ask, I might be trustworthy... If you don't I will definitely be vindictive.",
+      "page": 14,
+      "id": "s2e61-0102"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Very well. Hmm... You've been infected by a metallic Plague, Megatron!",
+      "page": 15,
+      "id": "s2e61-0103"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Impossible! Only organic forms of life can be infected by disease!",
+      "page": 15,
+      "id": "s2e61-0104"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "This is a metallic infection... legend has it, it wiped out entire races of robots, like the Black Plague did to humans. It's Cosmic Rust! This is what caused the problem The asteroid that hit you is covered with Cosmic Rust germs!",
+      "page": 16,
+      "id": "s2e61-0105"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Cosmic Rust germs?",
+      "page": 16,
+      "id": "s2e61-0106"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Yes... and the germs have been feeding off an alien energy source.. sense energy here.",
+      "page": 16,
+      "id": "s2e61-0107"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "From my Heat Ray?",
+      "page": 16,
+      "id": "s2e61-0108"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Yes... it's making the disease spread faster We should destroy it now, before I try to cure you!",
+      "page": 16,
+      "id": "s2e61-0109"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "That is not our agreement! Cure me, cure me now! Now look what you've done!",
+      "page": 16,
+      "id": "s2e61-0110"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Well, perhaps a few drops of this will help.",
+      "page": 17,
+      "id": "s2e61-0111"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "What is that?",
+      "page": 17,
+      "id": "s2e61-0112"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "I call it Corrostop. It is amazingly effective!",
+      "page": 17,
+      "id": "s2e61-0113"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Give me that! Decepticons... We are about to be cured!",
+      "page": 17,
+      "id": "s2e61-0114"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Blaster... I have something terrible to report. There is no more Ingredient X. Anywhere.",
+      "page": 17,
+      "id": "s2e61-0115"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Man, oh man. Prime's gonna have the blues when he hears this news. There's nowhere to shop for more Corrostop.",
+      "page": 17,
+      "id": "s2e61-0116"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "We pursued Blitzwing to Decepticon Headquarters...",
+      "page": 17,
+      "id": "s2e61-0117"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "Yeah, and got blasted by this incredible Heat Ray",
+      "page": 18,
+      "id": "s2e61-0118"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "My tail got sizzled!",
+      "page": 18,
+      "id": "s2e61-0119"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "Not to mention my wing. I need some spare parts... right now!",
+      "page": 18,
+      "id": "s2e61-0120"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ah, no Ingrediant X, and Perceptor's gone. This is grim news indeed.",
+      "page": 18,
+      "id": "s2e61-0121"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Greetings, Optimus Prime. I come to you with a gesture of good will!",
+      "page": 18,
+      "id": "s2e61-0122"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Good will, MEgatron? I find that hard to believe.",
+      "page": 18,
+      "id": "s2e61-0123"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Then hear this... I'm releasing Perceptor!",
+      "page": 18,
+      "id": "s2e61-0124"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Where? And when?",
+      "page": 18,
+      "id": "s2e61-0125"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "In Fox Creek Canyon... just three miles from your headquarters",
+      "page": 18,
+      "id": "s2e61-0126"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "When, Megatron?",
+      "page": 18,
+      "id": "s2e61-0127"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "He's there now. But pick him up before noon,",
+      "page": 18,
+      "id": "s2e61-0128"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "What happens at noon?",
+      "page": 19,
+      "id": "s2e61-0129"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "At noon, the sun's rays will focus through his lenses... = and ignite the fuse of the bomb at —--~ ~~\" the base of his microscope!",
+      "page": 19,
+      "id": "s2e61-0130"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots, I'm sure you're all aware that we're heading into a trap. We must go or lose PErceptor forever, Megatron will have us on his terms and on his turf. Fight 7 well, and whatever comes of this, your bravery today will be remembered forever. Autobots, transform and roll out!",
+      "page": 19,
+      "id": "s2e61-0131"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "No sign of Megatron. Autobots, stay back!",
+      "page": 19,
+      "id": "s2e61-0132"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Optimus... you'll be infected with Cosmic Rust...",
+      "page": 19,
+      "id": "s2e61-0133"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "But if I don't save you, that bomb will blow you to bits!",
+      "page": 20,
+      "id": "s2e61-0134"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "No, Optimus... Move back... save yourself!",
+      "page": 21,
+      "id": "s2e61-0135"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Be quiet... and that's an order!",
+      "page": 21,
+      "id": "s2e61-0136"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "But... But...",
+      "page": 21,
+      "id": "s2e61-0137"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I said, that's an order!",
+      "page": 21,
+      "id": "s2e61-0138"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "You've got to leave me here Optimus. If I go back to Headquarters, I could infect everybody!",
+      "page": 21,
+      "id": "s2e61-0139"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We're not leaving you anywhere, Perceptor, You're coming with us right now!",
+      "page": 21,
+      "id": "s2e61-0140"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "This rust is caused by germs that devour Cybertron alloys.",
+      "page": 21,
+      "id": "s2e61-0141"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "But where do the rust germs come from?",
+      "page": 21,
+      "id": "s2e61-0142"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Maybe Teletraan 1 can tell us!",
+      "page": 21,
+      "id": "s2e61-0143"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Checking files The germs originated on a planet called Antilla At the dawn of time, there was a thriving civilization of Autobots on Antilla... then dreaded asteroids began falling from the sky to spread Cosmic Rust. No cure was ever found The 13th Legion, the Lost Legion, was decimated by that malevolent scourge.",
+      "page": 22,
+      "id": "s2e61-0144"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Now, the plague has spread to the Earth.",
+      "page": 22,
+      "id": "s2e61-0145"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Can't we do anything to protect ourselves?",
+      "page": 22,
+      "id": "s2e61-0146"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Corrostop is the only known antidote,",
+      "page": 22,
+      "id": "s2e61-0147"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "But we can't make any more... we're out of the secret catalyst!",
+      "page": 22,
+      "id": "s2e61-0148"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Wait, I have an idea! We could try the \"matter duplicator\"",
+      "page": 23,
+      "id": "s2e61-0149"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "The \"matter duplicator\" But it doesn't work... it never worked Hmm... That's strange. Teletraan-I must be having some internal prob... My hands! Cosmic Rust!",
+      "page": 23,
+      "id": "s2e61-0150"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I... I had no choice... I had to rescue Perceptor! Ratchet! Blaster!",
+      "page": 23,
+      "id": "s2e61-0151"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Oh, no! What's goin' on here, man? I'm too young a dude to die!",
+      "page": 23,
+      "id": "s2e61-0152"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Hey! It's suddenly gettin’ hot in here!",
+      "page": 23,
+      "id": "s2e61-0153"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Why not use it at full power and melt Autobot Headquarters to the ground?!",
+      "page": 23,
+      "id": "s2e61-0154"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I don't want to meet them, Rumble. want to let them suffer. slowly Soon they'll all be nothing but rusted scraps!",
+      "page": 24,
+      "id": "s2e61-0155"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "He must be using that ray to spread the germs!",
+      "page": 24,
+      "id": "s2e61-0156"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Then there is no time to lose... Come, Wheeljack... We have work to do!",
+      "page": 24,
+      "id": "s2e61-0157"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "That should do it! Another hour or so, and there'll be nothing left of Prime and the Autobots!",
+      "page": 24,
+      "id": "s2e61-0158"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Tremendous!",
+      "page": 24,
+      "id": "s2e61-0159"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "It works!!",
+      "page": 24,
+      "id": "s2e61-0160"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Well, Soundwave... Has Laserbeak returned with the visuals?",
+      "page": 24,
+      "id": "s2e61-0161"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Affirmative!",
+      "page": 24,
+      "id": "s2e61-0162"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "How terrible!",
+      "page": 25,
+      "id": "s2e61-0163"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Somebody gotta get us back to Cybertron! Prime! never thought the end would come like this.",
+      "page": 25,
+      "id": "s2e61-0164"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Too bad you used all the Corrostop on the humans' statue... and gave the rest to me! Well, rust in peace, Prime!",
+      "page": 26,
+      "id": "s2e61-0165"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "We did it! We're going to be saved",
+      "page": 26,
+      "id": "s2e61-0166"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "What?!",
+      "page": 26,
+      "id": "s2e61-0167"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "We finally got the \"matter duplicator\" working. All we have to do is scrape some Corrostop from the Statue of Liberty... And then we'll mass produce it.",
+      "page": 26,
+      "id": "s2e61-0168"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "He's right! With the \"matter duplicator,\" we won't need the missing ingredient!",
+      "page": 26,
+      "id": "s2e61-0169"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "We must hurry!!",
+      "page": 26,
+      "id": "s2e61-0170"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "What is our destination?",
+      "page": 26,
+      "id": "s2e61-0171"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "The Statue of Liberty, of course! Pity it won't be there by the time the Autobots arrive! Stunticons... transform and merge into Menasor!! Now the lightning bug! You shall have the honor of firing the heat ray!",
+      "page": 26,
+      "id": "s2e61-0172"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Drop it, Menasor!!",
+      "page": 27,
+      "id": "s2e61-0173"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Prime!! Show yourself!",
+      "page": 27,
+      "id": "s2e61-0174"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Retreat now, Megatron!",
+      "page": 27,
+      "id": "s2e61-0175"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "And who will make me, Prime?",
+      "page": 27,
+      "id": "s2e61-0176"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You have no power left, Prime! The Cosmic Rust has infiltrated your logic circuits!",
+      "page": 27,
+      "id": "s2e61-0177"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Maybe so, but I'll bet it hasn't affected my aim!",
+      "page": 28,
+      "id": "s2e61-0178"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Very well, Prime... Have it your way. Menasor Turn on the heat!!",
+      "page": 28,
+      "id": "s2e61-0179"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "Attack!!",
+      "page": 28,
+      "id": "s2e61-0180"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Okay, Aerialbots! Transform into... Superion!!",
+      "page": 28,
+      "id": "s2e61-0181"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "My Heat Ray!! Decepticons! Abandon positions and fly out!",
+      "page": 28,
+      "id": "s2e61-0182"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I think we've seen the last of Cosmic Rust...",
+      "page": 28,
+      "id": "s2e61-0183"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Yeah, and we saved the lady at the same time.",
+      "page": 28,
+      "id": "s2e61-0184"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Lady!",
+      "page": 28,
+      "id": "s2e61-0185"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "That one",
+      "page": 28,
+      "id": "s2e61-0186"
+    }
+  ]
+}

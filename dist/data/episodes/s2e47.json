@@ -1,0 +1,956 @@
+{
+  "id": "s2e47",
+  "number": 47,
+  "season": 2,
+  "title": "The Gambler",
+  "lines": 155,
+  "pages": 28,
+  "file": "data/episodes/s2e47.json",
+  "source": "47 The Gambler - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "47 The Gambler - Dialogue script.pdf",
+      "bytes": 1288354,
+      "sha256": "1c1114a11be4022f75d9e04b003bcd9a1993149abec3f608aa20a7d5fb971950",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Well, that's odd We've totally our mobile drive.",
+      "page": 1,
+      "id": "s2e47-0001"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Way to go, Mr. Wizard! I thought you said you could keep this toy rocket running!",
+      "page": 1,
+      "id": "s2e47-0002"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Well, I - uh, that is, I..",
+      "page": 1,
+      "id": "s2e47-0003"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "A scientific laboratory! A little antiquated, perhaps, but fascinating, nonetheless!",
+      "page": 1,
+      "id": "s2e47-0004"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Welcome, fellow space travellers! am Bosch, the captain of this freighter.",
+      "page": 1,
+      "id": "s2e47-0005"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Release us immediately",
+      "page": 1,
+      "id": "s2e47-0006"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Sorry -- no dice! I apologize for the melodramatics, but drastic times dictate drastic measures!",
+      "page": 1,
+      "id": "s2e47-0007"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Your weapons are deactivated... Your inherent powers are nullified... and your free will is suspended! Ta-da! Instant slaves! Curse this antiquated conglomeration of junk! I used my last bit of energon to operate these chambers!",
+      "page": 2,
+      "id": "s2e47-0008"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Well, I still... Ah!!",
+      "page": 2,
+      "id": "s2e47-0009"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Tch-tch! Violence is unnecessary. The paralyzing effect will wear off shortly.",
+      "page": 2,
+      "id": "s2e47-0010"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "What do you intend to do with us?!",
+      "page": 2,
+      "id": "s2e47-0011"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Why, sell you, of course! How else will I get the energon I need to power this ship? Not to mention these chambers which remove and restore the free will of your companions! I can't even beat my own machine anymore... and I had it fixed so I could cheat!",
+      "page": 2,
+      "id": "s2e47-0012"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "I'll show you how it's done!",
+      "page": 3,
+      "id": "s2e47-0013"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Very well, Autobot. But if you lose, you lose your very existence!",
+      "page": 3,
+      "id": "s2e47-0014"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "I love a good sport!",
+      "page": 3,
+      "id": "s2e47-0015"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Incredible! You're a gambling whiz!!",
+      "page": 3,
+      "id": "s2e47-0016"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "It's all in the wrist...",
+      "page": 3,
+      "id": "s2e47-0017"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "If we could only get to Monacus --We could win stacks of energon chips!",
+      "page": 3,
+      "id": "s2e47-0018"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Monacus?! What's that?",
+      "page": 3,
+      "id": "s2e47-0019"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Just the biggest gambling asteroid in the galaxy! With your talents, I could clean up!",
+      "page": 3,
+      "id": "s2e47-0020"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "We could clean up,",
+      "page": 4,
+      "id": "s2e47-0021"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Yes, yes...! And we could use your robot friends as collateral to get some Energon chips to gamble with and win enough energon to fuel my freighter!",
+      "page": 4,
+      "id": "s2e47-0022"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "And return my friends to normal!",
+      "page": 4,
+      "id": "s2e47-0023"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Agreed. Yes, you need my help... and, it seems, I need yours, I'll restore them to their normal heights... Later! Hold onto your lucky charm... Destination... Monacus! Just wait 'til you see all the action here, Autobot! Hurry we've got a ways to walk..",
+      "page": 4,
+      "id": "s2e47-0024"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "The name's Smokescreen -- and I never walk when I can drive!",
+      "page": 5,
+      "id": "s2e47-0025"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Head for the bright lights at the end of the tarmac...",
+      "page": 5,
+      "id": "s2e47-0026"
+    },
+    {
+      "speaker": "LOCAL MERCHANT",
+      "en": "No way, Bosch! I got robots up to my eyeballs this week!",
+      "page": 5,
+      "id": "s2e47-0027"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "But... but...",
+      "page": 5,
+      "id": "s2e47-0028"
+    },
+    {
+      "speaker": "LOCAL MERCHANT",
+      "en": "Go see Asimov over in the Tet Quadrant. Well, that only leaves Lord Gyconi. Let's go... partner!",
+      "page": 5,
+      "id": "s2e47-0029"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Where do we find this Lord Gyconi?",
+      "page": 5,
+      "id": "s2e47-0030"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Sheol. It's small colony on the dark side of Monacus... where the low-life is low! Lord Gyconi is our last chance, and he won't be very generous! This is it... Lord Gyconi's Pit of Destruction,",
+      "page": 5,
+      "id": "s2e47-0031"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Okay, Bosch -- Let's get this over with! The sooner we get the energon chips, the sooner we can leave!",
+      "page": 6,
+      "id": "s2e47-0032"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "What are those creatures?!",
+      "page": 6,
+      "id": "s2e47-0033"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "They're called \"Animaliens.\" Anyone dumb enough to pay ten energon chips and stay in the pit with them for sixty seconds wins.",
+      "page": 6,
+      "id": "s2e47-0034"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Wins what?",
+      "page": 6,
+      "id": "s2e47-0035"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "His life -- and one hundred energon chips Few have walked away with either",
+      "page": 6,
+      "id": "s2e47-0036"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "What did he say?",
+      "page": 7,
+      "id": "s2e47-0037"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "He's demanding five energon chips admission for each of us. We're here to see Lord Gyconi with some official business!",
+      "page": 7,
+      "id": "s2e47-0038"
+    },
+    {
+      "speaker": "LORD GYCONI",
+      "en": "And what do you offer as collateral, Bosch?",
+      "page": 7,
+      "id": "s2e47-0039"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "We offer four magnificent Autobots, Lord Gyconi!",
+      "page": 7,
+      "id": "s2e47-0040"
+    },
+    {
+      "speaker": "LORD GYCONI",
+      "en": "Well, well, well! Four Autobots you say?! My, my! I'll give you fifty energon chips... at five hundred per cent interest!",
+      "page": 7,
+      "id": "s2e47-0041"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Never... too steep!",
+      "page": 8,
+      "id": "s2e47-0042"
+    },
+    {
+      "speaker": "LORD GYCONI",
+      "en": "That's my best offer! Take it or leave it!",
+      "page": 8,
+      "id": "s2e47-0043"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "We'll take it!",
+      "page": 8,
+      "id": "s2e47-0044"
+    },
+    {
+      "speaker": "LORD GYCONI",
+      "en": "Fine! By the way, that's payable within the hour!",
+      "page": 8,
+      "id": "s2e47-0045"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "An hour?!",
+      "page": 8,
+      "id": "s2e47-0046"
+    },
+    {
+      "speaker": "LORD GYCONI",
+      "en": "One minute longer, and the Autobots belong to me!",
+      "page": 8,
+      "id": "s2e47-0047"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Why, you...you!",
+      "page": 8,
+      "id": "s2e47-0048"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "There's not much time!",
+      "page": 8,
+      "id": "s2e47-0049"
+    },
+    {
+      "speaker": "LORD GYCONI",
+      "en": "Prepare the Autobots for the fights tonight.",
+      "page": 8,
+      "id": "s2e47-0050"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Smokescreen, that's enough! We have more energon chips than we'll ever need! Let's go! We're running out of time!",
+      "page": 9,
+      "id": "s2e47-0051"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Hey, trust me! We're doing great! Thanks to my \"special connection!\"",
+      "page": 9,
+      "id": "s2e47-0052"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Smokescreen, what are you doing?!",
+      "page": 9,
+      "id": "s2e47-0053"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "I'm betting it all.",
+      "page": 9,
+      "id": "s2e47-0054"
+    },
+    {
+      "speaker": "GYCONI",
+      "en": "Sorry boys! Too bad things didn't work out for you. The Autobots are mine now. Here, take these with my compliments... two free passes for tonight's show!",
+      "page": 10,
+      "id": "s2e47-0055"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "The Animaiiens versus... the Autobots!? You can't turn those mutants loose on the Autobots! My friends will be torn apart!",
+      "page": 10,
+      "id": "s2e47-0056"
+    },
+    {
+      "speaker": "GYCONI",
+      "en": "If they're lucky! You knew the score, Bosch! Now get out of here!",
+      "page": 10,
+      "id": "s2e47-0057"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Why you sorry excuse for...",
+      "page": 10,
+      "id": "s2e47-0058"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Don't think you've seen the last of me, Gyconi!",
+      "page": 11,
+      "id": "s2e47-0059"
+    },
+    {
+      "speaker": "GYCONI",
+      "en": "Follow them, Slizardo. I want to know what they're up to.",
+      "page": 11,
+      "id": "s2e47-0060"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Couldn't you have landed a little closer to town, Astrotrain?!",
+      "page": 11,
+      "id": "s2e47-0061"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "We're lucky we made it this far I burned every ounce of fuel just to get here! Hurry back with the energon!",
+      "page": 11,
+      "id": "s2e47-0062"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "Cool your jets, Astrotrain. We'll be back soon.",
+      "page": 11,
+      "id": "s2e47-0063"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "It's always the same thing! I fly them to points unknown, exhaust all my fuel, and they get to have all the fun!",
+      "page": 11,
+      "id": "s2e47-0064"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Ramjet... I have the creepy feeling we're being monitored!",
+      "page": 12,
+      "id": "s2e47-0065"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "Stop it, Dirge! There's nothing here but sand, and more sand,",
+      "page": 12,
+      "id": "s2e47-0066"
+    },
+    {
+      "speaker": "DEVCON",
+      "en": "Starlog twenty-six: Have followed the Decepticons to Monacus. Will continue surveillance and monitor all activities.",
+      "page": 12,
+      "id": "s2e47-0067"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "If only I had stopped before that last bet!",
+      "page": 12,
+      "id": "s2e47-0068"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "I know! If only I had an energon chip for every time I've said that...",
+      "page": 12,
+      "id": "s2e47-0069"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "We've got to figure a way to get the Autobots back before it's too late!",
+      "page": 13,
+      "id": "s2e47-0070"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "We should probably check out the action at Gyconi's tonight",
+      "page": 13,
+      "id": "s2e47-0071"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "He wears the symbol of the Autobots! Perhaps he can help us! Hey! Autobot!!",
+      "page": 13,
+      "id": "s2e47-0072"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "I, Smokescreen... an Autobot myself!",
+      "page": 13,
+      "id": "s2e47-0073"
+    },
+    {
+      "speaker": "DEVCON",
+      "en": "Great Cybertron! An Autobot!",
+      "page": 13,
+      "id": "s2e47-0074"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Please join us!",
+      "page": 13,
+      "id": "s2e47-0075"
+    },
+    {
+      "speaker": "DEVCON",
+      "en": "Thank you!",
+      "page": 14,
+      "id": "s2e47-0076"
+    },
+    {
+      "speaker": "DEVCON",
+      "en": "My name is Devcon. I left my home planet of Cybertron millions of years ago during the Great War, when.",
+      "page": 14,
+      "id": "s2e47-0077"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Hey! You're the little runt with the laser pistol that works for Lord Gyconi!",
+      "page": 14,
+      "id": "s2e47-0078"
+    },
+    {
+      "speaker": "DEVCON",
+      "en": "What is this creature m mumbling about?!",
+      "page": 14,
+      "id": "s2e47-0079"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "He's pledging his eternal gratitude and loyalty... for saving his life!",
+      "page": 14,
+      "id": "s2e47-0080"
+    },
+    {
+      "speaker": "DEVCON",
+      "en": "Fine... but forget it. Go on... forget iti",
+      "page": 14,
+      "id": "s2e47-0081"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "So what are you doing here, Devcon?",
+      "page": 15,
+      "id": "s2e47-0082"
+    },
+    {
+      "speaker": "DEVCON",
+      "en": "I am a bounty hunter, searching for Decepticons who must be brought to justice. have followed three of them here to Sheol ~- Astrotrain, Dirge and Ramjet. Have you seen them?",
+      "page": 15,
+      "id": "s2e47-0083"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "No. But if they're anywhere on this crust of a planet, I'll bet I know where!",
+      "page": 15,
+      "id": "s2e47-0084"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "We've been hearing stories about you, Lord Gyconi Stories that make Megatron very unhappy!",
+      "page": 15,
+      "id": "s2e47-0085"
+    },
+    {
+      "speaker": "GYCONI",
+      "en": "Stories?! What kind of stories?!",
+      "page": 15,
+      "id": "s2e47-0086"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "That you've been skimming energon off the top",
+      "page": 16,
+      "id": "s2e47-0087"
+    },
+    {
+      "speaker": "GYCONI",
+      "en": "Lies!",
+      "page": 16,
+      "id": "s2e47-0088"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "Good, because if Megatron thought you were cheating him, you could be in big trouble!",
+      "page": 16,
+      "id": "s2e47-0089"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Hey, what's this? Autobots? Here in Sheol!?",
+      "page": 16,
+      "id": "s2e47-0090"
+    },
+    {
+      "speaker": "GYCONI",
+      "en": "Why yes, but why didn't I tell you? They're fighting my Animaliens, tonight!",
+      "page": 16,
+      "id": "s2e47-0091"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "Let me see that! Hmmmm! Very good, Gyconi! Very good! think we'll stick around for awhile... This is one show we can't miss!",
+      "page": 17,
+      "id": "s2e47-0092"
+    },
+    {
+      "speaker": "GYCONI",
+      "en": "This unstable energon ought to do the trick. It will enable them to fight fiercely... for a few minutes... but its effects will wear off quickly... thus ensuring their loss in the fights.. and thousands of energon chips for me! It's showtime!",
+      "page": 17,
+      "id": "s2e47-0093"
+    },
+    {
+      "speaker": "GYCONI",
+      "en": "Ladies and Gentlemen! Tonight, for the first time anywhere in the galaxies. you will witness the pugilistic spectacle of the millenium the Animaliens versus the Autobots!!! I, Lord Gyconi, will cover any bets on the Autobots I say they won't last longer than two minutes! Any takers?! No!? Then let the games begin!",
+      "page": 17,
+      "id": "s2e47-0094"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Come on, Optimus! Do it again!",
+      "page": 18,
+      "id": "s2e47-0095"
+    },
+    {
+      "speaker": "VOICES",
+      "en": "I'll take the Autobot! /He looks strong!/Here's my bet!/Mine, too! /",
+      "page": 18,
+      "id": "s2e47-0096"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "I'm gonna stop this right...",
+      "page": 19,
+      "id": "s2e47-0097"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Sit down. If you interfere now, the crowd will tear us to pieces!",
+      "page": 19,
+      "id": "s2e47-0098"
+    },
+    {
+      "speaker": "GYCONI",
+      "en": "The next round will feature \"tag teams\"",
+      "page": 19,
+      "id": "s2e47-0099"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Yeah, well, I have a suprise for them. C'mon.",
+      "page": 19,
+      "id": "s2e47-0100"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Whew! I'm glad we're outside! I thought you were gonna do something crazy!",
+      "page": 19,
+      "id": "s2e47-0101"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "I am -- watch! This is one event Gyconi didn't have scheduled!",
+      "page": 19,
+      "id": "s2e47-0102"
+    },
+    {
+      "speaker": "VOICES",
+      "en": "I can't breathe! / I can't see!/What's going on!?",
+      "page": 20,
+      "id": "s2e47-0103"
+    },
+    {
+      "speaker": "GYCONI",
+      "en": "Keep calm! It'll clear up! The matches will continue!",
+      "page": 20,
+      "id": "s2e47-0104"
+    },
+    {
+      "speaker": "VOICES",
+      "en": "The bet's off -- I'm leaving!/Gimme back my chips!/",
+      "page": 20,
+      "id": "s2e47-0105"
+    },
+    {
+      "speaker": "GYCONI",
+      "en": "Who could have done this to me!?",
+      "page": 20,
+      "id": "s2e47-0106"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "It must have been the Autobot, Smokescreen!",
+      "page": 20,
+      "id": "s2e47-0107"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "We should've kept our sensors on him!",
+      "page": 20,
+      "id": "s2e47-0108"
+    },
+    {
+      "speaker": "GYCONI",
+      "en": "Well, don't just stand there... Get him!! Incompetents!",
+      "page": 20,
+      "id": "s2e47-0109"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Slow down, Smokescreen! We got away, didn't we?",
+      "page": 21,
+      "id": "s2e47-0110"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Maybe then maybe not! Decepticons!!",
+      "page": 22,
+      "id": "s2e47-0111"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "That way!!",
+      "page": 22,
+      "id": "s2e47-0112"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Thanks, Bosch! I think we've lost em for...",
+      "page": 22,
+      "id": "s2e47-0113"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "Nice work, Dirge! Now let's finish them together",
+      "page": 22,
+      "id": "s2e47-0114"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Ramjet! We're hit!",
+      "page": 23,
+      "id": "s2e47-0115"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "Transform! Who was that guy?",
+      "page": 23,
+      "id": "s2e47-0116"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Devcon, the bounty hunter... Let's get out of here before he comes back to finish us off",
+      "page": 23,
+      "id": "s2e47-0117"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Devcon!! What were those things?!",
+      "page": 23,
+      "id": "s2e47-0118"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Decepticons! They are enemies of the Autobots!",
+      "page": 23,
+      "id": "s2e47-0119"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "They shouldn't be allowed to run loose like that!",
+      "page": 23,
+      "id": "s2e47-0120"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "That was quite an impressive display of firepower back there! We could use somebody like you back on Earth.",
+      "page": 23,
+      "id": "s2e47-0121"
+    },
+    {
+      "speaker": "DEVCON",
+      "en": "I must leave the protection of RFarth to you and your comrades. But I can help you rescue your friends here.",
+      "page": 24,
+      "id": "s2e47-0122"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Be careful! They may be waiting for us.",
+      "page": 24,
+      "id": "s2e47-0123"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "I wouldn't have it any other way!",
+      "page": 24,
+      "id": "s2e47-0124"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "What's he babbling about?!",
+      "page": 24,
+      "id": "s2e47-0125"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "He says the Decepticons and Lord Gyconi are leaving Sheol with the Autobots!",
+      "page": 24,
+      "id": "s2e47-0126"
+    },
+    {
+      "speaker": "DEVCON",
+      "en": "Where are they now?!",
+      "page": 24,
+      "id": "s2e47-0127"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "At the tarmac--and someone called Astrotrain is parked there,",
+      "page": 24,
+      "id": "s2e47-0128"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Astrotrain!?",
+      "page": 25,
+      "id": "s2e47-0129"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "So that's what took you guys so long Autobots!",
+      "page": 25,
+      "id": "s2e47-0130"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "And we didn't have to lift a digit to get ‘em! Some gambler called Bosch lost them to Lord Gyconi--and we're the winners!",
+      "page": 25,
+      "id": "s2e47-0131"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Great! I can use some of this energon for fuel!",
+      "page": 25,
+      "id": "s2e47-0132"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Give us the Autobots, Ramjet!",
+      "page": 25,
+      "id": "s2e47-0133"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "How about some laser beams instead? Gyconi Take the Autobots in the shuttle!",
+      "page": 25,
+      "id": "s2e47-0134"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "They're going into the ship!",
+      "page": 25,
+      "id": "s2e47-0135"
+    },
+    {
+      "speaker": "LORD GYCONI",
+      "en": "You robots have caused me more trouble than you're worth! I hope Megatron turns you into slag!",
+      "page": 25,
+      "id": "s2e47-0136"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "You knew the score, Gyconi!",
+      "page": 26,
+      "id": "s2e47-0137"
+    },
+    {
+      "speaker": "LORD GYCONI",
+      "en": "Slizardo! What are you doing?! you work for me remember? I order you to take his gun away! Do you hear me, Slizardo! Slizardo!!",
+      "page": 26,
+      "id": "s2e47-0138"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "He's through taking orders from you!",
+      "page": 26,
+      "id": "s2e47-0139"
+    },
+    {
+      "speaker": "LORD GYCONI",
+      "en": "Astrotrain! Help me!",
+      "page": 26,
+      "id": "s2e47-0140"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Re-energizing, and...and. Now, prepare to meet my friend... Mr. Ionic Displacer!",
+      "page": 26,
+      "id": "s2e47-0141"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Cover me!",
+      "page": 26,
+      "id": "s2e47-0142"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Hey! What...?!!",
+      "page": 26,
+      "id": "s2e47-0143"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Get in! We're moving out!lé@",
+      "page": 26,
+      "id": "s2e47-0144"
+    },
+    {
+      "speaker": "DEVCON",
+      "en": "I can't let them escape. The Decepticons must be stopped at all costs! Slizardo, I invite you to join me...as my partner!",
+      "page": 27,
+      "id": "s2e47-0145"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "So? What are you waiting for?",
+      "page": 27,
+      "id": "s2e47-0146"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "But I don't remember any animaliens', Smokescreen! don't remember anything!",
+      "page": 27,
+      "id": "s2e47-0147"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "The last thing I remember, is that guy was frying us!",
+      "page": 27,
+      "id": "s2e47-0148"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "A lot's happened to you, but believe me, Bosch is our friend, -and he's agreed to take us back to Earth!",
+      "page": 27,
+      "id": "s2e47-0149"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "So I have! But we used almost all the energon chips here to restore the ship and your friends. And, seeing how Casino Row is right over there...",
+      "page": 28,
+      "id": "s2e47-0150"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Hey, what do you say to a little 'R&R' guys?!",
+      "page": 28,
+      "id": "s2e47-0151"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Why not?! Autobots...transform!! es",
+      "page": 28,
+      "id": "s2e47-0152"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "Let's go...",
+      "page": 28,
+      "id": "s2e47-0153"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "-partner!",
+      "page": 28,
+      "id": "s2e47-0154"
+    },
+    {
+      "speaker": "BOSCH",
+      "en": "But this time, leave the gambling to me!",
+      "page": 28,
+      "id": "s2e47-0155"
+    }
+  ]
+}

@@ -1,0 +1,1166 @@
+{
+  "id": "s2e43",
+  "number": 43,
+  "season": 2,
+  "title": "Make Tracks",
+  "lines": 190,
+  "pages": 28,
+  "file": "data/episodes/s2e43.json",
+  "source": "43 Make Tracks - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "43 Make Tracks - Dialogue script.pdf",
+      "bytes": 1286297,
+      "sha256": "f465b42f05a73bf5b61171a8ec7c5ba7716fa3c73a9d2e795c4e9d1d1f0d69d7",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "PUNK 1",
+      "en": "Yo, man... check it out!",
+      "page": 1,
+      "id": "s2e43-0001"
+    },
+    {
+      "speaker": "PUNK 2",
+      "en": "Those wheels are rude!",
+      "page": 1,
+      "id": "s2e43-0002"
+    },
+    {
+      "speaker": "PUNK 1",
+      "en": "Just what we been lookin' for",
+      "page": 1,
+      "id": "s2e43-0003"
+    },
+    {
+      "speaker": "PUNK 2",
+      "en": "Pop the lock! Funky.",
+      "page": 1,
+      "id": "s2e43-0004"
+    },
+    {
+      "speaker": "PUNK 1",
+      "en": "Hey, crank it up and we'll shake this town down.",
+      "page": 1,
+      "id": "s2e43-0005"
+    },
+    {
+      "speaker": "PUNK 2",
+      "en": "Hey, look what I found, A funky boom box!",
+      "page": 1,
+      "id": "s2e43-0006"
+    },
+    {
+      "speaker": "PUNK 1",
+      "en": "We bagged a beaut', Winston. Make with the long green!",
+      "page": 1,
+      "id": "s2e43-0007"
+    },
+    {
+      "speaker": "WINSTON",
+      "en": "I can't count with all that noise! Six-hundred, seven, eight... There! That's all you get.",
+      "page": 1,
+      "id": "s2e43-0008"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "All right -- freeze!",
+      "page": 2,
+      "id": "s2e43-0009"
+    },
+    {
+      "speaker": "PUNK 2",
+      "en": "Yow! Let's get outta here! Get ‘em, Blaster!",
+      "page": 2,
+      "id": "s2e43-0010"
+    },
+    {
+      "speaker": "PUNK 1",
+      "en": "Let me outta here! Help!",
+      "page": 2,
+      "id": "s2e43-0011"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "You punks are sunk and that's no bunk",
+      "page": 2,
+      "id": "s2e43-0012"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Throw down that gun and surrender!",
+      "page": 2,
+      "id": "s2e43-0013"
+    },
+    {
+      "speaker": "DETECTIVE",
+      "en": "Thanks to you, our Crime Buster Program is a smashing success!",
+      "page": 2,
+      "id": "s2e43-0014"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Let's get back to Sparkplug's garage,",
+      "page": 2,
+      "id": "s2e43-0015"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "Welcome back, guys.",
+      "page": 2,
+      "id": "s2e43-0016"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Any news from Teletraan 1?",
+      "page": 2,
+      "id": "s2e43-0017"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "Not a word. The Decepticons must be layin' low.",
+      "page": 2,
+      "id": "s2e43-0018"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "I find this city exhilarating, Prime! We can remain here forever as far as I'm concerned! Pardon the cliche, but I love New York!",
+      "page": 3,
+      "id": "s2e43-0019"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Tracks certainly seems to enjoy investigative work, mmm, Huffer?",
+      "page": 3,
+      "id": "s2e43-0020"
+    },
+    {
+      "speaker": "HUFFER",
+      "en": "Yeah, he'd rather hang out with humans than us, any day...",
+      "page": 3,
+      "id": "s2e43-0021"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "For obvious reasons... at least humans aren't stick in the mud spinning their treads all day long!",
+      "page": 3,
+      "id": "s2e43-0022"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Powerglide! Cosmos! Patrol the skies for any sign of the Decepticons. Seaspray, check out the rivers,",
+      "page": 3,
+      "id": "s2e43-0023"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Will do, Prime.",
+      "page": 3,
+      "id": "s2e43-0024"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Tracks, where are you going?",
+      "page": 3,
+      "id": "s2e43-0025"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Out for some invigorating city air. It's too stuffy in here for me!",
+      "page": 3,
+      "id": "s2e43-0026"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Well don't be gone too long.",
+      "page": 4,
+      "id": "s2e43-0027"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Ah, that's more like it!",
+      "page": 4,
+      "id": "s2e43-0028"
+    },
+    {
+      "speaker": "THIEF",
+      "en": "All right.... hold it!",
+      "page": 4,
+      "id": "s2e43-0029"
+    },
+    {
+      "speaker": "BUDDY",
+      "en": "The Geddis Brothers'll pay primo for baby!",
+      "page": 4,
+      "id": "s2e43-0030"
+    },
+    {
+      "speaker": "THIEF",
+      "en": "Outta the car! Now!",
+      "page": 4,
+      "id": "s2e43-0031"
+    },
+    {
+      "speaker": "BUDDY",
+      "en": "Larry... there's nobody drivin' that car...",
+      "page": 4,
+      "id": "s2e43-0032"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Ouch...! My hood! My beautiful hood! Ugggghhh! Hmmmm. Can't transform. It's a mess, but it's a sportscar! Well, nobody seems to want so that makes you mine! We gonna fix you up good!",
+      "page": 4,
+      "id": "s2e43-0033"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "This is a most disturbing development.",
+      "page": 5,
+      "id": "s2e43-0034"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Thanks, guys. Let's see... Two new tires.. Carb's probably shot. Front end needs tweaking. And I can hammer that hood into shape, no sweat!",
+      "page": 5,
+      "id": "s2e43-0035"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "I don't know who used to own you... but you're mine now",
+      "page": 5,
+      "id": "s2e43-0036"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Nobody owned me. I'm mine.",
+      "page": 6,
+      "id": "s2e43-0037"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Yiiiiiits!",
+      "page": 6,
+      "id": "s2e43-0038"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Cat got your tongue? C'mon, chum, wake up!",
+      "page": 6,
+      "id": "s2e43-0039"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Oh, man..",
+      "page": 6,
+      "id": "s2e43-0040"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Look, I've been shot at, smashed up, and stolen three times tonight and I'm in a most foul humor, So if you would be so kind, please repair me.",
+      "page": 6,
+      "id": "s2e43-0041"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "That car -- talks!",
+      "page": 6,
+      "id": "s2e43-0042"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "You've got a mind like a steel trap.",
+      "page": 6,
+      "id": "s2e43-0043"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "I'll fix you up, all right... -.-but then I'm selling you to the Geddis Brothers. I promised them a car by midnight and they'll pay through the nose for you!",
+      "page": 6,
+      "id": "s2e43-0044"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "You're not serious...",
+      "page": 6,
+      "id": "s2e43-0045"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Eh, you don't make promises to the Geddises you can't keep! Anyway, I need the bread more than need a set of wheels.",
+      "page": 7,
+      "id": "s2e43-0046"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "More than you need a friend?",
+      "page": 7,
+      "id": "s2e43-0047"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "First time in my life I try to steal a car, and I get one with a big mouth!",
+      "page": 7,
+      "id": "s2e43-0048"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Where did you procure auto parts at this time of night?",
+      "page": 7,
+      "id": "s2e43-0049"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "You wanna get fixed up or you wanna ask dumb questions? I’could always go off and do a coupla burners instead of working on you!",
+      "page": 7,
+      "id": "s2e43-0050"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Graffiti?",
+      "page": 7,
+      "id": "s2e43-0051"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Hey, I'm not in the mood to be lectured by a car, okay? What the heck is all this stuff, man?",
+      "page": 8,
+      "id": "s2e43-0052"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Get me fixed up and I'll show you. You haven't seen the half of me!",
+      "page": 8,
+      "id": "s2e43-0053"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "No! Don't! That wire's part of my primary electrical",
+      "page": 8,
+      "id": "s2e43-0054"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Car...? Car, speak to me! What'd I do...? It must be this wire...",
+      "page": 8,
+      "id": "s2e43-0055"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Whew! That's better! Thank you!",
+      "page": 8,
+      "id": "s2e43-0056"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "How come you shut down when I cut that wire, man?",
+      "page": 8,
+      "id": "s2e43-0057"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "That's the main cable to my computer. Without it, I'm just an ordinary car!",
+      "page": 8,
+      "id": "s2e43-0058"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Well, let's get you workin' again.",
+      "page": 9,
+      "id": "s2e43-0059"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Ohh...I wish the humans would learn to keep their rivers clean!! Uh-oh, looks like more dumping again. Well...excuuuuse me! Nothing here to report, Prime. Just supervising a little clean-up operation!",
+      "page": 9,
+      "id": "s2e43-0060"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Powerglide, report in. Have you turned up anything?",
+      "page": 9,
+      "id": "s2e43-0061"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Negative, Prime. It's as quiet as New York ever gets on a Friday night!",
+      "page": 9,
+      "id": "s2e43-0062"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Well, report the moment you spot anything that even looks like a Decepticon.. Or Tracks. I'm getting worried about him!",
+      "page": 9,
+      "id": "s2e43-0063"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "No sign of Decepticon activity here, Prime. Just a little fenderbender on the West Side.",
+      "page": 9,
+      "id": "s2e43-0064"
+    },
+    {
+      "speaker": "HUFFER",
+      "en": "Just our luck. It'll take hours before we get out of here.",
+      "page": 10,
+      "id": "s2e43-0065"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Pour some coolant in it, Huffer. I'll take care of this mess.",
+      "page": 10,
+      "id": "s2e43-0066"
+    },
+    {
+      "speaker": "HUFFER",
+      "en": "Heh. Gonna take more than one tow truck to clear up this intersection!",
+      "page": 10,
+      "id": "s2e43-0067"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Okay, Mister Four-Wheel Drive. This won't hurt a bit.",
+      "page": 10,
+      "id": "s2e43-0068"
+    },
+    {
+      "speaker": "HUFFER",
+      "en": "If only we all had wings like Tracks. I bet he wouldn't get into a jam like this!",
+      "page": 10,
+      "id": "s2e43-0069"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "There you go, man. All better!",
+      "page": 10,
+      "id": "s2e43-0070"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "And now I suppose you're going to turn me over to those car thieves.",
+      "page": 10,
+      "id": "s2e43-0071"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "I dunno, man. I mean, you're a pretty cool guy -- for a car!",
+      "page": 10,
+      "id": "s2e43-0072"
+    },
+    {
+      "speaker": "MAN'S VOICE",
+      "en": "Hey, kid! You there?",
+      "page": 10,
+      "id": "s2e43-0073"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Uh-oh. who's there?",
+      "page": 10,
+      "id": "s2e43-0074"
+    },
+    {
+      "speaker": "PHIL",
+      "en": "You promised us a car by midnight!",
+      "page": 11,
+      "id": "s2e43-0075"
+    },
+    {
+      "speaker": "JIM",
+      "en": "It is now one minute after midnight!",
+      "page": 11,
+      "id": "s2e43-0076"
+    },
+    {
+      "speaker": "PHIL",
+      "en": "You're late!",
+      "page": 11,
+      "id": "s2e43-0077"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "I -- I --!!",
+      "page": 11,
+      "id": "s2e43-0078"
+    },
+    {
+      "speaker": "PHIL",
+      "en": "You're gonna learn what happens to bad little boys who break their promises...",
+      "page": 11,
+      "id": "s2e43-0079"
+    },
+    {
+      "speaker": "JIM",
+      "en": "We're gonna go for a little ride to the river, kid.",
+      "page": 12,
+      "id": "s2e43-0080"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Uh-hand him. I said, put him down!",
+      "page": 12,
+      "id": "s2e43-0081"
+    },
+    {
+      "speaker": "JIM",
+      "en": "I thought dose robots were on our side!",
+      "page": 12,
+      "id": "s2e43-0082"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Stand back! Get in!",
+      "page": 12,
+      "id": "s2e43-0083"
+    },
+    {
+      "speaker": "JIM",
+      "en": "They're gaining on us!",
+      "page": 12,
+      "id": "s2e43-0084"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Lost ‘em",
+      "page": 12,
+      "id": "s2e43-0085"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Hardly...",
+      "page": 12,
+      "id": "s2e43-0086"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "You're...you're flying!",
+      "page": 12,
+      "id": "s2e43-0087"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "By way, of introduction, my name's Tracks, What's yours?",
+      "page": 12,
+      "id": "s2e43-0088"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Raoul.",
+      "page": 13,
+      "id": "s2e43-0089"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Well, Raoul... hand onto your bobby socks!",
+      "page": 13,
+      "id": "s2e43-0090"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "There they go!",
+      "page": 13,
+      "id": "s2e43-0091"
+    },
+    {
+      "speaker": "JIM",
+      "en": "To the warehouse!",
+      "page": 13,
+      "id": "s2e43-0092"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "This time we really have lost them!",
+      "page": 13,
+      "id": "s2e43-0093"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Well, there's no point in hanging' around here, So, we lost 'em. I don't see why you're so mad about it.",
+      "page": 13,
+      "id": "s2e43-0094"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Because those crooks thought I was one of the Decepticons. Therefore, assume they're dealing with the Decepticons for some reason,",
+      "page": 13,
+      "id": "s2e43-0095"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "The Geddis Brothers are trying to corner the hot-car business.",
+      "page": 13,
+      "id": "s2e43-0096"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "But why would the Decepticons want stolen cars?",
+      "page": 14,
+      "id": "s2e43-0097"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Hey, man, You're a car. You tell me,",
+      "page": 14,
+      "id": "s2e43-0098"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "That's it! Raoul, do you know where the Geddises house their stolen cars?",
+      "page": 14,
+      "id": "s2e43-0099"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Sure.",
+      "page": 14,
+      "id": "s2e43-0100"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Then take me there! Time to go undercover «..-aS a stolen car!",
+      "page": 14,
+      "id": "s2e43-0101"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Where does that bridge lead?",
+      "page": 14,
+      "id": "s2e43-0102"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Across the Hudson, to Jersey.",
+      "page": 14,
+      "id": "s2e43-0103"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "That's the last of them. Let's follow!",
+      "page": 14,
+      "id": "s2e43-0104"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Powerglide to Optimus Prime! I've spotted Starscream!",
+      "page": 15,
+      "id": "s2e43-0105"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Good work! Find out what he's up to! I'll contact Cosmos and have him join you.",
+      "page": 15,
+      "id": "s2e43-0106"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Roger, wilco, and -= out!",
+      "page": 15,
+      "id": "s2e43-0107"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Attention, Soundwave. Uh-oh.",
+      "page": 15,
+      "id": "s2e43-0108"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "How do you do, Starscream. Not very well I hope... Don't let him get away",
+      "page": 15,
+      "id": "s2e43-0109"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "There he goes!",
+      "page": 15,
+      "id": "s2e43-0110"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "He must be hiding somewhere... Look out!",
+      "page": 15,
+      "id": "s2e43-0111"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Not so fast! First floor, movie theatres, shoe stores and fast food restaurants!",
+      "page": 15,
+      "id": "s2e43-0112"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "I wish the directory could show us where to find Starscream!",
+      "page": 16,
+      "id": "s2e43-0113"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Up there!",
+      "page": 16,
+      "id": "s2e43-0114"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Now where's he gotten to?",
+      "page": 16,
+      "id": "s2e43-0115"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "So long, sucker!",
+      "page": 16,
+      "id": "s2e43-0116"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "And you say Starscream flew away in a southwesterly direction?",
+      "page": 16,
+      "id": "s2e43-0117"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hmmm. He might have been heading for New Jersey -~ and the Pine Barrens.",
+      "page": 16,
+      "id": "s2e43-0118"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "The Pine Barrens? What's there?",
+      "page": 16,
+      "id": "s2e43-0119"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "That is what we're going to find out, Powerglide. Autobots!",
+      "page": 16,
+      "id": "s2e43-0120"
+    },
+    {
+      "speaker": "JIM",
+      "en": "That bus'1ll take you back to the city, men. You'll be paid when we get back.",
+      "page": 16,
+      "id": "s2e43-0121"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "What the devil is this place...?",
+      "page": 16,
+      "id": "s2e43-0122"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "That sure is a weird-lookin' building...",
+      "page": 17,
+      "id": "s2e43-0123"
+    },
+    {
+      "speaker": "JIM",
+      "en": "That's the last of 'em. Five hundred altogether. As promised, Megatron,",
+      "page": 17,
+      "id": "s2e43-0124"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You have done well",
+      "page": 17,
+      "id": "s2e43-0125"
+    },
+    {
+      "speaker": "JIM",
+      "en": "Now, where's our million bucks?",
+      "page": 17,
+      "id": "s2e43-0126"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Right here!",
+      "page": 17,
+      "id": "s2e43-0127"
+    },
+    {
+      "speaker": "JIM",
+      "en": "Why, you dirty double-crossin' rat!",
+      "page": 17,
+      "id": "s2e43-0128"
+    },
+    {
+      "speaker": "HOOK",
+      "en": "We are ready to reconvert this final batch of vehicles, Megatron.",
+      "page": 17,
+      "id": "s2e43-0129"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Then what are you waiting for.",
+      "page": 17,
+      "id": "s2e43-0130"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Tracks to Prime! Come in! Come in! Drat. My radio must've been damaged in that crash.",
+      "page": 17,
+      "id": "s2e43-0131"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "What're they doing with those cars?",
+      "page": 17,
+      "id": "s2e43-0132"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "That's just what I intend to find out! don't Like the looks of this I have no desire to be carved up into Auto-sushi!",
+      "page": 18,
+      "id": "s2e43-0133"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Uh-oh-h-h-h-h-h, nnnot agaaaiiinnn!",
+      "page": 18,
+      "id": "s2e43-0134"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Tracks! Tracks, get outta there, man!",
+      "page": 18,
+      "id": "s2e43-0135"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Tracks, get outta there! What's wrong with you... Oh, no. Hey, man! What're you doing with my car?",
+      "page": 19,
+      "id": "s2e43-0136"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "What do you mean -- your car?",
+      "page": 19,
+      "id": "s2e43-0137"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "This car's mine, man! And if you're tryin' to rip it up for spare parts, I got a nasty surprise for you!",
+      "page": 19,
+      "id": "s2e43-0138"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Explain yourself!",
+      "page": 19,
+      "id": "s2e43-0139"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "I got an anti-stripping device on this baby -- called a bomb!",
+      "page": 19,
+      "id": "s2e43-0140"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Disconnect that bomb and maybe I'll let you live!",
+      "page": 19,
+      "id": "s2e43-0141"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Right on. Fair enough",
+      "page": 20,
+      "id": "s2e43-0142"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Stop the conveyor! Tracks! Get us outta here, man!",
+      "page": 20,
+      "id": "s2e43-0143"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "It is painfully apparent we are badly outnumbered!",
+      "page": 20,
+      "id": "s2e43-0144"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Let's split!",
+      "page": 20,
+      "id": "s2e43-0145"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "After them!",
+      "page": 20,
+      "id": "s2e43-0146"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Low on power! Out! I'1l handle them in robot mode! Getting disturbingly low on power!",
+      "page": 20,
+      "id": "s2e43-0147"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Tracks! Hey, c'mon! I'll draw their fire, man! Hey, you scuzbombs! Over here!",
+      "page": 21,
+      "id": "s2e43-0148"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Hey, where've you been, Tracks? We've been looking all over for you!",
+      "page": 21,
+      "id": "s2e43-0149"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "He's almost out of power!",
+      "page": 21,
+      "id": "s2e43-0150"
+    },
+    {
+      "speaker": "SIDESWIPE",
+      "en": "Who are you?",
+      "page": 21,
+      "id": "s2e43-0151"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "No, Sideswipe... Trust him... He's my -- friend!",
+      "page": 21,
+      "id": "s2e43-0152"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "So Megatron's reconverting the stolen cars into vehicles that can drive on their own.",
+      "page": 21,
+      "id": "s2e43-0153"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "That's correct.",
+      "page": 22,
+      "id": "s2e43-0154"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Somehow I suspect there's more to it than that.",
+      "page": 22,
+      "id": "s2e43-0155"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Alert, Optimus Prime!",
+      "page": 22,
+      "id": "s2e43-0156"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "The Decepticon cars! They're here!",
+      "page": 22,
+      "id": "s2e43-0157"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots -- let's roll out! Ratchet, Blaster and I will hold them off at the bridge -- the rest of you split up and take on the ones that have already gotten into the city!",
+      "page": 22,
+      "id": "s2e43-0158"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "No, wait!! I have something to tell. you!",
+      "page": 22,
+      "id": "s2e43-0159"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Let them have it! So that's what this is all about!",
+      "page": 22,
+      "id": "s2e43-0160"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "They don't look all that smart to me. Their aim's not too good either!",
+      "page": 23,
+      "id": "s2e43-0161"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Maybe, but they've got us outnumbered Fire!",
+      "page": 23,
+      "id": "s2e43-0162"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Here they come",
+      "page": 23,
+      "id": "s2e43-0163"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Let us stomp out these cheap imitations Inferno! Douse that fire!",
+      "page": 23,
+      "id": "s2e43-0164"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "I'll teach you to mess with the Chrysler Building!!",
+      "page": 23,
+      "id": "s2e43-0165"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Nice 'n toasty-warm!",
+      "page": 23,
+      "id": "s2e43-0166"
+    },
+    {
+      "speaker": "HUFFER",
+      "en": "Boy, talk about lousy shots! Spoke too soon!",
+      "page": 23,
+      "id": "s2e43-0167"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "There must be hundreds of them!",
+      "page": 24,
+      "id": "s2e43-0168"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "At least the Constructicons skimped when it came to giving them brains!",
+      "page": 24,
+      "id": "s2e43-0169"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Skimped, nothing! As far as I can tell they don't have any brains!",
+      "page": 24,
+      "id": "s2e43-0170"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then they must be run by remote control! Blaster! Start broadcasting a jamming frequency! That's it! Forget about the Decepticons -- just aim for the building. We're putting your company into bankruptcy, Megatron",
+      "page": 25,
+      "id": "s2e43-0171"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Raoul? Where the devil is he?",
+      "page": 25,
+      "id": "s2e43-0172"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "I'll take care of this control center. Whaaa...hey! Leggoa me, ya creep!! Put me down! Let go!",
+      "page": 25,
+      "id": "s2e43-0173"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hold your fire!",
+      "page": 25,
+      "id": "s2e43-0174"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "A sensible move, Prime! You see, I can't guarantee this worthless human's safety... unless you surrender!",
+      "page": 25,
+      "id": "s2e43-0175"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "If you harm one hair on his head, I'll personally carve you into scrapmetal!!",
+      "page": 26,
+      "id": "s2e43-0176"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Such a touching display of loyalty. Throw down your weapon, Prime! Arrrgh!",
+      "page": 26,
+      "id": "s2e43-0177"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Get him back to headquarters!",
+      "page": 26,
+      "id": "s2e43-0178"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "They're bugging out!",
+      "page": 26,
+      "id": "s2e43-0179"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Tracks, would you care to do the honors?",
+      "page": 26,
+      "id": "s2e43-0180"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "It'll be a pleasure!",
+      "page": 26,
+      "id": "s2e43-0181"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "This is all I could fit in here, There's about three hundred more parked out in the street!",
+      "page": 26,
+      "id": "s2e43-0182"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We've got to convert them back into normal cars and return them to their owners.",
+      "page": 27,
+      "id": "s2e43-0183"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "Even with Ratchet, Wheeljack and Hoist working with me, it'll take weeks sure could use some extra help...",
+      "page": 27,
+      "id": "s2e43-0184"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Been great knowin' you, man. If you're ever in town again look me up! Some friend you are!",
+      "page": 27,
+      "id": "s2e43-0185"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Relax, Raoul. I'll help you!",
+      "page": 27,
+      "id": "s2e43-0186"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "One thing's for sure -- I ain't never gonna steal a car again! You're more trouble'n you're worth!",
+      "page": 27,
+      "id": "s2e43-0187"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "What do you mean? I saved your life!",
+      "page": 28,
+      "id": "s2e43-0188"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "And I saved yours twice!",
+      "page": 28,
+      "id": "s2e43-0189"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Oh, pipe down and hand me that socket wrench!",
+      "page": 28,
+      "id": "s2e43-0190"
+    }
+  ]
+}

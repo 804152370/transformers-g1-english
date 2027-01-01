@@ -1,0 +1,1142 @@
+{
+  "id": "s2e56",
+  "number": 56,
+  "season": 2,
+  "title": "The Key to Vector Sigma, part 1",
+  "lines": 186,
+  "pages": 27,
+  "file": "data/episodes/s2e56.json",
+  "source": "56 The Key to Vector Sigma, part 1 - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "56 The Key to Vector Sigma, part 1 - Dialogue script.pdf",
+      "bytes": 1240493,
+      "sha256": "dff45241996003c690ef5291688916d259365bd0412ec4cb01a330704c9a3651",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "PARTNER",
+      "en": "I never seen such a fuss... all on accounta' a few thousand gallons of gas!",
+      "page": 1,
+      "id": "s2e56-0001"
+    },
+    {
+      "speaker": "DRIVER",
+      "en": "Gas, nuts! This is some new Ssuperfuel the government's givin' to the autobots to test out!",
+      "page": 1,
+      "id": "s2e56-0002"
+    },
+    {
+      "speaker": "PARTNER",
+      "en": "Well, they're the bizarrest batch of guards I've ever seen!",
+      "page": 1,
+      "id": "s2e56-0003"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "All quiet so far.",
+      "page": 1,
+      "id": "s2e56-0004"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Yeah, like they say in the movies: too quiet!",
+      "page": 1,
+      "id": "s2e56-0005"
+    },
+    {
+      "speaker": "PROWL",
+      "en": "Given our security measures, it is unlikely the Decepticons even know about the superfuel.",
+      "page": 1,
+      "id": "s2e56-0006"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Yes, but if Megatron did know, he'd do anything to get his hands on it See what I mean?!",
+      "page": 2,
+      "id": "s2e56-0007"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "Megatron! Wow!",
+      "page": 2,
+      "id": "s2e56-0008"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Forget it, Warpath! I'm going to have that fuel!",
+      "page": 2,
+      "id": "s2e56-0009"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Get out of that truck!",
+      "page": 2,
+      "id": "s2e56-0010"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Get off of that truck!!",
+      "page": 2,
+      "id": "s2e56-0011"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "There's no stoppin’ that guy!",
+      "page": 2,
+      "id": "s2e56-0012"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Let's move it!",
+      "page": 2,
+      "id": "s2e56-0013"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "So much for your security, Prowl!",
+      "page": 2,
+      "id": "s2e56-0014"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Thrust! Dirge! Ramjet! After them!!",
+      "page": 2,
+      "id": "s2e56-0015"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "With pleasure, Megatron!",
+      "page": 2,
+      "id": "s2e56-0016"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "One direct hit, and that superfuel'll blow us sky-high! We gotta hunt cover!",
+      "page": 3,
+      "id": "s2e56-0017"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Cover coming up!",
+      "page": 3,
+      "id": "s2e56-0018"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "Look out!",
+      "page": 3,
+      "id": "s2e56-0019"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "I knew I'd never make it!",
+      "page": 3,
+      "id": "s2e56-0020"
+    },
+    {
+      "speaker": "PROWL",
+      "en": "Ramjet's still on our tail!",
+      "page": 3,
+      "id": "s2e56-0021"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Right turn everyone now!",
+      "page": 3,
+      "id": "s2e56-0022"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Ramjet's down!",
+      "page": 3,
+      "id": "s2e56-0023"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "He's looked better..",
+      "page": 3,
+      "id": "s2e56-0024"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Gotta get him outta here for repairs!",
+      "page": 3,
+      "id": "s2e56-0025"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I can't believe it Those motorized morons are getting away!!",
+      "page": 3,
+      "id": "s2e56-0026"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "So? We can't exactly drive after em!",
+      "page": 4,
+      "id": "s2e56-0027"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Bah! Hold it, Prime!! Any closer and I'll blast that tanker! And you know what kind of explosion all that superfuel would make!",
+      "page": 4,
+      "id": "s2e56-0028"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "You're likely to get blown sky-high too, Megatron!",
+      "page": 4,
+      "id": "s2e56-0029"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I'll risk it! So back off, Prime!",
+      "page": 4,
+      "id": "s2e56-0030"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "No way, Megatron! You'll have to blow us all up! And frankly, I don't think you've got the guts!",
+      "page": 4,
+      "id": "s2e56-0031"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Die, you miserable...!",
+      "page": 4,
+      "id": "s2e56-0032"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Eat my smoke...!",
+      "page": 5,
+      "id": "s2e56-0033"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You won't get away with this! I promise you!! If it weren't for those accursed Autobots, that superfuel would be mine now!",
+      "page": 5,
+      "id": "s2e56-0034"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Whaddaya gonna do? They practically rule the road!",
+      "page": 5,
+      "id": "s2e56-0035"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "That's something I'm going to have to change!",
+      "page": 5,
+      "id": "s2e56-0036"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Attention... we are deviating off course from headquarters.",
+      "page": 5,
+      "id": "s2e56-0037"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "We're not going to headquarters!",
+      "page": 5,
+      "id": "s2e56-0038"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "What?",
+      "page": 5,
+      "id": "s2e56-0039"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "We're going to get some wheels!",
+      "page": 5,
+      "id": "s2e56-0040"
+    },
+    {
+      "speaker": "ANNOUNCER",
+      "en": "And Mueller's Formula 1 takes the lead as they near the finish line And Mueller takes it!! What in the world!!?",
+      "page": 5,
+      "id": "s2e56-0041"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "You mean Rumble takes it!!",
+      "page": 6,
+      "id": "s2e56-0042"
+    },
+    {
+      "speaker": "DRIVER 1",
+      "en": "Arrrgh! I'll go straight! I'll do anything Take the money!",
+      "page": 6,
+      "id": "s2e56-0043"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "I just want the car.",
+      "page": 6,
+      "id": "s2e56-0044"
+    },
+    {
+      "speaker": "C.B. VOICE",
+      "en": "Breaker seventy-seven! Possom Brown, you got smokies!",
+      "page": 6,
+      "id": "s2e56-0045"
+    },
+    {
+      "speaker": "DRIVER 3",
+      "en": "Don't I know it, good buddy!",
+      "page": 6,
+      "id": "s2e56-0046"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Good work, Rumble. Now I will turn these cars into machines of total destruction! Let's test the improvements, shall we?",
+      "page": 6,
+      "id": "s2e56-0047"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Why not? I ain't got nothin' better to do! Excellent! The automatic forcefields make their hulls impenetrable! Now to test their antigravitational abilities! Even better than I expected",
+      "page": 7,
+      "id": "s2e56-0048"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Incredible! Not even the Autobots can do that kind of stunt-driving!",
+      "page": 7,
+      "id": "s2e56-0049"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "\"Stunt driving\"... Yes Behold... The Stunticons!",
+      "page": 7,
+      "id": "s2e56-0050"
+    },
+    {
+      "speaker": "ANNOUNCER",
+      "en": "And Mueller takes it!! What in the world?!",
+      "page": 7,
+      "id": "s2e56-0051"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "You mean Rumble takes itii",
+      "page": 7,
+      "id": "s2e56-0052"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Why's Megatron after wheels.",
+      "page": 7,
+      "id": "s2e56-0053"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's what I'd like to know. There's no way here on Earth to give them cybernetic personalities like we have... Unless.",
+      "page": 8,
+      "id": "s2e56-0054"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Alert! Alert! Decepticon Space Bridge has been reactivated!",
+      "page": 8,
+      "id": "s2e56-0055"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "He's actually going to do it!",
+      "page": 8,
+      "id": "s2e56-0056"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Do it? Do what!",
+      "page": 8,
+      "id": "s2e56-0057"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Teletraan I! Radio Omega Supreme! Have him report here immediately I've got to scramble the Autobots!",
+      "page": 8,
+      "id": "s2e56-0058"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Will somebody tell me what Megatron's gonna do!",
+      "page": 8,
+      "id": "s2e56-0059"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "To rule the roads, my Stunticons must have independently-functioning personalities of their own And there is only one place in the entire galaxy where they can receive them... Cybertron!",
+      "page": 9,
+      "id": "s2e56-0060"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "I await your orders.",
+      "page": 9,
+      "id": "s2e56-0061"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Have you located that which I seek?",
+      "page": 9,
+      "id": "s2e56-0062"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Affirmative. I have plotted a course to... Vector Sigma!",
+      "page": 9,
+      "id": "s2e56-0063"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Vector Sigma!",
+      "page": 9,
+      "id": "s2e56-0064"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Yes! The megacomputer deep in the core of Cybertron... which gave us all life!",
+      "page": 9,
+      "id": "s2e56-0065"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "But Megatron, remember Vector Sigma cannot be reactivated without the circuit-key.",
+      "page": 9,
+      "id": "s2e56-0066"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "What? Why haven't told me this before! Now, how are we going to find it before the Autobots arrive",
+      "page": 10,
+      "id": "s2e56-0067"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Alpha Trion has it.",
+      "page": 10,
+      "id": "s2e56-0068"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Alpha Trion, eh? Let's pay the old fool a visit!",
+      "page": 10,
+      "id": "s2e56-0069"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Rocket mode, Omega Supreme... we're going to Cybertron!",
+      "page": 10,
+      "id": "s2e56-0070"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Rocket mode: Ready.",
+      "page": 10,
+      "id": "s2e56-0071"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Where did I put that ten-point two ultradrill? It must be here somewhere... You",
+      "page": 10,
+      "id": "s2e56-0072"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I want the key, Alpha Trion!",
+      "page": 10,
+      "id": "s2e56-0073"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "I haven't the foggiest idea what you're talking about!",
+      "page": 10,
+      "id": "s2e56-0074"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "The key to Vector Sigma You know where it is!",
+      "page": 11,
+      "id": "s2e56-0075"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Oh! Oh, that. It's right here!",
+      "page": 11,
+      "id": "s2e56-0076"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Hold him, Ravage! Find the key!",
+      "page": 11,
+      "id": "s2e56-0077"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Tracing... tracing.",
+      "page": 11,
+      "id": "s2e56-0078"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "The key to Vector Sigma!",
+      "page": 11,
+      "id": "s2e56-0079"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "We're ready... to give my Stunticons life!!",
+      "page": 11,
+      "id": "s2e56-0080"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Whadda we do with the old guy?",
+      "page": 11,
+      "id": "s2e56-0081"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "What else do you do with junk? Terminate it!",
+      "page": 11,
+      "id": "s2e56-0082"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Okay, so where do we start looking for the Decepticons?",
+      "page": 12,
+      "id": "s2e56-0083"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We don't.",
+      "page": 12,
+      "id": "s2e56-0084"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Huh? Then why'd we bother coming all this way?",
+      "page": 12,
+      "id": "s2e56-0085"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We've got to see Alpha Trion first. He knows more about Vector Sigma than any of us",
+      "page": 12,
+      "id": "s2e56-0086"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Good grief... The place is junkier its ever been!",
+      "page": 12,
+      "id": "s2e56-0087"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "The Decepticons beat us here. Alpha Trion! Alpha Trion!",
+      "page": 12,
+      "id": "s2e56-0088"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Over here! Megatron... has... the key!",
+      "page": 12,
+      "id": "s2e56-0089"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hoist! Ratchet! Can you repair him?",
+      "page": 12,
+      "id": "s2e56-0090"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "It'll take some time...",
+      "page": 13,
+      "id": "s2e56-0091"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "No Megatron... may already have gotten to Vector Sigma!",
+      "page": 13,
+      "id": "s2e56-0092"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "And we can't stop him without your help! Do everything you can for him.",
+      "page": 13,
+      "id": "s2e56-0093"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Thank you, my friends. Megatron wants Vector Sigma to give his new car group personalities.",
+      "page": 13,
+      "id": "s2e56-0094"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Is that possible?",
+      "page": 13,
+      "id": "s2e56-0095"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Vector Sigma is still on-line. And the key Megatron stole is part of its power-circuits so unless something unforseen happens..",
+      "page": 13,
+      "id": "s2e56-0096"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We get the idea... let's roll!",
+      "page": 13,
+      "id": "s2e56-0097"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "As far as I know, this is the only route to Vector Sigma.",
+      "page": 13,
+      "id": "s2e56-0098"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Are you certain?",
+      "page": 14,
+      "id": "s2e56-0099"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Halt",
+      "page": 14,
+      "id": "s2e56-0100"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "I'm certain now!",
+      "page": 14,
+      "id": "s2e56-0101"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Decepticon pursuit: imperative Shockwave: containable",
+      "page": 14,
+      "id": "s2e56-0102"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Come on!",
+      "page": 14,
+      "id": "s2e56-0103"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "At last we meet again, old enemy.",
+      "page": 14,
+      "id": "s2e56-0104"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Talk: useless.",
+      "page": 14,
+      "id": "s2e56-0105"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "I quite agree. Your powerful size slows you down, old enemy...",
+      "page": 14,
+      "id": "s2e56-0106"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Your arrogance: defeats you!",
+      "page": 14,
+      "id": "s2e56-0107"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Blaster! Scan for Decepticons and traps!",
+      "page": 15,
+      "id": "s2e56-0108"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Prime!!",
+      "page": 15,
+      "id": "s2e56-0109"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "That's it! The Vector Sigma chamber!",
+      "page": 15,
+      "id": "s2e56-0110"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "We are not alone.",
+      "page": 15,
+      "id": "s2e56-0111"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Centurion droids! They must be guarding Vector Sigma Get them!!",
+      "page": 15,
+      "id": "s2e56-0112"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "There's no stoppin' these things!!",
+      "page": 15,
+      "id": "s2e56-0113"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "For all your strength, my speed will wear you down, Omega Supreme!",
+      "page": 15,
+      "id": "s2e56-0114"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Pursuit: unnecessary! Shockwave: terminated",
+      "page": 15,
+      "id": "s2e56-0115"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "You better do something, Megatron!",
+      "page": 16,
+      "id": "s2e56-0116"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Wait a minute...!",
+      "page": 16,
+      "id": "s2e56-0117"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "That's a neat trick...!",
+      "page": 16,
+      "id": "s2e56-0118"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "They're programmed to guard Vector Sigma. And this key is part of it! So I can use it to control them! Hear me and obey, Centurions! The Autobots are our enemies! Head for the surface of the planet.. and destroy them! Soundwave! Open the door",
+      "page": 17,
+      "id": "s2e56-0119"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's a miracle we survived that blast! Which way, Alpha Trion?",
+      "page": 17,
+      "id": "s2e56-0120"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "This airvent is our only route now.",
+      "page": 17,
+      "id": "s2e56-0121"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "With any luck explosion'll be the last of Megatron's surprises!",
+      "page": 17,
+      "id": "s2e56-0122"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "A storage hangar",
+      "page": 17,
+      "id": "s2e56-0123"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "What a bunch of junk!",
+      "page": 17,
+      "id": "s2e56-0124"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "In their day, those shuttle ships served Cybertron well",
+      "page": 17,
+      "id": "s2e56-0125"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Yeah, well that day was a long time ago! Let's book",
+      "page": 18,
+      "id": "s2e56-0126"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "You will pay, Omega Supreme! A cyberbomb...",
+      "page": 18,
+      "id": "s2e56-0127"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Man, we are El Lost-o",
+      "page": 18,
+      "id": "s2e56-0128"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "This can't be the way the Decepti-goons came!",
+      "page": 18,
+      "id": "s2e56-0129"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "On the contrary. It definitely is.",
+      "page": 18,
+      "id": "s2e56-0130"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "What makes you so sure??",
+      "page": 18,
+      "id": "s2e56-0131"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Because who else would have sent them to kill us?",
+      "page": 18,
+      "id": "s2e56-0132"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "At last! Vector Sigma!",
+      "page": 18,
+      "id": "s2e56-0133"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Omega Supreme! Faceweil... f£vvli",
+      "page": 18,
+      "id": "s2e56-0134"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Vector Sigma? That's Vector Sigma?",
+      "page": 19,
+      "id": "s2e56-0135"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "That's it. The megacomputer which gave us all life!",
+      "page": 19,
+      "id": "s2e56-0136"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "You're putting me on!",
+      "page": 19,
+      "id": "s2e56-0137"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Silence, you ignorant idiot! After all these millions of years.. Vector Sigma awakes!!!",
+      "page": 19,
+      "id": "s2e56-0138"
+    },
+    {
+      "speaker": "VECTOR SIGMA",
+      "en": "I am Vector Sigma. Before Cybertron was... I was. Who reactivates me?",
+      "page": 20,
+      "id": "s2e56-0139"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I, Megatron, one of your own creations!",
+      "page": 20,
+      "id": "s2e56-0140"
+    },
+    {
+      "speaker": "VECTOR SIGMA",
+      "en": "Why have you done this thing?",
+      "page": 20,
+      "id": "s2e56-0141"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You must give personalities to the Stunticons... they're cybernetic creations like ourselves.",
+      "page": 20,
+      "id": "s2e56-0142"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Fill them with hatred for the Autobots and all that the Autobots stand for.",
+      "page": 20,
+      "id": "s2e56-0143"
+    },
+    {
+      "speaker": "VECTOR SIGMA",
+      "en": "Present them to me!",
+      "page": 20,
+      "id": "s2e56-0144"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "LIfe functions: damaged. Repairs... necessary...",
+      "page": 20,
+      "id": "s2e56-0145"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Man, we're gettin' the silicon beat out of us and they just keep comin'!",
+      "page": 21,
+      "id": "s2e56-0146"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "This is a losing proposition. We've got to fall back.",
+      "page": 21,
+      "id": "s2e56-0147"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Very well. Maybe we can find something to fight them with!",
+      "page": 21,
+      "id": "s2e56-0148"
+    },
+    {
+      "speaker": "VECTOR SIGMA",
+      "en": "Personality programming completed,",
+      "page": 21,
+      "id": "s2e56-0149"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I am Megatron -- your leader! Declare yourselves to me!",
+      "page": 21,
+      "id": "s2e56-0150"
+    },
+    {
+      "speaker": "SEMI-TRUCK",
+      "en": "I am Motormaster., I swear loyalty to you@",
+      "page": 21,
+      "id": "s2e56-0151"
+    },
+    {
+      "speaker": "PORSCHE",
+      "en": "I am Dead End. I guess I'll have to do what you say.",
+      "page": 21,
+      "id": "s2e56-0152"
+    },
+    {
+      "speaker": "CONTACH",
+      "en": "I'm... I'm Breakdown. I'll obey, too.",
+      "page": 21,
+      "id": "s2e56-0153"
+    },
+    {
+      "speaker": "FORMULA 1",
+      "en": "I am Dragstrip. I live to obey!",
+      "page": 21,
+      "id": "s2e56-0154"
+    },
+    {
+      "speaker": "FERRARI",
+      "en": "I am Wildrider... and I wanna bust something up!!",
+      "page": 22,
+      "id": "s2e56-0155"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Ha Well said And you shall have your chance when we return to Earth! Follow me!",
+      "page": 22,
+      "id": "s2e56-0156"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Hey! We're just doubling back.",
+      "page": 22,
+      "id": "s2e56-0157"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Alpha Trion! Could those maintenance drones be reactivated?",
+      "page": 22,
+      "id": "s2e56-0158"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Possibly.",
+      "page": 22,
+      "id": "s2e56-0159"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Hey, man! We don't need more troops! Nothin’ stops those Centurion suckers!",
+      "page": 22,
+      "id": "s2e56-0160"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'm not thinking about stopping them! Ratchet! Hoist! We've got to get those drones Operational again! And we've got about two minutes to do it in!",
+      "page": 23,
+      "id": "s2e56-0161"
+    },
+    {
+      "speaker": "WILDRIDER",
+      "en": "When do we get to try out our stuff?",
+      "page": 23,
+      "id": "s2e56-0162"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Soon, very soon!",
+      "page": 23,
+      "id": "s2e56-0163"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Without rocket mode... return... to Earth... impossible. Repairs... imperative!",
+      "page": 23,
+      "id": "s2e56-0164"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Here they come! Set the drones loose! Send out the next batch!",
+      "page": 23,
+      "id": "s2e56-0165"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Big and stupid!",
+      "page": 24,
+      "id": "s2e56-0166"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Let's go!",
+      "page": 24,
+      "id": "s2e56-0167"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Welcome, Stunticons! This is your world now...! Tear it apart!!",
+      "page": 24,
+      "id": "s2e56-0168"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Looks like the Decepti-creeps beat us here!",
+      "page": 24,
+      "id": "s2e56-0169"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Is that... Vector Sigma?",
+      "page": 24,
+      "id": "s2e56-0170"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Aye. And from all appearances, it gave Megatron what he wanted!",
+      "page": 24,
+      "id": "s2e56-0171"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Well, that's just great!! We bust our burners t' stop that slime... and whadda we got to show for it?! Nothin'",
+      "page": 24,
+      "id": "s2e56-0172"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "And Megatron's new car-group is probably running roughshod all over Earth right now!",
+      "page": 24,
+      "id": "s2e56-0173"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "We gotta do something, Optimus!!",
+      "page": 25,
+      "id": "s2e56-0174"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We're going to, Blaster! Alpha Trion... Do you recall those ancient shuttle ships we saw in the hangar?",
+      "page": 25,
+      "id": "s2e56-0175"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Of course,",
+      "page": 25,
+      "id": "s2e56-0176"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Could they be rebuilt and modified to resemble Earth-style jets?",
+      "page": 25,
+      "id": "s2e56-0177"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Do you have any idea how difficult that kind of procedure is? Even if they are still operational after all this time...",
+      "page": 25,
+      "id": "s2e56-0178"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Those maintenance robots still worked!",
+      "page": 25,
+      "id": "s2e56-0179"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Yes, yes, yes but this is an altogether different kind of thing. Still... if their internal structure is intact... It just might be possible.",
+      "page": 25,
+      "id": "s2e56-0180"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We have to try Megatron's been battling us on the roads... we'll fight him in the skies!",
+      "page": 26,
+      "id": "s2e56-0181"
+    },
+    {
+      "speaker": "LEAD CENTURION",
+      "en": "Destroy the Autobots! Destroy the Autobots Destroy the Autobots!",
+      "page": 26,
+      "id": "s2e56-0182"
+    },
+    {
+      "speaker": "SOLDIER",
+      "en": "Isn't all this security a little excessive, Sir? We've got enough troops here to stop an army!",
+      "page": 26,
+      "id": "s2e56-0183"
+    },
+    {
+      "speaker": "GENERAL",
+      "en": "There's already been one attempt to steal the superfuel.",
+      "page": 26,
+      "id": "s2e56-0184"
+    },
+    {
+      "speaker": "SOLDIER",
+      "en": "Yeah, but... What in the Sam Hill! don't believe it Who are they?!",
+      "page": 26,
+      "id": "s2e56-0185"
+    },
+    {
+      "speaker": "GENERAL",
+      "en": "Nobody's driving those cars! That can only mean one thing! They must be the Autobots!",
+      "page": 27,
+      "id": "s2e56-0186"
+    }
+  ]
+}

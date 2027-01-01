@@ -1,0 +1,1190 @@
+{
+  "id": "s2e65",
+  "number": 65,
+  "season": 2,
+  "title": "B.O.T.",
+  "lines": 194,
+  "pages": 26,
+  "file": "data/episodes/s2e65.json",
+  "source": "65 B.O.T. - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "65 B.O.T. - Dialogue script.pdf",
+      "bytes": 1119781,
+      "sha256": "3b70212d4ce1955c39620eea6db93c8ac26dbb9461debbb7edb2e5484798268c",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Combaticons, transform!",
+      "page": 1,
+      "id": "s2e65-0001"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Hey... watch it, Brawl",
+      "page": 1,
+      "id": "s2e65-0002"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "You two-faced pipsqueak! Stay behind me!",
+      "page": 1,
+      "id": "s2e65-0003"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Combaticons, form Bruticus!",
+      "page": 1,
+      "id": "s2e65-0004"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Defensor!",
+      "page": 1,
+      "id": "s2e65-0005"
+    },
+    {
+      "speaker": "DEFENSOR",
+      "en": "Call sanitation... There's junk all over the street.",
+      "page": 1,
+      "id": "s2e65-0006"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Now where am I going to find parts?",
+      "page": 1,
+      "id": "s2e65-0007"
+    },
+    {
+      "speaker": "SHADOWEY FIGURE",
+      "en": "A jeep just went by with no driver, should I dust it.",
+      "page": 1,
+      "id": "s2e65-0008"
+    },
+    {
+      "speaker": "DICTATOR",
+      "en": "No, he is a very important client. Let him come aboard.",
+      "page": 1,
+      "id": "s2e65-0009"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Good evening General, uh, I mean dictat..., uh, el-presidente.",
+      "page": 2,
+      "id": "s2e65-0010"
+    },
+    {
+      "speaker": "DICTATOR",
+      "en": "There is no need for formality. I am honored by your coming. What can I do for you?",
+      "page": 2,
+      "id": "s2e65-0011"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Spare parts for my colleagues who were damaged in battle...",
+      "page": 2,
+      "id": "s2e65-0012"
+    },
+    {
+      "speaker": "DICTATOR",
+      "en": "That can be arranged... for a price.",
+      "page": 2,
+      "id": "s2e65-0013"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "If you hadn't spent so much time on the simulation, Megatron, maybe we'd know if your device really worked.",
+      "page": 2,
+      "id": "s2e65-0014"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Silence, Starscream! Once we have blasted the Earth's moon out of orbit... we will be able to control the tides with soundwave's new device! Then, we will flood the canyon creating a nearly limitless power!",
+      "page": 2,
+      "id": "s2e65-0015"
+    },
+    {
+      "speaker": "DICTATOR",
+      "en": "I want the weapons and the computer systems...",
+      "page": 3,
+      "id": "s2e65-0016"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "But what about the other parts?",
+      "page": 3,
+      "id": "s2e65-0017"
+    },
+    {
+      "speaker": "GENERAL",
+      "en": "They are worthless. Take them to a dump.",
+      "page": 3,
+      "id": "s2e65-0018"
+    },
+    {
+      "speaker": "SKYWARP",
+      "en": "I'm over the Combaticons' headquarters now! They do not answer my landing requests.",
+      "page": 3,
+      "id": "s2e65-0019"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Decepticons do not have to request anything from Combaticons.",
+      "page": 3,
+      "id": "s2e65-0020"
+    },
+    {
+      "speaker": "SKYWARP",
+      "en": "There's no sign of them... Wait a second... There's a part of one of the Combaticons... and another.",
+      "page": 3,
+      "id": "s2e65-0021"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Does it look like there's been a battle?!",
+      "page": 3,
+      "id": "s2e65-0022"
+    },
+    {
+      "speaker": "SKYWARP",
+      "en": "No, just a trail of parts! What should I do?",
+      "page": 3,
+      "id": "s2e65-0023"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Follow the trail, dummy!",
+      "page": 4,
+      "id": "s2e65-0024"
+    },
+    {
+      "speaker": "MANAGER",
+      "en": "What's going on?",
+      "page": 4,
+      "id": "s2e65-0025"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "I'm unloadin' some junk. You got a problem with that",
+      "page": 4,
+      "id": "s2e65-0026"
+    },
+    {
+      "speaker": "OWNER",
+      "en": "N-n-no, sir.",
+      "page": 4,
+      "id": "s2e65-0027"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "So that's where all the parts are",
+      "page": 4,
+      "id": "s2e65-0028"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I think that sleeze is up to something.",
+      "page": 4,
+      "id": "s2e65-0029"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "It's... it's not my fault, Megatron! This greed is built into my personality component!",
+      "page": 4,
+      "id": "s2e65-0030"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I want Bruticus reassembled and want it now. And as an extra added incentive, Soundwave is installing a bomb in your head",
+      "page": 4,
+      "id": "s2e65-0031"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "And if you haven't reassembled Bruticus in 15 hours, it will go off.",
+      "page": 4,
+      "id": "s2e65-0032"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Sorry, but I need the parts back!",
+      "page": 5,
+      "id": "s2e65-0033"
+    },
+    {
+      "speaker": "RUSSIAN",
+      "en": "Then, give us our rubles back!",
+      "page": 5,
+      "id": "s2e65-0034"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Very good, Swindle! Your head will continue to keep your body company. Transform to Bruticus!",
+      "page": 5,
+      "id": "s2e65-0035"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Something is definitely wrong!",
+      "page": 5,
+      "id": "s2e65-0036"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Swindle!",
+      "page": 5,
+      "id": "s2e65-0037"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Megatron, I... I couldn't find Brawl's personality component. I didn't think it would matter.",
+      "page": 5,
+      "id": "s2e65-0038"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You didn't think it would matter? Well, think about this! The bomb still ticks.. Bring back the personality component in time or disintegrate trying",
+      "page": 6,
+      "id": "s2e65-0039"
+    },
+    {
+      "speaker": "TEACHER",
+      "en": "Good morning, class! Today I promised to demonstrate a laser beam.",
+      "page": 6,
+      "id": "s2e65-0040"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "Aren't lasers dangerous, sir?",
+      "page": 6,
+      "id": "s2e65-0041"
+    },
+    {
+      "speaker": "TEACHER",
+      "en": "Not this one. It's much too low-powered. Now, let me show you how it works! What th...??",
+      "page": 6,
+      "id": "s2e65-0042"
+    },
+    {
+      "speaker": "TEACHER",
+      "en": "Oh, yes I do understand! Class dismissed Martin... Roland... I know that somehow, you guys boosted the output power on that laser.",
+      "page": 6,
+      "id": "s2e65-0043"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Awe, c'mon",
+      "page": 7,
+      "id": "s2e65-0044"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "WE wouldn't do anything like that",
+      "page": 7,
+      "id": "s2e65-0045"
+    },
+    {
+      "speaker": "TEACHER",
+      "en": "I realize you two think you're too smart for this class, so I'll tell you what you're going to do... You're going to get a blue ribbon at the Science Fair or flunk my course!",
+      "page": 7,
+      "id": "s2e65-0046"
+    },
+    {
+      "speaker": "TEACHER",
+      "en": "Oh, and-just to prove I'm not a rotten guy, I'm assigning Elise Presser to help.",
+      "page": 7,
+      "id": "s2e65-0047"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "He really is a rotten guy.",
+      "page": 7,
+      "id": "s2e65-0048"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "Oh, Mr. Robbins just told me we're supposed to work together.",
+      "page": 7,
+      "id": "s2e65-0049"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "I think you should work together--",
+      "page": 7,
+      "id": "s2e65-0050"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "--and we'll work alone!",
+      "page": 8,
+      "id": "s2e65-0051"
+    },
+    {
+      "speaker": "VOICES",
+      "en": "Help! Help us, Hurry!",
+      "page": 8,
+      "id": "s2e65-0052"
+    },
+    {
+      "speaker": "FIREMAN",
+      "en": "Stay calm! We're coming up for you!",
+      "page": 8,
+      "id": "s2e65-0053"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "What the heck are those things?",
+      "page": 8,
+      "id": "s2e65-0054"
+    },
+    {
+      "speaker": "CRUISER",
+      "en": "Some liquid nitrogen ought to cool things off around here!",
+      "page": 8,
+      "id": "s2e65-0055"
+    },
+    {
+      "speaker": "HOTSPOT",
+      "en": "And what you can't reach... I can!",
+      "page": 8,
+      "id": "s2e65-0056"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "Wow!",
+      "page": 8,
+      "id": "s2e65-0057"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Say, you know what we ought to do for the science project...",
+      "page": 8,
+      "id": "s2e65-0058"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "What?",
+      "page": 8,
+      "id": "s2e65-0059"
+    },
+    {
+      "speaker": "MARTIN/ROLAND",
+      "en": "Build our own robot!",
+      "page": 8,
+      "id": "s2e65-0060"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "Ugh! Whose idea was it to look for parts in the dump?",
+      "page": 9,
+      "id": "s2e65-0061"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "Well, we can't afford to buy parts and there's lots of perfectly good junk here, so I think that...",
+      "page": 9,
+      "id": "s2e65-0062"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "Save it...",
+      "page": 9,
+      "id": "s2e65-0063"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "But look at this! I'll bet this is good for something! I don't know what just yet...",
+      "page": 9,
+      "id": "s2e65-0064"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "What's gonna happen if they catch us in here? We're gonna be explelled.",
+      "page": 9,
+      "id": "s2e65-0065"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Shhhh!",
+      "page": 9,
+      "id": "s2e65-0066"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "I'm still not too sure we can do it!",
+      "page": 9,
+      "id": "s2e65-0067"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Hey, guys, I got a name! I call it a Biotronic Operational Telecommunicator, which pretty much describes its function.",
+      "page": 9,
+      "id": "s2e65-0068"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "If you say so.",
+      "page": 9,
+      "id": "s2e65-0069"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "If you take the first letter of each word, you get \"Bot\"... also short for \"robot\"! Bot!",
+      "page": 10,
+      "id": "s2e65-0070"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Bot, say \"Martin\"",
+      "page": 10,
+      "id": "s2e65-0071"
+    },
+    {
+      "speaker": "BOT",
+      "en": "Nitram.",
+      "page": 10,
+      "id": "s2e65-0072"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "I must've put something in backwards.",
+      "page": 10,
+      "id": "s2e65-0073"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "Look! I got the strangest meter readings off this box. Let's hook it up and see if it does anything. Here goes nothing.",
+      "page": 10,
+      "id": "s2e65-0074"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "You can say that again!",
+      "page": 10,
+      "id": "s2e65-0075"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "Duck!",
+      "page": 10,
+      "id": "s2e65-0076"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "You must've made him angry when you said he was no good!",
+      "page": 10,
+      "id": "s2e65-0077"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "Maybe I wired the box in wrong! What do you think?",
+      "page": 11,
+      "id": "s2e65-0078"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "I think we better shut him off!",
+      "page": 11,
+      "id": "s2e65-0079"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Good idea. How?",
+      "page": 11,
+      "id": "s2e65-0080"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "Now, Bot, we built you, so I don't really think you should be acting like this, do you?",
+      "page": 12,
+      "id": "s2e65-0081"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "I've got an Einstein Wait here!",
+      "page": 12,
+      "id": "s2e65-0082"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Ta da! Mighty Martin to the rescue!",
+      "page": 12,
+      "id": "s2e65-0083"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "Martin, no!",
+      "page": 12,
+      "id": "s2e65-0084"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "Now you've done it! I had him almost under control and now he's gone off to do who knows what and we can't stop him!",
+      "page": 12,
+      "id": "s2e65-0085"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "Say, you're right! We can't stop him, but I know who can!",
+      "page": 12,
+      "id": "s2e65-0086"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "The Protectobots,",
+      "page": 12,
+      "id": "s2e65-0087"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Hey, bright boy, how're you gonna find ‘em?",
+      "page": 13,
+      "id": "s2e65-0088"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "Ya, they're not listed in the yellow pages, you know!",
+      "page": 13,
+      "id": "s2e65-0089"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "We'll let the computer do the walking!",
+      "page": 13,
+      "id": "s2e65-0090"
+    },
+    {
+      "speaker": "GEARS",
+      "en": "I've got a distress signal... It's coming from a one-level brick structure with the inscription \"Benjamin Franklin Pierce High School.”",
+      "page": 13,
+      "id": "s2e65-0091"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Mighty funny name for a defense establishment.",
+      "page": 13,
+      "id": "s2e65-0092"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hmmm, Ironhide... you, Bumblebee and Gears check it out!",
+      "page": 13,
+      "id": "s2e65-0093"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Listen biological blob... Either you tell me where that personality component is or be the first man in the moon.",
+      "page": 13,
+      "id": "s2e65-0094"
+    },
+    {
+      "speaker": "OWNER",
+      "en": "Maybe those kids took it",
+      "page": 14,
+      "id": "s2e65-0095"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "You better hope so.",
+      "page": 14,
+      "id": "s2e65-0096"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "You're not the Protectobots!",
+      "page": 14,
+      "id": "s2e65-0097"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "We're the Autobots!",
+      "page": 14,
+      "id": "s2e65-0098"
+    },
+    {
+      "speaker": "GEARS",
+      "en": "But we're all on the same team!",
+      "page": 14,
+      "id": "s2e65-0099"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "We've got work to do!",
+      "page": 14,
+      "id": "s2e65-0100"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Come on! It sounds like it's coming from the cafeteria",
+      "page": 14,
+      "id": "s2e65-0101"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "That's why we called you!",
+      "page": 14,
+      "id": "s2e65-0102"
+    },
+    {
+      "speaker": "GEARS",
+      "en": "We came all the way out here for that hunk of junk?",
+      "page": 14,
+      "id": "s2e65-0103"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "Don't insult him! It makes him mad See? I told you he'd get mad! Ju",
+      "page": 14,
+      "id": "s2e65-0104"
+    },
+    {
+      "speaker": "GEARS",
+      "en": "Now I'm mad!",
+      "page": 15,
+      "id": "s2e65-0105"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Trash cans seem to get smarter all the time",
+      "page": 15,
+      "id": "s2e65-0106"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Here, munch a little lead. Well, if that don't fry my circuits.",
+      "page": 15,
+      "id": "s2e65-0107"
+    },
+    {
+      "speaker": "GEARS",
+      "en": "This is so degrading.",
+      "page": 15,
+      "id": "s2e65-0108"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "The door won't budge!",
+      "page": 15,
+      "id": "s2e65-0109"
+    },
+    {
+      "speaker": "GEARS",
+      "en": "Move over, little guy. don't get it! This is just a wooden door!",
+      "page": 15,
+      "id": "s2e65-0110"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "Over this way, you guys! There's another way out!",
+      "page": 15,
+      "id": "s2e65-0111"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "There!",
+      "page": 15,
+      "id": "s2e65-0112"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "Hi, ho, Autobots!",
+      "page": 15,
+      "id": "s2e65-0113"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Hold on, you kids better wait here! This could be dangerous!",
+      "page": 15,
+      "id": "s2e65-0114"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Shhh!",
+      "page": 16,
+      "id": "s2e65-0115"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "He's thirty floors up!",
+      "page": 16,
+      "id": "s2e65-0116"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Let's get him",
+      "page": 16,
+      "id": "s2e65-0117"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "I'm tired of waiting. Come on! Let's see what we can do.",
+      "page": 16,
+      "id": "s2e65-0118"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "Oh, I don't think we should, do you? I mean, they told us not to and it's all burned and crummy in there, you know? don't think we should be in here!",
+      "page": 16,
+      "id": "s2e65-0119"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Come on! They must be upstairs!",
+      "page": 16,
+      "id": "s2e65-0120"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "I hear him on the next floor! Start firing!!",
+      "page": 16,
+      "id": "s2e65-0121"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "At what?",
+      "page": 16,
+      "id": "s2e65-0122"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Keep shooting! He's got to up there somewhere! Stop firing! If he's up there, we hit him.",
+      "page": 17,
+      "id": "s2e65-0123"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "We stopped!",
+      "page": 17,
+      "id": "s2e65-0124"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "Oh, I knew it! I knew it! I knew it!",
+      "page": 17,
+      "id": "s2e65-0125"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "Boost me up.",
+      "page": 17,
+      "id": "s2e65-0126"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Don't worry. The power went out! “7",
+      "page": 17,
+      "id": "s2e65-0127"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "There's something fishy going on up there.",
+      "page": 18,
+      "id": "s2e65-0128"
+    },
+    {
+      "speaker": "GEARS",
+      "en": "My paint job is ruined.",
+      "page": 18,
+      "id": "s2e65-0129"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "What was that?",
+      "page": 18,
+      "id": "s2e65-0130"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "I don't know, but it went that way",
+      "page": 18,
+      "id": "s2e65-0131"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "What was that?",
+      "page": 18,
+      "id": "s2e65-0132"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "We've never seen that one before, have we?",
+      "page": 18,
+      "id": "s2e65-0133"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "That's Swindle, a Combaticon. They're Decepticons!",
+      "page": 18,
+      "id": "s2e65-0134"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "This is sure getting complicated!",
+      "page": 18,
+      "id": "s2e65-0135"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "We should have just taken the \"F\" in Science!",
+      "page": 18,
+      "id": "s2e65-0136"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You have vindicated yourself, Swindle!",
+      "page": 19,
+      "id": "s2e65-0137"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Yes! Thank you, Megatron!",
+      "page": 19,
+      "id": "s2e65-0138"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "But if you ever pull a stunt like that again, I'll melt you down for scrap tutonium! Combaticons... form Bruticus! Soon we'll control the oceans!",
+      "page": 19,
+      "id": "s2e65-0139"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "This is really weird That funny component is gone.",
+      "page": 19,
+      "id": "s2e65-0140"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "Ya, it must have belonged to the Combaticon!",
+      "page": 19,
+      "id": "s2e65-0141"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "I'll bet that's what turned Bot into a violent maniac!",
+      "page": 19,
+      "id": "s2e65-0142"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "Well, it's just a good thing there's no way to find out for sure, because don't think we should get involved, do you?",
+      "page": 20,
+      "id": "s2e65-0143"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Wait a minute! This is it!",
+      "page": 20,
+      "id": "s2e65-0144"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "That's just the graph of the brain response we got when that box was hooked up to the scope!",
+      "page": 20,
+      "id": "s2e65-0145"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Right! And we can home in on this signal to find out where it is!",
+      "page": 20,
+      "id": "s2e65-0146"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "We shouldn't do this!",
+      "page": 20,
+      "id": "s2e65-0147"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Slow down, Elise, we're getting close!",
+      "page": 20,
+      "id": "s2e65-0148"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "What's wrong, Ace?",
+      "page": 20,
+      "id": "s2e65-0149"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Aw, this thing says that box is somewhere out there.",
+      "page": 20,
+      "id": "s2e65-0150"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "No way... This is where I draw the line.",
+      "page": 20,
+      "id": "s2e65-0151"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "Wait, check this out.",
+      "page": 20,
+      "id": "s2e65-0152"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "Huh?",
+      "page": 21,
+      "id": "s2e65-0153"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "I'll bet we can find them with Bot's speech synthesizer.",
+      "page": 21,
+      "id": "s2e65-0154"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "Huh?",
+      "page": 21,
+      "id": "s2e65-0155"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "I get it... You rewired instead of synthesizing and transmitting. It now receives and decodes!",
+      "page": 21,
+      "id": "s2e65-0156"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "Something like that. Let's see if it works.",
+      "page": 21,
+      "id": "s2e65-0157"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "There's one Earth rotation left until we blast the moon out of orbit But first, I want to test fire the orbit disrupter!",
+      "page": 21,
+      "id": "s2e65-0158"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "And what do you propose to use for a target?",
+      "page": 21,
+      "id": "s2e65-0159"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Why, none other than... Autobot headquarters!",
+      "page": 21,
+      "id": "s2e65-0160"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "We've got to warn the Autobots!",
+      "page": 22,
+      "id": "s2e65-0161"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "So when we heard that, we thought that we'd better get to you right away, you know",
+      "page": 22,
+      "id": "s2e65-0162"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "You did the right thing. Maybe we can still stop the Decepticons! Only Defensor can stand against Bruticus. Ironhide, contact the Protectobots!",
+      "page": 22,
+      "id": "s2e65-0163"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "Couldn't somebody else pick up this signal?",
+      "page": 22,
+      "id": "s2e65-0164"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "It's on a sub-frequency range which no Earth equipment can receive In fact, the only equipment capable of receiving it belongs to the Protectobots",
+      "page": 22,
+      "id": "s2e65-0165"
+    },
+    {
+      "speaker": "STREETWISE",
+      "en": "The Autobots need us!",
+      "page": 22,
+      "id": "s2e65-0166"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Combaticons, transform to Bruticus!",
+      "page": 23,
+      "id": "s2e65-0167"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Your stupid \"warrior\" is just standing there!",
+      "page": 23,
+      "id": "s2e65-0168"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Bruticus, transform back to the Combaticons!",
+      "page": 23,
+      "id": "s2e65-0169"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Now, I'll get that cheap chiseler, Swindle!",
+      "page": 23,
+      "id": "s2e65-0170"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Gears, Wheeljack, take the left flank!",
+      "page": 23,
+      "id": "s2e65-0171"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Optimus, look out!",
+      "page": 23,
+      "id": "s2e65-0172"
+    },
+    {
+      "speaker": "GEARS",
+      "en": "Wheeljack, your gyro inhibitor!",
+      "page": 23,
+      "id": "s2e65-0173"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I'll show those putrid louts how to fight!",
+      "page": 23,
+      "id": "s2e65-0174"
+    },
+    {
+      "speaker": "STREETWISE",
+      "en": "Hey, Screamer, your pilot's license just expired!",
+      "page": 23,
+      "id": "s2e65-0175"
+    },
+    {
+      "speaker": "HOTSPOT",
+      "en": "Hot enough for you guys?",
+      "page": 24,
+      "id": "s2e65-0176"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Get off of me!",
+      "page": 24,
+      "id": "s2e65-0177"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "They helped us! There must be something we can do to help them!",
+      "page": 24,
+      "id": "s2e65-0178"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "And fast! That thing's aimed right at us!",
+      "page": 24,
+      "id": "s2e65-0179"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "You're right! He's right! That gives me an idea! We can do something to help, don't you think?",
+      "page": 24,
+      "id": "s2e65-0180"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "Okay, you got him there, but can you make him do what we want?",
+      "page": 24,
+      "id": "s2e65-0181"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "I can do anything... or haven't you noticed?",
+      "page": 24,
+      "id": "s2e65-0182"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Protectobots, transform to Defensor!",
+      "page": 24,
+      "id": "s2e65-0183"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Decepticons, hold your fire! There's a force-field up! Fire! Now, Bruticus! Fire your disruptor! Not this way, you traitorous oaf!",
+      "page": 24,
+      "id": "s2e65-0184"
+    },
+    {
+      "speaker": "BRUTICUS",
+      "en": "I can't control it! It's working by itself!",
+      "page": 25,
+      "id": "s2e65-0185"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Okay, Elise, do it now!",
+      "page": 25,
+      "id": "s2e65-0186"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We wish to thank you for your help!",
+      "page": 25,
+      "id": "s2e65-0187"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "We couldn't have done it without Teletraan I, you know!",
+      "page": 25,
+      "id": "s2e65-0188"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Sorry about your robot!",
+      "page": 25,
+      "id": "s2e65-0189"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Well, let's just say, he \"Bot\" the big one!",
+      "page": 25,
+      "id": "s2e65-0190"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "Oooh! Let's not!",
+      "page": 25,
+      "id": "s2e65-0191"
+    },
+    {
+      "speaker": "ELISE",
+      "en": "Anyway, we could always build another one, don't you think? You guys wouldn't have any spare parts laying around here we could use, would you?",
+      "page": 25,
+      "id": "s2e65-0192"
+    },
+    {
+      "speaker": "ROLAND",
+      "en": "I'd say that about wraps it up",
+      "page": 26,
+      "id": "s2e65-0193"
+    },
+    {
+      "speaker": "MARTIN",
+      "en": "Yep...",
+      "page": 26,
+      "id": "s2e65-0194"
+    }
+  ]
+}

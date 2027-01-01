@@ -1,0 +1,1274 @@
+{
+  "id": "s2e59",
+  "number": 59,
+  "season": 2,
+  "title": "War Dawn",
+  "lines": 208,
+  "pages": 28,
+  "file": "data/episodes/s2e59.json",
+  "source": "59 War Dawn - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "59 War Dawn - Dialogue script.pdf",
+      "bytes": 1337301,
+      "sha256": "8ee0804e0a604b7afeb84c16801c5e965425f1faefbcdacf47b10ce1bbe93ac9",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "SILVERBOLT",
+      "en": "C'mon guys! We've gotta stop those Decepticons!",
+      "page": 1,
+      "id": "s2e59-0001"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "All this fuss over some stupid humans!",
+      "page": 1,
+      "id": "s2e59-0002"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "\"Stupid humans\"! They only happen to be half of this planet's leaders!",
+      "page": 1,
+      "id": "s2e59-0003"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "From wnat I've been abie to learn about this planet, they wouldn't be missed",
+      "page": 1,
+      "id": "s2e59-0004"
+    },
+    {
+      "speaker": "SKYWARP",
+      "en": "We've got the Aerialbots on our tails!",
+      "page": 1,
+      "id": "s2e59-0005"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Evasive maneuvers!",
+      "page": 1,
+      "id": "s2e59-0006"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Now where'd he go?",
+      "page": 1,
+      "id": "s2e59-0007"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "Slingshot! HE's on top of you! I'm on him!",
+      "page": 1,
+      "id": "s2e59-0008"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "There's Thundercracker!",
+      "page": 2,
+      "id": "s2e59-0009"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Boy! Can that guy ever maneuver!",
+      "page": 2,
+      "id": "s2e59-0010"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "I've got him!",
+      "page": 2,
+      "id": "s2e59-0011"
+    },
+    {
+      "speaker": "SKYWARP",
+      "en": "Those punks are all over us!",
+      "page": 2,
+      "id": "s2e59-0012"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "There's only one way to get those Aerialbots off our tails, and that's to dump the chumps!",
+      "page": 2,
+      "id": "s2e59-0013"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "The hostages! We gotta save them! Hang on tight, folks!",
+      "page": 2,
+      "id": "s2e59-0014"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "Boy, didja see how fast that Starscream took off?",
+      "page": 2,
+      "id": "s2e59-0015"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Man, those guys are incredible!",
+      "page": 2,
+      "id": "s2e59-0016"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "You talk about those Decepticons as if you admire them, Slingshot",
+      "page": 2,
+      "id": "s2e59-0017"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "They're well-built, resourceful.",
+      "page": 2,
+      "id": "s2e59-0018"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "And they're superior to humans in just about every way!",
+      "page": 3,
+      "id": "s2e59-0019"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "They're also evil, guys What about those people they dumped?",
+      "page": 3,
+      "id": "s2e59-0020"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Maybe it was an accident!",
+      "page": 3,
+      "id": "s2e59-0021"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "You arrogant young punks! If you'd been fighting those Decepti-creeps as long as we have, you wouldn't...",
+      "page": 3,
+      "id": "s2e59-0022"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's the point, Ironhide. The Aerialbots were only created a few weeks ago. They'll understand soon enough,",
+      "page": 4,
+      "id": "s2e59-0023"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Alert.... Potential Decepticon activity...",
+      "page": 4,
+      "id": "s2e59-0024"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "What's the problem, Teletraan 1? Receiving extremely concentrated energy~readings from Cybertron. Nature of the energy: unknown.",
+      "page": 4,
+      "id": "s2e59-0025"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Look at those energy-readings...!",
+      "page": 4,
+      "id": "s2e59-0026"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I've never seen anything like it before... Alert Omega Supreme that we need him. We've got to go to Cybertron and check it out!",
+      "page": 4,
+      "id": "s2e59-0027"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Omega... ready.",
+      "page": 4,
+      "id": "s2e59-0028"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "We get to go back to Cybertron?! All right!!",
+      "page": 4,
+      "id": "s2e59-0029"
+    },
+    {
+      "speaker": "SKYWARP",
+      "en": "Those stinkin' Aerialbots broke my wing!! Can you believe it?!",
+      "page": 5,
+      "id": "s2e59-0030"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You fools!! You let those Autobot buckets beat you again!! Do you realize what this means?!? As long as the Aerialbots live, my supremacy of the skies is threatened",
+      "page": 5,
+      "id": "s2e59-0031"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Attention, Megatron...",
+      "page": 5,
+      "id": "s2e59-0032"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "What is.-it, Soundwave!",
+      "page": 5,
+      "id": "s2e59-0033"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "The Autobots have departed for Cybertron,",
+      "page": 5,
+      "id": "s2e59-0034"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "They must have detected Shockwave's work on the Kronosphere! Are the Aerialbots with them!",
+      "page": 5,
+      "id": "s2e59-0035"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Possible.",
+      "page": 5,
+      "id": "s2e59-0036"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Excellent...! I may yet destroy those miserable jets! Activate the Space Bridge!!",
+      "page": 5,
+      "id": "s2e59-0037"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "What is this -- \"Kronosphere\", Megatron?",
+      "page": 6,
+      "id": "s2e59-0038"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "A time machine! I plan to use it to travel to past... to steal energy from the era before the war, when Cybertron had plenty of power. But now... it will make a perfect trap for those miserable Aerialbots!",
+      "page": 6,
+      "id": "s2e59-0039"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Trip: long. Fuel reserves:",
+      "page": 6,
+      "id": "s2e59-0040"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Shut yourself down, Omega, we'll try to scrounge up some energy for you... But first, we've got to track down those Decepticon energy-readings!",
+      "page": 6,
+      "id": "s2e59-0041"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "Those Autobots are weird! Who'd wanna waste their time on a messy Organic world like Earth when they could hang out here?",
+      "page": 7,
+      "id": "s2e59-0042"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "You know, I'm beginning to think those Decepticons have the right idea...",
+      "page": 7,
+      "id": "s2e59-0043"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "You guys are nuts! The Decepticons are nothing but trouble!",
+      "page": 7,
+      "id": "s2e59-0044"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Wait!! Hold it!! We don't wanna fight!",
+      "page": 7,
+      "id": "s2e59-0045"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "What're you guys doing!?",
+      "page": 7,
+      "id": "s2e59-0046"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "We just wanna talk for a minute!",
+      "page": 7,
+      "id": "s2e59-0047"
+    },
+    {
+      "speaker": "THUNDERCRACKER",
+      "en": "Huh?!",
+      "page": 7,
+      "id": "s2e59-0048"
+    },
+    {
+      "speaker": "SKYWARP",
+      "en": "Are those guys crazy?!",
+      "page": 7,
+      "id": "s2e59-0049"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Crazy... or even dumber than I suspected",
+      "page": 7,
+      "id": "s2e59-0050"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Okay, buddies! We'll talk Whaddaya want to know?",
+      "page": 8,
+      "id": "s2e59-0051"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "I want to know why Optimus Prime thinks you're evil!",
+      "page": 8,
+      "id": "s2e59-0052"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "That old rustbucket doesn't know a thing about Decepticons. Stick with me! I'll teach ya some things about the Decepticons, all right...",
+      "page": 8,
+      "id": "s2e59-0053"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "I don't believe this...! Optimus Prime, come in! Emergency The other Aerialbots are going off with the Decepticon jets!",
+      "page": 8,
+      "id": "s2e59-0054"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Those little twerps! They're tryin' to switch sides!",
+      "page": 8,
+      "id": "s2e59-0055"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ten-to-one they're walking into a Decepticon trap!",
+      "page": 8,
+      "id": "s2e59-0056"
+    },
+    {
+      "speaker": "JOHN",
+      "en": "You'll see! The Decepticons are a swell bunch! And do we have fun!",
+      "page": 8,
+      "id": "s2e59-0057"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Incredible... They're so naive!",
+      "page": 9,
+      "id": "s2e59-0058"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Have a seat over there and I'll tell you all about it!",
+      "page": 9,
+      "id": "s2e59-0059"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "No, guys... don't!!! Don't you see it's some kind of trap?!",
+      "page": 9,
+      "id": "s2e59-0060"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Now!! In two minutes the Kronosphere will carry those idiots back to the beginning of time! They'll be trapped forever... in eternal nothingness...before the galaxy even existed!!",
+      "page": 9,
+      "id": "s2e59-0061"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's what you think, Megatron!",
+      "page": 9,
+      "id": "s2e59-0062"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "The Autobots!",
+      "page": 9,
+      "id": "s2e59-0063"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Take ‘em!! Only one way to stop that machine before it takes the Aerialbots back to the beginning of time! And that's to destroy it!",
+      "page": 9,
+      "id": "s2e59-0064"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Wh-where are we?",
+      "page": 10,
+      "id": "s2e59-0065"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Let's get out of here!",
+      "page": 10,
+      "id": "s2e59-0066"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "So much for those buzzards!",
+      "page": 10,
+      "id": "s2e59-0067"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Yes, but now we've got real trouble! The Aerialbots are trapped somewhere in the distant past of Cybertron!",
+      "page": 10,
+      "id": "s2e59-0068"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "How far in the past?",
+      "page": 10,
+      "id": "s2e59-0069"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Judging by these coordinants, I'd Say... nine million years!",
+      "page": 10,
+      "id": "s2e59-0070"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Isn't there some way we can get the Aerialbots out of the past?",
+      "page": 11,
+      "id": "s2e59-0071"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Our only hope is to repair these time-controls. How about it, Wheeljack?",
+      "page": 11,
+      "id": "s2e59-0072"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "There might be some spare parts in this dump somewhere. I suppose it can be done.",
+      "page": 11,
+      "id": "s2e59-0073"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "The let's do it!",
+      "page": 11,
+      "id": "s2e59-0074"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "The Aerialbots nine million years in the past! Wow!",
+      "page": 11,
+      "id": "s2e59-0075"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "That was before the war They must be somewhere in the Golden Age of Cybertron!",
+      "page": 11,
+      "id": "s2e59-0076"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "What is this placa?",
+      "page": 11,
+      "id": "s2e59-0077"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "Obviously, it's Cybertron.",
+      "page": 11,
+      "id": "s2e59-0078"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "In the past...",
+      "page": 12,
+      "id": "s2e59-0079"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "Before the war..",
+      "page": 12,
+      "id": "s2e59-0080"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Before the Decepticons wrecked it!",
+      "page": 12,
+      "id": "s2e59-0081"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "I don't buy that story about everything being the Decepticons' fault! I mean after all, the Autobots did their share of fighting, too!",
+      "page": 12,
+      "id": "s2e59-0082"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Because they had to, not because they wanted to! And are you forgetting that it's because of the Decepticons that we're stuck here?",
+      "page": 12,
+      "id": "s2e59-0083"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Yeah, well... this place ain't so bad!",
+      "page": 12,
+      "id": "s2e59-0084"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "I'll say! It's beautiful...!",
+      "page": 12,
+      "id": "s2e59-0085"
+    },
+    {
+      "speaker": "YOUTHFUL VOICE",
+      "en": "Hey! You guys!",
+      "page": 12,
+      "id": "s2e59-0086"
+    },
+    {
+      "speaker": "ORION",
+      "en": "Are you here to help?",
+      "page": 12,
+      "id": "s2e59-0087"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Uh, no, not exactly",
+      "page": 12,
+      "id": "s2e59-0088"
+    },
+    {
+      "speaker": "ORION",
+      "en": "Never seen you guys around before! I'm Orion... Orion Pax!",
+      "page": 13,
+      "id": "s2e59-0089"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Er, I'm Silverbolt.",
+      "page": 13,
+      "id": "s2e59-0090"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "And I'm Slingshot.",
+      "page": 13,
+      "id": "s2e59-0091"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "I'm Fireflight... That's Air Raid and Skydive. What do you do here?",
+      "page": 13,
+      "id": "s2e59-0092"
+    },
+    {
+      "speaker": "ORION",
+      "en": "Oh, we unload the energy shipments from the powerplant upriver! Oh, and that's Dion... he's my best friend!",
+      "page": 13,
+      "id": "s2e59-0093"
+    },
+    {
+      "speaker": "DION",
+      "en": "Suckering more people into doing your work for you, Orion?",
+      "page": 13,
+      "id": "s2e59-0094"
+    },
+    {
+      "speaker": "ORION",
+      "en": "Very funny And this is Ariel... And keep away from her... she's my girlfriend!",
+      "page": 13,
+      "id": "s2e59-0095"
+    },
+    {
+      "speaker": "ARIEL",
+      "en": "Don't listen to him... he's just the jealous type.",
+      "page": 14,
+      "id": "s2e59-0096"
+    },
+    {
+      "speaker": "DION",
+      "en": "Hey! Orion! Look!",
+      "page": 14,
+      "id": "s2e59-0097"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Do you know them?",
+      "page": 14,
+      "id": "s2e59-0098"
+    },
+    {
+      "speaker": "ORION",
+      "en": "No, but everyone's heard of them! They're some new kind of robot that can fly!",
+      "page": 14,
+      "id": "s2e59-0099"
+    },
+    {
+      "speaker": "DION",
+      "en": "And we're actually seeing them! It's really them!",
+      "page": 14,
+      "id": "s2e59-0100"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Recognize them?",
+      "page": 14,
+      "id": "s2e59-0101"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "The Decepticons... Boy, this'd be a great time to get to know ‘em!",
+      "page": 14,
+      "id": "s2e59-0102"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "You've just gotta learn things the hard way, don't you!",
+      "page": 14,
+      "id": "s2e59-0103"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "Gee, maybe we should get to cover before they attack us!",
+      "page": 14,
+      "id": "s2e59-0104"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "Firefight, we're in the past. Megatron doesn't know who we are",
+      "page": 15,
+      "id": "s2e59-0105"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "How could Megatron not know who we are?!",
+      "page": 15,
+      "id": "s2e59-0106"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "This is millions of years ago. We haven't been built yet!",
+      "page": 15,
+      "id": "s2e59-0107"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "Huh?!",
+      "page": 15,
+      "id": "s2e59-0108"
+    },
+    {
+      "speaker": "ORION",
+      "en": "What I would give to meet them!",
+      "page": 15,
+      "id": "s2e59-0109"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Er, Orion, just because they have an unusual ability doesn't necessarily make them someone you'd want to know.",
+      "page": 15,
+      "id": "s2e59-0110"
+    },
+    {
+      "speaker": "DION",
+      "en": "Hey, go get your circuits checked, chum! Those guys are the greatest!",
+      "page": 15,
+      "id": "s2e59-0111"
+    },
+    {
+      "speaker": "ARIEL",
+      "en": "I heard that their leader's put together some kind of army... and attacked one of the outer cities!",
+      "page": 15,
+      "id": "s2e59-0112"
+    },
+    {
+      "speaker": "DION",
+      "en": "Ah, you'd believe anything!",
+      "page": 15,
+      "id": "s2e59-0113"
+    },
+    {
+      "speaker": "ORION",
+      "en": "Anyway, what do we care if there's a war? There's guardian robots to take care of stuff like that! Right now we've got fuel to unload!",
+      "page": 16,
+      "id": "s2e59-0114"
+    },
+    {
+      "speaker": "ORION",
+      "en": "That's it... That's it... A little further... Perfect!",
+      "page": 16,
+      "id": "s2e59-0115"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Hello, there...",
+      "page": 16,
+      "id": "s2e59-0116"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I'm Megatron, What's your name?",
+      "page": 16,
+      "id": "s2e59-0117"
+    },
+    {
+      "speaker": "ORION",
+      "en": "Er, Orion. Orion Pax. It's really a thrill to meet you, sir!",
+      "page": 16,
+      "id": "s2e59-0118"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "That was Megatron flying over the energy docks, I'm sure of it!",
+      "page": 16,
+      "id": "s2e59-0119"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "So what's the big deal?",
+      "page": 16,
+      "id": "s2e59-0120"
+    },
+    {
+      "speaker": "ORION",
+      "en": "Wow... are those all yours?",
+      "page": 16,
+      "id": "s2e59-0121"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Yes. You see, I've been looking for a place where I could store my wares... I was hoping this hangar might be available.",
+      "page": 16,
+      "id": "s2e59-0122"
+    },
+    {
+      "speaker": "ARIEL",
+      "en": "Hey, who's that with Orion?",
+      "page": 17,
+      "id": "s2e59-0123"
+    },
+    {
+      "speaker": "DION",
+      "en": "Oh, wow! It's one of those flying robots!",
+      "page": 17,
+      "id": "s2e59-0124"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "What do you store here... raw materials... or energy?",
+      "page": 17,
+      "id": "s2e59-0125"
+    },
+    {
+      "speaker": "ORION",
+      "en": "Oh, we only store energy here.",
+      "page": 17,
+      "id": "s2e59-0126"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "That's just what I wanted to hear! Decepticons... attack!!",
+      "page": 17,
+      "id": "s2e59-0127"
+    },
+    {
+      "speaker": "ORION",
+      "en": "You can't do this!!",
+      "page": 17,
+      "id": "s2e59-0128"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Out of my way, fool!",
+      "page": 17,
+      "id": "s2e59-0129"
+    },
+    {
+      "speaker": "ORION",
+      "en": "Owww!!",
+      "page": 17,
+      "id": "s2e59-0130"
+    },
+    {
+      "speaker": "ARIEL",
+      "en": "Leave him alone!!",
+      "page": 17,
+      "id": "s2e59-0131"
+    },
+    {
+      "speaker": "DION",
+      "en": "Ariel, no!",
+      "page": 17,
+      "id": "s2e59-0132"
+    },
+    {
+      "speaker": "ORION",
+      "en": "You... you monster!!",
+      "page": 17,
+      "id": "s2e59-0133"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Deactivate the rest of them... permanently! Then take the fuel!",
+      "page": 17,
+      "id": "s2e59-0134"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "No!!",
+      "page": 18,
+      "id": "s2e59-0135"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Orion! Orion, speak to me! Speak to me!!",
+      "page": 18,
+      "id": "s2e59-0136"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "We must strike back! If the Kronosphere falls into the hands of the Autobots it will be a disaster!",
+      "page": 19,
+      "id": "s2e59-0137"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Megatron...",
+      "page": 19,
+      "id": "s2e59-0138"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "A guardian robot!",
+      "page": 19,
+      "id": "s2e59-0139"
+    },
+    {
+      "speaker": "SKYWARP",
+      "en": "Those things give me the creeps!",
+      "page": 19,
+      "id": "s2e59-0140"
+    },
+    {
+      "speaker": "THUNDERCRACKER",
+      "en": "Yeah, they sure used to give us a pounding back in the old days...",
+      "page": 19,
+      "id": "s2e59-0141"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Even though the guardian robots were once our enemies... we may have a use for this one now. Shockwave... could it be reactivated?",
+      "page": 19,
+      "id": "s2e59-0142"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Possibly. But the lack of a head will limit its maneuverability.",
+      "page": 19,
+      "id": "s2e59-0143"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "A warrior doesn't need a head... just a good strong body",
+      "page": 20,
+      "id": "s2e59-0144"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "How much longer, Wheeljack?",
+      "page": 20,
+      "id": "s2e59-0145"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "I don't know. It's gonna be a while.",
+      "page": 20,
+      "id": "s2e59-0146"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "At least this gizmo's automatic recall will bring the Aerialbots straight back here. If I can get it working!",
+      "page": 20,
+      "id": "s2e59-0147"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Let's jut hope the Aerialbots haven't gotten into too much trouble... wherever they are!",
+      "page": 20,
+      "id": "s2e59-0148"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "We've got to find someone who can repair him... and his friends!",
+      "page": 20,
+      "id": "s2e59-0149"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "We will! Come on!",
+      "page": 20,
+      "id": "s2e59-0150"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "I tried to warn them! I tried to warn all of you! But if you wouldn't listen d'you think he would?",
+      "page": 20,
+      "id": "s2e59-0151"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "That Megatron! I'll pay him back for this if it's the last thing I dol!",
+      "page": 21,
+      "id": "s2e59-0152"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "And he's the guy you wanted to be pals with!",
+      "page": 21,
+      "id": "s2e59-0153"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Excuse me. If that young robot needs repairs, suggest you take him to the next city.",
+      "page": 21,
+      "id": "s2e59-0154"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "You've gotta help!",
+      "page": 21,
+      "id": "s2e59-0155"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Take a look inside... They've been pouring in since this morning. had been developing a way to rebuild our robots to fight the Decepticons. But now...",
+      "page": 21,
+      "id": "s2e59-0156"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Please... just take a look at him.",
+      "page": 21,
+      "id": "s2e59-0157"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Hmmm. I detect a strong spirit within him.",
+      "page": 21,
+      "id": "s2e59-0158"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "I '1l tell you what...r'm going to attempt to rebuild him entirely!",
+      "page": 22,
+      "id": "s2e59-0159"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "All right!!",
+      "page": 22,
+      "id": "s2e59-0160"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "He's not the only one, there are others... back at the hangar. His girlfriend, Ariel",
+      "page": 22,
+      "id": "s2e59-0161"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Please, please! One at a time! Perhaps I can help her, too......if my plans work!",
+      "page": 23,
+      "id": "s2e59-0162"
+    },
+    {
+      "speaker": "WARRIOR ROBOT",
+      "en": "Guardian robots! Fall back!",
+      "page": 23,
+      "id": "s2e59-0163"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "How much longer're we gonna hafta wait?",
+      "page": 23,
+      "id": "s2e59-0164"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Just cool out. He'll tell us when he's done",
+      "page": 23,
+      "id": "s2e59-0165"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Well, It's finished.",
+      "page": 23,
+      "id": "s2e59-0166"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "You may not recognize him. He is no longer Orion Pax. Now, he is the first of our new defenders... Optimus Prime!!!",
+      "page": 23,
+      "id": "s2e59-0167"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I was wrong, my friends. I admired Megatron merely because he was powerful. I failed to see how he used that power",
+      "page": 23,
+      "id": "s2e59-0168"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "It's okay. We've all made the same mistake.",
+      "page": 23,
+      "id": "s2e59-0169"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "Now, we've got to help Ariel!",
+      "page": 24,
+      "id": "s2e59-0170"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Yes... Can you reconstruct her as you did me?",
+      "page": 24,
+      "id": "s2e59-0171"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Perhaps I can try a similar reconstruction using your schematics... I'll send some droids out for her",
+      "page": 24,
+      "id": "s2e59-0172"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then let's go stop Megatron!",
+      "page": 24,
+      "id": "s2e59-0173"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "A female warrior. Hmmm! I'll call her \"Elita One\"!",
+      "page": 24,
+      "id": "s2e59-0174"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Destroy them Destroy the guardians!",
+      "page": 24,
+      "id": "s2e59-0175"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "You've caused enough destruction for one day Megatron.",
+      "page": 24,
+      "id": "s2e59-0176"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I haven't even started. You! Who are you?",
+      "page": 24,
+      "id": "s2e59-0177"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Your worst nightmare!",
+      "page": 24,
+      "id": "s2e59-0178"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Attack him! Finish him!",
+      "page": 24,
+      "id": "s2e59-0179"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "What are those things?",
+      "page": 25,
+      "id": "s2e59-0180"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Megatron's transport-drones! They've come for the fuel!",
+      "page": 25,
+      "id": "s2e59-0181"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "If Megatron gets that fuel now he'll be unstoppable!",
+      "page": 25,
+      "id": "s2e59-0182"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "That's why we've gotta make sure he doesn't get it!",
+      "page": 25,
+      "id": "s2e59-0183"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Finished!",
+      "page": 25,
+      "id": "s2e59-0184"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then get the Aerialbots back to the Present... and you'd better hurry!",
+      "page": 25,
+      "id": "s2e59-0185"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "They'll be back in two minutes!",
+      "page": 25,
+      "id": "s2e59-0186"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Defend the time controls! We've got the keep them at bay 'till the Aerialbots get back!",
+      "page": 25,
+      "id": "s2e59-0187"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "That won't be easy, Prime!",
+      "page": 25,
+      "id": "s2e59-0188"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ratchet! Ironhide! Keep it distracted! only hope we can hold out until the Aerialbots get back!",
+      "page": 25,
+      "id": "s2e59-0189"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "That's the last energy-pack we need! Wait till the Drones are inside. Then blow it up!",
+      "page": 26,
+      "id": "s2e59-0190"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "Wait! Look! The warriors are blocking all the doors! There's no way we can get out of here before those fuel stockpiles explode!",
+      "page": 26,
+      "id": "s2e59-0191"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "We can't let the Decepticons win!",
+      "page": 26,
+      "id": "s2e59-0192"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Yeah... if they win this battle, they win the future, too!",
+      "page": 26,
+      "id": "s2e59-0193"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Do it, Slingshot!",
+      "page": 26,
+      "id": "s2e59-0194"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Here it goes!!",
+      "page": 26,
+      "id": "s2e59-0195"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Let's annihilate these turkeys!! OK Aerialbots, transform into Superion!",
+      "page": 27,
+      "id": "s2e59-0196"
+    },
+    {
+      "speaker": "SUPERION",
+      "en": "Now, Guardian.",
+      "page": 27,
+      "id": "s2e59-0197"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Megatron! He's getting away!",
+      "page": 27,
+      "id": "s2e59-0198"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "You'll never get away from us, Megatron! We won't stop fighting \"till you're finished, you hear?!",
+      "page": 27,
+      "id": "s2e59-0199"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "These energy packs should give Omega Supreme enough power to take us home.",
+      "page": 27,
+      "id": "s2e59-0200"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Hey, what happened to you guys in the past, anyway?",
+      "page": 27,
+      "id": "s2e59-0201"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Oh, not much. We learned a few things about Megatron. And about you, Optimus Prime... or should I say... Orion Pax?",
+      "page": 27,
+      "id": "s2e59-0202"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "You! So you five were the ones who saved me...!",
+      "page": 27,
+      "id": "s2e59-0203"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Would somebody tell me what in blazes this is all about?!",
+      "page": 28,
+      "id": "s2e59-0204"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Ask Optimus Prime. He knows!",
+      "page": 28,
+      "id": "s2e59-0205"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "All right! Spill it before ft go crazy!",
+      "page": 28,
+      "id": "s2e59-0206"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Well, it all began about nine million years ago...",
+      "page": 28,
+      "id": "s2e59-0207"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Oh, great! It's gonna be one of those long stories...!",
+      "page": 28,
+      "id": "s2e59-0208"
+    }
+  ]
+}

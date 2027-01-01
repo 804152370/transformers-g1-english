@@ -1,0 +1,1226 @@
+{
+  "id": "s2e55",
+  "number": 55,
+  "season": 2,
+  "title": "Hoist Goes Hollywood",
+  "lines": 200,
+  "pages": 30,
+  "file": "data/episodes/s2e55.json",
+  "source": "55 Hoist Goes Hollywood - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "55 Hoist Goes Hollywood - Dialogue script.pdf",
+      "bytes": 1295671,
+      "sha256": "afc5543c17198ff15154d0395d5af8a3d4554497cd809ef5f5d227dde34aeae0",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "CARLY",
+      "en": "Where's that guy going in such a hurry?",
+      "page": 1,
+      "id": "s2e55-0001"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "To his own funeral, if he doesn't more drive safely!",
+      "page": 1,
+      "id": "s2e55-0002"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Step on it, Hoist!",
+      "page": 1,
+      "id": "s2e55-0003"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "What happened to “driving safely?!\"",
+      "page": 1,
+      "id": "s2e55-0004"
+    },
+    {
+      "speaker": "EDITOR",
+      "en": "Hey, kids! You're ruining our shot!",
+      "page": 1,
+      "id": "s2e55-0005"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "We're running what --?",
+      "page": 1,
+      "id": "s2e55-0006"
+    },
+    {
+      "speaker": "EDITOR",
+      "en": "We're shooting a stunt sequence for a new motion picture!",
+      "page": 1,
+      "id": "s2e55-0007"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Then this was all planned?",
+      "page": 1,
+      "id": "s2e55-0008"
+    },
+    {
+      "speaker": "EDITOR",
+      "en": "All but that!",
+      "page": 1,
+      "id": "s2e55-0009"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Something's wrong This isn't in the script!",
+      "page": 2,
+      "id": "s2e55-0010"
+    },
+    {
+      "speaker": "VOICES",
+      "en": "No!! It can't be! Get help! etc.",
+      "page": 2,
+      "id": "s2e55-0011"
+    },
+    {
+      "speaker": "EDITOR",
+      "en": "They're too far down! We can't reach them!",
+      "page": 2,
+      "id": "s2e55-0012"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "How about our helicopter!",
+      "page": 2,
+      "id": "s2e55-0013"
+    },
+    {
+      "speaker": "EDITOR",
+      "en": "It'll take twenty minutes to get here... We don't have that much time!",
+      "page": 2,
+      "id": "s2e55-0014"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "There must be something you can do, Hoist!",
+      "page": 2,
+      "id": "s2e55-0015"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "You bet your carbon chips there is!",
+      "page": 2,
+      "id": "s2e55-0016"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "What a stunt! What a robot! What did you say your name was?",
+      "page": 2,
+      "id": "s2e55-0017"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "They call me Hoist.",
+      "page": 3,
+      "id": "s2e55-0018"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "What a name! Good job, Moist!",
+      "page": 3,
+      "id": "s2e55-0019"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Carly, look! Harold Edsel and Karen Fishook real movie stars!",
+      "page": 3,
+      "id": "s2e55-0020"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "Oooh, Spike, this is so exciting!",
+      "page": 3,
+      "id": "s2e55-0021"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "You know, Moist, I think we can use you! How'd you like a job as a... what should we call it?-- \"vehicle robot\"?",
+      "page": 3,
+      "id": "s2e55-0022"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Hoist can't, but I will!",
+      "page": 3,
+      "id": "s2e55-0023"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "But you're not a \"vehicle-robot\"!",
+      "page": 3,
+      "id": "s2e55-0024"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Well, I'll fake, it, I'll fake it!",
+      "page": 3,
+      "id": "s2e55-0025"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Just a moment. I accept your job offer,",
+      "page": 4,
+      "id": "s2e55-0026"
+    },
+    {
+      "speaker": "SPIKE/CARLY",
+      "en": "You will!?",
+      "page": 4,
+      "id": "s2e55-0027"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Hey, don't feel bad, kid. Here's a couple of free passes our studio for you and your girlfriend",
+      "page": 4,
+      "id": "s2e55-0028"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Mayday! Mayday! Mayday! Mayday!",
+      "page": 4,
+      "id": "s2e55-0029"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Can't Dirge carry out a simple mission?",
+      "page": 4,
+      "id": "s2e55-0030"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I think the answer is obvious",
+      "page": 4,
+      "id": "s2e55-0031"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Can't stay up any longer! Am going to... crash!!",
+      "page": 4,
+      "id": "s2e55-0032"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Dirge, report!",
+      "page": 4,
+      "id": "s2e55-0033"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Can't move or transform.",
+      "page": 4,
+      "id": "s2e55-0034"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I should have you disassembled for this!",
+      "page": 4,
+      "id": "s2e55-0035"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Me!? BUt I...",
+      "page": 4,
+      "id": "s2e55-0036"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Silence! It is imperative that that cargo remain secret! Dirge, shut down the rest of your systems and sit still! Astrotrain, Ramjet, Thrust... get in herel! You are to rescue Dirge and his cargo!",
+      "page": 5,
+      "id": "s2e55-0037"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Ready for my big scene, Mr. Director!",
+      "page": 5,
+      "id": "s2e55-0038"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Huh? Oh yeah, the robot! Okay, Moist. pickup a donut from the catering truck and relax until I call for you.",
+      "page": 5,
+      "id": "s2e55-0039"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Donut?",
+      "page": 5,
+      "id": "s2e55-0040"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Are we ready to do this, boys?",
+      "page": 5,
+      "id": "s2e55-0041"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "How was that for an entrance?!",
+      "page": 5,
+      "id": "s2e55-0042"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "Tracks?!",
+      "page": 6,
+      "id": "s2e55-0043"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "What's he doing here?",
+      "page": 6,
+      "id": "s2e55-0044"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "A bang-up job of sharp-shooting, eh, Hoist?! Yeah! Wow!",
+      "page": 6,
+      "id": "s2e55-0045"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Everyone wants to get into the act!",
+      "page": 6,
+      "id": "s2e55-0046"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "The star has arrived!",
+      "page": 6,
+      "id": "s2e55-0047"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "You don't want a star that can't off the ground! I'll show you some real oscar-winning material!",
+      "page": 6,
+      "id": "s2e55-0048"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Oh, no! The Autobots have gone movie mad!",
+      "page": 6,
+      "id": "s2e55-0049"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "Yeah, and the director's gonna be just plain mad!",
+      "page": 6,
+      "id": "s2e55-0050"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "What an Auto-ham!",
+      "page": 6,
+      "id": "s2e55-0051"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Heh, heh! Sorry about that!",
+      "page": 7,
+      "id": "s2e55-0052"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Well, my career was enjoyable while it lasted... All ten seconds of it.",
+      "page": 7,
+      "id": "s2e55-0053"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Hold it! Hold it! Hold it! This picture is supposed to be an action picture, right? So we need plenty of action! We'll work it into the picture! You're all hired! You boys start today as my new stunt vehicles!",
+      "page": 7,
+      "id": "s2e55-0054"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "Hey, \"boys\", we're gonna be movie stars!",
+      "page": 7,
+      "id": "s2e55-0055"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Cut!! Okay, Harold... Take your position! Action!",
+      "page": 7,
+      "id": "s2e55-0056"
+    },
+    {
+      "speaker": "KAREN",
+      "en": "Oh, you brave, brave man! I think I'll kiss you again!!",
+      "page": 8,
+      "id": "s2e55-0057"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Cut!! Okay, Harold Action!!",
+      "page": 8,
+      "id": "s2e55-0058"
+    },
+    {
+      "speaker": "KAREN",
+      "en": "You stopped the crooks! Oh, I could just kiss you!",
+      "page": 9,
+      "id": "s2e55-0059"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Cut! Okay, Harold. Take your position. Action!",
+      "page": 9,
+      "id": "s2e55-0060"
+    },
+    {
+      "speaker": "KAREN",
+      "en": "You fool! You did this for me! You deserve a kiss!",
+      "page": 9,
+      "id": "s2e55-0061"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Ya, he gets kissed. What do I get?",
+      "page": 9,
+      "id": "s2e55-0062"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "What is that doing in there? I didn't call for a plane in my swamp! the producer down here right away!",
+      "page": 9,
+      "id": "s2e55-0063"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Ah, listen Hoist, this crashing business isn't exactly the kind of acting in mind!",
+      "page": 9,
+      "id": "s2e55-0064"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "Yeah, my joints sound like they haven't been lubed in a year!",
+      "page": 9,
+      "id": "s2e55-0065"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "Oooh! And I got this terrible pain in my neck!",
+      "page": 9,
+      "id": "s2e55-0066"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "That's nothing. Look at these scratches on my hood.",
+      "page": 9,
+      "id": "s2e55-0067"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "What do you want me to do about it?",
+      "page": 10,
+      "id": "s2e55-0068"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "You know the Director. Talk to him And tell him we can't do some real acting.",
+      "page": 10,
+      "id": "s2e55-0069"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "I'll see what I can do.",
+      "page": 10,
+      "id": "s2e55-0070"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "I got it! We'll work the jet plane into the picture by building a bridge around it!",
+      "page": 10,
+      "id": "s2e55-0071"
+    },
+    {
+      "speaker": "MAN",
+      "en": "Yes, sir. Right away, sir!",
+      "page": 10,
+      "id": "s2e55-0072"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Ah, excuse me.",
+      "page": 10,
+      "id": "s2e55-0073"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Oh, Moist. Look, we won't need you for a bit. Go have a bagel and coffee. We'll call you.",
+      "page": 10,
+      "id": "s2e55-0074"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Bagel?",
+      "page": 10,
+      "id": "s2e55-0075"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Alright, that's it!",
+      "page": 10,
+      "id": "s2e55-0076"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "Ya, we quit!",
+      "page": 10,
+      "id": "s2e55-0077"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "Right! Tell them to find some Decepticons to beat up!",
+      "page": 11,
+      "id": "s2e55-0078"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Perfect! We'll shoot this sequence tomorrow! That's a wrap, boys! like what we did today, but I can't help thinking we still need something extra! don't know what's going on, but it could be just what we need! Roll camera! This is great! Keep rolling! Keep rolling.",
+      "page": 11,
+      "id": "s2e55-0079"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Flesh creatures?!?",
+      "page": 11,
+      "id": "s2e55-0080"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "Quick! Destroy their weapon!",
+      "page": 11,
+      "id": "s2e55-0081"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "This could be the ultimate weapon for defeating the Autobots!",
+      "page": 12,
+      "id": "s2e55-0082"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "But what does it do, Megatron?",
+      "page": 12,
+      "id": "s2e55-0083"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Ha! Our clever leader doesn't know what it does!",
+      "page": 12,
+      "id": "s2e55-0084"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You insolent pile of scrap iron! It has been kept locked up on Cybertron in Wheeljack's workshop all this time. It must be deadly! Ramjet... Thrust... Give me a demonstration!",
+      "page": 12,
+      "id": "s2e55-0085"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Stand back! I'm going to switch on the main circuit!",
+      "page": 12,
+      "id": "s2e55-0086"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Some \"ultimate weapon,\" Megatron!",
+      "page": 12,
+      "id": "s2e55-0087"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Because of your bungling, it was left to soak in that swamp! It could take months to dry out and repair!",
+      "page": 13,
+      "id": "s2e55-0088"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Have you told Megatron?",
+      "page": 13,
+      "id": "s2e55-0089"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "Not now Astrotrain!",
+      "page": 13,
+      "id": "s2e55-0090"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Told me what?",
+      "page": 13,
+      "id": "s2e55-0091"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "While taking the device from the swamp, we were filmed by a motion picture crew.",
+      "page": 13,
+      "id": "s2e55-0092"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "If the Autobots see that film, this weapon will be worthless!",
+      "page": 13,
+      "id": "s2e55-0093"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Yes, Prime will surely order Wheeljack to create a device to counter this one!",
+      "page": 14,
+      "id": "s2e55-0094"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "We must get that reel of film before anyone sees it... Now!!",
+      "page": 14,
+      "id": "s2e55-0095"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Tremendous Astounding! This is too good to waste! Have to work it into the picture!",
+      "page": 14,
+      "id": "s2e55-0096"
+    },
+    {
+      "speaker": "HARRISON",
+      "en": "But how do robots fit into my action movie?!",
+      "page": 14,
+      "id": "s2e55-0097"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Well, they don't fit in the old script. but the new script.",
+      "page": 14,
+      "id": "s2e55-0098"
+    },
+    {
+      "speaker": "KAREN",
+      "en": "New script?",
+      "page": 14,
+      "id": "s2e55-0099"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Why yes! A science-fiction epic! We'll call it \"Attack of the Alien Robots!\" Get those stunt robots back here! don't care what you have to offer them.",
+      "page": 15,
+      "id": "s2e55-0100"
+    },
+    {
+      "speaker": "EDITOR",
+      "en": "Yes, sir! Oh noooo!",
+      "page": 15,
+      "id": "s2e55-0101"
+    },
+    {
+      "speaker": "KAREN",
+      "en": "There!",
+      "page": 15,
+      "id": "s2e55-0102"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Now this is more like it!",
+      "page": 15,
+      "id": "s2e55-0103"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "Movie stars at last!",
+      "page": 15,
+      "id": "s2e55-0104"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Okay, boys... Here are your costumes!",
+      "page": 15,
+      "id": "s2e55-0105"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Precisely what sort of character am I supposed to be?!",
+      "page": 15,
+      "id": "s2e55-0106"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Why, you're all evil alien robots chasing after the girl! Alright everybody, roll camera... and action!",
+      "page": 15,
+      "id": "s2e55-0107"
+    },
+    {
+      "speaker": "KAREN",
+      "en": "Help! The evil alien robots are after me!",
+      "page": 16,
+      "id": "s2e55-0108"
+    },
+    {
+      "speaker": "HARRISON",
+      "en": "Never fear... I'll blast those bad guys into the next universe!",
+      "page": 16,
+      "id": "s2e55-0109"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Fall down! Fall down!",
+      "page": 16,
+      "id": "s2e55-0110"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "But his weapon didn't fire!",
+      "page": 16,
+      "id": "s2e55-0111"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "This is a movie! We'll draw the laser ray on the film later! you, you know, special effects.",
+      "page": 16,
+      "id": "s2e55-0112"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "I don't believe this!",
+      "page": 16,
+      "id": "s2e55-0113"
+    },
+    {
+      "speaker": "HARRISON",
+      "en": "These monsters from space are no match for Dash Jordon!",
+      "page": 16,
+      "id": "s2e55-0114"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "\"Monsters from space\" This bit is the pits! I'd rather do the stunt crashes!",
+      "page": 16,
+      "id": "s2e55-0115"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "What happened here?!",
+      "page": 17,
+      "id": "s2e55-0116"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "What are you looking for?",
+      "page": 17,
+      "id": "s2e55-0117"
+    },
+    {
+      "speaker": "EDITOR",
+      "en": "I'm missing several scenes from the picture! Someone broke in here and stole them.",
+      "page": 17,
+      "id": "s2e55-0118"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Who would want to steal scenes from this picture!",
+      "page": 17,
+      "id": "s2e55-0119"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "Hey... how come this film is black and white? I thought it was going to be in color.",
+      "page": 17,
+      "id": "s2e55-0120"
+    },
+    {
+      "speaker": "EDITOR",
+      "en": "That's just a copy called the “workprint\" That way we can keep changing it around without scratching the original negative",
+      "page": 17,
+      "id": "s2e55-0121"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "Then you can make other copies?",
+      "page": 17,
+      "id": "s2e55-0122"
+    },
+    {
+      "speaker": "EDITOR",
+      "en": "You're right! The negative's still in the vault! I'll have the scenes reprinted...",
+      "page": 17,
+      "id": "s2e55-0123"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "Then maybe we'll find out why someone took them!",
+      "page": 18,
+      "id": "s2e55-0124"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Well, Starscream... «eeare you sure you got all of the film with the Decepticons in it?",
+      "page": 19,
+      "id": "s2e55-0125"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Of course! I personally oversaw the operation!",
+      "page": 19,
+      "id": "s2e55-0126"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Corrections The negative is still missing.",
+      "page": 19,
+      "id": "s2e55-0127"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "How was I to know? I did what you told me! I followed your orders!",
+      "page": 19,
+      "id": "s2e55-0128"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I warned you, Starscream!",
+      "page": 19,
+      "id": "s2e55-0129"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Wait! Why not just level the studio, destroying all the prints?",
+      "page": 19,
+      "id": "s2e55-0130"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I've had enough of you and your ideas!",
+      "page": 19,
+      "id": "s2e55-0131"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Megatron, don't! Don't! I'm too valuable to dis... a... ble! Good! Now get those Autobots out of the way! And get that negative And I want it now!",
+      "page": 20,
+      "id": "s2e55-0132"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "In this scene, the evil alien robots are being attacked by the hero, who's following in his ship, which we'll film later! Now here's where you get your chance to do some acting, boys. You'll see some small explosions going off... They're nothing to worry about, but you have to react to them as if they were real Alright, places everybody! And roll camera!",
+      "page": 21,
+      "id": "s2e55-0133"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "I feel like a fool!",
+      "page": 21,
+      "id": "s2e55-0134"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "Do you want to quit?",
+      "page": 21,
+      "id": "s2e55-0135"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "No, but I still feel like a fool!",
+      "page": 21,
+      "id": "s2e55-0136"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Action!",
+      "page": 21,
+      "id": "s2e55-0137"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Oh, no! It is Dash Jordon, right on our tail!",
+      "page": 21,
+      "id": "s2e55-0138"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "He is no match for the Alien Robots!... I mean, the Evil Alien Robots!",
+      "page": 22,
+      "id": "s2e55-0139"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Alright. Side explosions... now!",
+      "page": 22,
+      "id": "s2e55-0140"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "It's great! We'll work it in Stand-by, front explosion!",
+      "page": 22,
+      "id": "s2e55-0141"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Ow! My fender is warped!",
+      "page": 23,
+      "id": "s2e55-0142"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "Ah, shut-up about your fender?! My whole chassis is smashed!",
+      "page": 23,
+      "id": "s2e55-0143"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Sunstreaker, give me a hand! I can't move!",
+      "page": 23,
+      "id": "s2e55-0144"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "I thought movies were make believe... This is getting pretty dangerous!",
+      "page": 23,
+      "id": "s2e55-0145"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "I want the names of everyone responsible for this accident.",
+      "page": 23,
+      "id": "s2e55-0146"
+    },
+    {
+      "speaker": "EDITOR",
+      "en": "This was no accident!",
+      "page": 23,
+      "id": "s2e55-0147"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Well, somebody is deliberately trying to shut down production! I want to know who it is!",
+      "page": 23,
+      "id": "s2e55-0148"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Hey, take it easy. It isn't worth getting this upset, is it?",
+      "page": 23,
+      "id": "s2e55-0149"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Well, maybe you're right. We'll use the explosion in the film!",
+      "page": 24,
+      "id": "s2e55-0150"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "The lab just delivered this new Print of the stolen footage!",
+      "page": 24,
+      "id": "s2e55-0151"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Maybe now we'll get a clue to what this is all about! Unreal! Those are Decepticons!",
+      "page": 24,
+      "id": "s2e55-0152"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "Brilliant deduction, Sherlock! Now tell me what they're doing in a movie studio!",
+      "page": 24,
+      "id": "s2e55-0153"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "But look! That's gotta be some kinda' super secret device.",
+      "page": 24,
+      "id": "s2e55-0154"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "We better tell somebody before.",
+      "page": 24,
+      "id": "s2e55-0155"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Soundwave! Duck!! The film!",
+      "page": 24,
+      "id": "s2e55-0156"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Hey! Wait for me! What are we doing in here?",
+      "page": 25,
+      "id": "s2e55-0157"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "We've got to find that negative before the Decepticons do!",
+      "page": 25,
+      "id": "s2e55-0158"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I believe you have something that belongs to me!",
+      "page": 25,
+      "id": "s2e55-0159"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "Here! Take it! Just don't hurt us!",
+      "page": 25,
+      "id": "s2e55-0160"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "I don't get it! Why did you give Megatron the negative?",
+      "page": 25,
+      "id": "s2e55-0161"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "That was an empty film can I took it from the vault just in case!",
+      "page": 25,
+      "id": "s2e55-0162"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Surrender the negative!",
+      "page": 26,
+      "id": "s2e55-0163"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Where are we?",
+      "page": 26,
+      "id": "s2e55-0164"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "On the backlot... in some sort of jungle set!",
+      "page": 26,
+      "id": "s2e55-0165"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Wow! You think this thing is real?",
+      "page": 26,
+      "id": "s2e55-0166"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "It's real enough to slow us down!",
+      "page": 26,
+      "id": "s2e55-0167"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Hey look at this!",
+      "page": 26,
+      "id": "s2e55-0168"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "Hmmm... some sort of control box! Wonder what it controls?",
+      "page": 26,
+      "id": "s2e55-0169"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "It's those dopey Dinobots!",
+      "page": 26,
+      "id": "s2e55-0170"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You mutant mechanoid! If you don't watch it, you'll join Starscream on the scrap heap!",
+      "page": 26,
+      "id": "s2e55-0171"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Sorry, Megatron!",
+      "page": 26,
+      "id": "s2e55-0172"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Run!! The Decepticons are coming! Didn't you hear me?! The...",
+      "page": 27,
+      "id": "s2e55-0173"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "Nothing's real around here!",
+      "page": 27,
+      "id": "s2e55-0174"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "There!",
+      "page": 27,
+      "id": "s2e55-0175"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "It's not even a real motor!",
+      "page": 27,
+      "id": "s2e55-0176"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "This make-believe world is gonna be the end of us! Now what are we gonna do?",
+      "page": 27,
+      "id": "s2e55-0177"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "I've got an idea!",
+      "page": 27,
+      "id": "s2e55-0178"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "There they are!",
+      "page": 27,
+      "id": "s2e55-0179"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "I'll get them, Megatron!",
+      "page": 27,
+      "id": "s2e55-0180"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Dummies!",
+      "page": 27,
+      "id": "s2e55-0181"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "And we just barely got away!",
+      "page": 27,
+      "id": "s2e55-0182"
+    },
+    {
+      "speaker": "CARLY",
+      "en": "This is the film they're looking for!",
+      "page": 28,
+      "id": "s2e55-0183"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Hold onto it and follow me! Now do exactly as I tell you!",
+      "page": 28,
+      "id": "s2e55-0184"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "They're in here, Megatron!",
+      "page": 28,
+      "id": "s2e55-0185"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Surround the building! They must not escape this time!",
+      "page": 28,
+      "id": "s2e55-0186"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Is this what you're looking for.. Megatron? You and the rest of the Decepticons! Get out! Or I'll drop them and your precious film into this pit of flesh-eating lava!",
+      "page": 28,
+      "id": "s2e55-0187"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "An autobot would never hurt a human! You're bluffing!",
+      "page": 28,
+      "id": "s2e55-0188"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Am I?",
+      "page": 28,
+      "id": "s2e55-0189"
+    },
+    {
+      "speaker": "SPIKE/CARLY",
+      "en": "Aaaaaaggghhhhhh!!",
+      "page": 29,
+      "id": "s2e55-0190"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Maybe you'd like to follow them, Megatron?",
+      "page": 29,
+      "id": "s2e55-0191"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "The negative has been destroyed! Decepticons back to headquarters!",
+      "page": 29,
+      "id": "s2e55-0192"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Boy, yOu sure scared the heck out of us there for a minute!",
+      "page": 29,
+      "id": "s2e55-0193"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "There's no such thing as flesh eating lava! This is the movies. Amazing what you can do with a vat of muddy water, some air hoses, and a little smoke machine, isn't it?",
+      "page": 29,
+      "id": "s2e55-0194"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "That's what Megatron wanted?! Oh, brother! That thing never did work! mean, if it had, I would have taken it with us when we left Cybertron!",
+      "page": 29,
+      "id": "s2e55-0195"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Well, Moist...",
+      "page": 30,
+      "id": "s2e55-0196"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Excuse me, but the name's Hoist!",
+      "page": 30,
+      "id": "s2e55-0197"
+    },
+    {
+      "speaker": "DIRECTOR",
+      "en": "Whatever... That was a fine piece of acting you did back there. I'd like to... uh... work you in as the leading man in my next film!",
+      "page": 30,
+      "id": "s2e55-0198"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Well, I. Thanks, but no thanks! My duty as an Autobot comes first... no matter how unglamorous a role it may seem!",
+      "page": 30,
+      "id": "s2e55-0199"
+    },
+    {
+      "speaker": "AUTOBOTS",
+      "en": "Ya! You tell ‘im, Hoist! That's our towtruck! We're with you!",
+      "page": 30,
+      "id": "s2e55-0200"
+    }
+  ]
+}

@@ -1,0 +1,1136 @@
+{
+  "id": "s2e49",
+  "number": 49,
+  "season": 2,
+  "title": "Sea Change",
+  "lines": 185,
+  "pages": 26,
+  "file": "data/episodes/s2e49.json",
+  "source": "49 Sea Change - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "49 Sea Change - Dialogue script.pdf",
+      "bytes": 1151063,
+      "sha256": "dee61116c6077ecf7ba33aa989672bddcae9c6877dfde9175bb75d008fcf53df",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "SEASPRAY",
+      "en": "Hey, Bumblebee... What d'ya think of waterskiing so far!",
+      "page": 1,
+      "id": "s2e49-0001"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Whoaaaaa!!! Nooooo!!! Whew!",
+      "page": 1,
+      "id": "s2e49-0002"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Bumblebee, you were great!",
+      "page": 1,
+      "id": "s2e49-0003"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Yeah... for a submarine!",
+      "page": 1,
+      "id": "s2e49-0004"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Hey look! The first star of evening! What d'you say we make a wish?",
+      "page": 1,
+      "id": "s2e49-0005"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "I know what my wish is. No more waterskiiin'! How 'bout yours?",
+      "page": 1,
+      "id": "s2e49-0006"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Can't tell you, Bumblebee... cause then it won't come true.",
+      "page": 1,
+      "id": "s2e49-0007"
+    },
+    {
+      "speaker": "DROIDS",
+      "en": "Keep working! Deceptitran's orders must be obeyed!",
+      "page": 2,
+      "id": "s2e49-0008"
+    },
+    {
+      "speaker": "DROIDS",
+      "en": "The city must be repaired!",
+      "page": 2,
+      "id": "s2e49-0009"
+    },
+    {
+      "speaker": "CHAC",
+      "en": "Someday we will overthrow Deceptitran and take back control of our planet.",
+      "page": 2,
+      "id": "s2e49-0010"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "It is time for nourishment. Bring me today's supply.",
+      "page": 2,
+      "id": "s2e49-0011"
+    },
+    {
+      "speaker": "DROIDS",
+      "en": "You!",
+      "page": 2,
+      "id": "s2e49-0012"
+    },
+    {
+      "speaker": "CHAC",
+      "en": "Don't... please!!",
+      "page": 2,
+      "id": "s2e49-0013"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Stop!",
+      "page": 2,
+      "id": "s2e49-0014"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "Careful, droids! We must not damage our natural resources!",
+      "page": 2,
+      "id": "s2e49-0015"
+    },
+    {
+      "speaker": "CHAC",
+      "en": "You're a computer with no life of your own! Why destroy ours?",
+      "page": 3,
+      "id": "s2e49-0016"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "Because that is my programming.. And you Tlalakans do provide such excellent energy!",
+      "page": 3,
+      "id": "s2e49-0017"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Chac! Are you all right?",
+      "page": 3,
+      "id": "s2e49-0018"
+    },
+    {
+      "speaker": "DROID 1",
+      "en": "Back to work...",
+      "page": 3,
+      "id": "s2e49-0019"
+    },
+    {
+      "speaker": "MOK",
+      "en": "No! Destroy the slave masters!",
+      "page": 3,
+      "id": "s2e49-0020"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "They cannot do this! My energy sources must not escape! All droids to Y sector!",
+      "page": 3,
+      "id": "s2e49-0021"
+    },
+    {
+      "speaker": "DROID 2",
+      "en": "It's no use, Deceptitran. They're gone",
+      "page": 3,
+      "id": "s2e49-0022"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "I must notify the Decepticans at once!",
+      "page": 4,
+      "id": "s2e49-0023"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Ah, C'mon, Seaspray! It's okay to make a wish on the first star... But if you wanna wish on every star, we're gonna be here forever!",
+      "page": 4,
+      "id": "s2e49-0024"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Shhh! I'm gettin' a message. 11,000 on your dial.",
+      "page": 4,
+      "id": "s2e49-0025"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Hey, you're right And it's comin' from deep space!",
+      "page": 4,
+      "id": "s2e49-0026"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Indubitably a sophisticated cryptograph... And while I can't decipher its specific elements... The general pattern makes it clear that a request for assistance is indicated.",
+      "page": 4,
+      "id": "s2e49-0027"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "In other words, someone out there needs help!",
+      "page": 4,
+      "id": "s2e49-0028"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "I can take Bumblebee, Perceptor and Seaspray, but Optimus, you're just big!",
+      "page": 5,
+      "id": "s2e49-0029"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Don't worry, Cosmos. You guys are on your own this time And good luck!",
+      "page": 5,
+      "id": "s2e49-0030"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Do you know what it means yet, Perceptor?",
+      "page": 5,
+      "id": "s2e49-0031"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Wait a moment while I take a closer look.",
+      "page": 5,
+      "id": "s2e49-0032"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "But we're almost there!",
+      "page": 5,
+      "id": "s2e49-0033"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Uh, well actually, searching my memory banks, I've found the sequencing is quite similar to transmissions intercepted during the 3rd Cybertron War...",
+      "page": 5,
+      "id": "s2e49-0034"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "So what you're trying to tell us is...",
+      "page": 5,
+      "id": "s2e49-0035"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "We've answered a Decepticon S.0.S.!",
+      "page": 5,
+      "id": "s2e49-0036"
+    },
+    {
+      "speaker": "MECH VOICE",
+      "en": "Warning! Warning! Enemy is invading airspace!",
+      "page": 6,
+      "id": "s2e49-0037"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "Autobots?!!! Droids...Destroy the Autobots!",
+      "page": 6,
+      "id": "s2e49-0038"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "We're hit! Prepare for crash-landing",
+      "page": 6,
+      "id": "s2e49-0039"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Look! It's going to crash between us and the Well of Transformation!",
+      "page": 6,
+      "id": "s2e49-0040"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Oh, no... my paint job's ruined!",
+      "page": 6,
+      "id": "s2e49-0041"
+    },
+    {
+      "speaker": "DROID 1",
+      "en": "Destroy the Autobots!",
+      "page": 6,
+      "id": "s2e49-0042"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Under cover, fast!",
+      "page": 6,
+      "id": "s2e49-0043"
+    },
+    {
+      "speaker": "MOK",
+      "en": "Let them fight each other while we escape",
+      "page": 6,
+      "id": "s2e49-0044"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "No If they fight Deceptitran, they're our friends!",
+      "page": 7,
+      "id": "s2e49-0045"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Well, looks like we've got friends here as well as enemies!",
+      "page": 7,
+      "id": "s2e49-0046"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "I am Alana. Thank you saving my life.",
+      "page": 7,
+      "id": "s2e49-0047"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Uh, Seaspray here. At your, uh, service.",
+      "page": 7,
+      "id": "s2e49-0048"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Is something wrong? Your face is turning red",
+      "page": 7,
+      "id": "s2e49-0049"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "How good it is to see Decepticons again! You must be exhausted after your long journey...",
+      "page": 7,
+      "id": "s2e49-0050"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "We came as soon as we got your request for help. You say Autobots",
+      "page": 7,
+      "id": "s2e49-0051"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "Yes, my Droids are following them now.",
+      "page": 8,
+      "id": "s2e49-0052"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Excellent!",
+      "page": 8,
+      "id": "s2e49-0053"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "So what is this Well of Transformation we're heading for?",
+      "page": 8,
+      "id": "s2e49-0054"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Our one secret Deceptitran has never learned",
+      "page": 8,
+      "id": "s2e49-0055"
+    },
+    {
+      "speaker": "MOK",
+      "en": "Hurry! We're here!",
+      "page": 8,
+      "id": "s2e49-0056"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "This is where we momentarily part.",
+      "page": 8,
+      "id": "s2e49-0057"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "More droids",
+      "page": 8,
+      "id": "s2e49-0058"
+    },
+    {
+      "speaker": "MOK",
+      "en": "The Well of Transformation! At last we have reached your waters!",
+      "page": 8,
+      "id": "s2e49-0059"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Mok, watch out! Droids followed in!",
+      "page": 8,
+      "id": "s2e49-0060"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "What happened? Where'd it go?",
+      "page": 9,
+      "id": "s2e49-0061"
+    },
+    {
+      "speaker": "MOK",
+      "en": "Tell them, Alana",
+      "page": 9,
+      "id": "s2e49-0062"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "The Well of Transformation dissolves the body. Leaving only the essence, which can then reform into whatever new body we choose!",
+      "page": 9,
+      "id": "s2e49-0063"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Wanna give it a",
+      "page": 9,
+      "id": "s2e49-0064"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "No! You're robots -- you saw what happened to the droids... please!",
+      "page": 9,
+      "id": "s2e49-0065"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Who-o-oa!",
+      "page": 9,
+      "id": "s2e49-0066"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Meet us at the second step of the waterfall. The water there's safe. You can swim, can't you?",
+      "page": 9,
+      "id": "s2e49-0067"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Can I swim?",
+      "page": 9,
+      "id": "s2e49-0068"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "The I'll see you there.",
+      "page": 10,
+      "id": "s2e49-0069"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "She kissed me!",
+      "page": 10,
+      "id": "s2e49-0070"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Dream on, bubble brain. Now let's go!",
+      "page": 10,
+      "id": "s2e49-0071"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "There it is!",
+      "page": 10,
+      "id": "s2e49-0072"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Let's go..",
+      "page": 10,
+      "id": "s2e49-0073"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Oh, no! Laserbeak!",
+      "page": 10,
+      "id": "s2e49-0074"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Here comes iiegatron!",
+      "page": 10,
+      "id": "s2e49-0075"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Grab hold of me... we're goin! for a_swim! Pg ll",
+      "page": 10,
+      "id": "s2e49-0076"
+    },
+    {
+      "speaker": "COSMOS/PERCEPTOR",
+      "en": "Whoooaaaa!!!",
+      "page": 11,
+      "id": "s2e49-0077"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "If Autobots survive",
+      "page": 11,
+      "id": "s2e49-0078"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "We'll nail ‘em here, once and for all",
+      "page": 11,
+      "id": "s2e49-0079"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "There they are! Where's Bumblebee",
+      "page": 11,
+      "id": "s2e49-0080"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Oh, no! He's still out there!",
+      "page": 11,
+      "id": "s2e49-0081"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Where is everyoooonnnnnneeee?",
+      "page": 11,
+      "id": "s2e49-0082"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Soundwave... here comes one of ‘em!",
+      "page": 11,
+      "id": "s2e49-0083"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Autobot, you are my prisoner,",
+      "page": 11,
+      "id": "s2e49-0084"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "We'll need help to rescue Bumblebee.",
+      "page": 12,
+      "id": "s2e49-0085"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "I thought all your people were enslaved by Deceptitran.",
+      "page": 12,
+      "id": "s2e49-0086"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Not all, Seaspray. Look!",
+      "page": 12,
+      "id": "s2e49-0087"
+    },
+    {
+      "speaker": "TLALOC",
+      "en": "Mok! Alana! You're free! But who are these robots? Decepticon outcasts?",
+      "page": 12,
+      "id": "s2e49-0088"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "They're Autobots, our friends; but one of them's being held captive by the Decepticons...",
+      "page": 12,
+      "id": "s2e49-0089"
+    },
+    {
+      "speaker": "TLALOC",
+      "en": "Which means he may be forced to betray the secret of the Well?",
+      "page": 12,
+      "id": "s2e49-0090"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "I won't tell you anything!",
+      "page": 13,
+      "id": "s2e49-0091"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Cosmos! We may be able to repair ourselves after all",
+      "page": 13,
+      "id": "s2e49-0092"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Unfortunately, Bumblebee may not be able to wait till then. Tlaloc's loaned me some warriors... we're goin' after him now",
+      "page": 13,
+      "id": "s2e49-0093"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "In that case, you'd better take these... eh, Perceptor?",
+      "page": 13,
+      "id": "s2e49-0094"
+    },
+    {
+      "speaker": "RARTO",
+      "en": "And these, too",
+      "page": 13,
+      "id": "s2e49-0095"
+    },
+    {
+      "speaker": "PERCEPTOR/COSMOS",
+      "en": "Bombs?",
+      "page": 13,
+      "id": "s2e49-0096"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Okay, Seaspray, take the tunnel to the surface. You can meet us outside the cave",
+      "page": 13,
+      "id": "s2e49-0097"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "It's those blasted rebels again!",
+      "page": 13,
+      "id": "s2e49-0098"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "And they're using Autobot weapons!",
+      "page": 13,
+      "id": "s2e49-0099"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Oh, Robo-rats! These explosions are interfering with my probe!",
+      "page": 14,
+      "id": "s2e49-0100"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Forget your probe, Dirge. The rebels have come to us to be destroyed Let's oblige them",
+      "page": 14,
+      "id": "s2e49-0101"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Bumblebee's transmitting a homing beam for us! Hang on...",
+      "page": 14,
+      "id": "s2e49-0102"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "What?! NO ONE invades the sanctity of my temple! For this you will be destroyed! Noooooo!!!! They must not escape!",
+      "page": 14,
+      "id": "s2e49-0103"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Bumblebee... follow them. They'll get you back to Perceptor and Cosmos. I'll meet you there. Now go!",
+      "page": 14,
+      "id": "s2e49-0104"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "But Seaspray I...",
+      "page": 14,
+      "id": "s2e49-0105"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "We must hurry!",
+      "page": 14,
+      "id": "s2e49-0106"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Dirge, droids... follow them!",
+      "page": 15,
+      "id": "s2e49-0107"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "And then they barged right in like mechanical barbarians...",
+      "page": 15,
+      "id": "s2e49-0108"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Calm down, Deceptitran...",
+      "page": 15,
+      "id": "s2e49-0109"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "But it was, it was awful, just..",
+      "page": 15,
+      "id": "s2e49-0110"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Somebody's gonna have to reprogram this hysterical piece of machinery. I read you, Laserbeak. I'm turning you back on Deceptitran, but only because I need your monitor... so keep your synthesizer shut!",
+      "page": 15,
+      "id": "s2e49-0111"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "The secret city of the Tlalakans! Excellent work, Laserbeak! We'll be joining you shortly",
+      "page": 15,
+      "id": "s2e49-0112"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Seaspray, you can't stop them all! We'll have to retreat into the cave!",
+      "page": 16,
+      "id": "s2e49-0113"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Even the least of your people can transform... Do you really think that I would disappear like the droids?",
+      "page": 16,
+      "id": "s2e49-0114"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "You're both machines, aren't you?",
+      "page": 16,
+      "id": "s2e49-0115"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Is that how you think of me?",
+      "page": 16,
+      "id": "s2e49-0116"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Seaspray, you're my friend...",
+      "page": 16,
+      "id": "s2e49-0117"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Maybe that is all I am... a bunch of transistors and bolts. But I don't believe it! My heart may look like an energon pump, but that doesn't mean it can't feel!",
+      "page": 16,
+      "id": "s2e49-0118"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "No, Seaspray, don't!",
+      "page": 17,
+      "id": "s2e49-0119"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "I have to find out!",
+      "page": 17,
+      "id": "s2e49-0120"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Seaspray!!! Oh, Seaspray, my friend. I did love you.",
+      "page": 17,
+      "id": "s2e49-0121"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "You did? Really?",
+      "page": 18,
+      "id": "s2e49-0122"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Seaspray?",
+      "page": 18,
+      "id": "s2e49-0123"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "I think so... Wait a minute There How do you like that?",
+      "page": 18,
+      "id": "s2e49-0124"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Oh! Ouch!",
+      "page": 18,
+      "id": "s2e49-0125"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Sorry... guess I'm still part robot",
+      "page": 18,
+      "id": "s2e49-0126"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "But I like you as a robot! I was afraid that someone with a body like mine, uh... wouldn't be your type!",
+      "page": 18,
+      "id": "s2e49-0127"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Never! Wanna go for a swim?",
+      "page": 18,
+      "id": "s2e49-0128"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Fine reconnaissance work, Laserbeak.",
+      "page": 18,
+      "id": "s2e49-0129"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "So these organic creatures are transformers, too!",
+      "page": 19,
+      "id": "s2e49-0130"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Ha! I'm gonna transform their city into junk!",
+      "page": 19,
+      "id": "s2e49-0131"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "What's going on?",
+      "page": 19,
+      "id": "s2e49-0132"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "It's Megatron! Let's go!",
+      "page": 19,
+      "id": "s2e49-0133"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Seaspray, no! YOu're not a robot any more!",
+      "page": 19,
+      "id": "s2e49-0134"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Bye-bye fish-face!",
+      "page": 19,
+      "id": "s2e49-0135"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "It's no use. I can't fight them like this. I think it's time to to go back to my old robot ways, and give Megatron the surprise of his life!",
+      "page": 19,
+      "id": "s2e49-0136"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "If you think I'm letting you do this alone, you're crazy!",
+      "page": 19,
+      "id": "s2e49-0137"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Rumble, those two appear to be leaders of the rebellion. Follow and destroy them!",
+      "page": 19,
+      "id": "s2e49-0138"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Piece of carborundum, boss!",
+      "page": 20,
+      "id": "s2e49-0139"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "In here! Quick!",
+      "page": 20,
+      "id": "s2e49-0140"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Now I've got you dead to ri.... HEY! What's goin' on?",
+      "page": 20,
+      "id": "s2e49-0141"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "You must think of a tree... it's your only chance! A big tree, with big roots and spreading branches. Otherwise, you'll never escape total oblivion!",
+      "page": 20,
+      "id": "s2e49-0142"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Okay, I'm trying, I'm trying! Whew! That was close! Hey, wait a minute! You tricked me! SEASPRAY, you mean that overgrown fish was you? This is cheatin\"! Lemme go!",
+      "page": 20,
+      "id": "s2e49-0143"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Come on, Seaspray, we've got work to do.",
+      "page": 20,
+      "id": "s2e49-0144"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "You like?",
+      "page": 21,
+      "id": "s2e49-0145"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "I, uh, I.",
+      "page": 21,
+      "id": "s2e49-0146"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "A temporary measure for fighting Decepticons... but I do think I picked a nice color, don't you?",
+      "page": 21,
+      "id": "s2e49-0147"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "You know the plan... so if you're really an Autobot, let's Transform and move out!",
+      "page": 21,
+      "id": "s2e49-0148"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "Droids! Droids! Destroy the Autobots!",
+      "page": 21,
+      "id": "s2e49-0149"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Nice shootin' Alana!",
+      "page": 21,
+      "id": "s2e49-0150"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Let's get Deceptitran!",
+      "page": 21,
+      "id": "s2e49-0151"
+    },
+    {
+      "speaker": "MOK",
+      "en": "We can't hold out much longer...",
+      "page": 21,
+      "id": "s2e49-0152"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "MEGATRON! This is Deceptitran! you must save me! My floating city's under attack!",
+      "page": 22,
+      "id": "s2e49-0153"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Why should I bother, you hysterical computer?",
+      "page": 22,
+      "id": "s2e49-0154"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "If you don't, all my Energon will be destroyed!",
+      "page": 22,
+      "id": "s2e49-0155"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I care nothing for the computer, but the energon must be saved!",
+      "page": 22,
+      "id": "s2e49-0156"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "I wonder what made them change their minds.",
+      "page": 22,
+      "id": "s2e49-0157"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Are you ready, Deceptitran?",
+      "page": 22,
+      "id": "s2e49-0158"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "Ready mistress, I am yours to command.",
+      "page": 22,
+      "id": "s2e49-0159"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Then alert the droids! They are to fire on the Decepticons",
+      "page": 22,
+      "id": "s2e49-0160"
+    },
+    {
+      "speaker": "DECEPTITRAN",
+      "en": "Droids, prepare for battle!",
+      "page": 23,
+      "id": "s2e49-0161"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Hey! Seaspray's headin' for the Energon warehouse!",
+      "page": 23,
+      "id": "s2e49-0162"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "After him!",
+      "page": 23,
+      "id": "s2e49-0163"
+    },
+    {
+      "speaker": "DROIDS",
+      "en": "Deceptitran, we have sighted the enemy!",
+      "page": 23,
+      "id": "s2e49-0164"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Destroy the Autobot, but don't hit the energon!",
+      "page": 23,
+      "id": "s2e49-0165"
+    },
+    {
+      "speaker": "DROIDS",
+      "en": "Destroy enemy invaders!",
+      "page": 23,
+      "id": "s2e49-0166"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "What's goin' on?",
+      "page": 23,
+      "id": "s2e49-0167"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Deceptitran, call off your droids before they destroy the energon!",
+      "page": 24,
+      "id": "s2e49-0168"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "Deceptitran's no longer in charge We Tlalakans are taking our destiny back into our own hands!",
+      "page": 24,
+      "id": "s2e49-0169"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Wow!",
+      "page": 24,
+      "id": "s2e49-0170"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Hey! What's goin’ on? Yiiiiil!:!",
+      "page": 24,
+      "id": "s2e49-0171"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Transform, you sponge... And get us out of here!",
+      "page": 24,
+      "id": "s2e49-0172"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Hey, you astro-turkey!!! Wait for me!!!",
+      "page": 24,
+      "id": "s2e49-0173"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "I'm... uh... sorry 'bout.. What happened to your city.",
+      "page": 24,
+      "id": "s2e49-0174"
+    },
+    {
+      "speaker": "TLALOC",
+      "en": "It was worth it, as the price of our planet's freedom.",
+      "page": 24,
+      "id": "s2e49-0175"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Alana! So... you don't care for being a robot?",
+      "page": 25,
+      "id": "s2e49-0176"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "I am what I am.",
+      "page": 25,
+      "id": "s2e49-0177"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Yeah, I guess it's better this Way...",
+      "page": 25,
+      "id": "s2e49-0178"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "But that doesn't mean I don't love you! We don't have to be the same outside to share the same feeling inside!",
+      "page": 25,
+      "id": "s2e49-0179"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "No?",
+      "page": 25,
+      "id": "s2e49-0180"
+    },
+    {
+      "speaker": "ALANA",
+      "en": "No.",
+      "page": 25,
+      "id": "s2e49-0181"
+    },
+    {
+      "speaker": "SEASPRAY",
+      "en": "Yipppeeeeee!!",
+      "page": 25,
+      "id": "s2e49-0182"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Look, the first star of evening! Wanna make a wish?",
+      "page": 25,
+      "id": "s2e49-0183"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Whatever for?",
+      "page": 25,
+      "id": "s2e49-0184"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Oh... just an old Earth superstition I heard of. Probably nothin' to it",
+      "page": 26,
+      "id": "s2e49-0185"
+    }
+  ]
+}

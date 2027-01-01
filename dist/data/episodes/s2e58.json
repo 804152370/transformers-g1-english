@@ -1,0 +1,1034 @@
+{
+  "id": "s2e58",
+  "number": 58,
+  "season": 2,
+  "title": "Aerial Assault",
+  "lines": 168,
+  "pages": 24,
+  "file": "data/episodes/s2e58.json",
+  "source": "58 Aerial Assault - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "58 Aerial Assault - Dialogue script.pdf",
+      "bytes": 1311190,
+      "sha256": "970ed6572765be5b8083f925bc52bfbeb9110abef03c01d782e33ca4d862cc15",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "RUG MERCHANT",
+      "en": "Who will buy my rugs? Very very good, very very cheap! 50 petas? You will ruin me ana my children will starve. Sixty petas? A deal. Why my very, very good friend. Of course I take credit cards",
+      "page": 1,
+      "id": "s2e58-0001"
+    },
+    {
+      "speaker": "MAN ON OX",
+      "en": "Can you fix?",
+      "page": 1,
+      "id": "s2e58-0002"
+    },
+    {
+      "speaker": "MECHANIC 1",
+      "en": "No problem! Hey, you!",
+      "page": 1,
+      "id": "s2e58-0003"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "I don't have any money to pay for it, but I can help you repair the car.",
+      "page": 1,
+      "id": "s2e58-0004"
+    },
+    {
+      "speaker": "MECHANIC 1",
+      "en": "A runnynosed bazaar brat like you? Ha!",
+      "page": 1,
+      "id": "s2e58-0005"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "No one speaks to me that!",
+      "page": 1,
+      "id": "s2e58-0006"
+    },
+    {
+      "speaker": "MECHANIC 1",
+      "en": "Oh, no? I'll bet no one ever does this either! Io ALI This is the place. I will call the mechanics? First, get rid of those pesty dogs!",
+      "page": 1,
+      "id": "s2e58-0007"
+    },
+    {
+      "speaker": "ALI",
+      "en": "With pleasure! Look lively, you sons of dust devils... And load the parts... Carefully! Hurry up, I don't have all day!",
+      "page": 2,
+      "id": "s2e58-0008"
+    },
+    {
+      "speaker": "WORKMAN 1",
+      "en": "Ali, someone watches.",
+      "page": 2,
+      "id": "s2e58-0009"
+    },
+    {
+      "speaker": "ALI",
+      "en": "Where fool. I see nothing.",
+      "page": 2,
+      "id": "s2e58-0010"
+    },
+    {
+      "speaker": "ALI",
+      "en": "Ah, there you are, you scuttling sand crab!",
+      "page": 2,
+      "id": "s2e58-0011"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Ah. let me...",
+      "page": 2,
+      "id": "s2e58-0012"
+    },
+    {
+      "speaker": "ALI",
+      "en": "Let me catch you spying on me again... And your hide will decorate my trophy room",
+      "page": 3,
+      "id": "s2e58-0013"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "Silverbolt, we've got to get more data Before we can devise any theory to explain why so many aircraft are disappearing from this area",
+      "page": 3,
+      "id": "s2e58-0014"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Probably just can't fly well enough to back home!",
+      "page": 3,
+      "id": "s2e58-0015"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "Well, what do ya expect, Slingshot? They're only airplanes, not Aerialbots like us!",
+      "page": 3,
+      "id": "s2e58-0016"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Hey! I'm getting an urgent Mayday call Someone's in trouble... Caught in an avalanche, down at the far end of the canyon About time, too That high altitude was making me dizzy!",
+      "page": 3,
+      "id": "s2e58-0017"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "See ya later, slow poke!",
+      "page": 4,
+      "id": "s2e58-0018"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "I'm radioing Optimus Prime to meet us. we may need help with first aid for the victims!",
+      "page": 4,
+      "id": "s2e58-0019"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "You're faster in the open sky, Air Raid But down here, you'll be lucky to keep up with my contrails!",
+      "page": 4,
+      "id": "s2e58-0020"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "The distress signal's strong... we're near there!",
+      "page": 4,
+      "id": "s2e58-0021"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "Yeah, but if I didn't know better, I'd say this canyon's the perfect spot for",
+      "page": 4,
+      "id": "s2e58-0022"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Ambush!!",
+      "page": 4,
+      "id": "s2e58-0023"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Combaticons! Take evasive action! That S.0.S. was just to lure us into us into their trap!? Come on, Dirge Let's get ‘em!",
+      "page": 4,
+      "id": "s2e58-0024"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "You can run but you can't hide!",
+      "page": 5,
+      "id": "s2e58-0025"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Blast Off! Where are you?",
+      "page": 5,
+      "id": "s2e58-0026"
+    },
+    {
+      "speaker": "BLAST OFF",
+      "en": "On my way... To a turkey shoot! Isn't that right, turkey?",
+      "page": 5,
+      "id": "s2e58-0027"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "I can't shake him... Ouch! Ouf Ugh! Only one chance",
+      "page": 5,
+      "id": "s2e58-0028"
+    },
+    {
+      "speaker": "BLAST OFF",
+      "en": "You won't get away that easily!",
+      "page": 5,
+      "id": "s2e58-0029"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "One of the Aerialbots is buried! Now annihilate the others!",
+      "page": 5,
+      "id": "s2e58-0030"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Not if we can help it!? What are you talkin' about, Jazz?",
+      "page": 5,
+      "id": "s2e58-0031"
+    },
+    {
+      "speaker": "VORTEX",
+      "en": "Whoaaaaa....? I don't need to rescuing. Do you guys?",
+      "page": 5,
+      "id": "s2e58-0032"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Combaticons, Retreat!",
+      "page": 5,
+      "id": "s2e58-0033"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Forget about them. Slingshot needs rescuing! He got buried alive...",
+      "page": 5,
+      "id": "s2e58-0034"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "And getting him out will present an interesting problem in engineering!",
+      "page": 6,
+      "id": "s2e58-0035"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Alright Hoist, the coast is, clear!",
+      "page": 6,
+      "id": "s2e58-0036"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "And it would be wise to hurry. =",
+      "page": 6,
+      "id": "s2e58-0037"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "On my way! Okay, we're all clear!",
+      "page": 6,
+      "id": "s2e58-0038"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "Thanks!",
+      "page": 6,
+      "id": "s2e58-0039"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Hey! Take is easier over these bumps! Will ya? I've got enough bruises!",
+      "page": 6,
+      "id": "s2e58-0040"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Okay, that's it for now... But to get your weapons functional, I'll need a new console from Headquarters. :",
+      "page": 6,
+      "id": "s2e58-0041"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "I'm still feelin' kinda shakey about LLY in\" ci.",
+      "page": 6,
+      "id": "s2e58-0042"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "No problem. I'll send it over and the bass mechanics can install it",
+      "page": 7,
+      "id": "s2e58-0043"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "You know, planes have been disappearing from this base, too. Maybe if I pre-tended to be a regular jet I could get stolen by the plane-nappers as well as...",
+      "page": 7,
+      "id": "s2e58-0044"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Good thinkin', Skydive.",
+      "page": 7,
+      "id": "s2e58-0045"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Right! Once we know who they are, we can bust this thing wide open! And as long as I'm gonna be here awhile, might as well give Skydive a hand!",
+      "page": 7,
+      "id": "s2e58-0046"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "Huh! Trying to get out of facing Blast Off again?",
+      "page": 7,
+      "id": "s2e58-0047"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "What, that lunky space shuttle? No way. Besides, under cover work is a lot more dangerous.",
+      "page": 7,
+      "id": "s2e58-0048"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "Right. Okay, enjoy your vacatin! We'll be in touch!",
+      "page": 7,
+      "id": "s2e58-0049"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "What's goin' on... Those guys aren't installing my new console?",
+      "page": 8,
+      "id": "s2e58-0050"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "Slingshot, keep quiet... These aren't the base mechanics... they're the plane-nappers!",
+      "page": 8,
+      "id": "s2e58-0051"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Skydive, I can't believe they're doing this!",
+      "page": 8,
+      "id": "s2e58-0052"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "Be quiet!",
+      "page": 8,
+      "id": "s2e58-0053"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "You've gotta be crazy! I'm contacting Silverbolt... Oh, blast it... they disassembled my radio transmitter, too! We're on our",
+      "page": 8,
+      "id": "s2e58-0054"
+    },
+    {
+      "speaker": "ALI",
+      "en": "Quickly... you must be gone before the bazaar opens What's wrong?",
+      "page": 9,
+      "id": "s2e58-0055"
+    },
+    {
+      "speaker": "MECHANIC 3",
+      "en": "These parts here. They're much too complex to use as car parts",
+      "page": 9,
+      "id": "s2e58-0056"
+    },
+    {
+      "speaker": "MECHANIC 3",
+      "en": "We wouldn't know where to begin!",
+      "page": 9,
+      "id": "s2e58-0057"
+    },
+    {
+      "speaker": "ALI",
+      "en": "Then put them back in the laundry truck. Perhaps the border inspectors will have as little interest in dirty clothes as did the guards at the air base.",
+      "page": 9,
+      "id": "s2e58-0058"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Need any help? I'm an expert with a welding torch!",
+      "page": 9,
+      "id": "s2e58-0059"
+    },
+    {
+      "speaker": "MECHANIC",
+      "en": "What did you say?",
+      "page": 9,
+      "id": "s2e58-0060"
+    },
+    {
+      "speaker": "ALI",
+      "en": "He said, “Little brats shouldn't meddle in things that don't concern them!\"",
+      "page": 9,
+      "id": "s2e58-0061"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Anything that secret... Has got to be interesting!",
+      "page": 10,
+      "id": "s2e58-0062"
+    },
+    {
+      "speaker": "ALI",
+      "en": "Alright, let's move! Follow me!",
+      "page": 10,
+      "id": "s2e58-0063"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "We'll be lucky if that sorry-looking bunch of rattletraps can get into first gear!",
+      "page": 10,
+      "id": "s2e58-0064"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Whooaaaa!",
+      "page": 10,
+      "id": "s2e58-0065"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "What was that?",
+      "page": 10,
+      "id": "s2e58-0066"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Shutup, Skydive! It could be human!",
+      "page": 10,
+      "id": "s2e58-0067"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Of course it's a human... But why are you in there? Are you hiding from Ali...",
+      "page": 10,
+      "id": "s2e58-0068"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "Huh! Slingshot, our cover's blown!",
+      "page": 10,
+      "id": "s2e58-0069"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Who are you? What are you?",
+      "page": 10,
+      "id": "s2e58-0070"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Aerialbots, and you're in big trouble, you jet plane thief... What the--! Oh no! They built my arms into one of those ridiculous cars!",
+      "page": 11,
+      "id": "s2e58-0071"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Look, I'm no thief. My name's Hassan... And if you're after that squint-eyed scorpion, Ali, I want to help!",
+      "page": 11,
+      "id": "s2e58-0072"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "In that case, Hassan, we've got a lot to talk about! And who have we here?",
+      "page": 11,
+      "id": "s2e58-0073"
+    },
+    {
+      "speaker": "ALI",
+      "en": "Not the junkyard brat! I told you I'd skin you alive if I caught you again!",
+      "page": 11,
+      "id": "s2e58-0074"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Ah, before you do, think about what the border guards would say if they caught you smuggling stolen jet fighters",
+      "page": 11,
+      "id": "s2e58-0075"
+    },
+    {
+      "speaker": "ALI",
+      "en": "You shall die before...uh",
+      "page": 11,
+      "id": "s2e58-0076"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "But if the border guards were to see nothing more than these two refrigerators... which I assembled out of some very interesting parts.",
+      "page": 11,
+      "id": "s2e58-0077"
+    },
+    {
+      "speaker": "ALI",
+      "en": "Amazing! No one would ever guess.? Ali. he are in the path of a sana storm. We should go.",
+      "page": 12,
+      "id": "s2e58-0078"
+    },
+    {
+      "speaker": "ALI",
+      "en": "Move out!",
+      "page": 12,
+      "id": "s2e58-0079"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Ha ha. Guess my bike's just better built! You want me to try to fix them?? What about the jeep? It could tow some them? Wrong, Flesh Creature. Swindle is a combaticon. Not a beast of burden? Those creatures are...? Cursed camel thieves! May the sand demons dance on your graves.",
+      "page": 12,
+      "id": "s2e58-0080"
+    },
+    {
+      "speaker": "ALI",
+      "en": "Megatron, come in. Swindle and I are on our way with the latest additions for our drone airforce",
+      "page": 12,
+      "id": "s2e58-0081"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "My drone airforce, Ali. You may have deposed of Prince Jumal anda made his palace available to us. But only when the Middle East oil fields are ours, will you receive your reward Never forget that we are the power. You are merely our pawn.? Swindle, put me down! Please",
+      "page": 13,
+      "id": "s2e58-0082"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Shut up and get that long-necked animal moving! We're nearing the border and I wanna see if the jet cockpits are well concealed.",
+      "page": 13,
+      "id": "s2e58-0083"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Ahhh... I already took care of it.",
+      "page": 13,
+      "id": "s2e58-0084"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "I can see that you have. Ha ha ha. Why, yes, you have indeed Unfortunately, I'm going to have to deep freeze its aerialbots contents forever.? No!? Pipe down or I'll turn your head into an ice cube.? Ha..Hassan, quick. Open his back panel. Disconnect everything!? Great work, kid. Now, just do what we tell ya and we can erase part of Swindle's memory banks.? You did an excellent job concealing the Machinery, I think.",
+      "page": 13,
+      "id": "s2e58-0085"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Thanks. I told you I was a great mechanic. Swindle, we're approaching the border. You've got to transform And for pity sake, get rid of your gun.",
+      "page": 14,
+      "id": "s2e58-0086"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Uh, oh, of course.",
+      "page": 14,
+      "id": "s2e58-0087"
+    },
+    {
+      "speaker": "HEAD GUARD",
+      "en": "Forgive the inconvenience. Aircraft are being smuggled from our country, and we must inspect everything. But it's clear they're not here! Although why Prince Jumal should want such worthless junk is beyond me! am the Prince's humble servant and can only obey.",
+      "page": 14,
+      "id": "s2e58-0088"
+    },
+    {
+      "speaker": "ALI",
+      "en": "Careful with that wing assembly, you oof! Watch that engine! We'll take over now. Where are those other two jets?",
+      "page": 15,
+      "id": "s2e58-0089"
+    },
+    {
+      "speaker": "BLAST OFF",
+      "en": "What a waste. These two jets are cheap junk. Not worth the trouble to assemble! Finish equipping our new fighters with remote control units... We will need them in battle soon!",
+      "page": 15,
+      "id": "s2e58-0090"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "Nice short circuit you cooked up, Slingshot.",
+      "page": 15,
+      "id": "s2e58-0091"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Ya, too bad I had to blow out a whole panel.",
+      "page": 15,
+      "id": "s2e58-0092"
+    },
+    {
+      "speaker": "BLAST OFF",
+      "en": "We've completed assembly of workable drone fighters, Megatron.",
+      "page": 15,
+      "id": "s2e58-0093"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Excellent, Blast Off! We can use your help finishing off the fortress",
+      "page": 15,
+      "id": "s2e58-0094"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "I don't know, Slingshot.",
+      "page": 16,
+      "id": "s2e58-0095"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "When Ali's men were building your farts into this car... they must have left some out!",
+      "page": 16,
+      "id": "s2e58-0096"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Well, that's just great! can't go into battle missing half my chest!",
+      "page": 16,
+      "id": "s2e58-0097"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Hey, there's nothing to worry about... We can always use parts from this!",
+      "page": 16,
+      "id": "s2e58-0098"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Hey... Hey, that's not bad at all! Seems like it fits right in. but don't you think the Prince is gonna be kinda upset about us tearin' up his car for spare parts?",
+      "page": 16,
+      "id": "s2e58-0099"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Oh, I'm sure he'd want you to have the very best!",
+      "page": 16,
+      "id": "s2e58-0100"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "Hassan... if I showed you my weapons console, do you think you could find Slingshot one like it?",
+      "page": 16,
+      "id": "s2e58-0101"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Okay, guys, I'm going in.",
+      "page": 17,
+      "id": "s2e58-0102"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Be careful",
+      "page": 17,
+      "id": "s2e58-0103"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "Hey! I just got a signal from Silverbolt! The rest of the gang are on their way!",
+      "page": 17,
+      "id": "s2e58-0104"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "The Aerialbots! Destroy them!",
+      "page": 17,
+      "id": "s2e58-0105"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Silverbolt! Air Raid! Boy, are we glad to see you!",
+      "page": 17,
+      "id": "s2e58-0106"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Blast Off, Ramjet, Vortex... take control of the drone jets and annihilate the Aerialbots!",
+      "page": 17,
+      "id": "s2e58-0107"
+    },
+    {
+      "speaker": "BLAST OFF",
+      "en": "Drone jets activated!",
+      "page": 17,
+      "id": "s2e58-0108"
+    },
+    {
+      "speaker": "VORTEX",
+      "en": "Assuming control of Drone Jets l, 2 & 3.",
+      "page": 17,
+      "id": "s2e58-0109"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "Assuming control of Drone Jets 4, 5 & 6...",
+      "page": 17,
+      "id": "s2e58-0110"
+    },
+    {
+      "speaker": "BLAST OFF",
+      "en": "Drone Jets 7, 8 & 9 are mine! Destroy the Aerialbots!",
+      "page": 17,
+      "id": "s2e58-0111"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Twelve to two... our guys are gonna get killed!",
+      "page": 18,
+      "id": "s2e58-0112"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "Make that twelve to three",
+      "page": 18,
+      "id": "s2e58-0113"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Then count me in as well...",
+      "page": 18,
+      "id": "s2e58-0114"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Slingshot, no! I'm inside the Griffin... I see the console you need -- we'll get you rearmed and then you can help.",
+      "page": 18,
+      "id": "s2e58-0115"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Okay... but hurry",
+      "page": 18,
+      "id": "s2e58-0116"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Blast them out of the sky!",
+      "page": 18,
+      "id": "s2e58-0117"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "Yee-haw!",
+      "page": 18,
+      "id": "s2e58-0118"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "Down!",
+      "page": 18,
+      "id": "s2e58-0119"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Megatron, are you ready?",
+      "page": 18,
+      "id": "s2e58-0120"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Ready! Frenzy, Rumble, activate the fortress! Open fire!",
+      "page": 18,
+      "id": "s2e58-0121"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "No!",
+      "page": 18,
+      "id": "s2e58-0122"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Weapons or not, I've gotta do something!",
+      "page": 19,
+      "id": "s2e58-0123"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "The flying fools are doomed! Swindle, Brawl... Get this Aerialbot trash off of me.. so I can blast him into oblivion!",
+      "page": 19,
+      "id": "s2e58-0124"
+    },
+    {
+      "speaker": "BLAST OFF",
+      "en": "Combaticons Unite... And transform to Bruticus!",
+      "page": 19,
+      "id": "s2e58-0125"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "No! I can't let that happen! Without fireflight, we can't unite against him!",
+      "page": 19,
+      "id": "s2e58-0126"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Slingshot, without weapons, Blast Off will wipe you out!",
+      "page": 19,
+      "id": "s2e58-0127"
+    },
+    {
+      "speaker": "BLAST OFF",
+      "en": "Aerialbot, I thought you were dead! No matter... you soon will be!",
+      "page": 19,
+      "id": "s2e58-0128"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Whoaaa!",
+      "page": 19,
+      "id": "s2e58-0129"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Hang on, Slingshot... I've got the wearpons console!",
+      "page": 20,
+      "id": "s2e58-0130"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "It's time someone taught you a lesson!",
+      "page": 20,
+      "id": "s2e58-0131"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "I think it's time someone taught you how to use your head",
+      "page": 20,
+      "id": "s2e58-0132"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "Oh",
+      "page": 20,
+      "id": "s2e58-0133"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Rumble, prepare fortress for take off!",
+      "page": 20,
+      "id": "s2e58-0134"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "You've got it, boss!",
+      "page": 20,
+      "id": "s2e58-0135"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Oh, no! Don't wanna bump heads with him!",
+      "page": 20,
+      "id": "s2e58-0136"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "I gotta hang on... can't let the Combaticons unite into Bruticus.",
+      "page": 20,
+      "id": "s2e58-0137"
+    },
+    {
+      "speaker": "BLAST OFF",
+      "en": "Aerialbot weakling! You never had a chance!",
+      "page": 20,
+      "id": "s2e58-0138"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "No!!!",
+      "page": 20,
+      "id": "s2e58-0139"
+    },
+    {
+      "speaker": "BLAST OFF",
+      "en": "Combaticons! We now unite...",
+      "page": 20,
+      "id": "s2e58-0140"
+    },
+    {
+      "speaker": "BRUTICUS",
+      "en": "And Bruticus will destroy!",
+      "page": 20,
+      "id": "s2e58-0141"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "The guys are gonna get killed!",
+      "page": 21,
+      "id": "s2e58-0142"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Not if I can help it!",
+      "page": 21,
+      "id": "s2e58-0143"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Hassan?",
+      "page": 21,
+      "id": "s2e58-0144"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "At your service, Effendi!",
+      "page": 21,
+      "id": "s2e58-0145"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Whoaaa! I feel like a new aerialbot! NOW, let's kick afterburners!",
+      "page": 21,
+      "id": "s2e58-0146"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "Hang on, Silverbolt Whew! Last time I try that!",
+      "page": 21,
+      "id": "s2e58-0147"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Hand on tight, Hassan!",
+      "page": 21,
+      "id": "s2e58-0148"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Slingshot, you did it!",
+      "page": 21,
+      "id": "s2e58-0149"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "Hi, guys? Anything goin' on?",
+      "page": 21,
+      "id": "s2e58-0150"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "It's about time you got here. Aerial-bots unite and... Transform into... Superion!!",
+      "page": 21,
+      "id": "s2e58-0151"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Rumble, Frenzy... annihilate him",
+      "page": 22,
+      "id": "s2e58-0152"
+    },
+    {
+      "speaker": "ALI",
+      "en": "Megatron... you promised me world domination...",
+      "page": 22,
+      "id": "s2e58-0153"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You'll be lucky if I let you live, fool",
+      "page": 22,
+      "id": "s2e58-0154"
+    },
+    {
+      "speaker": "SUPERION",
+      "en": "Aerialbots...separate!",
+      "page": 22,
+      "id": "s2e58-0155"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Aerialbots...",
+      "page": 22,
+      "id": "s2e58-0156"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "So you threw the Prince out..",
+      "page": 22,
+      "id": "s2e58-0157"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "So you and Megatron could rule the world together? I think we oughtta..",
+      "page": 23,
+      "id": "s2e58-0158"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Maybe we should let Prince Jumal deal with him...",
+      "page": 23,
+      "id": "s2e58-0159"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Yeah, if we can find him... which may not be so easy...",
+      "page": 23,
+      "id": "s2e58-0160"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "And then again, it might be easier than you think!",
+      "page": 23,
+      "id": "s2e58-0161"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Now, what do you know... About Prince Jumal. Hassan.",
+      "page": 23,
+      "id": "s2e58-0162"
+    },
+    {
+      "speaker": "ALI",
+      "en": "W-what... I can't see... The brat in the bazaar... it was.",
+      "page": 23,
+      "id": "s2e58-0163"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Me... Prince Jumal! After you drove me from the palace, that was my disguise. didn't know what you were up to... But, thanks to my friend Slingshot... And the rest of Slingshot, what's the matter?",
+      "page": 23,
+      "id": "s2e58-0164"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Uh... I just remembered! Your car... are you gonna, uh... gonna want it back?",
+      "page": 24,
+      "id": "s2e58-0165"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "My friend, I thought you knew... my hobby's rebuilding old junkers.",
+      "page": 24,
+      "id": "s2e58-0166"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Oh, great, ‘cause I really like... Hey! Did you just call me a junker?",
+      "page": 24,
+      "id": "s2e58-0167"
+    },
+    {
+      "speaker": "HASSAN",
+      "en": "Don't worry, Slingshot! No matter what you're made of, you'll always be a Rolls Royce to me!",
+      "page": 24,
+      "id": "s2e58-0168"
+    }
+  ]
+}

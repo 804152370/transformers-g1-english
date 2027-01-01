@@ -1,0 +1,1180 @@
+{
+  "id": "s2e54",
+  "number": 54,
+  "season": 2,
+  "title": "The Girl Who Loved Powerglide",
+  "lines": 192,
+  "pages": 20,
+  "file": "data/episodes/s2e54.json",
+  "source": "54 The Girl Who Loved Powerglide - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "54 The Girl Who Loved Powerglide - Dialogue script.pdf",
+      "bytes": 1255918,
+      "sha256": "3ef145026b1503da0f33ffdeab5868da3fbd241f9af564179c497e9d511d3ab2",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending",
+    "sourceCompleteness": "incomplete",
+    "sourceWarning": "原稿第8张扫描页严重缺字，仅有零散残片，未猜补损坏的对白。"
+  },
+  "dialogue": [
+    {
+      "speaker": "OLD MAN 1",
+      "en": "I feel like an absolute bloody fool! This is disgraceful! This is humiliating This is--!",
+      "page": 1,
+      "id": "s2e54-0001"
+    },
+    {
+      "speaker": "OLD MAN 2",
+      "en": "-a direct order of the chairman of the board! Stop complaining. Here comes our--beloved chairman now",
+      "page": 1,
+      "id": "s2e54-0002"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "I know you're all totally grossed out here. But it's my birthday So I'm going to have a party! Why aren't you geezers having a good time?! Why can't you guys just lighten up and enjoy yourselves? I can't stand it! This place is like a prison! I hate it! I want some excitement!",
+      "page": 1,
+      "id": "s2e54-0003"
+    },
+    {
+      "speaker": "OLD MAN 2",
+      "en": "Don't cry, Astoria...",
+      "page": 1,
+      "id": "s2e54-0004"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "It's my party and I'll cry if want to!",
+      "page": 1,
+      "id": "s2e54-0005"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "Target sighted!",
+      "page": 2,
+      "id": "s2e54-0006"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Commence the attack!",
+      "page": 2,
+      "id": "s2e54-0007"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "What in the heck--? Autobot Headquarters, this is Powerglide. The Decepticons are attacking Hybrid Technologies Corporation! They must be after some secret plans! Or maybe some new fue’ they've invented! Or maybe they're gonna kidnap all the company's top scientists! Or- Huh?! They're after a girl?! It's hero time!!",
+      "page": 2,
+      "id": "s2e54-0008"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Let go of you...you...",
+      "page": 2,
+      "id": "s2e54-0009"
+    },
+    {
+      "speaker": "OLD MAN 2",
+      "en": "Don't you touch that girl!",
+      "page": 2,
+      "id": "s2e54-0010"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "Stay back!",
+      "page": 2,
+      "id": "s2e54-0011"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Hey, kid! Grab the rope!!",
+      "page": 2,
+      "id": "s2e54-0012"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Powerglide!",
+      "page": 2,
+      "id": "s2e54-0013"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "After them!",
+      "page": 2,
+      "id": "s2e54-0014"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Ahhh!!! Hey, thanks for rescuing me, whoever you----aren't! Omigosh... We're gonna crash...!",
+      "page": 2,
+      "id": "s2e54-0015"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Hey!! Don't--!",
+      "page": 3,
+      "id": "s2e54-0016"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "No, wrong button--!",
+      "page": 3,
+      "id": "s2e54-0017"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "There they are! Such superb aerial agility! Truly a worthy adversary!",
+      "page": 3,
+      "id": "s2e54-0018"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Whew! Now knock it OFF will ya!!?",
+      "page": 3,
+      "id": "s2e54-0019"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Where are you? Who are you?",
+      "page": 3,
+      "id": "s2e54-0020"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "They guy that's tryin' to save you! So sit still and let me get on with it!",
+      "page": 3,
+      "id": "s2e54-0021"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "He has eluded",
+      "page": 3,
+      "id": "s2e54-0022"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "We must keep searching.",
+      "page": 3,
+      "id": "s2e54-0023"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "I think we ditched ‘em,",
+      "page": 3,
+      "id": "s2e54-0024"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Wow! That was intense! Who...are...you?",
+      "page": 3,
+      "id": "s2e54-0025"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Powerglide's the name.",
+      "page": 3,
+      "id": "s2e54-0026"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Well, whoever you are, I think you're completely the greatest!",
+      "page": 3,
+      "id": "s2e54-0027"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Er, thanks. Now listen-",
+      "page": 4,
+      "id": "s2e54-0028"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Oh, I wanna go flying again!",
+      "page": 4,
+      "id": "s2e54-0029"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Aw, come on--! Will you shut up and LISTEN!? I gotta know why those goons were after you! Who are you?",
+      "page": 4,
+      "id": "s2e54-0030"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "I'm Astoria Carlton Ritz, Chairman of Board of Hybrid Technologies.",
+      "page": 4,
+      "id": "s2e54-0031"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "You...run Hy-Tech...?",
+      "page": 4,
+      "id": "s2e54-0032"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Yeah, see, like, my father died, okay? And he left the company to me.",
+      "page": 4,
+      "id": "s2e54-0033"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "We've gotta find out why they want youl!",
+      "page": 4,
+      "id": "s2e54-0034"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "I wanna go flying!!",
+      "page": 4,
+      "id": "s2e54-0035"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "I'll send you flying!",
+      "page": 4,
+      "id": "s2e54-0036"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "According to this data, Astoria isn't",
+      "page": 4,
+      "id": "s2e54-0037"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "allowed access to Hy-Tech's research labs or equipment--even though she runs the company!",
+      "page": 4,
+      "id": "s2e54-0038"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "There must be some reason why the Decepti-goons tried to nab her!",
+      "page": 4,
+      "id": "s2e54-0039"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Maybe they just wanted to hold her hostage--in exchange for some secret information..",
+      "page": 5,
+      "id": "s2e54-0040"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Yeah, but what information? That's what bothers",
+      "page": 5,
+      "id": "s2e54-0041"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "So, you had a run-in with the Decepti-creeps, eh?",
+      "page": 5,
+      "id": "s2e54-0042"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Yeah.",
+      "page": 5,
+      "id": "s2e54-0043"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Too bad I wasn't there. I'm always ready to rescue a girl as pretty as you!",
+      "page": 5,
+      "id": "s2e54-0044"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Mmm. What do you know about Powerglide?",
+      "page": 5,
+      "id": "s2e54-0045"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Oh, he's okay. Kind of a blowhard if you know what I mean",
+      "page": 5,
+      "id": "s2e54-0046"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "I think he's wonderful!!",
+      "page": 5,
+      "id": "s2e54-0047"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "You do...?",
+      "page": 5,
+      "id": "s2e54-0048"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Oh, wow...! He's tall, he's handsome, he's shiny And he can fly!",
+      "page": 5,
+      "id": "s2e54-0049"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Yeah, well there's a few things he can't do, y'know...",
+      "page": 5,
+      "id": "s2e54-0050"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "What're you doing--?",
+      "page": 5,
+      "id": "s2e54-0051"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Terrific... Hey!",
+      "page": 6,
+      "id": "s2e54-0052"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "What's the matter?",
+      "page": 6,
+      "id": "s2e54-0053"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Get away! Just stay clear of my equipment--!",
+      "page": 6,
+      "id": "s2e54-0054"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Hey, like, I can't help it if your junk's all defective--",
+      "page": 6,
+      "id": "s2e54-0055"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "No wonder your own company won't let near of their equipment!",
+      "page": 6,
+      "id": "s2e54-0056"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Yeah, I guess me and machines don't get along too well...",
+      "page": 6,
+      "id": "s2e54-0057"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "I can personally attest to that! Come on, I've been given the lucky task of escorting you back to our main headquarters.",
+      "page": 6,
+      "id": "s2e54-0058"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "I'm hungry! I absolutely gotta have something to eat!",
+      "page": 6,
+      "id": "s2e54-0059"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Why does everything always happen to me?",
+      "page": 6,
+      "id": "s2e54-0060"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You failed to capture the girl?!",
+      "page": 6,
+      "id": "s2e54-0061"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "We had not counted on Powerglide's interference.",
+      "page": 6,
+      "id": "s2e54-0062"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You are supposed to be the most powerful jets in the galaxy! And you were beaten by a pipsqueak Autobot plane!?",
+      "page": 7,
+      "id": "s2e54-0063"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "Please, let us try to find her again.",
+      "page": 7,
+      "id": "s2e54-0064"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You will not \"try\" to get her! You will get her--or I'll have you all melted down for scrap!! :",
+      "page": 7,
+      "id": "s2e54-0065"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Astoria, we've got to get--",
+      "page": 7,
+      "id": "s2e54-0066"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "No, wait! I wanna do that! Boy, this is better than running that stupid old company any day!",
+      "page": 7,
+      "id": "s2e54-0067"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Astoria, we got to get you outta here! It's dangerous!",
+      "page": 7,
+      "id": "s2e54-0068"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "What're you talking about--?! We're on a Merry-go-round for cryin' out loud. : Okay, so like, what do I wanna do now?",
+      "page": 7,
+      "id": "s2e54-0069"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "I don't care what you wanna do! pee We're going to the volcano!!",
+      "page": 7,
+      "id": "s2e54-0070"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Leggoa me! Let go! Don't you touch ny necklace!!",
+      "page": 7,
+      "id": "s2e54-0071"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Hey, what's the matter? j",
+      "page": 7,
+      "id": "s2e54-0072"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Powerglide, my dad gave me this before he died! He made me promise never to take it off!",
+      "page": 9,
+      "id": "s2e54-0073"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "I'm sorry. Real sorry.",
+      "page": 9,
+      "id": "s2e54-0074"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "It's okay. You didn't know.",
+      "page": 9,
+      "id": "s2e54-0075"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "But now we've gotta----go.",
+      "page": 9,
+      "id": "s2e54-0076"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "We've come for the girl",
+      "page": 9,
+      "id": "s2e54-0077"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "And we will get the girl!",
+      "page": 9,
+      "id": "s2e54-0078"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Or else!",
+      "page": 9,
+      "id": "s2e54-0079"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Astoria?",
+      "page": 9,
+      "id": "s2e54-0080"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Yeah?",
+      "page": 9,
+      "id": "s2e54-0081"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Run!! Even the three of you can't beat one of me! Uh-oh...! Come on! Get in, already!",
+      "page": 9,
+      "id": "s2e54-0082"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "After them!!",
+      "page": 10,
+      "id": "s2e54-0083"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Did we lose ‘em?",
+      "page": 10,
+      "id": "s2e54-0084"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "No! Look out!!",
+      "page": 10,
+      "id": "s2e54-0085"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Yeeow!!",
+      "page": 10,
+      "id": "s2e54-0086"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Here they come again",
+      "page": 10,
+      "id": "s2e54-0087"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Got to find cover",
+      "page": 10,
+      "id": "s2e54-0088"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Ah ha!",
+      "page": 10,
+      "id": "s2e54-0089"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Powerglide to Autobot Headquarters. I've got to land --busted wing. Send help! Transmitting coordinates-now!",
+      "page": 10,
+      "id": "s2e54-0090"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Wow, this place is, like, nowhere...!",
+      "page": 10,
+      "id": "s2e54-0091"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Yeah, it ain't exactly the garden-spot!",
+      "page": 10,
+      "id": "s2e54-0092"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Hey, you're hurt...!",
+      "page": 10,
+      "id": "s2e54-0093"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "It's nothin'!",
+      "page": 10,
+      "id": "s2e54-0094"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Nothing? It's totally severe! You could get sand in it or something.",
+      "page": 10,
+      "id": "s2e54-0095"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "No! You're a real pain in the after-burners, you know that?!",
+      "page": 11,
+      "id": "s2e54-0096"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "You know, you don't have to be Mister Macho all the time, okay? Just let me help! You're like abig baby sometimes. mean, like, I care about you. You saved my life. Of course, you wouldn't feel anything like that about me. Course not. You're a robot. You're above those kindsa' things.",
+      "page": 11,
+      "id": "s2e54-0097"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Well...Maybe I kind of...sort of possibly...feel that I think you're--Decepticons!!",
+      "page": 11,
+      "id": "s2e54-0098"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Autobot, meet your doom!",
+      "page": 11,
+      "id": "s2e54-0099"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "No!!",
+      "page": 11,
+      "id": "s2e54-0100"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Get her! I'll finish off Powerglide...!",
+      "page": 11,
+      "id": "s2e54-0101"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Powerglide!! Let me go!! You dirtbags! I hope your solenoids all rot!!!",
+      "page": 11,
+      "id": "s2e54-0102"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Gotta stop them! No!! PGll Astoria--!!",
+      "page": 11,
+      "id": "s2e54-0103"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Get him in, Wheeljack!",
+      "page": 12,
+      "id": "s2e54-0104"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "We're goin' for a ride, big fellah!",
+      "page": 12,
+      "id": "s2e54-0105"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Astoria--got to save her--!",
+      "page": 12,
+      "id": "s2e54-0106"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "You will, you will! Just gotta get you patched up first.",
+      "page": 12,
+      "id": "s2e54-0107"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Hurry it up, will ya!?",
+      "page": 12,
+      "id": "s2e54-0108"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "I'm going as fast as I can",
+      "page": 12,
+      "id": "s2e54-0109"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "I can't just lie around here while that girl's in the hand's of Megatron's goons!!",
+      "page": 12,
+      "id": "s2e54-0110"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "This is a delicate procedure--",
+      "page": 12,
+      "id": "s2e54-0111"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Look, I feel fine!",
+      "page": 12,
+      "id": "s2e54-0112"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Get back here! I'm not done!",
+      "page": 12,
+      "id": "s2e54-0113"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Is my wing fixed? Can I fly?",
+      "page": 12,
+      "id": "s2e54-0114"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Well, yes, but--Any word from the Decepti-creeps?",
+      "page": 12,
+      "id": "s2e54-0115"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Not a peep.",
+      "page": 12,
+      "id": "s2e54-0116"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "They've got her, Prime. Why don't they ransom her?",
+      "page": 12,
+      "id": "s2e54-0117"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Maybe they don't want a ransom. Maybe she's got something they want.",
+      "page": 13,
+      "id": "s2e54-0118"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Like what?",
+      "page": 13,
+      "id": "s2e54-0119"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I can't say. We're still completely in the dark about Megatron's plan.",
+      "page": 13,
+      "id": "s2e54-0120"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Correction. Sky Spy has detected unusual atmospheric disturbances over the north Atlantic The source is ten miles above sea-level--",
+      "page": 13,
+      "id": "s2e54-0121"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Sounds like the decepticons have some kind of sub-orbital station!",
+      "page": 13,
+      "id": "s2e54-0122"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Than that's where they've taken Astoria! And that's where I'm going! let that little brat down once-and I'm not gonna give up till I find her",
+      "page": 13,
+      "id": "s2e54-0123"
+    },
+    {
+      "speaker": "HOOK",
+      "en": "The energy-transductor is now fully operational, Megatron.",
+      "page": 13,
+      "id": "s2e54-0124"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Excellent. As soon as I find out what the girl knows, we can turn the Earth's electro-magnetic field into raw ergon!!",
+      "page": 13,
+      "id": "s2e54-0125"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "You got any burgers in this joint?",
+      "page": 14,
+      "id": "s2e54-0126"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Silence!",
+      "page": 14,
+      "id": "s2e54-0127"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "You guys are like, the worst hosts.",
+      "page": 14,
+      "id": "s2e54-0128"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "yell me what you know and you will be released",
+      "page": 14,
+      "id": "s2e54-0129"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "I don't even know what you're talking about.",
+      "page": 14,
+      "id": "s2e54-0130"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Before your father died, he gave you Hy-Tech's energy formula",
+      "page": 14,
+      "id": "s2e54-0131"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "If you say so.",
+      "page": 14,
+      "id": "s2e54-0132"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I do! And I want it! Now!",
+      "page": 14,
+      "id": "s2e54-0133"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Hey! Like, don't be so hostile, okay?",
+      "page": 14,
+      "id": "s2e54-0134"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Tell me what you know!",
+      "page": 14,
+      "id": "s2e54-0135"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "All I know is that you're a complete and utter--",
+      "page": 14,
+      "id": "s2e54-0136"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Silence, Since you won't give me the formula willingly, there are always Other ways.. The psych-probe is capable of extracting all the information from a human's mind. I'll give you one last chance: tell me what you know! the psycho-probe is not a pleasant experience...!",
+      "page": 14,
+      "id": "s2e54-0137"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Go blow a circuit, man!",
+      "page": 15,
+      "id": "s2e54-0138"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Have it your way, then. Energize the psycho-probe!",
+      "page": 15,
+      "id": "s2e54-0139"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Well...?",
+      "page": 15,
+      "id": "s2e54-0140"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Subject's mind completely empty!",
+      "page": 15,
+      "id": "s2e54-0141"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Impossible",
+      "page": 15,
+      "id": "s2e54-0142"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Computer error! Searching for problem...",
+      "page": 15,
+      "id": "s2e54-0143"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Hey, I forgot to tell you: me and machines don't get along too well --especially slime-ball machines like yous",
+      "page": 15,
+      "id": "s2e54-0144"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "What in the world's that?!",
+      "page": 15,
+      "id": "s2e54-0145"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Problem corrected..",
+      "page": 15,
+      "id": "s2e54-0146"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Very well. Activate!",
+      "page": 15,
+      "id": "s2e54-0147"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "See? I told you--!",
+      "page": 15,
+      "id": "s2e54-0148"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I do not believe this",
+      "page": 16,
+      "id": "s2e54-0149"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Mechanical error",
+      "page": 16,
+      "id": "s2e54-0150"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Don't know--how long--I can take this! But I've got to get through--for Astoria!",
+      "page": 16,
+      "id": "s2e54-0151"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "They keep slippin' off!",
+      "page": 16,
+      "id": "s2e54-0152"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Hold them in place if you have to! I must get that formula!",
+      "page": 16,
+      "id": "s2e54-0153"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Ready!",
+      "page": 16,
+      "id": "s2e54-0154"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "The psycho-probe will put 90,000 volts through your brain! It is an excruiating experience! Will you tell me what you know?!",
+      "page": 16,
+      "id": "s2e54-0155"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "All this waiting around, that's what's excruciating! I mean, I'm starving for cryin' out loud-When are you guys gonna feed me, that's what I wanna know! Your dumb machine, like, doesn't even work, and--",
+      "page": 16,
+      "id": "s2e54-0156"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Turn--it--off!",
+      "page": 17,
+      "id": "s2e54-0157"
+    },
+    {
+      "speaker": "HOOK",
+      "en": "Megatron! Approaching Autobot sighted!",
+      "page": 17,
+      "id": "s2e54-0158"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Powerglide!",
+      "page": 17,
+      "id": "s2e54-0159"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Come! I'll attend to you later. He'll never make it through that energy-storm!",
+      "page": 17,
+      "id": "s2e54-0160"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Oh, yeah? Says you! That things seems to be causing the storm maybe metal would short-circuit it... Nothing! Well... Sorry, dad. But I've got to chuck the formula in order to save him...",
+      "page": 17,
+      "id": "s2e54-0161"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "And aw-a-ay we go!",
+      "page": 17,
+      "id": "s2e54-0162"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "The control housing! Return to headquarters!",
+      "page": 17,
+      "id": "s2e54-0163"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Astoria!! What'd you smash that antenna for?! D'you wanna get yourself killed?!",
+      "page": 17,
+      "id": "s2e54-0164"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "I did it to save you, you dumb--Oh, yell at me...I don't care. --as long as you're safe!",
+      "page": 17,
+      "id": "s2e54-0165"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Astoria!! You little creep! I anything were to happen to you--Here! Jump for it!",
+      "page": 18,
+      "id": "s2e54-0166"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "And what are you gonna do?",
+      "page": 18,
+      "id": "s2e54-0167"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "I got a little plan",
+      "page": 18,
+      "id": "s2e54-0168"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Then I'm staying with you! No matter what!",
+      "page": 18,
+      "id": "s2e54-0169"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "You're gonna drive me crazy! Get that panel open! There! I fixed it perfectly! What. could have...gone wrong? You! You're the problem! Get out of here! You're jinxing the controls",
+      "page": 18,
+      "id": "s2e54-0170"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Oh, no! I'm staying with-Oh! --you!",
+      "page": 18,
+      "id": "s2e54-0171"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Ah, much better. Now to program a new course",
+      "page": 18,
+      "id": "s2e54-0172"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "I oughtta sock you one!!! Hey! Wer're like, still heading downward!",
+      "page": 18,
+      "id": "s2e54-0173"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "But of course Get in!",
+      "page": 19,
+      "id": "s2e54-0174"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Ya, at least we all got away with our hulls in one piece.",
+      "page": 19,
+      "id": "s2e54-0175"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "And as for the girl and the falling sky-platform...well, that's Powerglide's problem!",
+      "page": 19,
+      "id": "s2e54-0176"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Correction! Problem is ours!",
+      "page": 19,
+      "id": "s2e54-0177"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Energize the forcefields!",
+      "page": 19,
+      "id": "s2e54-0178"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "What forcefields??",
+      "page": 19,
+      "id": "s2e54-0179"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Attention Decepticons! This is Megatron speaking! Your new orders are...clean up this mess!!",
+      "page": 19,
+      "id": "s2e54-0180"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "So what were the Decepticons after, anyway?",
+      "page": 19,
+      "id": "s2e54-0181"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Oh, just that necklace my father gave me.",
+      "page": 19,
+      "id": "s2e54-0182"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "You never make any sense, you know that?",
+      "page": 19,
+      "id": "s2e54-0183"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Yeah. Well...I gotta be going.",
+      "page": 19,
+      "id": "s2e54-0184"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Next time I'm in town, would it be okay if I looked you up?",
+      "page": 19,
+      "id": "s2e54-0185"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "That would be wonderful! You're wonderful",
+      "page": 20,
+      "id": "s2e54-0186"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Yeah, well--you're not so bad yourself kid.",
+      "page": 20,
+      "id": "s2e54-0187"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "You really mean it?",
+      "page": 20,
+      "id": "s2e54-0188"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Well, sure--",
+      "page": 20,
+      "id": "s2e54-0189"
+    },
+    {
+      "speaker": "ASTORIA",
+      "en": "Wheee!!",
+      "page": 20,
+      "id": "s2e54-0190"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "Now who would have believed it! -Powerglide shot down by Cupid!",
+      "page": 20,
+      "id": "s2e54-0191"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "All right! Which one of you wants to be the first to get his circuits punched out?!",
+      "page": 20,
+      "id": "s2e54-0192"
+    }
+  ]
+}

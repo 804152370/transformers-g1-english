@@ -1,0 +1,1070 @@
+{
+  "id": "s2e45",
+  "number": 45,
+  "season": 2,
+  "title": "Quest for Survival",
+  "lines": 174,
+  "pages": 14,
+  "file": "data/episodes/s2e45.json",
+  "source": "45 Quest for Survival - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "45 Quest for Survival - Dialogue script.pdf",
+      "bytes": 1088261,
+      "sha256": "7f599ed928cd7b298feff13fb945c809af60b80d71e29edd9945d4cd5a98c8bd",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "WORKER",
+      "en": "Insecticons!",
+      "page": 1,
+      "id": "s2e45-0001"
+    },
+    {
+      "speaker": "BOMBSHELL",
+      "en": "Was it something we said?!",
+      "page": 1,
+      "id": "s2e45-0002"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "I'm starved! I'm starved!",
+      "page": 1,
+      "id": "s2e45-0003"
+    },
+    {
+      "speaker": "FARMER #1",
+      "en": "Don't tell me them durn locusts are back.",
+      "page": 1,
+      "id": "s2e45-0004"
+    },
+    {
+      "speaker": "FARMER #2",
+      "en": "Them ain't locusts, them's Insecticons!",
+      "page": 1,
+      "id": "s2e45-0005"
+    },
+    {
+      "speaker": "FARMER #1",
+      "en": "Let's get outta here",
+      "page": 1,
+      "id": "s2e45-0006"
+    },
+    {
+      "speaker": "FARMER #2",
+      "en": "You talked me into it!",
+      "page": 1,
+      "id": "s2e45-0007"
+    },
+    {
+      "speaker": "KICKBACK",
+      "en": "Check out this action, guys-- YAA!",
+      "page": 1,
+      "id": "s2e45-0008"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "I think his tractor needs a jumpstart! Enough bugplay. Let's get down to work,",
+      "page": 1,
+      "id": "s2e45-0009"
+    },
+    {
+      "speaker": "BOMBSHELL",
+      "en": "Hey! This a farm, or a parking lot?!",
+      "page": 1,
+      "id": "s2e45-0010"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Autobots, TRANSFORM!",
+      "page": 1,
+      "id": "s2e45-0011"
+    },
+    {
+      "speaker": "KICKBACK",
+      "en": "They're tryin' to wreck our picnic!",
+      "page": 1,
+      "id": "s2e45-0012"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "Hey, Tracks! Need a light. light?! Ah, I'm burning",
+      "page": 1,
+      "id": "s2e45-0013"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "Autobots RETREAT!",
+      "page": 1,
+      "id": "s2e45-0014"
+    },
+    {
+      "speaker": "KICKBACK",
+      "en": "Will ya look at that.",
+      "page": 1,
+      "id": "s2e45-0015"
+    },
+    {
+      "speaker": "BOMBSHELL",
+      "en": "Now, they've got their tailpipes between their legs!",
+      "page": 2,
+      "id": "s2e45-0016"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "We were outnumbered, Prime... --so we disengaged before we received any more casualties.",
+      "page": 2,
+      "id": "s2e45-0017"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "You did the right thing, Smokescreen.",
+      "page": 2,
+      "id": "s2e45-0018"
+    },
+    {
+      "speaker": "HUFFER",
+      "en": "What're we gonna do?!",
+      "page": 2,
+      "id": "s2e45-0019"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Don't lose your coolant, Huffer! Cosmos, Bumblebee and Spike are on the job.",
+      "page": 2,
+      "id": "s2e45-0020"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "This is Bumblebee, calling from Floron Three! Come in.",
+      "page": 2,
+      "id": "s2e45-0021"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Go ahead, Bumblebee.",
+      "page": 2,
+      "id": "s2e45-0022"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "We've got the robotic insecticide. And we're on our way home",
+      "page": 2,
+      "id": "s2e45-0023"
+    },
+    {
+      "speaker": "SKIDS",
+      "en": "Robotic insecticide?",
+      "page": 2,
+      "id": "s2e45-0024"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Good work, and travel safely.",
+      "page": 2,
+      "id": "s2e45-0025"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "No problem, Optimus. ~-Roger and out.",
+      "page": 2,
+      "id": "s2e45-0026"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "I just hope the insecticide works! Cosmos! What happened?!",
+      "page": 2,
+      "id": "s2e45-0027"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "I'm caught.",
+      "page": 2,
+      "id": "s2e45-0028"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Hold on, Bumblebee!",
+      "page": 3,
+      "id": "s2e45-0029"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Fire. the emergency...jet!",
+      "page": 3,
+      "id": "s2e45-0030"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Pshew! Thanks, Spike!",
+      "page": 3,
+      "id": "s2e45-0031"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Boy I wonder what that... plant-thing wanted?!",
+      "page": 3,
+      "id": "s2e45-0032"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Us -- for breakfast!",
+      "page": 3,
+      "id": "s2e45-0033"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "I'll never eat a salad, again!",
+      "page": 3,
+      "id": "s2e45-0034"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Welcome, Insecticons! Prepare our friends for the Energon Transfer Machine. Hmmm?",
+      "page": 3,
+      "id": "s2e45-0035"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "I hope this won't take too long. long!",
+      "page": 3,
+      "id": "s2e45-0036"
+    },
+    {
+      "speaker": "KICKBACK",
+      "en": "Can't you go any faster, Megatron?!",
+      "page": 3,
+      "id": "s2e45-0037"
+    },
+    {
+      "speaker": "BOMBSHELL",
+      "en": "Yeah... We've got some acreage to raid before it's harvested!",
+      "page": 3,
+      "id": "s2e45-0038"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Patience, my friends... We want to be sure to get every last drop of energon! Ah. Here is cut,' insecticons!",
+      "page": 3,
+      "id": "s2e45-0039"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "This is all! Al1??",
+      "page": 3,
+      "id": "s2e45-0040"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I'm afraid Shrapnel. The transfer process is costly and uses a great deal of energy. Maybe we'll do better next time!",
+      "page": 3,
+      "id": "s2e45-0041"
+    },
+    {
+      "speaker": "INSECTICONS",
+      "en": "Thanks for nothin'! Big deal! Big spender! Spender",
+      "page": 3,
+      "id": "s2e45-0042"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "If the Insecticons had brains, they'd be dangerous I'm losing control.",
+      "page": 4,
+      "id": "s2e45-0043"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Why don't we blast them with the Jets again?",
+      "page": 4,
+      "id": "s2e45-0044"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "I'm too low on power I don't know how long I can maintain control. Power completely expended! Both of you... into the Ejector Chamber -- immediately!",
+      "page": 4,
+      "id": "s2e45-0045"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "But what about you, Cosmos?!",
+      "page": 4,
+      "id": "s2e45-0046"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "This is no time to argue, Spike! Just do what he says!",
+      "page": 4,
+      "id": "s2e45-0047"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "I'm gonna craaaash!!",
+      "page": 4,
+      "id": "s2e45-0048"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "C'mon -=- we gotta find Cosmos! Cosmos must be inside!",
+      "page": 4,
+      "id": "s2e45-0049"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Cosmos, are you all right?!",
+      "page": 4,
+      "id": "s2e45-0050"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Well, I'm still in one piece... But can't... transform.",
+      "page": 4,
+      "id": "s2e45-0051"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "We better return to Headquarters help.",
+      "page": 4,
+      "id": "s2e45-0052"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "You're right! Cos, we're gonna go get help...",
+      "page": 4,
+      "id": "s2e45-0053"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Tell. Prime... that the insecticide,... is still intact.",
+      "page": 5,
+      "id": "s2e45-0054"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Hold tight, Cosmos. We'll be back before you can fire a sparkplug!",
+      "page": 5,
+      "id": "s2e45-0055"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Where am I gonna go?",
+      "page": 5,
+      "id": "s2e45-0056"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Decepticons are accumulating massive quantities of energon. Where's Cosmos?",
+      "page": 5,
+      "id": "s2e45-0057"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "It's easier to sh ow you than tell you.",
+      "page": 5,
+      "id": "s2e45-0058"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "What's that on your back, Bumblebee?",
+      "page": 5,
+      "id": "s2e45-0059"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Huh?",
+      "page": 5,
+      "id": "s2e45-0060"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "It's those mechanical plants!",
+      "page": 5,
+      "id": "s2e45-0061"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Oh, no!",
+      "page": 5,
+      "id": "s2e45-0062"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Stand still! Here you go, Perceptor.",
+      "page": 5,
+      "id": "s2e45-0063"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Yes. Thank you.",
+      "page": 5,
+      "id": "s2e45-0064"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Cosmos isn't here.",
+      "page": 5,
+      "id": "s2e45-0065"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "He's covered by the plants.",
+      "page": 5,
+      "id": "s2e45-0066"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "They've taken over the whole valley!!",
+      "page": 5,
+      "id": "s2e45-0067"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots... transform! Roll out!",
+      "page": 6,
+      "id": "s2e45-0068"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Megatron!",
+      "page": 6,
+      "id": "s2e45-0069"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Proceed, Soundwave!",
+      "page": 6,
+      "id": "s2e45-0070"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Laserbeak reports Autobots enroute to acquire robotic insecticide...",
+      "page": 6,
+      "id": "s2e45-0071"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Good, I might have use of it myself someday.",
+      "page": 6,
+      "id": "s2e45-0072"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Also report of alien plant life at location of--",
+      "page": 6,
+      "id": "s2e45-0073"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Never mind that! We must get to the insecticide before the Autobots!",
+      "page": 6,
+      "id": "s2e45-0074"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Hmm... very interesting.",
+      "page": 6,
+      "id": "s2e45-0075"
+    },
+    {
+      "speaker": "PROWL",
+      "en": "What is it!?",
+      "page": 6,
+      "id": "s2e45-0076"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Hmm? What is what?",
+      "page": 6,
+      "id": "s2e45-0077"
+    },
+    {
+      "speaker": "PROWL",
+      "en": "Your diagnosis?!",
+      "page": 6,
+      "id": "s2e45-0078"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Hmmm... Morphobots!! I'm certain of it!",
+      "page": 6,
+      "id": "s2e45-0079"
+    },
+    {
+      "speaker": "PROWL",
+      "en": "Morphobots? I thought they were extinct!",
+      "page": 6,
+      "id": "s2e45-0080"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "As did I.",
+      "page": 6,
+      "id": "s2e45-0081"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Morphobots! Yes, I understand, Perceptor.",
+      "page": 6,
+      "id": "s2e45-0082"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "It seems the Morphobots have left their planet in a desperate search for sustenance.",
+      "page": 6,
+      "id": "s2e45-0083"
+    },
+    {
+      "speaker": "PROWL",
+      "en": "Also, Prime, we have reason to believe that they are capable of devouring any robotic form",
+      "page": 7,
+      "id": "s2e45-0084"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Yes. Approach them with extreme caution.",
+      "page": 7,
+      "id": "s2e45-0085"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "I've never seen so many Insecticons! Shrapnel must be working overtime!",
+      "page": 7,
+      "id": "s2e45-0086"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Thrust! This is Megatron!",
+      "page": 7,
+      "id": "s2e45-0087"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "I'm receiving you, Megatron!",
+      "page": 7,
+      "id": "s2e45-0088"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "An autobot convoy appears to be headed for a northeast valley. The insecticide must be there! Order the insecticons to stay away until we've destroyed the insecticide!!",
+      "page": 7,
+      "id": "s2e45-0089"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "What does that loud-mouth show off want?! want!?",
+      "page": 7,
+      "id": "s2e45-0090"
+    },
+    {
+      "speaker": "KICKBACK",
+      "en": "Well, here comes Megatron's messenger boy!",
+      "page": 7,
+      "id": "s2e45-0091"
+    },
+    {
+      "speaker": "BOMBSHELL",
+      "en": "What brings you here, Thrust?",
+      "page": 7,
+      "id": "s2e45-0092"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Megatron sends a warning! The Autobots have acquired a robotic insecticide which is capable of destroying you and your forces. You are not to go near the valley just northeast of here -over those mountains. Once he destroys the insecticide, he will let you know it's clear. Then you May continue on any path you wish.",
+      "page": 7,
+      "id": "s2e45-0093"
+    },
+    {
+      "speaker": "BOMBSHELL",
+      "en": "How considerate of Megatron,",
+      "page": 8,
+      "id": "s2e45-0094"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "Do you expect us to believe that sentimental trash... trash?!",
+      "page": 8,
+      "id": "s2e45-0095"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "He values your safety!!",
+      "page": 8,
+      "id": "s2e45-0096"
+    },
+    {
+      "speaker": "KICKBACK",
+      "en": "What's Megatron really hiding in that valley?",
+      "page": 8,
+      "id": "s2e45-0097"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Your insolence is disturbing.",
+      "page": 8,
+      "id": "s2e45-0098"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "Here's an electronic message to take back to Megatron! Tron!",
+      "page": 8,
+      "id": "s2e45-0099"
+    },
+    {
+      "speaker": "KICKBACK",
+      "en": "Give our best wishes to Megatron!",
+      "page": 8,
+      "id": "s2e45-0100"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Those dirty roaches!! I'll show them!!",
+      "page": 8,
+      "id": "s2e45-0101"
+    },
+    {
+      "speaker": "BOMBSHELL",
+      "en": "Thrust never could take a joke!",
+      "page": 8,
+      "id": "s2e45-0102"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "Let's pay Megatron a little visit... visit! I'm sure he's deceiving us... deceiving us!",
+      "page": 8,
+      "id": "s2e45-0103"
+    },
+    {
+      "speaker": "BOMBSHELL",
+      "en": "Insecticons! Follow us!",
+      "page": 8,
+      "id": "s2e45-0104"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "This time we'll get what's coming to us... to us!",
+      "page": 8,
+      "id": "s2e45-0105"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "I'm picking up an Autobot distress signal",
+      "page": 9,
+      "id": "s2e45-0106"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Excellent. We'll investigate.",
+      "page": 9,
+      "id": "s2e45-0107"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Very unusual. I've never before seen plant life like this on Earth!",
+      "page": 9,
+      "id": "s2e45-0108"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "So, let's find this Autobot junk-heap and see if he's got the insecticide! I'll clear this overgrown spinach patch in a flash!",
+      "page": 9,
+      "id": "s2e45-0109"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Refrain, Starscream! These plants may be dangerous!",
+      "page": 9,
+      "id": "s2e45-0110"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Where is your courage, Megatron? Oooof!",
+      "page": 9,
+      "id": "s2e45-0111"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You test my patience, Starscream!!",
+      "page": 9,
+      "id": "s2e45-0112"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Megatron! Autobots in vicinity.",
+      "page": 9,
+      "id": "s2e45-0113"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I'll deal with you later. Conceal yourselves, quickly. We'll let the Autobots get the insecticide for us!",
+      "page": 9,
+      "id": "s2e45-0114"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Cosmos was somewhere over there Optimus!",
+      "page": 9,
+      "id": "s2e45-0115"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Yeah. When we left, Cosmos wasn't completely grown over!",
+      "page": 10,
+      "id": "s2e45-0116"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "At least we are picking up his signal, Spike.",
+      "page": 10,
+      "id": "s2e45-0117"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "But how are we ever going to get to him?!",
+      "page": 10,
+      "id": "s2e45-0118"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Warpath! I want to blast a path through to Cosmos...",
+      "page": 10,
+      "id": "s2e45-0119"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "Hey... Nooo problem, Prime! Whom! The only thing you have to worry about is how Zap! big a path you want! Bam!",
+      "page": 10,
+      "id": "s2e45-0120"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Ironhide -- see if any of your liquids can act like weed killers!",
+      "page": 10,
+      "id": "s2e45-0121"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "I'll do my best, Prime!",
+      "page": 10,
+      "id": "s2e45-0122"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "I didn't even make a dingin' dent!",
+      "page": 10,
+      "id": "s2e45-0123"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Leave it to me, Prime! They didn't even wilt!",
+      "page": 10,
+      "id": "s2e45-0124"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Alright, let me try somethin’.",
+      "page": 10,
+      "id": "s2e45-0125"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Blaster!! No music, please! We're in the middle of",
+      "page": 10,
+      "id": "s2e45-0126"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "Prime! Blaster's music!!",
+      "page": 10,
+      "id": "s2e45-0127"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I know, it's frying my brain transmitters, too!",
+      "page": 10,
+      "id": "s2e45-0128"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "The music's working!",
+      "page": 10,
+      "id": "s2e45-0129"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Blaster, move closer to them. Now step back... Who says plants aren't intelligent? The Morphobots are repelled by your music!",
+      "page": 11,
+      "id": "s2e45-0130"
+    },
+    {
+      "speaker": "HUFFER",
+      "en": "Yeah. Like the rest of us!",
+      "page": 11,
+      "id": "s2e45-0131"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "For once, I hope your speakers don't give out, Blaster!",
+      "page": 11,
+      "id": "s2e45-0132"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "To the right, Bumblebee!",
+      "page": 11,
+      "id": "s2e45-0133"
+    },
+    {
+      "speaker": "HUFFER",
+      "en": "Ironhide's nitrogen won't hold forever You better hurry it up!",
+      "page": 11,
+      "id": "s2e45-0134"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "By our calculations, you should be right on top of Cosmos",
+      "page": 11,
+      "id": "s2e45-0135"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Boy, am I glad to see you guys!",
+      "page": 11,
+      "id": "s2e45-0136"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "When we get back home, I'm gonna give you the best overhaul you ever had!",
+      "page": 11,
+      "id": "s2e45-0137"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Ahh, could we chit-chat later, fellas? I don't want to be here during the big melt!",
+      "page": 11,
+      "id": "s2e45-0138"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Look out!",
+      "page": 11,
+      "id": "s2e45-0139"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Mission accomplished, Prime!",
+      "page": 11,
+      "id": "s2e45-0140"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Good work, Blaster! You've just gone platinum.",
+      "page": 11,
+      "id": "s2e45-0141"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "The insecticide is... still intact, Prime!",
+      "page": 12,
+      "id": "s2e45-0142"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Well done, Cosmos.",
+      "page": 12,
+      "id": "s2e45-0143"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Dirge, Ramjet, Blitzwing, attack!!!",
+      "page": 12,
+      "id": "s2e45-0144"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Decepticons!",
+      "page": 12,
+      "id": "s2e45-0145"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Prime! You never learn, do you?! Here's a demonstration of what's to become of all you pathetic Autobots!",
+      "page": 12,
+      "id": "s2e45-0146"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "That could mean the entire human race will starve!",
+      "page": 12,
+      "id": "s2e45-0147"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "That just breaks my energon convertor,",
+      "page": 12,
+      "id": "s2e45-0148"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "You'll never get away with this, Megatron!",
+      "page": 12,
+      "id": "s2e45-0149"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "And who will stop me, Prime?! Just don't stand there with your cockpits open, you fools!!",
+      "page": 12,
+      "id": "s2e45-0150"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I'd shoot at the thing, but you ordered me not to Megatron.",
+      "page": 12,
+      "id": "s2e45-0151"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Nice recovering... Now, let's see how you do in the dark!",
+      "page": 12,
+      "id": "s2e45-0152"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Megatron is mine!!",
+      "page": 13,
+      "id": "s2e45-0153"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "The Insecticons!! Those noble creatures have come to save us, despite the danger to their own lives!",
+      "page": 13,
+      "id": "s2e45-0154"
+    },
+    {
+      "speaker": "KICKBACK",
+      "en": "Our friend Megatron is in trouble.",
+      "page": 13,
+      "id": "s2e45-0155"
+    },
+    {
+      "speaker": "BOMBSHELL",
+      "en": "If I wasn't so hungry, I'd stop to help him out!",
+      "page": 13,
+      "id": "s2e45-0156"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "Do you see that delicious-looking forest?... forest! We were right -- Megatron was trying to hoard it... hoard it!",
+      "page": 13,
+      "id": "s2e45-0157"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "What are they doing?!",
+      "page": 13,
+      "id": "s2e45-0158"
+    },
+    {
+      "speaker": "BOMBSHELL",
+      "en": "Now, this is a 'gourmet meal'!",
+      "page": 13,
+      "id": "s2e45-0159"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "My mouth is buzzing already! already!",
+      "page": 13,
+      "id": "s2e45-0160"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "The Morphobots feed on robotic insects!",
+      "page": 13,
+      "id": "s2e45-0161"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "Let's get outta here!...outta here!",
+      "page": 13,
+      "id": "s2e45-0162"
+    },
+    {
+      "speaker": "BOMBSHELL",
+      "en": "You didn't tell us they'd bite back!",
+      "page": 13,
+      "id": "s2e45-0163"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I can't believe it! Those plants just ate the Insecticon army!",
+      "page": 13,
+      "id": "s2e45-0164"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "But those three ingrates got away!",
+      "page": 13,
+      "id": "s2e45-0165"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I think we better get out of here! Decepticons... retreat!",
+      "page": 14,
+      "id": "s2e45-0166"
+    },
+    {
+      "speaker": "HUFFER",
+      "en": "Look at those Decepti-cowards split!",
+      "page": 14,
+      "id": "s2e45-0167"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Ya know, I hate to admit it... but the Morphobots saved the day!",
+      "page": 14,
+      "id": "s2e45-0168"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Yeah. In a way, I guess they're...heroes!",
+      "page": 14,
+      "id": "s2e45-0169"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's true, Spike. But, we can't let them stay on Earth... I know they saved the world from the Insecticons, but I'm glad to be rid of the Morphobots just the same.",
+      "page": 14,
+      "id": "s2e45-0170"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Yeah, sending them to a planet inhabited by robotic insects was a good idea.",
+      "page": 14,
+      "id": "s2e45-0171"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Uh.. er... Optimus Prime?",
+      "page": 14,
+      "id": "s2e45-0172"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Yes, what is it, Perceptor?",
+      "page": 14,
+      "id": "s2e45-0173"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "I could use some... uh... help in the lab. And incidentally.",
+      "page": 14,
+      "id": "s2e45-0174"
+    }
+  ]
+}

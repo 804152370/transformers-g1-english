@@ -1,0 +1,1226 @@
+{
+  "id": "s2e60",
+  "number": 60,
+  "season": 2,
+  "title": "Trans-Europe Express",
+  "lines": 200,
+  "pages": 30,
+  "file": "data/episodes/s2e60.json",
+  "source": "60 Trans-Europe Express - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "60 Trans-Europe Express - Dialogue script.pdf",
+      "bytes": 1451040,
+      "sha256": "7e49061ca9f50cb514a344f4f18cf32edca3c4d59cb399a36d4c5b34aab328a2",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "MEGATRON",
+      "en": "Where is he?!",
+      "page": 1,
+      "id": "s2e60-0001"
+    },
+    {
+      "speaker": "VENDOR",
+      "en": "Sirrah, I have no idea!",
+      "page": 1,
+      "id": "s2e60-0002"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You lie!",
+      "page": 1,
+      "id": "s2e60-0003"
+    },
+    {
+      "speaker": "VENDOR",
+      "en": "I swear by the beard of the Prophet.",
+      "page": 1,
+      "id": "s2e60-0004"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I'm looking for Abdul Ben-F'aisal.",
+      "page": 1,
+      "id": "s2e60-0005"
+    },
+    {
+      "speaker": "WEAVER",
+      "en": "You are referring to the greatest sage in all Istanbul, sir! I would never reveal his whereabouts to hoodlums such as you!!",
+      "page": 1,
+      "id": "s2e60-0006"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I think you will.",
+      "page": 1,
+      "id": "s2e60-0007"
+    },
+    {
+      "speaker": "WEAVER",
+      "en": "1024 Draman Street. Behind the herb-vendor's shop next to the mosque of Sultan Selim.",
+      "page": 1,
+      "id": "s2e60-0008"
+    },
+    {
+      "speaker": "ABDUL",
+      "en": "So, you've come at last.",
+      "page": 1,
+      "id": "s2e60-0009"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You have five seconds to tell me the location of.",
+      "page": 2,
+      "id": "s2e60-0010"
+    },
+    {
+      "speaker": "ABDUL",
+      "en": "THe Pearl of Jehuddin. I know.",
+      "page": 2,
+      "id": "s2e60-0011"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "If you know so much, then you know it would be unwise to refuse me.",
+      "page": 2,
+      "id": "s2e60-0012"
+    },
+    {
+      "speaker": "ABDUL",
+      "en": "You have caused enough damage in Istanbul for one day. The legends say the Pearl is buried in the Galata Valley, near the alibey River.",
+      "page": 2,
+      "id": "s2e60-0013"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You have been wise to oblige me.",
+      "page": 2,
+      "id": "s2e60-0014"
+    },
+    {
+      "speaker": "ABDUL",
+      "en": "Perhaps. But once you have dug up the Pearl... you may not find it so easy to put back!",
+      "page": 2,
+      "id": "s2e60-0015"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Energy-readings, Soundwave",
+      "page": 2,
+      "id": "s2e60-0016"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "None. The Pearl is buried deep. if it is here at all.",
+      "page": 2,
+      "id": "s2e60-0017"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "This place is huge! Even with the Constructicons, we could dig for years without finding the thing.",
+      "page": 3,
+      "id": "s2e60-0018"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "We need...... a professional archeologist! Come! Also, there are preparations we must make before we commence digging.",
+      "page": 3,
+      "id": "s2e60-0019"
+    },
+    {
+      "speaker": "ANNOUNCER",
+      "en": "Welcome to Paris, where the most unusual race in motor history is about to begin: the Europa 2000! A donor has offered twenty million dollars for charity if the world's finest drivers will race from Paris France all the way to Istanbul, in Turkey! In addition, there's a cool million in store for the winning driver! In a last-minute decision, it has been announced that those amazing machines, the Autobots, will also be participating in the race!",
+      "page": 3,
+      "id": "s2e60-0020"
+    },
+    {
+      "speaker": "OFFICIAL",
+      "en": "I'm sure our patron won't object to your participation. After all, it is for a good cause.",
+      "page": 3,
+      "id": "s2e60-0021"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Besides, the charities will get an extra million dollars if we win.",
+      "page": 4,
+      "id": "s2e60-0022"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "What good's prize-money to us?",
+      "page": 4,
+      "id": "s2e60-0023"
+    },
+    {
+      "speaker": "MAN'S VOICE",
+      "en": "Just a minute!",
+      "page": 4,
+      "id": "s2e60-0024"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "I object! These Autobots have computer brains... they're robots, not regulation cars!",
+      "page": 4,
+      "id": "s2e60-0025"
+    },
+    {
+      "speaker": "OFFICIAL",
+      "en": "Now, now, Auggie... remember this is for charity.",
+      "page": 4,
+      "id": "s2e60-0026"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "There's only one charity I care about -- me. I want that million bucks!",
+      "page": 4,
+      "id": "s2e60-0027"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Who is that...?",
+      "page": 4,
+      "id": "s2e60-0028"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "That's Auggie Cahnay, the top driver in the U.S.",
+      "page": 4,
+      "id": "s2e60-0029"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "The top mouth!!",
+      "page": 4,
+      "id": "s2e60-0030"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "And he's also the man Prime sent us to protect! Check out his rig...",
+      "page": 4,
+      "id": "s2e60-0031"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Where'd he get that thing... Mars?",
+      "page": 5,
+      "id": "s2e60-0032"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Naw, it was custom-built for him by Symultech Industries, that science firm",
+      "page": 5,
+      "id": "s2e60-0033"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "And he's the one screaming about an “unfair advantage\"...!",
+      "page": 5,
+      "id": "s2e60-0034"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "The technology's so advanced, PRime's afraid it might attract Megatron's attention. Well, whaddaya know...! That engine of his is made outta some kind weird metal!",
+      "page": 5,
+      "id": "s2e60-0035"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "And another thing... what about their engines! Have you checked them out...?!",
+      "page": 5,
+      "id": "s2e60-0036"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Oh,. A~a-a-auggie!",
+      "page": 5,
+      "id": "s2e60-0037"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "Take your metal mits off me.",
+      "page": 5,
+      "id": "s2e60-0038"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "As long as we're checking under everyone's hood... how about engine, mmmm?",
+      "page": 5,
+      "id": "s2e60-0039"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "There's nothing out-of-line about my engine!",
+      "page": 6,
+      "id": "s2e60-0040"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Oh, yeah? What's the main block made out of? Triple~admantium?",
+      "page": 6,
+      "id": "s2e60-0041"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "None of your business!",
+      "page": 6,
+      "id": "s2e60-0042"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Maybe not. But it could be theirs!",
+      "page": 6,
+      "id": "s2e60-0043"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Face it, Auggie. We're in this race, Now grow up and accept Come on, guys... let's show ‘em what we've got!",
+      "page": 6,
+      "id": "s2e60-0044"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "I'm gonna win this race, Sideswipe!",
+      "page": 6,
+      "id": "s2e60-0045"
+    },
+    {
+      "speaker": "SIDESWIPE",
+      "en": "Sez you!",
+      "page": 6,
+      "id": "s2e60-0046"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Get ready to eat my dust, Wheeljack!",
+      "page": 6,
+      "id": "s2e60-0047"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Hah! You're the one that's in for a feast, Bumblebee!",
+      "page": 6,
+      "id": "s2e60-0048"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Compete, compete, compete!",
+      "page": 7,
+      "id": "s2e60-0049"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "you'd think they actually wanted to be human.",
+      "page": 7,
+      "id": "s2e60-0050"
+    },
+    {
+      "speaker": "ANNOUNCER",
+      "en": "Ladies, gentlemen.-..and Autobots. Start your engines!",
+      "page": 7,
+      "id": "s2e60-0051"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Gainin' on ya, Wheeljack!",
+      "page": 7,
+      "id": "s2e60-0052"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Don't blow a gasket, little guy!",
+      "page": 7,
+      "id": "s2e60-0053"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Hah! Didn't think I could do it, eh?",
+      "page": 7,
+      "id": "s2e60-0054"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Yeah, but can you keep it up for another two thousand miles?!",
+      "page": 7,
+      "id": "s2e60-0055"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Look out!! That crazy Auggie Cahnay! Somebody oughtta teach him some manners!",
+      "page": 7,
+      "id": "s2e60-0056"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "It's early in the race, Bumblebee... Someone just might before it's over!",
+      "page": 8,
+      "id": "s2e60-0057"
+    },
+    {
+      "speaker": "TERANOVA",
+      "en": "This is the spot. If the Pearl of Jehuddin is buried anywhere, it's here",
+      "page": 8,
+      "id": "s2e60-0058"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Professor Teranova, if you are lying to me...",
+      "page": 8,
+      "id": "s2e60-0059"
+    },
+    {
+      "speaker": "TERANOVA",
+      "en": "It's the only part of the valley that isn't solid rock! Now I've done your bidding... when may go?",
+      "page": 8,
+      "id": "s2e60-0060"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "When I feel like letting you go! Scavenger! Prepare to dig!",
+      "page": 8,
+      "id": "s2e60-0061"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "I have monitored a bulletin on the Europa 2000... the Autobots are participating!",
+      "page": 8,
+      "id": "s2e60-0062"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "The Autobots!",
+      "page": 8,
+      "id": "s2e60-0063"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "It is of no concern.",
+      "page": 9,
+      "id": "s2e60-0064"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Of no concern",
+      "page": 9,
+      "id": "s2e60-0065"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "But they could ruin everything!",
+      "page": 9,
+      "id": "s2e60-0066"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "The finish-line is only miles away from here! They'll be right at our doorstep...! But I anticipates their ill-fated participation. Make sure not a single Autobot reaches the finish line... alive!",
+      "page": 9,
+      "id": "s2e60-0067"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "It'll be a pleasure!",
+      "page": 9,
+      "id": "s2e60-0068"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "Outta my way!",
+      "page": 9,
+      "id": "s2e60-0069"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Bumblebee... look out!",
+      "page": 9,
+      "id": "s2e60-0070"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "I'm gettin' sick of that guy's reckless drivin'! It's time someone set him straight!",
+      "page": 9,
+      "id": "s2e60-0071"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Then climb on!!",
+      "page": 9,
+      "id": "s2e60-0072"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Listen, you!! Didn't anyone ever tell you about \"fair play\"?!",
+      "page": 10,
+      "id": "s2e60-0073"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "I'm going to win.that million bucks.",
+      "page": 10,
+      "id": "s2e60-0074"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Keep driving like that and you won't live long enough to win it... not that'd be any great tragedy, but some decent people might get hurt!",
+      "page": 10,
+      "id": "s2e60-0075"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "I've got a race to win",
+      "page": 10,
+      "id": "s2e60-0076"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "What a creep!",
+      "page": 10,
+      "id": "s2e60-0077"
+    },
+    {
+      "speaker": "SIDESWIPE",
+      "en": "Come on, Sunstreaker, step on it!",
+      "page": 10,
+      "id": "s2e60-0078"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "If you hadn'ta forced me onto that detour in Italy, I'd be ahead now!",
+      "page": 10,
+      "id": "s2e60-0079"
+    },
+    {
+      "speaker": "SIDESWIPE",
+      "en": "Neither of us'1ll win at this rate!",
+      "page": 10,
+      "id": "s2e60-0080"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "And now more of 'em are gaining on us!",
+      "page": 10,
+      "id": "s2e60-0081"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "I got a funny feeling about this!",
+      "page": 11,
+      "id": "s2e60-0082"
+    },
+    {
+      "speaker": "SIDESWIPE",
+      "en": "It's Dead End! These guys are Stunticons!",
+      "page": 11,
+      "id": "s2e60-0083"
+    },
+    {
+      "speaker": "DEAD END",
+      "en": "Say hello to the junkyard!",
+      "page": 12,
+      "id": "s2e60-0084"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "Sideswipe! Hit the brakes!",
+      "page": 12,
+      "id": "s2e60-0085"
+    },
+    {
+      "speaker": "DEAD END",
+      "en": "Now for the rest of those Auto-bozos!",
+      "page": 12,
+      "id": "s2e60-0086"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "The Black Sea! I must be in Turkey... almost in Istanbul! The race is almost over!",
+      "page": 12,
+      "id": "s2e60-0087"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "It is over... for you!!",
+      "page": 12,
+      "id": "s2e60-0088"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Motormaster!!",
+      "page": 12,
+      "id": "s2e60-0089"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "This is the finish, Wheeljack!!",
+      "page": 12,
+      "id": "s2e60-0090"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Oh, my achin' cylinders!",
+      "page": 12,
+      "id": "s2e60-0091"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "That shortcut did the trick! At this rate I'll be the first Autobot to cross the finish line! Wildrider!",
+      "page": 13,
+      "id": "s2e60-0092"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Smokescreen! He really racked himself up! Got to get him repaired somehow! Ah! I should have known!",
+      "page": 13,
+      "id": "s2e60-0093"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "Will you not fight?",
+      "page": 13,
+      "id": "s2e60-0094"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Sometimes the best way to fight is just to hang on!!",
+      "page": 13,
+      "id": "s2e60-0095"
+    },
+    {
+      "speaker": "WILDRIDER",
+      "en": "Get offa me!",
+      "page": 13,
+      "id": "s2e60-0096"
+    },
+    {
+      "speaker": "DRAG STRIP",
+      "en": "We can't pound him without damaging Wildrider!",
+      "page": 13,
+      "id": "s2e60-0097"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "Wildrider can handle him!",
+      "page": 13,
+      "id": "s2e60-0098"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Do what you will... you won't shake me off!",
+      "page": 13,
+      "id": "s2e60-0099"
+    },
+    {
+      "speaker": "WILDRIDER",
+      "en": "Oh yeah? This'll shake you off!! That got him!",
+      "page": 14,
+      "id": "s2e60-0100"
+    },
+    {
+      "speaker": "TERANOVA",
+      "en": "You are an Autobot! You must help me! The Decepticons!",
+      "page": 14,
+      "id": "s2e60-0101"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Who are you? What happened?",
+      "page": 14,
+      "id": "s2e60-0102"
+    },
+    {
+      "speaker": "TERANOVA",
+      "en": "Have you ever heard of... the Pearl of Jehuddin?",
+      "page": 14,
+      "id": "s2e60-0103"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Gettin' near the finish, old buddy!",
+      "page": 14,
+      "id": "s2e60-0104"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Yeah... and look who's probably going to get there first! Auggie!! wonder how the rest of the guys are doing... Wheeljack, come in! Wheeljack? Sideswipe, this is Tracks... do you read? don't like this... Something must've happened to them!",
+      "page": 14,
+      "id": "s2e60-0105"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Tracks... look up ahead! Is it me or are those racers heading in the wrong direction?",
+      "page": 15,
+      "id": "s2e60-0106"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Racers, nothing! It's the Stunticons!!",
+      "page": 15,
+      "id": "s2e60-0107"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "They must've gotten Sideswipe and the others! And now they're after Auggie's car!",
+      "page": 15,
+      "id": "s2e60-0108"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Let's make ourselves scarce!",
+      "page": 15,
+      "id": "s2e60-0109"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "What are you guys... nuts?!",
+      "page": 15,
+      "id": "s2e60-0110"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Boy! They sure gave him the road!",
+      "page": 15,
+      "id": "s2e60-0111"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "I've never seen the Stunticons avoid something when they could just as easily drive through it!",
+      "page": 15,
+      "id": "s2e60-0112"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "I always thought that Auggie Cahnay was up to no good! D'ya think he's in league with those Stunticreeps?",
+      "page": 15,
+      "id": "s2e60-0113"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "I think we'd better find out! Heads up, Bright-eyes! All right, talk!! want to know why you got the royal treatment from the Stunticons!",
+      "page": 16,
+      "id": "s2e60-0114"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "Ah! Put me down!",
+      "page": 16,
+      "id": "s2e60-0115"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Listen, hotshot!",
+      "page": 16,
+      "id": "s2e60-0116"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "No, you listen! I don't know anything about Stunticons and I've had it up to here with you tin cans running me off the road and dragging me out of my car!! All I'm trying to do is win a race! Now, let me win it!",
+      "page": 16,
+      "id": "s2e60-0117"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "I hate to say it, but I almost think he's tellin’ the truth!",
+      "page": 16,
+      "id": "s2e60-0118"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Whatever this thing is, we've got to stop Megatron before he finds it! Tracks! The Decepticons are two miles past the finish line.. digging up something called the Pearl of Jehuddin!",
+      "page": 17,
+      "id": "s2e60-0119"
+    },
+    {
+      "speaker": "TERANOVA",
+      "en": "This is Professor Teranova speaking. You must believe me. It could cause worldwide disaster if he succeeds!",
+      "page": 17,
+      "id": "s2e60-0120"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "We must stop him! Bluestreak out!",
+      "page": 17,
+      "id": "s2e60-0121"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Ah great... and there's only three of us left to do it!",
+      "page": 17,
+      "id": "s2e60-0122"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "C'mon! We've gotta win the race now!",
+      "page": 17,
+      "id": "s2e60-0123"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "Four Autobots down... three to go!",
+      "page": 17,
+      "id": "s2e60-0124"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Forget about them for the moment! The race is nearly over... find Auggie Cahnay...-and take his car!",
+      "page": 17,
+      "id": "s2e60-0125"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "So help me, if one more of those metal maniacs gets in my way! That does That's three times I've been dragged from my car today and I'm not taking it anymore!",
+      "page": 18,
+      "id": "s2e60-0126"
+    },
+    {
+      "speaker": "DEAD END",
+      "en": "That's right... ‘cause we're taking your car!",
+      "page": 18,
+      "id": "s2e60-0127"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "Why are you doing this?!",
+      "page": 18,
+      "id": "s2e60-0128"
+    },
+    {
+      "speaker": "DEAD END",
+      "en": "‘Cause we feel like it! So long, sucker!",
+      "page": 18,
+      "id": "s2e60-0129"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Well? Have you found anything, Scavenger?",
+      "page": 18,
+      "id": "s2e60-0130"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Dig it up! Bring is out! In a few moments, the Pearl of Jehuddin... and mastery over this entire planet... will be mine!",
+      "page": 18,
+      "id": "s2e60-0131"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "What the?! Auggie!",
+      "page": 19,
+      "id": "s2e60-0132"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "Open up. I'm driving.",
+      "page": 19,
+      "id": "s2e60-0133"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Why? So you can win that race? So you can have that money?",
+      "page": 19,
+      "id": "s2e60-0134"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "No. I just want my car back. And that means helping you people stop the Decepticons",
+      "page": 19,
+      "id": "s2e60-0135"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "And right now your best chance of stoppin' 'em is to let me drive!",
+      "page": 19,
+      "id": "s2e60-0136"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "All right. Get in.",
+      "page": 19,
+      "id": "s2e60-0137"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "You computer-brains may think you're sharp...... but watch what a real driver can do!",
+      "page": 19,
+      "id": "s2e60-0138"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Almost to the finish-line! We're gonna win!",
+      "page": 19,
+      "id": "s2e60-0139"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Don't stop for anything! We've got to get to the Decepticons!",
+      "page": 20,
+      "id": "s2e60-0140"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Hey! Look who's behind us!",
+      "page": 20,
+      "id": "s2e60-0141"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Auggie! What're you doing here?!",
+      "page": 20,
+      "id": "s2e60-0142"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "Shut up and drive! I'm trying to help you bozos!",
+      "page": 20,
+      "id": "s2e60-0143"
+    },
+    {
+      "speaker": "ANNOUNCER",
+      "en": "And the tension is growing here in downtown Istanbul as the first group of racers approaches the first finish line! just see them now! And the Autobots! I can barely make them out.. yes... it's Tracks! Tracks and Bluestreak and... why, Bumblebee's with them! Little Bumblebee, neck and neck with the other two Autobots as we near the end of this thrilling race, the Europa 2000! And here they come! And... why, American driver Auggie Cahnay is driving Bluestreak! This is most unusual! And it's all over! Very nearly a three-way tie there, but I think Bluestreak was the winner! And they should be heading back here any moment and we'll be able to talk to Bluestreak and his last-minute driver, Auggie Cahnay... As I say... we'll just... wait... for the winners to return...",
+      "page": 21,
+      "id": "s2e60-0144"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "At last... the Pearl of Jehuddin! Well, well... the last of the Autobots! You're just in time!",
+      "page": 22,
+      "id": "s2e60-0145"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Cooking up another sleazy scheme, huh, Megatron? What's that... something the Easter Bunny brought you?",
+      "page": 22,
+      "id": "s2e60-0146"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You flippant fool! This is the power-core of a weather-controlling machine from Cybertron! The machine which housed it was destroyed and the core had been buried for millions of years! It was dug up in the 14the Century! When exposed to the atmosphere it went berserk! Cities were destroyed So a Persian seer built this pure gold protective casing for it! The Pearl of Jehuddin! To build a machine to control its power I needed an energy-resistant metal. Fortunately, Symultech solved my problem for me when they invented an incredible alloy...",
+      "page": 22,
+      "id": "s2e60-0147"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "Symultech? But my engine was built..",
+      "page": 23,
+      "id": "s2e60-0148"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "Symultech? But my engine was built.",
+      "page": 23,
+      "id": "s2e60-0149"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Yes... the super-powered engine of your car is made of the metal I need. When I melt it down and use it to build a new controller for the Pearl of Jehuddin.,..I shall be master of the very elements! And of planet Earth as well!",
+      "page": 23,
+      "id": "s2e60-0150"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "The heck you will! Stay outta my car!!",
+      "page": 23,
+      "id": "s2e60-0151"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Cover him!!",
+      "page": 23,
+      "id": "s2e60-0152"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Stunticons... attack!",
+      "page": 23,
+      "id": "s2e60-0153"
+    },
+    {
+      "speaker": "ANNOUNCER",
+      "en": "Well, here at the finish-line of the Europa 2000, we're waiting for the winning cars to return... I, uh, I hope they haven't gotten into any trouble!",
+      "page": 23,
+      "id": "s2e60-0154"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Hit the dirt!!",
+      "page": 24,
+      "id": "s2e60-0155"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "Stay away, or I'll reconstruct you!",
+      "page": 24,
+      "id": "s2e60-0156"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Ya won't catch me here! Oooops! This is hopeless! We gotta hit ‘em in their weak spot!",
+      "page": 24,
+      "id": "s2e60-0157"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Bumblbee, they don't have a weak spot! Wait! Sure they do... that thingamajig!! Bumblebee!!",
+      "page": 24,
+      "id": "s2e60-0158"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Gimme that, Mega-mouth!",
+      "page": 24,
+      "id": "s2e60-0159"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "The Pearl!! Stunticons! Constructicons! Everyone! Attack!! Get the Pearl!!",
+      "page": 24,
+      "id": "s2e60-0160"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "I'll attend to you later!",
+      "page": 24,
+      "id": "s2e60-0161"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "That's what you think!",
+      "page": 25,
+      "id": "s2e60-0162"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "This is hopeless! There's a dozen of them and only three of us!",
+      "page": 25,
+      "id": "s2e60-0163"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Yeah... but we've got the pearl!",
+      "page": 25,
+      "id": "s2e60-0164"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "So what?",
+      "page": 25,
+      "id": "s2e60-0165"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Didn't you hear Megatron say how powerful it is?",
+      "page": 25,
+      "id": "s2e60-0166"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Yeah... but he also said it was dangerous!",
+      "page": 25,
+      "id": "s2e60-0167"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Could it be worse than this? All right, Megatron! Clear out of here now or I'll open this all the way!",
+      "page": 25,
+      "id": "s2e60-0168"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Do you think I am so easily thwarted?! Stunticons! Unite! Menasor will get the Pearl back!",
+      "page": 25,
+      "id": "s2e60-0169"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Take cover... quick!",
+      "page": 26,
+      "id": "s2e60-0170"
+    },
+    {
+      "speaker": "MENASOR",
+      "en": "Get Pearl",
+      "page": 26,
+      "id": "s2e60-0171"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "The Pearl!",
+      "page": 26,
+      "id": "s2e60-0172"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "The Pearl is lost! The storm will go on forever! Everyone! Follow me! Menasor will destroy the Autobots and we'll wait in our undersea headquarters... while the storm wipes humanity off the face of the Earth!",
+      "page": 26,
+      "id": "s2e60-0173"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "C'mon ya big bully! Bluestreak! Let him have it!!",
+      "page": 26,
+      "id": "s2e60-0174"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Such senseless violence!",
+      "page": 26,
+      "id": "s2e60-0175"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Open fire!",
+      "page": 27,
+      "id": "s2e60-0176"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Do you think that'll really hold him?",
+      "page": 27,
+      "id": "s2e60-0177"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Offhand, I'd say... not at all!",
+      "page": 27,
+      "id": "s2e60-0178"
+    },
+    {
+      "speaker": "MENASOR",
+      "en": "Menasor crush! Destroy!!",
+      "page": 27,
+      "id": "s2e60-0179"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "That no-good Auggie!",
+      "page": 27,
+      "id": "s2e60-0180"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "I knew he'd run out on us if he got a chance!",
+      "page": 27,
+      "id": "s2e60-0181"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Run!!",
+      "page": 27,
+      "id": "s2e60-0182"
+    },
+    {
+      "speaker": "MENASOR",
+      "en": "No escape!",
+      "page": 27,
+      "id": "s2e60-0183"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Well, guys... it's been great knowin’ ya!",
+      "page": 27,
+      "id": "s2e60-0184"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Hey, good going, Auggie! You knocked him cold!",
+      "page": 27,
+      "id": "s2e60-0185"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "We were wrong about you, Auggie! Right, Bumblebee? Bumblebee! Come back!",
+      "page": 27,
+      "id": "s2e60-0186"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "No way! I gotta put that Pearl outta commission! This better work! Where is the blasted thing?! Whoa! If this keeps up much longer I'm gonna be sick! Ah hah!! Whu-oh!!",
+      "page": 28,
+      "id": "s2e60-0187"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Bumblebee! Are you okay?",
+      "page": 28,
+      "id": "s2e60-0188"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Fine! I feel like a lost kite, though!",
+      "page": 28,
+      "id": "s2e60-0189"
+    },
+    {
+      "speaker": "BLUESTREAK",
+      "en": "Bumblebee, you sure saved the day!",
+      "page": 28,
+      "id": "s2e60-0190"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Yes... but did anybody stop to think about the race?",
+      "page": 28,
+      "id": "s2e60-0191"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "What d'ya mean?",
+      "page": 28,
+      "id": "s2e60-0192"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Megatron must have arranged the whole thing, to get his mits on Auggie's car! That means no money for charity!",
+      "page": 29,
+      "id": "s2e60-0193"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Ah that creep!",
+      "page": 29,
+      "id": "s2e60-0194"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "I should just keep this thing for all the trouble I've been through... losing my car to save you and all But... see that you get a good price for it.",
+      "page": 29,
+      "id": "s2e60-0195"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "With any luck we'll get more than twenty million for it!",
+      "page": 29,
+      "id": "s2e60-0196"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Ya, way to go, Auggie!",
+      "page": 29,
+      "id": "s2e60-0197"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Auggie?",
+      "page": 29,
+      "id": "s2e60-0198"
+    },
+    {
+      "speaker": "AUGGIE",
+      "en": "See you around... maybe.",
+      "page": 29,
+      "id": "s2e60-0199"
+    },
+    {
+      "speaker": "ANNOUNCER",
+      "en": "Well, as night falls here in Istanbul, we're hoping to have that interview with the winners for you... umm...sometime soon... I hope.. Uh. somebody wan go grab inner?",
+      "page": 29,
+      "id": "s2e60-0200"
+    }
+  ]
+}

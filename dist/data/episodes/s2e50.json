@@ -1,0 +1,818 @@
+{
+  "id": "s2e50",
+  "number": 50,
+  "season": 2,
+  "title": "Triple Takeover",
+  "lines": 132,
+  "pages": 12,
+  "file": "data/episodes/s2e50.json",
+  "source": "50 Triple Takeover - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "50 Triple Takeover - Dialogue script.pdf",
+      "bytes": 952022,
+      "sha256": "577fb6de04a77e486ce970db62ccf210d2ef360c9d2fdefd66084096961a9382",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Manual Chinese translation against OCR; audio not checked"
+  },
+  "dialogue": [
+    {
+      "speaker": "STARSCREAM",
+      "en": "Nice work, Astrotrain!",
+      "page": 1,
+      "id": "s2e50-0001"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "But one head does not belong...",
+      "page": 1,
+      "id": "s2e50-0002"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Yes, Blitzwing -- one head has failed to lead us to victory over the Autobots!",
+      "page": 1,
+      "id": "s2e50-0003"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "But this mistake will be corrected!",
+      "page": 1,
+      "id": "s2e50-0004"
+    },
+    {
+      "speaker": "ALL",
+      "en": "And soon!",
+      "page": 1,
+      "id": "s2e50-0005"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "I will lure Megatron into our trap...",
+      "page": 1,
+      "id": "s2e50-0006"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Why not let Starscream?",
+      "page": 1,
+      "id": "s2e50-0007"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Ha! He's been trying to dethrone Megatron for years! He's a failure!",
+      "page": 1,
+      "id": "s2e50-0008"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Failure?! I have not failed! I have just been waiting for the right time, that's all! And the time is now... I will get Megatron!",
+      "page": 1,
+      "id": "s2e50-0009"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Well, fooling him was easy!",
+      "page": 1,
+      "id": "s2e50-0010"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "No planet ever lost its orbit under-estimating the stupidity of Starscream!",
+      "page": 1,
+      "id": "s2e50-0011"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "A secret Autobot power station? In a sewer?!",
+      "page": 1,
+      "id": "s2e50-0012"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Straight ahead, Megatron!",
+      "page": 2,
+      "id": "s2e50-0013"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "We'll need reinforcements,",
+      "page": 2,
+      "id": "s2e50-0014"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Reinforcements? This is our mission, Megatron! We don't need to share the glory... Unless... unless Megatron is afraid!",
+      "page": 2,
+      "id": "s2e50-0015"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Bah! Megatron knows no fear! You have failed again, Starscream! It's a trap! And this isn't energy... These are -- absolute zero degree molecules..",
+      "page": 2,
+      "id": "s2e50-0016"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I know what they are, Megatron. And a Decepticon who plans his escape is hardly a failure!",
+      "page": 2,
+      "id": "s2e50-0017"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Oh! It's four hundred and seventy degrees below zero in there!",
+      "page": 2,
+      "id": "s2e50-0018"
+    },
+    {
+      "speaker": "COACH",
+      "en": "Block that pass! Hit him, hit him! Lay ‘im low!! Kill!... Kill!... Kill!...",
+      "page": 2,
+      "id": "s2e50-0019"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "A battle simulation arena. An excellent base for Blitzwing Headquarters!",
+      "page": 2,
+      "id": "s2e50-0020"
+    },
+    {
+      "speaker": "HALFBACK",
+      "en": "Huh?! Coach! It's a tank! What do I do?",
+      "page": 2,
+      "id": "s2e50-0021"
+    },
+    {
+      "speaker": "COACH",
+      "en": "Give him the ball!",
+      "page": 3,
+      "id": "s2e50-0022"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "I win! You the commander in charge?",
+      "page": 3,
+      "id": "s2e50-0023"
+    },
+    {
+      "speaker": "COACH",
+      "en": "I'm the coach!",
+      "page": 3,
+      "id": "s2e50-0024"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "No one fools Blitzwing You are a great military strategist! You will be my second-in-command",
+      "page": 3,
+      "id": "s2e50-0025"
+    },
+    {
+      "speaker": "COACH",
+      "en": "Sorry -- I've got a contract!",
+      "page": 3,
+      "id": "s2e50-0026"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Contracts -- like traitors -- are made to be broken!",
+      "page": 3,
+      "id": "s2e50-0027"
+    },
+    {
+      "speaker": "COACH",
+      "en": "Okay, okay... commander!",
+      "page": 3,
+      "id": "s2e50-0028"
+    },
+    {
+      "speaker": "ENGINEER",
+      "en": "Huh? Track Nine shows an unscheduled train -- And there's no engineer!",
+      "page": 3,
+      "id": "s2e50-0029"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "I declare this to be ‘Astrotrain Headquarters'!",
+      "page": 3,
+      "id": "s2e50-0030"
+    },
+    {
+      "speaker": "ENGINEER",
+      "en": "That's it -- I'm retiring. Now! Run! Help! Run for your lives!!",
+      "page": 3,
+      "id": "s2e50-0031"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "So who needs you spineless plasm-heads, anyway?! These are my troops! But even soldiers need brains.. Astrotrain can fix that! Soon you'll have the latest in computer controls",
+      "page": 3,
+      "id": "s2e50-0032"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "This is your new office! Now, give me some military advice.",
+      "page": 4,
+      "id": "s2e50-0033"
+    },
+    {
+      "speaker": "COACH",
+      "en": "You don't understand, only know football plays!",
+      "page": 4,
+      "id": "s2e50-0034"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Tell me what's on your mind... or I splatter it on the wall and see for myself!",
+      "page": 4,
+      "id": "s2e50-0035"
+    },
+    {
+      "speaker": "COACH",
+      "en": "Defense... zone defense!",
+      "page": 4,
+      "id": "s2e50-0036"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Zone defense...?! You stay here at your desk! Blitzwing will return!",
+      "page": 4,
+      "id": "s2e50-0037"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Scrapper calling Blitzwing. What is the purpose of this highway maze you ordered us to build?",
+      "page": 4,
+      "id": "s2e50-0038"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "It's a zone defense, you ignorant fool! Now get to work, or you won't get Share of the ruling partnership promised! I need more strategy",
+      "page": 4,
+      "id": "s2e50-0039"
+    },
+    {
+      "speaker": "COACH",
+      "en": "The...the...the long bomb?",
+      "page": 4,
+      "id": "s2e50-0040"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Thank you.",
+      "page": 4,
+      "id": "s2e50-0041"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Help!",
+      "page": 4,
+      "id": "s2e50-0042"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "--Five points at least! I must thank my advisor for such great strategy! With an assault of my long bombs... -I'll totally level this city in no time!",
+      "page": 4,
+      "id": "s2e50-0043"
+    },
+    {
+      "speaker": "PROWL",
+      "en": "Prime says the bombs are coming from inside the stadium",
+      "page": 5,
+      "id": "s2e50-0044"
+    },
+    {
+      "speaker": "SKIDS",
+      "en": "We'll stop ‘em at the ten yard line!",
+      "page": 5,
+      "id": "s2e50-0045"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Autobots approaching! Assume attack position!",
+      "page": 5,
+      "id": "s2e50-0046"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "No, Scrapper! Let ‘em through. Let all the Autobots through! want to take them on personally!",
+      "page": 5,
+      "id": "s2e50-0047"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Wait for me! Autobots worth ten points each!",
+      "page": 5,
+      "id": "s2e50-0048"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Now, repeat after me: We, the soldiers of the Astrotrain Empire... -will obey Astrotrain, and scavenge the energy for his empire! No, collect and process the energy... in your cars! Pull your transport cars up to the pipe, and fill them with the oil. Good... now harness the gas...",
+      "page": 5,
+      "id": "s2e50-0049"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Scrapper... how big is our zone defense?",
+      "page": 5,
+      "id": "s2e50-0050"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Can't tell. All the others are lost in it. All I know is it's big",
+      "page": 5,
+      "id": "s2e50-0051"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "And wait'll you see the new throne I built! It's really special!",
+      "page": 6,
+      "id": "s2e50-0052"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Smokescreen, Hoist, come in... I've located the missing Autobots! Turn right... Another left... wand... dead ahead! Begin camouflage!",
+      "page": 6,
+      "id": "s2e50-0053"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Intruders... Autobots! Help!",
+      "page": 6,
+      "id": "s2e50-0054"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "More points for Blitzwing! I'll find you Autobots -- just watch out!!",
+      "page": 6,
+      "id": "s2e50-0055"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Hey, Astrotrain, how's your job working on the railroad.",
+      "page": 6,
+      "id": "s2e50-0056"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Show some respect for your leader!",
+      "page": 6,
+      "id": "s2e50-0057"
+    },
+    {
+      "speaker": "THUNDERCRACKER",
+      "en": "Leader?! How do you figure that, choo-choo brain?",
+      "page": 6,
+      "id": "s2e50-0058"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "I've got the proof right here!",
+      "page": 6,
+      "id": "s2e50-0059"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Where are your so-called troops?",
+      "page": 6,
+      "id": "s2e50-0060"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Astroforce, fall in Astroforce... come out and show your cargo!",
+      "page": 6,
+      "id": "s2e50-0061"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Come on, guys...",
+      "page": 6,
+      "id": "s2e50-0062"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Astrotrain couldn't lead rats to a garbage can!",
+      "page": 7,
+      "id": "s2e50-0063"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Come on! Start your engines! Start your engines! Good... good... come on... Rev up! Rev up! Collect the energon cubes! Show them what you're made of... That's it. Faster... Faster You can do it! That's it... yes! Wait... no... Put on your brakes!! No--stop! That's a... -water main...!!",
+      "page": 7,
+      "id": "s2e50-0064"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You led me into this trap!",
+      "page": 7,
+      "id": "s2e50-0065"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I was tricked... The triple changers... they told me it was a power station...",
+      "page": 7,
+      "id": "s2e50-0066"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You are either lying or you're stupid!",
+      "page": 7,
+      "id": "s2e50-0067"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Megatron and Starscream! They're back",
+      "page": 7,
+      "id": "s2e50-0068"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "And so is trouble!",
+      "page": 7,
+      "id": "s2e50-0069"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "You see, Prime? We should'a finished those Decepticons off when we had the chance.",
+      "page": 7,
+      "id": "s2e50-0070"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Maybe I can plug this leak!",
+      "page": 8,
+      "id": "s2e50-0071"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Spike!!",
+      "page": 8,
+      "id": "s2e50-0072"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Here... Grab my--",
+      "page": 8,
+      "id": "s2e50-0073"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Help me...!!",
+      "page": 8,
+      "id": "s2e50-0074"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Spike! Where are you?!",
+      "page": 9,
+      "id": "s2e50-0075"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "How's that for air conditioning, pal?",
+      "page": 9,
+      "id": "s2e50-0076"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Thanks, Optimus!",
+      "page": 9,
+      "id": "s2e50-0077"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Hey, Trailbreaker! All this water's beginning to dampen my day!",
+      "page": 9,
+      "id": "s2e50-0078"
+    },
+    {
+      "speaker": "TRAILBREAKER",
+      "en": "Not to worry! My forcefield will steer it away!",
+      "page": 9,
+      "id": "s2e50-0079"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Hey -~ not bad! We got our own Too bad it's so polluted!",
+      "page": 9,
+      "id": "s2e50-0080"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "A little supercooled nitrogen oughta patch it up!",
+      "page": 9,
+      "id": "s2e50-0081"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Victory is ours!",
+      "page": 9,
+      "id": "s2e50-0082"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Whaddya mean, ‘ours'?! You broke my scoreboard!",
+      "page": 9,
+      "id": "s2e50-0083"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "We built your maze -- Now you keep your part of the bargain!",
+      "page": 9,
+      "id": "s2e50-0084"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "What bargain...?",
+      "page": 9,
+      "id": "s2e50-0085"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "You promised us a partnership in leading the Decepticons!",
+      "page": 9,
+      "id": "s2e50-0086"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Tell you what, guys. Why don't you go build a bridge... and jump off it!",
+      "page": 9,
+      "id": "s2e50-0087"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Constructicons, transform... into Devastator!",
+      "page": 9,
+      "id": "s2e50-0088"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Hey, no offense, big guy!",
+      "page": 10,
+      "id": "s2e50-0089"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Is that you, Astrotrain?",
+      "page": 10,
+      "id": "s2e50-0090"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I was about to ask you the same question, Megatron!",
+      "page": 10,
+      "id": "s2e50-0091"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Prime?! Out of my way--!",
+      "page": 10,
+      "id": "s2e50-0092"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Don't waste your time, Megatron! Incinerating you is of no interest to me. I'm looking for the leaders of the Decepticons!",
+      "page": 10,
+      "id": "s2e50-0093"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I am the Decepticon leader!",
+      "page": 10,
+      "id": "s2e50-0094"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "You and Starscream are just a nuisance -- a couple of metallic mosquitos!",
+      "page": 10,
+      "id": "s2e50-0095"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Mosquitos!? Then feel my bite!",
+      "page": 10,
+      "id": "s2e50-0096"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Prime must be on overload! He --",
+      "page": 10,
+      "id": "s2e50-0097"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Shut up. The triple-changers are my lunch -= not his!",
+      "page": 10,
+      "id": "s2e50-0098"
+    },
+    {
+      "speaker": "THUNDERCRACKER",
+      "en": "I say Megatron will prevail!",
+      "page": 10,
+      "id": "s2e50-0099"
+    },
+    {
+      "speaker": "THRUST",
+      "en": "Three energon cubes says you're wrong!",
+      "page": 10,
+      "id": "s2e50-0100"
+    },
+    {
+      "speaker": "THUNDERCRACKER",
+      "en": "Make it four.",
+      "page": 10,
+      "id": "s2e50-0101"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "My money is on Devastator!",
+      "page": 10,
+      "id": "s2e50-0102"
+    },
+    {
+      "speaker": "TRAILBREAKER",
+      "en": "Your friends are waiting for you!",
+      "page": 10,
+      "id": "s2e50-0103"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I never get involved in domestic squabbles!",
+      "page": 10,
+      "id": "s2e50-0104"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "I think we'll need a program to follow the players!",
+      "page": 11,
+      "id": "s2e50-0105"
+    },
+    {
+      "speaker": "DEVASTATOR",
+      "en": "Want to hear victory music?",
+      "page": 11,
+      "id": "s2e50-0106"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Hey... partner!",
+      "page": 11,
+      "id": "s2e50-0107"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Huh?",
+      "page": 11,
+      "id": "s2e50-0108"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "I could use a little help, buddy!",
+      "page": 11,
+      "id": "s2e50-0109"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Yeah, sure! Right after I settle the score with you!",
+      "page": 11,
+      "id": "s2e50-0110"
+    },
+    {
+      "speaker": "DEVASTATOR",
+      "en": "You're next, Blitzwing!",
+      "page": 11,
+      "id": "s2e50-0111"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Get this straight! I am Decepticon leader... You are recyclable!",
+      "page": 11,
+      "id": "s2e50-0112"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Well put, Megatron!",
+      "page": 11,
+      "id": "s2e50-0113"
+    },
+    {
+      "speaker": "DEVASTATOR",
+      "en": "Constructicons are leaders, too! Blitzwing promised! You try to hurt Devastator!!",
+      "page": 11,
+      "id": "s2e50-0114"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Megatron is a wimp!",
+      "page": 11,
+      "id": "s2e50-0115"
+    },
+    {
+      "speaker": "DEVASTATOR",
+      "en": "So is Starscream!",
+      "page": 11,
+      "id": "s2e50-0116"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Yes, but I'm fast!",
+      "page": 11,
+      "id": "s2e50-0117"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "We've got to band together to stop Devastator!",
+      "page": 11,
+      "id": "s2e50-0118"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "I'm with you guys!",
+      "page": 11,
+      "id": "s2e50-0119"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "No, you're not...traitor!",
+      "page": 11,
+      "id": "s2e50-0120"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I see two traitors here!",
+      "page": 11,
+      "id": "s2e50-0121"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Megatron... you're making a mistake!",
+      "page": 12,
+      "id": "s2e50-0122"
+    },
+    {
+      "speaker": "BLITZWING",
+      "en": "Starscream's the real traitor!",
+      "page": 12,
+      "id": "s2e50-0123"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Don't listen to them, Megatron!",
+      "page": 12,
+      "id": "s2e50-0124"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Why not?! Are they too close to the truth?!",
+      "page": 12,
+      "id": "s2e50-0125"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "No, Ironhide! They're not shooting at us",
+      "page": 12,
+      "id": "s2e50-0126"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Oh, sorry, chief. I'm just achin' to sink my teeth into some Decepticon hide!",
+      "page": 12,
+      "id": "s2e50-0127"
+    },
+    {
+      "speaker": "DIRGE",
+      "en": "Watch -- He'll mix their molecules with the atmosphere!",
+      "page": 12,
+      "id": "s2e50-0128"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "No. The Decepticon cause supersedes personal vengeance, But never forget that I, Megatron, will always be leader of the Decepticons!",
+      "page": 12,
+      "id": "s2e50-0129"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "I guess Prime was right. Megatron took care of the Decepticons for us!",
+      "page": 12,
+      "id": "s2e50-0130"
+    },
+    {
+      "speaker": "PROWL",
+      "en": "Yeah, but there is only one great leader in the universe! Have a seat, boss!",
+      "page": 12,
+      "id": "s2e50-0131"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Thrones are for Decepticons! Besides--I'd rather roll!",
+      "page": 12,
+      "id": "s2e50-0132"
+    }
+  ]
+}

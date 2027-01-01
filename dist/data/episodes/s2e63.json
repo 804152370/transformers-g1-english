@@ -1,0 +1,1016 @@
+{
+  "id": "s2e63",
+  "number": 63,
+  "season": 2,
+  "title": "The Revenge of Bruticus",
+  "lines": 165,
+  "pages": 23,
+  "file": "data/episodes/s2e63.json",
+  "source": "63 The Revenge of Bruticus - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "63 The Revenge of Bruticus - Dialogue script.pdf",
+      "bytes": 1237064,
+      "sha256": "5692a75929e29fb324123fbca5a8b62e09971de6d6572dd274ffefa893075db4",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "STARSCREAM",
+      "en": "I can't stand it! I can't stand it! This is a cosmic prison!",
+      "page": 1,
+      "id": "s2e63-0001"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "Shaddap! If it weren't for you, Megatron wouldn't have banished us to this lousy asteroid!",
+      "page": 1,
+      "id": "s2e63-0002"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Where are you going?! You can't Make it back to earth... you don't have enough power! Besides this army has a mission!",
+      "page": 1,
+      "id": "s2e63-0003"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "You're too crude to accomplish anything",
+      "page": 1,
+      "id": "s2e63-0004"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "I beg your pardon. My strategy is brilliant!",
+      "page": 1,
+      "id": "s2e63-0005"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "You're all military morons! Anything is better than’-being stranded with you idiots!",
+      "page": 1,
+      "id": "s2e63-0006"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "Place Starscream on the revenge roster.",
+      "page": 1,
+      "id": "s2e63-0007"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "After Megatron, Cybertron... and the planet Earth!",
+      "page": 2,
+      "id": "s2e63-0008"
+    },
+    {
+      "speaker": "VORTEX",
+      "en": "Are we getting any closer to Cybertron?",
+      "page": 2,
+      "id": "s2e63-0009"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "Fort Cybertron, you mean.",
+      "page": 2,
+      "id": "s2e63-0010"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Blast off, increase speed and prepare for planetary liberation!",
+      "page": 2,
+      "id": "s2e63-0011"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Record Sentinel guard response time and accuracy Holographic target selected...",
+      "page": 2,
+      "id": "s2e63-0012"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Target projected! That is no projection! Cybertron is under attack! Intruder in Cybertronic airspace! Fire warning barrage! Invaders! Dock your craft and surrender! Identify yourselves!",
+      "page": 2,
+      "id": "s2e63-0013"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Some refer to us as Combaticons...",
+      "page": 3,
+      "id": "s2e63-0014"
+    },
+    {
+      "speaker": "BRUTICUS",
+      "en": "But I am also known as... Bruticus!!",
+      "page": 3,
+      "id": "s2e63-0015"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Destroy him",
+      "page": 3,
+      "id": "s2e63-0016"
+    },
+    {
+      "speaker": "BRUTICUS",
+      "en": "You control giant sentinels! If you are destroyed, robots defeated!",
+      "page": 3,
+      "id": "s2e63-0017"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "I will not be defeated! I must protect Cybertron from all hostile threats,",
+      "page": 3,
+      "id": "s2e63-0018"
+    },
+    {
+      "speaker": "BRUTICUS",
+      "en": "Bruticus outnumbered... but Bruticus will win! Mission accomplished! Cybertron is ours!",
+      "page": 3,
+      "id": "s2e63-0019"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Operation Revenge has begun!",
+      "page": 3,
+      "id": "s2e63-0020"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Such voracious appetites the Insecticons have! More! We must have more energy! Thundercracker! Dirge! Take these cubes to the space bridge immediately!",
+      "page": 3,
+      "id": "s2e63-0021"
+    },
+    {
+      "speaker": "SIDESWIPE",
+      "en": "Home wreckers!",
+      "page": 4,
+      "id": "s2e63-0022"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots... attack!",
+      "page": 4,
+      "id": "s2e63-0023"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "Taste isn't everything! Everything! Everything!",
+      "page": 4,
+      "id": "s2e63-0024"
+    },
+    {
+      "speaker": "KICKBACK",
+      "en": "Autobots!",
+      "page": 4,
+      "id": "s2e63-0025"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Spread out!",
+      "page": 4,
+      "id": "s2e63-0026"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Yeow! An Insecticon subway! Seems an appropriate time for a little pest control!",
+      "page": 4,
+      "id": "s2e63-0027"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "Missed me! Missed me!",
+      "page": 4,
+      "id": "s2e63-0028"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "I apologize profusely for missing the target, Prime!",
+      "page": 4,
+      "id": "s2e63-0029"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You dared to disrupt my energon flow, Optimus Prime!",
+      "page": 4,
+      "id": "s2e63-0030"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "How would you like your central circuit system disrupted, Megatron?! Oh, no! They're spreading into another neighborhood!",
+      "page": 5,
+      "id": "s2e63-0031"
+    },
+    {
+      "speaker": "PROWL",
+      "en": "This area is inhabited!",
+      "page": 5,
+      "id": "s2e63-0032"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's too dangerous. We can't fight anyone with all these people around! Attention, Protectobots!!",
+      "page": 5,
+      "id": "s2e63-0033"
+    },
+    {
+      "speaker": "PRIME'S VOICE",
+      "en": "Evacuation assistance needed, now!",
+      "page": 5,
+      "id": "s2e63-0034"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "If you're really interested in the universe, Spike... I can enlarge it for you!",
+      "page": 5,
+      "id": "s2e63-0035"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "It still looks like it goes on forever!",
+      "page": 5,
+      "id": "s2e63-0036"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "It does and this is just your solar system!",
+      "page": 6,
+      "id": "s2e63-0037"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "It goes on and on for... infinity?",
+      "page": 6,
+      "id": "s2e63-0038"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Look, Perceptor! A shooting star!",
+      "page": 6,
+      "id": "s2e63-0039"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Of course, that's not really a shooting star... It's really a meteorite entering Earth's atmosphere!",
+      "page": 6,
+      "id": "s2e63-0040"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "I know! I'd hate to imagine’a real star shooting into the Earth!",
+      "page": 6,
+      "id": "s2e63-0041"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "The chances of this planet ever colliding with a real star are remote!",
+      "page": 6,
+      "id": "s2e63-0042"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "I hope so... it'd mean the end of everything!",
+      "page": 6,
+      "id": "s2e63-0043"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Let go, you lousy space-leach! Shockwave!!",
+      "page": 6,
+      "id": "s2e63-0044"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Starscream! You must help me! Cybertron has been invaded!",
+      "page": 7,
+      "id": "s2e63-0045"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Cybertron?! I'm that close to Cybertron? Well, welcome aboard, Shockwave! It looks like we've got a planet to reclaim!",
+      "page": 7,
+      "id": "s2e63-0046"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Hmmm, Decepticon technology has advanced considerably since we were imprisoned by Megatron! Perhaps the power of this device could be altered to affect our revenge on Megatron!",
+      "page": 7,
+      "id": "s2e63-0047"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "I say we attack the Earth now!... and crush Megatron like an Insecticon!",
+      "page": 7,
+      "id": "s2e63-0048"
+    },
+    {
+      "speaker": "BLAST OFF",
+      "en": "Pul-ease, Brawl! Restrain your primitive impulses! I'm sure Onslaught has a brilliant plan in mind... He always does!",
+      "page": 7,
+      "id": "s2e63-0049"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "With my high-tech missile guidance systems integrated with the space bridge... I can direct the movement of the planet Earth... and send it ona direct course into the sun!",
+      "page": 8,
+      "id": "s2e63-0050"
+    },
+    {
+      "speaker": "CRUISER",
+      "en": "Attention: Evacuate the area! Repeat: Evacuate the area. Wait for rescue vehicles.",
+      "page": 8,
+      "id": "s2e63-0051"
+    },
+    {
+      "speaker": "WOMAN",
+      "en": "Our home! It was chewed to shreds!",
+      "page": 8,
+      "id": "s2e63-0052"
+    },
+    {
+      "speaker": "BLADES",
+      "en": "I wish I could get a piece of those mutants!",
+      "page": 8,
+      "id": "s2e63-0053"
+    },
+    {
+      "speaker": "STREETWISE",
+      "en": "First Aid! Injury over here!",
+      "page": 8,
+      "id": "s2e63-0054"
+    },
+    {
+      "speaker": "CRUISER",
+      "en": "That does it, Prime! All humans evacuated!",
+      "page": 8,
+      "id": "s2e63-0055"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Okay, Autobots... Blast away!",
+      "page": 8,
+      "id": "s2e63-0056"
+    },
+    {
+      "speaker": "PROWL",
+      "en": "We're wasting good ammo on these creeps! I'd like to just squash a few of em!",
+      "page": 8,
+      "id": "s2e63-0057"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Optimus!",
+      "page": 9,
+      "id": "s2e63-0058"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "What is it, Spike!??",
+      "page": 9,
+      "id": "s2e63-0059"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Prime, Teletraan reports energy disruption caused by signals from Cybertron!",
+      "page": 9,
+      "id": "s2e63-0060"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Cybertron?!",
+      "page": 9,
+      "id": "s2e63-0061"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Somehow Earth's orbit has been altered... it's heading toward the sun!",
+      "page": 9,
+      "id": "s2e63-0062"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We must take the space bridge to Cybertron at once and stop whatever's causing this!",
+      "page": 9,
+      "id": "s2e63-0063"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Prime! He's heading for the space bridge control! Shrapnel... stop him!",
+      "page": 9,
+      "id": "s2e63-0064"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Too late!",
+      "page": 9,
+      "id": "s2e63-0065"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "I'm pleased to report that our mission of revenge is proceeding splendidly... Using existing space bridge technology, we shall drive the Earth... with Megatron on it.. into the sun, where he will. Brawl What is it?",
+      "page": 10,
+      "id": "s2e63-0066"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "We're under attack!!",
+      "page": 10,
+      "id": "s2e63-0067"
+    },
+    {
+      "speaker": "VORTEX",
+      "en": "Oh, I love sneak attacks!!",
+      "page": 10,
+      "id": "s2e63-0068"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Get 'em, Vortex! Blast 'em to shreds! I'll pick up the pieces!",
+      "page": 10,
+      "id": "s2e63-0069"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "We're not even slowing them down!",
+      "page": 10,
+      "id": "s2e63-0070"
+    },
+    {
+      "speaker": "BLAST OFF",
+      "en": "I heartily concure... My ionic blaster should be disrupting their electrical flow... but... nothing!",
+      "page": 10,
+      "id": "s2e63-0071"
+    },
+    {
+      "speaker": "BRAWN",
+      "en": "Keep firing!",
+      "page": 11,
+      "id": "s2e63-0072"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Not a bad prediction, Shockwave. Once the combaticons use up all their power, they will be easy to defeat. Then we shall resume control of Cybertron.",
+      "page": 11,
+      "id": "s2e63-0073"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "I am guardian of Cybertron Megatron appointed me,",
+      "page": 11,
+      "id": "s2e63-0074"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Megatron is a fool. Show me how to operate this projector, Shockwave, Show me!",
+      "page": 11,
+      "id": "s2e63-0075"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Let's see something new. How about gargoyles?",
+      "page": 11,
+      "id": "s2e63-0076"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "yeah, we annihilated them!",
+      "page": 11,
+      "id": "s2e63-0077"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Looks more to me like they vanished, Wait! Look! More invaders! Where did they come from?",
+      "page": 11,
+      "id": "s2e63-0078"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "Who cares!? Let's annihilate 'em!",
+      "page": 11,
+      "id": "s2e63-0079"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Fools! Now that they're busy fighting illusions, let's reclaim the teleport chamber",
+      "page": 12,
+      "id": "s2e63-0080"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Someone has altered the space bridge receiver... the Earth is on a collision course with the sun!",
+      "page": 12,
+      "id": "s2e63-0081"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Terrific! All the Autobots on Earth will be destroyed!",
+      "page": 12,
+      "id": "s2e63-0082"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "But Megatron is alos on Earth!",
+      "page": 12,
+      "id": "s2e63-0083"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Megatron... destroyed?!",
+      "page": 12,
+      "id": "s2e63-0084"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "I must try to reverse the procedure!",
+      "page": 12,
+      "id": "s2e63-0085"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "You will do nothing of the sort... not yet, anyway! My Combaticons have done well!",
+      "page": 12,
+      "id": "s2e63-0086"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We must find the control panel to the space bridge!",
+      "page": 13,
+      "id": "s2e63-0087"
+    },
+    {
+      "speaker": "PROWL",
+      "en": "Over here, Prime... I found it!",
+      "page": 13,
+      "id": "s2e63-0088"
+    },
+    {
+      "speaker": "STARSCREAM'S VOICE",
+      "en": "Come in, Mega-bum!",
+      "page": 13,
+      "id": "s2e63-0089"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Starscream?",
+      "page": 13,
+      "id": "s2e63-0090"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Acknowledge me as the new Decepticon leader or I shall allow the Earth... and you... to fall into the sun!",
+      "page": 13,
+      "id": "s2e63-0091"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You're bluffing Starscream!",
+      "page": 13,
+      "id": "s2e63-0092"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Check the thermometer, Megatron! I will rule the universe... even if I am the only one left in the universe! I'll be waiting for your answer Megatron!",
+      "page": 14,
+      "id": "s2e63-0093"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "We can't stop them! Our weapons have run out of power!",
+      "page": 14,
+      "id": "s2e63-0094"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Maybe this'll clear things up! Gentlemen... We've been had!",
+      "page": 14,
+      "id": "s2e63-0095"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "So that's what the Autobots are looking for! Ramjet, Dirge... find the Insecticons, and get the space bridge control panel back.",
+      "page": 14,
+      "id": "s2e63-0096"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "If Megatron does not relinquish control, I will see him destroyed! You fool We're partners!",
+      "page": 14,
+      "id": "s2e63-0097"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "I Serve only Megatron. f",
+      "page": 15,
+      "id": "s2e63-0098"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Then go back to Earth and die with t Megatron!",
+      "page": 15,
+      "id": "s2e63-0099"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Cease fire!!",
+      "page": 15,
+      "id": "s2e63-0100"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Wait, wait! Don't fire! I am your creator!",
+      "page": 15,
+      "id": "s2e63-0101"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "You are now our prisoners! Get in there!",
+      "page": 15,
+      "id": "s2e63-0102"
+    },
+    {
+      "speaker": "FARMER",
+      "en": "Totally evaporated! Fire! Help! Over here! Over here!",
+      "page": 15,
+      "id": "s2e63-0103"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Everything we snuff catches fire again.",
+      "page": 15,
+      "id": "s2e63-0104"
+    },
+    {
+      "speaker": "RED ALERT",
+      "en": "Keep at it, Inferno!",
+      "page": 16,
+      "id": "s2e63-0105"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Hey, over there!",
+      "page": 16,
+      "id": "s2e63-0106"
+    },
+    {
+      "speaker": "RED ALERT",
+      "en": "That village!",
+      "page": 16,
+      "id": "s2e63-0107"
+    },
+    {
+      "speaker": "BLADES",
+      "en": "Need a lift?",
+      "page": 16,
+      "id": "s2e63-0108"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "We lost the Autobots.",
+      "page": 16,
+      "id": "s2e63-0109"
+    },
+    {
+      "speaker": "KICKBACK",
+      "en": "Time for a buffet!",
+      "page": 16,
+      "id": "s2e63-0110"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "I found ‘em!",
+      "page": 16,
+      "id": "s2e63-0111"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Where is my control panel?!",
+      "page": 16,
+      "id": "s2e63-0112"
+    },
+    {
+      "speaker": "SHRAPNEL",
+      "en": "Megatron! Megatron!",
+      "page": 16,
+      "id": "s2e63-0113"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Oh, no! There's the control panel... but the INsecticons have chewed it up!",
+      "page": 16,
+      "id": "s2e63-0114"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "The space bridge control panel is repairable! But I'll need two micro-snap plugs, a gyro condensor, and some gravitational boosting motorizers!",
+      "page": 17,
+      "id": "s2e63-0115"
+    },
+    {
+      "speaker": "PROWL",
+      "en": "Well, anybody have any spare parts on ‘em?!",
+      "page": 17,
+      "id": "s2e63-0116"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I will donate some of the needed parts from my own components, Perceptor.. if MEgatron agrees.to do the same!",
+      "page": 17,
+      "id": "s2e63-0117"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Never! I am autonomic perfection!",
+      "page": 17,
+      "id": "s2e63-0118"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "You'll be evaporated perfection if we don't get to Cybertron and stop Starscream!",
+      "page": 17,
+      "id": "s2e63-0119"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Ramjet, if this Autobot quack does anything suspicious, shatter his lenses... from the inside!",
+      "page": 18,
+      "id": "s2e63-0120"
+    },
+    {
+      "speaker": "BLADES",
+      "en": "What am I gonna do?! I can't cool the whole planet!",
+      "page": 18,
+      "id": "s2e63-0121"
+    },
+    {
+      "speaker": "CRUISER",
+      "en": "Won't they freeze in here!",
+      "page": 18,
+      "id": "s2e63-0122"
+    },
+    {
+      "speaker": "STREETWISE",
+      "en": "No way! The temperature keeps climbing too fast outside. They'll be fine at least 'til the ice melts.",
+      "page": 18,
+      "id": "s2e63-0123"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Ramjet, quickly, transport us!",
+      "page": 18,
+      "id": "s2e63-0124"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Not so fast.",
+      "page": 18,
+      "id": "s2e63-0125"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "We'll handle this, Prime!",
+      "page": 18,
+      "id": "s2e63-0126"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Right, Megatron. We... the Decepticons and the Autobots. will handle this!",
+      "page": 18,
+      "id": "s2e63-0127"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "I'm not even sure it will work!",
+      "page": 18,
+      "id": "s2e63-0128"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Quickly! We must find Starscream!",
+      "page": 18,
+      "id": "s2e63-0129"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "Where's Shockwave?!",
+      "page": 19,
+      "id": "s2e63-0130"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Help! Save me! It was the Combaticons! They locked us in here! And they forced me to threaten you, Megatron! Believe me!",
+      "page": 19,
+      "id": "s2e63-0131"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "He is lying!",
+      "page": 19,
+      "id": "s2e63-0132"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "All is not forgiven, Starscream! You are free at my command... but only to deactivate whatever device is moving the Earth into the sun!",
+      "page": 19,
+      "id": "s2e63-0133"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Only if you relinquish leadership of the Decepticons!",
+      "page": 19,
+      "id": "s2e63-0134"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Don't be a fool!",
+      "page": 19,
+      "id": "s2e63-0135"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Then let the Earth burnl",
+      "page": 19,
+      "id": "s2e63-0136"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "Starscream is our prisoner!",
+      "page": 19,
+      "id": "s2e63-0137"
+    },
+    {
+      "speaker": "SWINDLE",
+      "en": "Hey! Watch where you aim that thing!",
+      "page": 19,
+      "id": "s2e63-0138"
+    },
+    {
+      "speaker": "BLAST OFF",
+      "en": "Well, Excu-u-u-u-use me!!",
+      "page": 20,
+      "id": "s2e63-0139"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Prowl! Sideswipe! Cover me!",
+      "page": 20,
+      "id": "s2e63-0140"
+    },
+    {
+      "speaker": "BRAWL",
+      "en": "They're ganging up on us!",
+      "page": 20,
+      "id": "s2e63-0141"
+    },
+    {
+      "speaker": "VORTEX",
+      "en": "Well, let's gang up on them!",
+      "page": 20,
+      "id": "s2e63-0142"
+    },
+    {
+      "speaker": "ONSLAUGHT",
+      "en": "Combaticons... transform to Bruticus!",
+      "page": 20,
+      "id": "s2e63-0143"
+    },
+    {
+      "speaker": "BRUTICUS",
+      "en": "Bruticus hates Cybertron! Bruticus hates you all!",
+      "page": 20,
+      "id": "s2e63-0144"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "The space bridge! They've altered it! That's what moving the Earth toward the sun!",
+      "page": 20,
+      "id": "s2e63-0145"
+    },
+    {
+      "speaker": "SIDESWIPE",
+      "en": "There must be some way to stop him!",
+      "page": 20,
+      "id": "s2e63-0146"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "There is!",
+      "page": 20,
+      "id": "s2e63-0147"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Help us preserve the Earth and I might preserve you!",
+      "page": 20,
+      "id": "s2e63-0148"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "I thought he might rebel so I made sure to build in a failsafe mechanism! There are three spots on his back. Hit them all and he's deactivated,",
+      "page": 21,
+      "id": "s2e63-0149"
+    },
+    {
+      "speaker": "BRUTICUS",
+      "en": "You banished me! I do not like being banished! We were imprisoned here on Cybertron for millions of years! And now I will have my revenge!",
+      "page": 21,
+      "id": "s2e63-0150"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I hope Starscream was telling the truth!",
+      "page": 21,
+      "id": "s2e63-0151"
+    },
+    {
+      "speaker": "BRUTICUS",
+      "en": "Can't move. Ahhhhh!!!",
+      "page": 21,
+      "id": "s2e63-0152"
+    },
+    {
+      "speaker": "SIDESWIPE",
+      "en": "Hurry, Prime! Hurry! Change of direction?",
+      "page": 21,
+      "id": "s2e63-0153"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Yes, yes!",
+      "page": 21,
+      "id": "s2e63-0154"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Sideswipe, are we in t ime? The Earth is safe!",
+      "page": 21,
+      "id": "s2e63-0155"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Safe for our control.",
+      "page": 22,
+      "id": "s2e63-0156"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Megatron, Bruticus is a hazard to the galaxy. Yours and ours.",
+      "page": 22,
+      "id": "s2e63-0157"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I agree. We must destroy him! Starscream! Goodbye, Bruticus!",
+      "page": 22,
+      "id": "s2e63-0158"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "And good riddance!",
+      "page": 22,
+      "id": "s2e63-0159"
+    },
+    {
+      "speaker": "PROWL",
+      "en": "I still don't trust Megatron.",
+      "page": 22,
+      "id": "s2e63-0160"
+    },
+    {
+      "speaker": "SUNSTREAKER",
+      "en": "Yeah... Why did he just let us leave to rejoin our friends on Earth... without even a blast for goodbye?",
+      "page": 22,
+      "id": "s2e63-0161"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Whatever Megatron's evil motives are, you have to admit if it weren't for his help we wouldn't have any friends to return to!",
+      "page": 22,
+      "id": "s2e63-0162"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You have redeemed yourself, Starscream! Your plan worked, and Bruticus is ours! You may return to Earth... as my subordinate!",
+      "page": 23,
+      "id": "s2e63-0163"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Thank you... for sparing me, Megatron!",
+      "page": 23,
+      "id": "s2e63-0164"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Once we finish reprogramming Bruticus to obey only me, he will be unstoppable!",
+      "page": 23,
+      "id": "s2e63-0165"
+    }
+  ]
+}

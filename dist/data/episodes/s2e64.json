@@ -1,0 +1,1220 @@
+{
+  "id": "s2e64",
+  "number": 64,
+  "season": 2,
+  "title": "Masquerade",
+  "lines": 199,
+  "pages": 27,
+  "file": "data/episodes/s2e64.json",
+  "source": "64 Masquerade - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "64 Masquerade - Dialogue script.pdf",
+      "bytes": 1492274,
+      "sha256": "db0b528b752188c76c05201ab975b65f08ce5a0169a9ca9ad4bbf492df7a7ed1",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "MEGATRON",
+      "en": "You understand your orders? You five Stunticons will secure the three components I need...",
+      "page": 1,
+      "id": "s2e64-0001"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "You are a fool, Megatron! You can't trust those reckless Stunticons with such an important mission!",
+      "page": 1,
+      "id": "s2e64-0002"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Quiet, Starscream! Their unique transformation powers make them the perfect choice.",
+      "page": 1,
+      "id": "s2e64-0003"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "We're ready to roll, Megatron... me, Motormaster... Drag Strip... Wildrider... Dead End... an' Breakdown...",
+      "page": 1,
+      "id": "s2e64-0004"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Then raise the docking tower.",
+      "page": 1,
+      "id": "s2e64-0005"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "Here's where we split Drag Strip and Dead End, your assignment is to swipe component number one... Breakdown and Wildrider, you grab componenT number two. And the last one's for me! Awwright Stunticons, let's transform! We'll meet back here when we got the goods! Awwright, let's hit the road!",
+      "page": 2,
+      "id": "s2e64-0006"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Hey, as long as you're givin' me a tune Ratchet. «--how 'bout soupin' me up, so I can give those Stunticons a run down!",
+      "page": 2,
+      "id": "s2e64-0007"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "You're just fine as is, Ironhide.",
+      "page": 2,
+      "id": "s2e64-0008"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Besides, those Stunticons are crazy!",
+      "page": 2,
+      "id": "s2e64-0009"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Teletraan I is still picking up Decepticon energy emmissions. moving at high speed... and at ground level...",
+      "page": 2,
+      "id": "s2e64-0010"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "The Stunticons! Try. to get a better fix on them, Wheeljack.",
+      "page": 3,
+      "id": "s2e64-0011"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Right, Optimus Prime.",
+      "page": 3,
+      "id": "s2e64-0012"
+    },
+    {
+      "speaker": "OPTICS TECH",
+      "en": "What's this?! Cars without drivers? Must be the Autobots!",
+      "page": 3,
+      "id": "s2e64-0013"
+    },
+    {
+      "speaker": "WILDRIDER",
+      "en": "We've come for your new laser lenses Where are they?",
+      "page": 3,
+      "id": "s2e64-0014"
+    },
+    {
+      "speaker": "SOLDIER 1",
+      "en": "Careful, men! We don't even wanna scratch that experimental generator!",
+      "page": 3,
+      "id": "s2e64-0015"
+    },
+    {
+      "speaker": "SOLDIER 2",
+      "en": "Stop! Only authorized perso-~!",
+      "page": 3,
+      "id": "s2e64-0016"
+    },
+    {
+      "speaker": "DRAG STRIP",
+      "en": "Don't worry, soldierboys! We'll just be here long enough to pick up a little souvenir",
+      "page": 3,
+      "id": "s2e64-0017"
+    },
+    {
+      "speaker": "SOLDIER 1",
+      "en": "Secure the generator! Don't let them...!",
+      "page": 3,
+      "id": "s2e64-0018"
+    },
+    {
+      "speaker": "DEAD END",
+      "en": "Why do you humans even bother?",
+      "page": 3,
+      "id": "s2e64-0019"
+    },
+    {
+      "speaker": "DRAG STRIP",
+      "en": "It's ours. Let's lay rubber!",
+      "page": 4,
+      "id": "s2e64-0020"
+    },
+    {
+      "speaker": "SECURITY GUARD",
+      "en": "Hey, you hear something? Sounds like a truck!",
+      "page": 4,
+      "id": "s2e64-0021"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "You can keep all this other junk I just want one little trinket",
+      "page": 4,
+      "id": "s2e64-0022"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Teletraan I's done it, Optimus...! pinpointed all five Stunticons!",
+      "page": 4,
+      "id": "s2e64-0023"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Autobots... transform! Autobots, roll for it! Nothing like Autobots to meet others at the rendzvous point!",
+      "page": 4,
+      "id": "s2e64-0024"
+    },
+    {
+      "speaker": "WILDRIDER",
+      "en": "No, I stand corrected!",
+      "page": 4,
+      "id": "s2e64-0025"
+    },
+    {
+      "speaker": "BREAKDOWN",
+      "en": "Wildrider, w*wait...!",
+      "page": 4,
+      "id": "s2e64-0026"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "That lunatic's headed right for us!",
+      "page": 4,
+      "id": "s2e64-0027"
+    },
+    {
+      "speaker": "WILDRIDER",
+      "en": "Gangway!",
+      "page": 4,
+      "id": "s2e64-0028"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "A near miss deserves a couple of near missiles!",
+      "page": 5,
+      "id": "s2e64-0029"
+    },
+    {
+      "speaker": "BREAKDOWN",
+      "en": "He's g*gonna \"jea*prodize”\" the m*mission!",
+      "page": 5,
+      "id": "s2e64-0030"
+    },
+    {
+      "speaker": "GRAPPLE",
+      "en": "Time to \"add fire to the fuel!\"",
+      "page": 5,
+      "id": "s2e64-0031"
+    },
+    {
+      "speaker": "BREAKDOWN",
+      "en": "Yiiii! I'm burnin' I'm buring...!",
+      "page": 5,
+      "id": "s2e64-0032"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "I'll probably hate myself in the morning, but...",
+      "page": 5,
+      "id": "s2e64-0033"
+    },
+    {
+      "speaker": "WILDRIDER",
+      "en": "Don't worry, Breakdown! Help is on the way!",
+      "page": 5,
+      "id": "s2e64-0034"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "This time I'm ready for you!",
+      "page": 5,
+      "id": "s2e64-0035"
+    },
+    {
+      "speaker": "DRAGSTRIP",
+      "en": "Better move it, Dead End, or I'll beat you back to the rendezvous point!",
+      "page": 5,
+      "id": "s2e64-0036"
+    },
+    {
+      "speaker": "DEAD END",
+      "en": "Big deal. So, beat me Hey, now that's interesting!",
+      "page": 5,
+      "id": "s2e64-0037"
+    },
+    {
+      "speaker": "DRAGSTRIP",
+      "en": "LEt's waste ‘em, Dead End!",
+      "page": 6,
+      "id": "s2e64-0038"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "Blam! Boom! Pow! I'll make that \"hot rod\" even hotter",
+      "page": 6,
+      "id": "s2e64-0039"
+    },
+    {
+      "speaker": "DEAD END",
+      "en": "Guess it's all up to me, now! A flying car? How droll. I...I can't",
+      "page": 6,
+      "id": "s2e64-0040"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "According to Teletraan I, Motormaster should be coming down this road right.. about... now!",
+      "page": 6,
+      "id": "s2e64-0041"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "Well, look who's here! The old King of the Road! When I'm finished with you you'll be \"King of the Junkyard\"!",
+      "page": 6,
+      "id": "s2e64-0042"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Optimus! You're not gonna play chicken with that recall model, are ya?!",
+      "page": 6,
+      "id": "s2e64-0043"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "He's got no choice, Spike Motormaster's gotta be stopped!",
+      "page": 7,
+      "id": "s2e64-0044"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "I been waitin' fer this a long time Prime!",
+      "page": 7,
+      "id": "s2e64-0045"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Optimus...!",
+      "page": 7,
+      "id": "s2e64-0046"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "I can't see anything! Is Optimus Prime?!",
+      "page": 8,
+      "id": "s2e64-0047"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "I'm not getting radio response..",
+      "page": 8,
+      "id": "s2e64-0048"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "One way to know for sure!",
+      "page": 8,
+      "id": "s2e64-0049"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Hey, something's moving in there!",
+      "page": 8,
+      "id": "s2e64-0050"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "I see something, too! But is it Motormaster, or...?!",
+      "page": 8,
+      "id": "s2e64-0051"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "No, it's Optimus Prime! He's okay! Awwwright!!",
+      "page": 8,
+      "id": "s2e64-0052"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Ya did it! You did it, Optimus! You stuffed that loudmouth once an' for all!",
+      "page": 8,
+      "id": "s2e64-0053"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I... hope so... Spike... because i'd hate... to go thorough that... again! Blaster.... Contact the others,",
+      "page": 9,
+      "id": "s2e64-0054"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "You bet, no sweat!",
+      "page": 9,
+      "id": "s2e64-0055"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Hoist reporting. Breakdown and Wildrider in custody, but I'm glad I don't have to fix 'em.",
+      "page": 9,
+      "id": "s2e64-0056"
+    },
+    {
+      "speaker": "WARPATH",
+      "en": "Warpath here. We got Dead End and Drag Strip, Bam! Wham! and I didn't scratch.",
+      "page": 9,
+      "id": "s2e64-0057"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Block all radio waves between the Stunticons and other Decepticons.",
+      "page": 9,
+      "id": "s2e64-0058"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "On the case, Ace.",
+      "page": 9,
+      "id": "s2e64-0059"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Just one thing left to do here",
+      "page": 9,
+      "id": "s2e64-0060"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "Here they come!",
+      "page": 9,
+      "id": "s2e64-0061"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "I won't bother asking who won.",
+      "page": 10,
+      "id": "s2e64-0062"
+    },
+    {
+      "speaker": "BREAKDOWN",
+      "en": "They're gawking at us! How \"morti-frying!\"",
+      "page": 10,
+      "id": "s2e64-0063"
+    },
+    {
+      "speaker": "DEAD END",
+      "en": "The word, Breakdown, is \"motifying\"... my sentiment exactly.",
+      "page": 10,
+      "id": "s2e64-0064"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "I ain't in no mood for your big words, Dead End!",
+      "page": 10,
+      "id": "s2e64-0065"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "For you Motor*mouth, this is a \"dead end\"!",
+      "page": 10,
+      "id": "s2e64-0066"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "As long as they stay behind those Energon bars, the Stunticons cannot merge to become Menasor. If only they would tell us why they stole those components...",
+      "page": 10,
+      "id": "s2e64-0067"
+    },
+    {
+      "speaker": "HOUND",
+      "en": "All I got from their memory banks is this.. «.e-a map of a meteorite crater, anda magnificent one at that!",
+      "page": 10,
+      "id": "s2e64-0068"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "These components could be parts of some new Decepticons secret weapon, Optimus... As to what kind of weapon, I shudder to even guess.",
+      "page": 11,
+      "id": "s2e64-0069"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "If only we could just get to that crater undetected... and sabotage that weapon...",
+      "page": 11,
+      "id": "s2e64-0070"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Hey, Optimus check out the TV news! That guy there works at the optics plant those Stunticons raided.",
+      "page": 11,
+      "id": "s2e64-0071"
+    },
+    {
+      "speaker": "OPTICS TECH",
+      "en": "...and at first, I thought those driverless cars were Autobots!",
+      "page": 11,
+      "id": "s2e64-0072"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Wild, huh, Optimus? Stunticons mistaken for Autobots?",
+      "page": 11,
+      "id": "s2e64-0073"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Yes. And it's given me an idea.",
+      "page": 11,
+      "id": "s2e64-0074"
+    },
+    {
+      "speaker": "SIDESWIPE",
+      "en": "I hope this camouflage paint comes off, Jazz!",
+      "page": 11,
+      "id": "s2e64-0075"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Aww, quit gripin'! You're still the same sideswipe inside, right?",
+      "page": 12,
+      "id": "s2e64-0076"
+    },
+    {
+      "speaker": "WINDCHARGER",
+      "en": "How do I look, Ratchet?",
+      "page": 12,
+      "id": "s2e64-0077"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Your own designer wouldn't know you, Windcharger!",
+      "page": 12,
+      "id": "s2e64-0078"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Man, Optimus... you're a dead ringer for Motormaster",
+      "page": 12,
+      "id": "s2e64-0079"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Did you have to say \"dead\" ringer, Spike?",
+      "page": 12,
+      "id": "s2e64-0080"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "They're ready, Optimus... then new \"Stunticons\": Breakdown, alias Sideswipe... Dead End, alias Jazz. Wildrider, alias Windcharger... and Drag Strip..",
+      "page": 12,
+      "id": "s2e64-0081"
+    },
+    {
+      "speaker": "MIRAGE",
+      "en": "Drag Strip... a.k.a. MIrage.",
+      "page": 12,
+      "id": "s2e64-0082"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "One stolen ruby. Red, wasn't it?",
+      "page": 12,
+      "id": "s2e64-0083"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Okay. Then we're ready. But remember, the success of this mission depends on absolute secrecy. Under no circumstances must you follow us... Or break radio silence. Understood?",
+      "page": 12,
+      "id": "s2e64-0084"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Ya, but I don't have to like it.",
+      "page": 13,
+      "id": "s2e64-0085"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Alright then uh, \"Stunticons\" let's Roll for it! According to Hound's map, that crater is less than a mile away.",
+      "page": 13,
+      "id": "s2e64-0086"
+    },
+    {
+      "speaker": "WINDCHARGER",
+      "en": "Can't get there too soon for me!",
+      "page": 13,
+      "id": "s2e64-0087"
+    },
+    {
+      "speaker": "SIDESWIPE",
+      "en": "Me, too, Windcharger. I'm anxious to dent some Decepticons metal!",
+      "page": 13,
+      "id": "s2e64-0088"
+    },
+    {
+      "speaker": "MIRAGE",
+      "en": "From now on, I suggest we call each other by our assumed names, \"Breakdown\"",
+      "page": 13,
+      "id": "s2e64-0089"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Cool it! We got company! Laserbeak!",
+      "page": 13,
+      "id": "s2e64-0090"
+    },
+    {
+      "speaker": "WINDCHARGER",
+      "en": "Let's test our disguises on him.",
+      "page": 13,
+      "id": "s2e64-0091"
+    },
+    {
+      "speaker": "UNKNOWN",
+      "en": "Gangway!",
+      "page": 14,
+      "id": "s2e64-0092"
+    },
+    {
+      "speaker": "SIDESWIPE",
+      "en": "He doesn't have to overdo it!",
+      "page": 14,
+      "id": "s2e64-0093"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Laserbeak didn't attack. So, maybe we fooled him. But the real trick is fooling Megatron.",
+      "page": 14,
+      "id": "s2e64-0094"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Holy holograms! Check that out!",
+      "page": 14,
+      "id": "s2e64-0095"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Lucky we're here. Looks like Megatron is trying to outdo his worst.",
+      "page": 14,
+      "id": "s2e64-0096"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Laserbeak... return! Megatron, Laserbeak reports the Stunticons have arrived.",
+      "page": 14,
+      "id": "s2e64-0097"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "It took them long enough!",
+      "page": 14,
+      "id": "s2e64-0098"
+    },
+    {
+      "speaker": "MIRAGE",
+      "en": "Are we under attack?!",
+      "page": 14,
+      "id": "s2e64-0099"
+    },
+    {
+      "speaker": "SIDESWIPE",
+      "en": "I think it's a signal to come down.",
+      "page": 14,
+      "id": "s2e64-0100"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Let's find out, \"Stunticons\"!",
+      "page": 15,
+      "id": "s2e64-0101"
+    },
+    {
+      "speaker": "WINDCHARGER",
+      "en": "I don't like hein' a Stunticon!",
+      "page": 15,
+      "id": "s2e64-0102"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Hey, man, zip that lip",
+      "page": 15,
+      "id": "s2e64-0103"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Strange, isn't it, Megatron... how safely the Stunticons drive today",
+      "page": 15,
+      "id": "s2e64-0104"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "So as not to damage their stolen cargo, Starscream.",
+      "page": 15,
+      "id": "s2e64-0105"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Perhaps.",
+      "page": 15,
+      "id": "s2e64-0106"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Have you Stunticons brought all the components, Motormaster?",
+      "page": 15,
+      "id": "s2e64-0107"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hey, would I let you down?",
+      "page": 15,
+      "id": "s2e64-0108"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Something wrong with your vocalizer, Motormaster? You sound... strained.",
+      "page": 15,
+      "id": "s2e64-0109"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Uh, too much shoutin', guess.",
+      "page": 16,
+      "id": "s2e64-0110"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "What of the other components?",
+      "page": 16,
+      "id": "s2e64-0111"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We got ‘em all, Megatron.",
+      "page": 16,
+      "id": "s2e64-0112"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Give them to the Constructicons..",
+      "page": 16,
+      "id": "s2e64-0113"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "You heard ‘im, guys!",
+      "page": 16,
+      "id": "s2e64-0114"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "We gotta warn Megatron about them phony Stunticons!",
+      "page": 16,
+      "id": "s2e64-0115"
+    },
+    {
+      "speaker": "DEAD END",
+      "en": "How? We can't use our radios. Our vehicular modes are busted...",
+      "page": 16,
+      "id": "s2e64-0116"
+    },
+    {
+      "speaker": "DRAG STRIP",
+      "en": "And the Energon cells keep us stuck the way we are!",
+      "page": 16,
+      "id": "s2e64-0117"
+    },
+    {
+      "speaker": "WILDRIDER",
+      "en": "Hey, Breakdown... just cause you're scared, you don't have to shake yourself silly",
+      "page": 16,
+      "id": "s2e64-0118"
+    },
+    {
+      "speaker": "BREAKDOWN",
+      "en": "I'm*mm n*not! B*but i*if I v*vibrate h*hard enough, m*maybe c*can sh*short o*out m*My Ener*g*gon b*bars...! As I \"“pre*ducted\"...!",
+      "page": 16,
+      "id": "s2e64-0119"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Hey... how'd he get out?!",
+      "page": 17,
+      "id": "s2e64-0120"
+    },
+    {
+      "speaker": "BREAKDOWN",
+      "en": "Everybody out on bad behavior!",
+      "page": 17,
+      "id": "s2e64-0121"
+    },
+    {
+      "speaker": "HOUND",
+      "en": "What's all the racket?!",
+      "page": 17,
+      "id": "s2e64-0122"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Aw! We're in for trouble... big trouble.",
+      "page": 17,
+      "id": "s2e64-0123"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "Stunticons, merge to become.. Menasor!",
+      "page": 17,
+      "id": "s2e64-0124"
+    },
+    {
+      "speaker": "MENASOR",
+      "en": "Menasor attack!! Place small!! Want out!! Now... warn Megatron!",
+      "page": 18,
+      "id": "s2e64-0125"
+    },
+    {
+      "speaker": "MENASOR",
+      "en": "Destroy fake Stunticons!!",
+      "page": 19,
+      "id": "s2e64-0126"
+    },
+    {
+      "speaker": "DRAG STRIP",
+      "en": "Yes, we'll destroy them!",
+      "page": 19,
+      "id": "s2e64-0127"
+    },
+    {
+      "speaker": "WILDRIDER",
+      "en": "With supreme pleasure!",
+      "page": 19,
+      "id": "s2e64-0128"
+    },
+    {
+      "speaker": "DEAD END",
+      "en": "If you insist.",
+      "page": 19,
+      "id": "s2e64-0129"
+    },
+    {
+      "speaker": "BREAKDOWN",
+      "en": "\"Murdalate\" them!",
+      "page": 19,
+      "id": "s2e64-0130"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "Rip ‘em apart!",
+      "page": 19,
+      "id": "s2e64-0131"
+    },
+    {
+      "speaker": "MENASOR",
+      "en": "Quiet!! Confuse Menasor!",
+      "page": 19,
+      "id": "s2e64-0132"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "The stolen components are in place, and the weapon but minutes from completion. And then...",
+      "page": 19,
+      "id": "s2e64-0133"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "And then... what?",
+      "page": 19,
+      "id": "s2e64-0134"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "What was all that noise?! Great Cybertron?!",
+      "page": 19,
+      "id": "s2e64-0135"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "Looks like an earthquake hit ‘em!",
+      "page": 20,
+      "id": "s2e64-0136"
+    },
+    {
+      "speaker": "BUMBLEBEE",
+      "en": "Yeah, Spike... «.-.and judging from those empty cells, it was an earthquake names menasor!",
+      "page": 20,
+      "id": "s2e64-0137"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Anybody get the number of that clankin' disaster?",
+      "page": 20,
+      "id": "s2e64-0138"
+    },
+    {
+      "speaker": "GRAPPLE",
+      "en": "We'll be... fine.",
+      "page": 20,
+      "id": "s2e64-0139"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "We just need... a minute to pull ourselves together,",
+      "page": 20,
+      "id": "s2e64-0140"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "You'll be okay... sooner than you think!",
+      "page": 20,
+      "id": "s2e64-0141"
+    },
+    {
+      "speaker": "HOUND",
+      "en": "But not soon enough. We'll never get to Prime in time",
+      "page": 20,
+      "id": "s2e64-0142"
+    },
+    {
+      "speaker": "TRACK",
+      "en": "They're on their own!",
+      "page": 20,
+      "id": "s2e64-0143"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "It is complete... the most destructive weapon known to Decepticon science! Constructicons... you are dismissed!",
+      "page": 20,
+      "id": "s2e64-0144"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Perhaps you should not have dismissed them just yet, Megatron.",
+      "page": 21,
+      "id": "s2e64-0145"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "As always, Starscream, you miss the obvious! The weapon is complete!",
+      "page": 21,
+      "id": "s2e64-0146"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "And the Autobots are totally unaware of its very existence!",
+      "page": 21,
+      "id": "s2e64-0147"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Are they indeed?",
+      "page": 21,
+      "id": "s2e64-0148"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Say, boss... what's that weapon gonna do, anyway?",
+      "page": 21,
+      "id": "s2e64-0149"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "What? You've forgotten already?",
+      "page": 21,
+      "id": "s2e64-0150"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "He could be catchin' on.",
+      "page": 21,
+      "id": "s2e64-0151"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Uh, memory banks must'a got jumbled. Too many head*on collisions.",
+      "page": 21,
+      "id": "s2e64-0152"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Utilizing that ruby's light, focused through those perfect lenses, it will fire the most destructive ray of all! More powerful than any laser, it will create a chain reaction in whatever it touches. producing instantaneous destruction! Imagine my turning that ray on the Autobots' headquarters!",
+      "page": 22,
+      "id": "s2e64-0153"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Perhaps, when it's gone, someone will put up a memorial parking lot! What are we waiting for? Megatron! Megatron tricked!!",
+      "page": 22,
+      "id": "s2e64-0154"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Menasor?! But...??",
+      "page": 22,
+      "id": "s2e64-0155"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "What's the matter, Megatron? Missing the obvious?",
+      "page": 22,
+      "id": "s2e64-0156"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Now if only they would tell us why they stole those components...",
+      "page": 23,
+      "id": "s2e64-0157"
+    },
+    {
+      "speaker": "HOUND",
+      "en": "All I got from their memoty banks is this --",
+      "page": 23,
+      "id": "s2e64-0158"
+    },
+    {
+      "speaker": "HOUND",
+      "en": "“~ 4 map of a meteorite crater, and a magnificent one at that! He stands behind a work table, atop which are the gener zor, lenses and ruby. He picks up the generator in one hand.",
+      "page": 23,
+      "id": "s2e64-0159"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "These components could be Parts of some new Decepticon secret weapon, Optimus...",
+      "page": 23,
+      "id": "s2e64-0160"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "As to what kind of weapon, I shudder to even guess.",
+      "page": 23,
+      "id": "s2e64-0161"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "T£ only we could get to that crater undetected...",
+      "page": 23,
+      "id": "s2e64-0162"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "*- and sabotage that weapon before —— its completion...",
+      "page": 23,
+      "id": "s2e64-0163"
+    },
+    {
+      "speaker": "MENASOR",
+      "en": "No talk! Confuse Menasor!",
+      "page": 24,
+      "id": "s2e64-0164"
+    },
+    {
+      "speaker": "WINDCHARGER",
+      "en": "We're okay, long as my magnetic field holds...",
+      "page": 24,
+      "id": "s2e64-0165"
+    },
+    {
+      "speaker": "MIRAGE",
+      "en": "... and I can keep this phony face.",
+      "page": 24,
+      "id": "s2e64-0166"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Real Menasor has special powers!",
+      "page": 24,
+      "id": "s2e64-0167"
+    },
+    {
+      "speaker": "MENASOR",
+      "en": "Yes!! Powers!! To destroy!!",
+      "page": 24,
+      "id": "s2e64-0168"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "The generator!",
+      "page": 24,
+      "id": "s2e64-0169"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "It's ready... ready to be tested on the imposter... in other words, whichever \"Menasor\" loses the fight!",
+      "page": 24,
+      "id": "s2e64-0170"
+    },
+    {
+      "speaker": "WILDRIDER",
+      "en": "Destroy him, Menasor",
+      "page": 24,
+      "id": "s2e64-0171"
+    },
+    {
+      "speaker": "DRAG STRIP",
+      "en": "And make it hurt!",
+      "page": 25,
+      "id": "s2e64-0172"
+    },
+    {
+      "speaker": "MENASOR",
+      "en": "Stop talk!! Confuse!! Real Menasor... destroys!!",
+      "page": 25,
+      "id": "s2e64-0173"
+    },
+    {
+      "speaker": "WINDCHARGER",
+      "en": "Yiiiiil!",
+      "page": 25,
+      "id": "s2e64-0174"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Ah, yes... I believe I have my target!",
+      "page": 25,
+      "id": "s2e64-0175"
+    },
+    {
+      "speaker": "WINDCHARGER",
+      "en": "Circuits shocked can't maintain magnetic field...",
+      "page": 25,
+      "id": "s2e64-0176"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "No need for the disguises, anymore. Autobots, transform!",
+      "page": 25,
+      "id": "s2e64-0177"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Hit 'em with everything! Except, everything is not enough!",
+      "page": 25,
+      "id": "s2e64-0178"
+    },
+    {
+      "speaker": "MENASOR",
+      "en": "Tickle Menasor? Not funny!! Menasor not laugh!",
+      "page": 25,
+      "id": "s2e64-0179"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Destroy them now, Menasor... while they're down",
+      "page": 26,
+      "id": "s2e64-0180"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "No! That pleasure is mine!",
+      "page": 26,
+      "id": "s2e64-0181"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Move!!",
+      "page": 26,
+      "id": "s2e64-0182"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "My next blast will...!",
+      "page": 26,
+      "id": "s2e64-0183"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Megatron! Something's wrong!",
+      "page": 26,
+      "id": "s2e64-0184"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Machine appears unstable. Suggest abandoning it.",
+      "page": 26,
+      "id": "s2e64-0185"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Suggestion noted... and ignored!",
+      "page": 26,
+      "id": "s2e64-0186"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Just a few seconds more...",
+      "page": 26,
+      "id": "s2e64-0187"
+    },
+    {
+      "speaker": "MENASOR",
+      "en": "Machine destroyed!!",
+      "page": 26,
+      "id": "s2e64-0188"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Now that Megatron knows the danger in such a weapon, I doubt he'll build another.",
+      "page": 26,
+      "id": "s2e64-0189"
+    },
+    {
+      "speaker": "JAZZ",
+      "en": "Y'mean, Megatron survived that blast?!;",
+      "page": 26,
+      "id": "s2e64-0190"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Menasor... destroy those... Autobots! They #re... only five!",
+      "page": 27,
+      "id": "s2e64-0191"
+    },
+    {
+      "speaker": "MENASOR",
+      "en": "Too many!! Menasor goes!!",
+      "page": 27,
+      "id": "s2e64-0192"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "You plan on fighting all-alone, Megatron? Good luck!",
+      "page": 27,
+      "id": "s2e64-0193"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "We'd have come sooner, Prime",
+      "page": 27,
+      "id": "s2e64-0194"
+    },
+    {
+      "speaker": "SPIKE",
+      "en": "But it looks like you didn't need our help.",
+      "page": 27,
+      "id": "s2e64-0195"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Oh, I wouldn't say that!",
+      "page": 27,
+      "id": "s2e64-0196"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "I take it those alterations I made on the ruby did the job?",
+      "page": 27,
+      "id": "s2e64-0197"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "The Decepticons were so busy trying to expose us, they never thought to examine the ruby!",
+      "page": 27,
+      "id": "s2e64-0198"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Let's roll out.",
+      "page": 27,
+      "id": "s2e64-0199"
+    }
+  ]
+}

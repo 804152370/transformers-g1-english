@@ -1,0 +1,1106 @@
+{
+  "id": "s2e53",
+  "number": 53,
+  "season": 2,
+  "title": "The Search for Alpha Trion",
+  "lines": 180,
+  "pages": 15,
+  "file": "data/episodes/s2e53.json",
+  "source": "53 The Search for Alpha Trion - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "53 The Search for Alpha Trion - Dialogue script.pdf",
+      "bytes": 1043329,
+      "sha256": "2ef3a63cc23202394cd8b4b65e812777889aaefc7cd30a5acdbd36a6ab78f578",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "CHROMIA",
+      "en": "Good shot, Firestar!",
+      "page": 1,
+      "id": "s2e53-0001"
+    },
+    {
+      "speaker": "FIRESTAR",
+      "en": "No sign of shockwave.",
+      "page": 1,
+      "id": "s2e53-0002"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "Then let's grab the energon cubes and split. Come on!",
+      "page": 1,
+      "id": "s2e53-0003"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "Cool your carburetors, Moonracer! Chromia... to Elita One.",
+      "page": 1,
+      "id": "s2e53-0004"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "This is Elita One. is your status, Chromia?",
+      "page": 1,
+      "id": "s2e53-0005"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "We are inside Decepticon headquarters and ready to begin the Operation as soon as we locate Shockwave's supply room. And it looks like Firestar just did that!",
+      "page": 1,
+      "id": "s2e53-0006"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "Excellent! Wonderful! But complete your mission quickly. Elita One out.",
+      "page": 1,
+      "id": "s2e53-0007"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "Firestar... Moonracer... Stand back.",
+      "page": 1,
+      "id": "s2e53-0008"
+    },
+    {
+      "speaker": "FIRESTAR",
+      "en": "That should do it!",
+      "page": 1,
+      "id": "s2e53-0009"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "Look at that!",
+      "page": 1,
+      "id": "s2e53-0010"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "Firestar... transform! We'll only take this stack.",
+      "page": 1,
+      "id": "s2e53-0011"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "When our energon supply is so dangerously low?! We're talking survival!",
+      "page": 2,
+      "id": "s2e53-0012"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "Sorry, Moonracer... Elita's orders. Okay, Firestar. Roll out! Moonracer!",
+      "page": 2,
+      "id": "s2e53-0013"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "Chromia, get me out of here! Get me out!",
+      "page": 2,
+      "id": "s2e53-0014"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "I'll try... Firestar, I told you to roll I'll take care of this.",
+      "page": 2,
+      "id": "s2e53-0015"
+    },
+    {
+      "speaker": "FIRESTAR",
+      "en": "But...",
+      "page": 2,
+      "id": "s2e53-0016"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "Hurry! Before Shockwave returns! We'll catch up with you... if we can!",
+      "page": 2,
+      "id": "s2e53-0017"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Female Autobots! I thought they were extinct! Your companions won't be as lucky!",
+      "page": 2,
+      "id": "s2e53-0018"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "So the female Autobots still exist!",
+      "page": 2,
+      "id": "s2e53-0019"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "Yes, we exist... and we always will!",
+      "page": 2,
+      "id": "s2e53-0020"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Such noble nonsense!",
+      "page": 2,
+      "id": "s2e53-0021"
+    },
+    {
+      "speaker": "FIRESTAR",
+      "en": "Well, at least I still have th energon cubes.",
+      "page": 2,
+      "id": "s2e53-0022"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "Ah, it's all my fault. If I hadn't...",
+      "page": 2,
+      "id": "s2e53-0023"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "No time to worry about it now. Shockwave may be following us!",
+      "page": 3,
+      "id": "s2e53-0024"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Hunt them down, Sentinel... and report their destination to me!",
+      "page": 3,
+      "id": "s2e53-0025"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "Moonracer... transform! Chromia to Elita One. Request authorization to proceed to headquarters.",
+      "page": 3,
+      "id": "s2e53-0026"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "Request denied. You've got company.",
+      "page": 3,
+      "id": "s2e53-0027"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "They will pay!! Megatron, acknowledge.",
+      "page": 3,
+      "id": "s2e53-0028"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "What is it, Shockwave?",
+      "page": 3,
+      "id": "s2e53-0029"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Three female Autobots broke into headquarters, attempting to steal energon cubes. They managed to...",
+      "page": 3,
+      "id": "s2e53-0030"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Female Autobots?! Excellent! I assume have captured them.",
+      "page": 3,
+      "id": "s2e53-0031"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "They escaped... but now I know the approximate location of.",
+      "page": 3,
+      "id": "s2e53-0032"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Find them and capture Elita One!",
+      "page": 3,
+      "id": "s2e53-0033"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Yes, Megatron.",
+      "page": 3,
+      "id": "s2e53-0034"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I'll send a team of Decepticons to assist you. Megatron out.",
+      "page": 3,
+      "id": "s2e53-0035"
+    },
+    {
+      "speaker": "FIRESTAR",
+      "en": "Home sweet home!",
+      "page": 4,
+      "id": "s2e53-0036"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "Nothing like it!",
+      "page": 4,
+      "id": "s2e53-0037"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "Let's unload the energon.",
+      "page": 4,
+      "id": "s2e53-0038"
+    },
+    {
+      "speaker": "FIRESTAR",
+      "en": "That's all! Down the hatch!",
+      "page": 4,
+      "id": "s2e53-0039"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "Welcome back, Autobots. Congratulations on a mission well done",
+      "page": 4,
+      "id": "s2e53-0040"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "We came cloe to getting vaporized. It was all my fault, Elita.",
+      "page": 4,
+      "id": "s2e53-0041"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "You survived, therefore, you did not fail",
+      "page": 4,
+      "id": "s2e53-0042"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "But we were followed by one of Shockwave's Sentinels. Our base may have been discovered!",
+      "page": 4,
+      "id": "s2e53-0043"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "I will contact Alpha Trion. He will know what to do.",
+      "page": 4,
+      "id": "s2e53-0044"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "So that's where they are!",
+      "page": 4,
+      "id": "s2e53-0045"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "The Decepticons are about to arrive!",
+      "page": 4,
+      "id": "s2e53-0046"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Yes, Megatron I have the coordinates.",
+      "page": 4,
+      "id": "s2e53-0047"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Excellent! Then we shall proceed immediately!",
+      "page": 4,
+      "id": "s2e53-0048"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "Come in, Alpha Trion. This is Elita One!",
+      "page": 4,
+      "id": "s2e53-0049"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Greetings, Elita One!",
+      "page": 4,
+      "id": "s2e53-0050"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "Greetings, Alpha Trion. I fear the Decepticons have discovered our secret base.",
+      "page": 5,
+      "id": "s2e53-0051"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Oh? Then you must relocate at once. Investigate the area alone. Perhaps that way the Decepticons won't spot you. But! be careful.",
+      "page": 5,
+      "id": "s2e53-0052"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "I can deal with Decepticons! Elita One knows no fear!",
+      "page": 5,
+      "id": "s2e53-0053"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Elita, I must warn you again. Do not use your special power... under any circumstances, Do you understand?",
+      "page": 5,
+      "id": "s2e53-0054"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "Yes, Alpha Trion. I understand.",
+      "page": 5,
+      "id": "s2e53-0055"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Remember why we're here... To capture Elita One... at all costs. Now where's the entrance!",
+      "page": 5,
+      "id": "s2e53-0056"
+    },
+    {
+      "speaker": "RAMJET",
+      "en": "Maybe Shockwave made a mistake in calculations.",
+      "page": 5,
+      "id": "s2e53-0057"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Negative! The female Autobots are obviously quite clever. But they will not outsmart me! Rumble, activate your piledriver arms and shake the hens out of their nest!",
+      "page": 5,
+      "id": "s2e53-0058"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Megatron's orders were to find the female Autobots and capture Elita One, not to tear up the whole planet!",
+      "page": 6,
+      "id": "s2e53-0059"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "When Megatron is not with us I am in charge. And I order you to obey me!",
+      "page": 6,
+      "id": "s2e53-0060"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Keep at it, Rumble!",
+      "page": 7,
+      "id": "s2e53-0061"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "My null-ray will take care of you! You may cease now, Rumble.",
+      "page": 7,
+      "id": "s2e53-0062"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Take a last look at your headquarters, Elita One.",
+      "page": 7,
+      "id": "s2e53-0063"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "Not that there's anything left to see!",
+      "page": 7,
+      "id": "s2e53-0064"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "Thanks, Firestar.",
+      "page": 7,
+      "id": "s2e53-0065"
+    },
+    {
+      "speaker": "FIRESTAR",
+      "en": "Let's check on the others.",
+      "page": 7,
+      "id": "s2e53-0066"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "What happened?",
+      "page": 7,
+      "id": "s2e53-0067"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "That's what I'd like to know!",
+      "page": 7,
+      "id": "s2e53-0068"
+    },
+    {
+      "speaker": "FIRESTAR",
+      "en": "The last thing I saw on the monitor were some Decepticons... right above our headquarters!",
+      "page": 7,
+      "id": "s2e53-0069"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "Elita One! I hope she's safe!",
+      "page": 7,
+      "id": "s2e53-0070"
+    },
+    {
+      "speaker": "FIRESTAR",
+      "en": "Not much we can do about it as long as we're trapped!",
+      "page": 7,
+      "id": "s2e53-0071"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "But we're not gonna stay trapped, right?!",
+      "page": 7,
+      "id": "s2e53-0072"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Megatron?!",
+      "page": 7,
+      "id": "s2e53-0073"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Optimus Prime, something rather exciting has been discovered on Cybertron. thought you might like to know about it.",
+      "page": 7,
+      "id": "s2e53-0074"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Get to the point, Megatron!",
+      "page": 7,
+      "id": "s2e53-0075"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "It seems that female Autobots still exist on Cybertron",
+      "page": 8,
+      "id": "s2e53-0076"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "What?!",
+      "page": 8,
+      "id": "s2e53-0077"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Some of them were foolish enough to break into our headquarters on Cybertron",
+      "page": 8,
+      "id": "s2e53-0078"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "You're bluffing, Megatron!",
+      "page": 8,
+      "id": "s2e53-0079"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "I realized you would demand proof. How's this, Prime?!",
+      "page": 8,
+      "id": "s2e53-0080"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Elita! You let her go, Megatron... Or I'll...",
+      "page": 8,
+      "id": "s2e53-0081"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You'll surrender, immediately! If you ever want to see Elita One functioning again. You have two earth hours to make up your mind.",
+      "page": 8,
+      "id": "s2e53-0082"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "No! Teletraan... I need you to pinpoint the Decepticons' spacebridge! will save you, Elita One... even if it means sacrificing myself!",
+      "page": 8,
+      "id": "s2e53-0083"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "Optimus, wait!",
+      "page": 8,
+      "id": "s2e53-0084"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Elita! Take cover! I will return for you as soon as we need!",
+      "page": 8,
+      "id": "s2e53-0085"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "I want to go with youl",
+      "page": 8,
+      "id": "s2e53-0086"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's too dangerous. Go back!! Elita!! She's gone will not forget my promise Elita... I will return for you!",
+      "page": 8,
+      "id": "s2e53-0087"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Optimus Prime must be trying to get to Cybertron... but why?!",
+      "page": 9,
+      "id": "s2e53-0088"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "And why by himself?",
+      "page": 9,
+      "id": "s2e53-0089"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Well, there's only one way to find out: Autobots... transforms! «..to the spacebridge!",
+      "page": 9,
+      "id": "s2e53-0090"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hmmm... No Decepticons.",
+      "page": 9,
+      "id": "s2e53-0091"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "Optimus!",
+      "page": 9,
+      "id": "s2e53-0092"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "This should finish you off...",
+      "page": 9,
+      "id": "s2e53-0093"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Wait! have a better idea...",
+      "page": 9,
+      "id": "s2e53-0094"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "There must be some logical way out of here!",
+      "page": 9,
+      "id": "s2e53-0095"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "Of course! The energon cubes! We could use them to blast our way out of here!",
+      "page": 9,
+      "id": "s2e53-0096"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "But they had to have been destroyed in the earthquake.",
+      "page": 9,
+      "id": "s2e53-0097"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "I put them in here for safe keeping!",
+      "page": 9,
+      "id": "s2e53-0098"
+    },
+    {
+      "speaker": "FEMALE AUTOBOTS",
+      "en": "All right, Moonracer! Good going!",
+      "page": 9,
+      "id": "s2e53-0099"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "Let's hope this works",
+      "page": 10,
+      "id": "s2e53-0100"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "We need more than hope!",
+      "page": 10,
+      "id": "s2e53-0101"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "Now, let's find Elita One... before it's too late!",
+      "page": 10,
+      "id": "s2e53-0102"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "If Prime got past those guards... so can we!",
+      "page": 10,
+      "id": "s2e53-0103"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Good! Cuz I'm in the mood for some action!",
+      "page": 10,
+      "id": "s2e53-0104"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Enjoying the view, Prime? How fitting that the Decepticons have finally captured Optimus Prime under my leadership!",
+      "page": 10,
+      "id": "s2e53-0105"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "Please, let him go.",
+      "page": 10,
+      "id": "s2e53-0106"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Very well, my dear... Let him go... into the acid!",
+      "page": 10,
+      "id": "s2e53-0107"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "No!! Don't! Take me instead!",
+      "page": 10,
+      "id": "s2e53-0108"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Don't be so anxious, Elita One. You'll have your turn... right after Prime! Now, Rumble!",
+      "page": 10,
+      "id": "s2e53-0109"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "Optimus...",
+      "page": 10,
+      "id": "s2e53-0110"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "What happened...? Elita!",
+      "page": 11,
+      "id": "s2e53-0111"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "My special power A weapon of last resort It drains all of my... life force!",
+      "page": 11,
+      "id": "s2e53-0112"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "No!",
+      "page": 11,
+      "id": "s2e53-0113"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "Take me to Alpha Trion. He's the only one... who can save me...",
+      "page": 11,
+      "id": "s2e53-0114"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We shall find him!",
+      "page": 11,
+      "id": "s2e53-0115"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "But Prime has disintegrated!!",
+      "page": 11,
+      "id": "s2e53-0116"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Okay, Starscream.. The party's over!",
+      "page": 11,
+      "id": "s2e53-0117"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "On the contrary... it has just begun! The destruction of Optimus Prime is a long-awaited victory for the Decepticons! That is what is left of your leader!",
+      "page": 11,
+      "id": "s2e53-0118"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "It can't be!",
+      "page": 11,
+      "id": "s2e53-0119"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "It's a Decepticon trick!",
+      "page": 11,
+      "id": "s2e53-0120"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Autobots... attack!! 11!",
+      "page": 11,
+      "id": "s2e53-0121"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hang on, Elita... we'll find alpha Trion soon!",
+      "page": 11,
+      "id": "s2e53-0122"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "I...I... don't know... how much longer can last... fading... fast...",
+      "page": 11,
+      "id": "s2e53-0123"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hang on Elita... just a little longer!",
+      "page": 12,
+      "id": "s2e53-0124"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "Do you see what I see?!",
+      "page": 12,
+      "id": "s2e53-0125"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "Autobots!",
+      "page": 12,
+      "id": "s2e53-0126"
+    },
+    {
+      "speaker": "FIRESTAR",
+      "en": "And it looks like they could use our help! Let's go!",
+      "page": 12,
+      "id": "s2e53-0127"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Chromia!",
+      "page": 12,
+      "id": "s2e53-0128"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "How quaint... The girls have come to rescue their boyfriends!",
+      "page": 12,
+      "id": "s2e53-0129"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "Firestar! 'Been a long time!",
+      "page": 12,
+      "id": "s2e53-0130"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "I hope you're still the best sharp shooter in the galaxy, Moonracer!",
+      "page": 12,
+      "id": "s2e53-0131"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "In the universe, Powerglide!",
+      "page": 12,
+      "id": "s2e53-0132"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Stop right there, Starscream, You've just taken your last step!",
+      "page": 12,
+      "id": "s2e53-0133"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "Hold it, Ironhide! Ladies first!",
+      "page": 12,
+      "id": "s2e53-0134"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Sorry, ma'am... forgot my manners!",
+      "page": 12,
+      "id": "s2e53-0135"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Don't shoot!",
+      "page": 12,
+      "id": "s2e53-0136"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "Cowardly as ever!",
+      "page": 12,
+      "id": "s2e53-0137"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Alpha Trion's base!",
+      "page": 12,
+      "id": "s2e53-0138"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Optimus Prime!",
+      "page": 12,
+      "id": "s2e53-0139"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Alpha Trion! I never expected to see you again! Elita One... her life force is almost drained!",
+      "page": 12,
+      "id": "s2e53-0140"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Hmmm. She used her special power. I warned her not to.",
+      "page": 13,
+      "id": "s2e53-0141"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "She did it to save me.",
+      "page": 13,
+      "id": "s2e53-0142"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Follow me. I'll see what I can do, Prime. But it doesn't look good.",
+      "page": 13,
+      "id": "s2e53-0143"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Prime.",
+      "page": 13,
+      "id": "s2e53-0144"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "How's Elita!",
+      "page": 13,
+      "id": "s2e53-0145"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "I've done all that I can for her.",
+      "page": 13,
+      "id": "s2e53-0146"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "She's not.",
+      "page": 13,
+      "id": "s2e53-0147"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Now, it's your turn to help her",
+      "page": 13,
+      "id": "s2e53-0148"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "But what can I do!",
+      "page": 13,
+      "id": "s2e53-0149"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Disengage your power filter.",
+      "page": 13,
+      "id": "s2e53-0150"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "But, what good would...? Well... I'll do anything",
+      "page": 13,
+      "id": "s2e53-0151"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Only your design will properly interface with Elita One.",
+      "page": 13,
+      "id": "s2e53-0152"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "But how do you know, Alpha Trion? Only my creator could know that!",
+      "page": 13,
+      "id": "s2e53-0153"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "An educated guess, Prime...",
+      "page": 13,
+      "id": "s2e53-0154"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Please, Elita... reactivate..",
+      "page": 13,
+      "id": "s2e53-0155"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "We've won... now!",
+      "page": 13,
+      "id": "s2e53-0156"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Wrong, Autobot! No unless you can fly!",
+      "page": 13,
+      "id": "s2e53-0157"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "That's it, Shockwave! Push ‘em over the edge!",
+      "page": 13,
+      "id": "s2e53-0158"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "Look",
+      "page": 14,
+      "id": "s2e53-0159"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Prime! and Elita One!",
+      "page": 14,
+      "id": "s2e53-0160"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "It can't be! I saw his melted carcass! Decepticons, retreat!!",
+      "page": 14,
+      "id": "s2e53-0161"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "This one has your name on it, Shockwave!",
+      "page": 14,
+      "id": "s2e53-0162"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "So much for Shockwave!",
+      "page": 14,
+      "id": "s2e53-0163"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "He'll be back soon enough!",
+      "page": 14,
+      "id": "s2e53-0164"
+    },
+    {
+      "speaker": "FIRESTAR",
+      "en": "And it sure is great to see you back!",
+      "page": 14,
+      "id": "s2e53-0165"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "You bet!",
+      "page": 14,
+      "id": "s2e53-0166"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "It's really amazing how quickly Alpha Trion set up our new headquarters... and with such advanced equipment!",
+      "page": 14,
+      "id": "s2e53-0167"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "You should see our headquarters on Earth... it's full of this stuff!",
+      "page": 14,
+      "id": "s2e53-0168"
+    },
+    {
+      "speaker": "MOONRACER",
+      "en": "I'd love to return with you... when the war is over!",
+      "page": 14,
+      "id": "s2e53-0169"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "I sure miss our rescue missions together, Firestar!",
+      "page": 14,
+      "id": "s2e53-0170"
+    },
+    {
+      "speaker": "FIRESTAR",
+      "en": "Me, too, Inferno!",
+      "page": 14,
+      "id": "s2e53-0171"
+    },
+    {
+      "speaker": "INFERNO",
+      "en": "We're still quite a team, wouldn't you say?",
+      "page": 14,
+      "id": "s2e53-0172"
+    },
+    {
+      "speaker": "FIRESTAR",
+      "en": "As good as we ever were!",
+      "page": 14,
+      "id": "s2e53-0173"
+    },
+    {
+      "speaker": "CHROMIA",
+      "en": "Well, Ironhide, I hate to admit it... but it's good to see you after all this time!",
+      "page": 15,
+      "id": "s2e53-0174"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's time for us to go, Elita. 1 wish we didn't have to part again.",
+      "page": 15,
+      "id": "s2e53-0175"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "I feel the same way, Prime. But we must continue the fight here on Cybertron,",
+      "page": 15,
+      "id": "s2e53-0176"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I guess we have Alpha Trion to thank for our victory.",
+      "page": 15,
+      "id": "s2e53-0177"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "Yes. Such a wise old Autobot... He's almost like a father to me!",
+      "page": 15,
+      "id": "s2e53-0178"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "More than you'll ever know, Blita...!",
+      "page": 15,
+      "id": "s2e53-0179"
+    },
+    {
+      "speaker": "ELITA ONE",
+      "en": "Goodbye, Optimus Prime! Don't stay away too long!",
+      "page": 15,
+      "id": "s2e53-0180"
+    }
+  ]
+}

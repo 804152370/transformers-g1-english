@@ -1,0 +1,986 @@
+{
+  "id": "s2e46",
+  "number": 46,
+  "season": 2,
+  "title": "The Secret of Omega Supreme",
+  "lines": 160,
+  "pages": 25,
+  "file": "data/episodes/s2e46.json",
+  "source": "46 The Secret of Omega Supreme - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "46 The Secret of Omega Supreme - Dialogue script.pdf",
+      "bytes": 1086989,
+      "sha256": "df372ae8e3dfd171ff04498d3b339643c41f8975f457559a122b5f873438978b",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "HOOK",
+      "en": "The asteroid is in position. Hook to Megatron. Come in, Megatron",
+      "page": 1,
+      "id": "s2e46-0001"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "What is our status.",
+      "page": 1,
+      "id": "s2e46-0002"
+    },
+    {
+      "speaker": "HOOK",
+      "en": "The first batch of ore should be transported in two hours",
+      "page": 1,
+      "id": "s2e46-0003"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "We'll be transported. Hook!",
+      "page": 1,
+      "id": "s2e46-0004"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Astrotrain! Be ready to depart for the asteroid in one hour -- space shuttle mode!",
+      "page": 1,
+      "id": "s2e46-0005"
+    },
+    {
+      "speaker": "ASTROTRAIN",
+      "en": "Activating to alert status, Megatron!",
+      "page": 1,
+      "id": "s2e46-0006"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "If the ore is as energy rich as your readings indicate, Soundwave... our energy shortage will be over forever.",
+      "page": 1,
+      "id": "s2e46-0007"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Cosmos to base... the asteroid is giving off powerful energy readings.",
+      "page": 2,
+      "id": "s2e46-0008"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Maintain radio silence",
+      "page": 2,
+      "id": "s2e46-0009"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "The Constructicons...! I can divert the Constructicons off the asteroid while Powerglide leads an all-out assault",
+      "page": 2,
+      "id": "s2e46-0010"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Not until we know what's going on up there.",
+      "page": 2,
+      "id": "s2e46-0011"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "If they're mining that meteor then...",
+      "page": 2,
+      "id": "s2e46-0012"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Cosmos, head back up there and get me some solid information.",
+      "page": 2,
+      "id": "s2e46-0013"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Very well, Optimus Prime.",
+      "page": 2,
+      "id": "s2e46-0014"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "So what do we do? Just sit and wait?",
+      "page": 2,
+      "id": "s2e46-0015"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's correct.",
+      "page": 3,
+      "id": "s2e46-0016"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "And where are you going?",
+      "page": 3,
+      "id": "s2e46-0017"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "To talk to the only other Autobot who can fly into outer space",
+      "page": 3,
+      "id": "s2e46-0018"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Omega Supreme...sounds like a barrel of laughs.",
+      "page": 3,
+      "id": "s2e46-0019"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Omega Supreme! It's Prime! Omega Supreme!",
+      "page": 3,
+      "id": "s2e46-0020"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Your voice: heard",
+      "page": 3,
+      "id": "s2e46-0021"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "The Decepticons have towed an asteroid into orbit. We may need your help",
+      "page": 3,
+      "id": "s2e46-0022"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Talk: premature. Disturbance: unnecessary.",
+      "page": 3,
+      "id": "s2e46-0023"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "That asteroid may be a new fuel for Megatron! The Constructicons are mining -- Constructicons!",
+      "page": 3,
+      "id": "s2e46-0024"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Constructicons: enemies. Enemies: die.",
+      "page": 4,
+      "id": "s2e46-0025"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "This is a military mission, not a vendetta, Omega.",
+      "page": 4,
+      "id": "s2e46-0026"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Results: same.",
+      "page": 4,
+      "id": "s2e46-0027"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "What happened between you and the constructicon, Omega?",
+      "page": 4,
+      "id": "s2e46-0028"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Question: irrelevant. Answer: private.",
+      "page": 4,
+      "id": "s2e46-0029"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I want to know about it.",
+      "page": 4,
+      "id": "s2e46-0030"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Order: received. Will talk.",
+      "page": 4,
+      "id": "s2e46-0031"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Can you talk like a normal autobot.",
+      "page": 4,
+      "id": "s2e46-0032"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Just this once, I will talk the way did on Cybertron... before the betrayal.",
+      "page": 4,
+      "id": "s2e46-0033"
+    },
+    {
+      "speaker": "ROBODOCTOR",
+      "en": "Omega Supreme... you're as fit as any guardian robot I ever examined Now clear on out of here. Your city needs you",
+      "page": 5,
+      "id": "s2e46-0034"
+    },
+    {
+      "speaker": "YOUNG OMEGA",
+      "en": "I'll say, what with all the trouble the Decepticons have been making. Thanks, Doc!",
+      "page": 5,
+      "id": "s2e46-0035"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "You were one of the Guardian robots?",
+      "page": 5,
+      "id": "s2e46-0036"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Yes. My duty was to defend the. Crystal City!",
+      "page": 5,
+      "id": "s2e46-0037"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I remember it. The most spectacular city on Cybertron.",
+      "page": 5,
+      "id": "s2e46-0038"
+    },
+    {
+      "speaker": "YOUNG OMEGA",
+      "en": "How I love this place!",
+      "page": 5,
+      "id": "s2e46-0039"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Were the Constructicon there too?",
+      "page": 5,
+      "id": "s2e46-0040"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Yes, we were friends. They built Crystal City!",
+      "page": 5,
+      "id": "s2e46-0041"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Omega Supreme! It's good to see you again.",
+      "page": 5,
+      "id": "s2e46-0042"
+    },
+    {
+      "speaker": "YOUNG OMEGA",
+      "en": "It's been too long, my friends. What brings you here?",
+      "page": 6,
+      "id": "s2e46-0043"
+    },
+    {
+      "speaker": "HOOK",
+      "en": "Maintenance! The foundation of the north wall needs shoring-up.",
+      "page": 6,
+      "id": "s2e46-0044"
+    },
+    {
+      "speaker": "YOUNG OMEGA",
+      "en": "I'd better not keep you...",
+      "page": 6,
+      "id": "s2e46-0045"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Nonsense! We haven't talked in a long time. What have you been up to?",
+      "page": 6,
+      "id": "s2e46-0046"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Megatron had built a new machine...",
+      "page": 6,
+      "id": "s2e46-0047"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I remember -- the Robosmasher. He used it to swell the ranks of the Decepticons. It immobilized robots and reprogrammed them for Megatron's uses,",
+      "page": 6,
+      "id": "s2e46-0048"
+    },
+    {
+      "speaker": "ROBOT",
+      "en": "Instruct me, Megatron. I exist only to serve you! I will obey your every order!",
+      "page": 6,
+      "id": "s2e46-0049"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Yes... I know you will! Those Constructicons have created entire cities -- but when my Robosmasher gets through with them... -.they'll create only havoc!",
+      "page": 6,
+      "id": "s2e46-0050"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "We must be off, my big friend.",
+      "page": 7,
+      "id": "s2e46-0051"
+    },
+    {
+      "speaker": "YOUNG OMEGA",
+      "en": "High time I got on the job, too.",
+      "page": 7,
+      "id": "s2e46-0052"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "What happened next was not known to me for many hours...",
+      "page": 7,
+      "id": "s2e46-0053"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Here we are. We'll start with the inner wall.",
+      "page": 7,
+      "id": "s2e46-0054"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Open up! Open, you stupid door! Megatron...!",
+      "page": 7,
+      "id": "s2e46-0055"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Omega Supreme!",
+      "page": 7,
+      "id": "s2e46-0056"
+    },
+    {
+      "speaker": "YOUNG OMEGA",
+      "en": "What? What is it?",
+      "page": 7,
+      "id": "s2e46-0057"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "The capitol city is under Decepticon attack! They need you!",
+      "page": 8,
+      "id": "s2e46-0058"
+    },
+    {
+      "speaker": "YOUNG OMEGA",
+      "en": "But... I can't just leave my post...!",
+      "page": 8,
+      "id": "s2e46-0059"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "We'll guard Crystal City till you back. Hurry! They need you!",
+      "page": 8,
+      "id": "s2e46-0060"
+    },
+    {
+      "speaker": "YOUNG OMEGA",
+      "en": "I'm on my way!",
+      "page": 8,
+      "id": "s2e46-0061"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Constructicons, let's go to work...!",
+      "page": 8,
+      "id": "s2e46-0062"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Don't tell me. There was no attack!",
+      "page": 8,
+      "id": "s2e46-0063"
+    },
+    {
+      "speaker": "YOUNG OMEGA",
+      "en": "What in the world? They couldn't have been lying to me! Unless...! Oh, no! Not!!!",
+      "page": 8,
+      "id": "s2e46-0064"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "So, the Constructicons betrayed you, Omega Supreme. They destroyed Crystal City.",
+      "page": 10,
+      "id": "s2e46-0065"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "No. The worst was yet to come...",
+      "page": 10,
+      "id": "s2e46-0066"
+    },
+    {
+      "speaker": "YOUNG OMEGA",
+      "en": "No!!!!",
+      "page": 10,
+      "id": "s2e46-0067"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "It's Omega Let's beat it!",
+      "page": 10,
+      "id": "s2e46-0068"
+    },
+    {
+      "speaker": "YOUNG OMEGA",
+      "en": "My friends...! My city...! All gone! Megatron's work! I must rescue my friends, then I shall have revenge.",
+      "page": 10,
+      "id": "s2e46-0069"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "For weeks I tracked them...",
+      "page": 10,
+      "id": "s2e46-0070"
+    },
+    {
+      "speaker": "YOUNG OMEGA",
+      "en": "I must move quickly..",
+      "page": 10,
+      "id": "s2e46-0071"
+    },
+    {
+      "speaker": "HOOK",
+      "en": "Get back!! It's a trap!",
+      "page": 11,
+      "id": "s2e46-0072"
+    },
+    {
+      "speaker": "YOUNG OMEGA",
+      "en": "Quit squirming! This is for your own good. I'm going to reprogram you back to your old self it it's the last thing do!",
+      "page": 11,
+      "id": "s2e46-0073"
+    },
+    {
+      "speaker": "HOOK",
+      "en": "I... I feel sane again!",
+      "page": 11,
+      "id": "s2e46-0074"
+    },
+    {
+      "speaker": "YOUNG OMEGA",
+      "en": "Then let's go home. Perhaps Crystal City can be rebuilt. Robosmasher! Careful! I don't want it to get you guys again!",
+      "page": 11,
+      "id": "s2e46-0075"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Then I learned...",
+      "page": 11,
+      "id": "s2e46-0076"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I know... Megatron's reprogramming can never be undone!",
+      "page": 11,
+      "id": "s2e46-0077"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "But there was more... Megatron had given them a new form.",
+      "page": 11,
+      "id": "s2e46-0078"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Devastator!",
+      "page": 12,
+      "id": "s2e46-0079"
+    },
+    {
+      "speaker": "DEVASTATOR",
+      "en": "Quit squirming! This is for your own good!",
+      "page": 12,
+      "id": "s2e46-0080"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Come on. Let's get out of here.",
+      "page": 12,
+      "id": "s2e46-0081"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Megatron failed. I lived: But I changed.",
+      "page": 12,
+      "id": "s2e46-0082"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Since then, I feel only... hate for the Constructicons! They fled Cybertron in a starship.",
+      "page": 12,
+      "id": "s2e46-0083"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "And you followed them.",
+      "page": 12,
+      "id": "s2e46-0084"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "I did. For millions of years, across the galaxies.",
+      "page": 13,
+      "id": "s2e46-0085"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "And then you heard they'd found where Megatron was and rejoined him - here on Earth",
+      "page": 13,
+      "id": "s2e46-0086"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "I followed. I have been waiting.",
+      "page": 13,
+      "id": "s2e46-0087"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I want you to stay here -- and take no action against them until you hear from me! Understand?",
+      "page": 13,
+      "id": "s2e46-0088"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Message: understood.",
+      "page": 13,
+      "id": "s2e46-0089"
+    },
+    {
+      "speaker": "HOOK",
+      "en": "Let's get to work! We've got ore to mine!",
+      "page": 13,
+      "id": "s2e46-0090"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Now's my chance... Oooops! You wanted hard information? Here!",
+      "page": 13,
+      "id": "s2e46-0091"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Good work, Cosmos. Had they finished loading Astrotrain when you were spotted?",
+      "page": 13,
+      "id": "s2e46-0092"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "No",
+      "page": 14,
+      "id": "s2e46-0093"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Then they have by now! Get back up there so you can track his return course to Earth!",
+      "page": 14,
+      "id": "s2e46-0094"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "Again!?",
+      "page": 14,
+      "id": "s2e46-0095"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "This ore is useless until it's processed. I want to know where The refinery's hidden!",
+      "page": 14,
+      "id": "s2e46-0096"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "If you insist...",
+      "page": 14,
+      "id": "s2e46-0097"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Perceptor! I need a spectragraphic analysis of this ore...",
+      "page": 14,
+      "id": "s2e46-0098"
+    },
+    {
+      "speaker": "PERCEPTOR",
+      "en": "Of course, Prime!",
+      "page": 14,
+      "id": "s2e46-0099"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Ore is extremely high in energy. Origin of ore unknown. Continuing analysis...",
+      "page": 14,
+      "id": "s2e46-0100"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "But in the meantime we now know for certain what they're after! Prime calling Omega Supreme.",
+      "page": 15,
+      "id": "s2e46-0101"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Call: heard",
+      "page": 15,
+      "id": "s2e46-0102"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I want you to knock the Constructicons off that asteroid and blow it out of the sky!",
+      "page": 15,
+      "id": "s2e46-0103"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Revenge: soon Anticipation: high. Vengeance: good",
+      "page": 15,
+      "id": "s2e46-0104"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Attention, Optimus Prime Analysis of ore complete. New data indicates it has an organic nature.",
+      "page": 15,
+      "id": "s2e46-0105"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "You mean -- that asteroid's --alive!?",
+      "page": 15,
+      "id": "s2e46-0106"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Affirmative.",
+      "page": 15,
+      "id": "s2e46-0107"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Oh, no",
+      "page": 15,
+      "id": "s2e46-0108"
+    },
+    {
+      "speaker": "HOOK",
+      "en": "Hurry up! Astrotrain will be back soon -- we must have the second load ready. Uh oh. If it isn't old OMega Supreme...! Now where'd he go...?",
+      "page": 16,
+      "id": "s2e46-0109"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Prime calling Omega Supreme! Come in! Come. Omega Supreme! New orders. Just get the Constructicons out of there but leave the asteroid alone! Do you read? What the devil's wrong with him?1",
+      "page": 16,
+      "id": "s2e46-0110"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Well, old \"friend\"...! That Robosmasher certainly gave you a mean streak! Too bad it didn't finish the job! You're a waste of a perfectly good robot!",
+      "page": 16,
+      "id": "s2e46-0111"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Now to see how much energy juice we can squeeze out of this ore...! This should break it down into its component elements... What?! Death: imminent.",
+      "page": 17,
+      "id": "s2e46-0112"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Vengeance: mine.",
+      "page": 17,
+      "id": "s2e46-0113"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Well? Aren't you going to stop that thing before it chews up your precious planet Earth?",
+      "page": 19,
+      "id": "s2e46-0114"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Creature: lives. You: die.",
+      "page": 19,
+      "id": "s2e46-0115"
+    },
+    {
+      "speaker": "COSMOS",
+      "en": "The Decepticon refinery is ten miles north of Mount MacKenzie.",
+      "page": 19,
+      "id": "s2e46-0116"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Excellent!",
+      "page": 19,
+      "id": "s2e46-0117"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Alert! Alert! The organism has hatched!",
+      "page": 19,
+      "id": "s2e46-0118"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hatched! You mean, that asteroid was -- an egg?!",
+      "page": 19,
+      "id": "s2e46-0119"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Affirmative. Creature is heading toward Earth. Projected destination: The Bay Area of western U.S. coast.",
+      "page": 19,
+      "id": "s2e46-0120"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "San Francisco...! Autobots... roll out!!",
+      "page": 20,
+      "id": "s2e46-0121"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Attention, Optimus Prime.",
+      "page": 20,
+      "id": "s2e46-0122"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "What is it?",
+      "page": 20,
+      "id": "s2e46-0123"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Projections indicate creature cannot be stopped without Omega Supreme's assistance... because the asteroid from which it hatched is also its source of it's food.",
+      "page": 20,
+      "id": "s2e46-0124"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "It's attacking because it's hungry... and we've got to get it back to that asteroid!",
+      "page": 20,
+      "id": "s2e46-0125"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Only Omega Supreme can do this.",
+      "page": 20,
+      "id": "s2e46-0126"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Here he comes...! Let's go! You'll get indigestion!",
+      "page": 20,
+      "id": "s2e46-0127"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Keep San Francisco clean! Leave!",
+      "page": 21,
+      "id": "s2e46-0128"
+    },
+    {
+      "speaker": "SMOKESCREEN",
+      "en": "This should cloud the issue!",
+      "page": 21,
+      "id": "s2e46-0129"
+    },
+    {
+      "speaker": "POWERGLIDE",
+      "en": "Cheap shot! Cheap shot!",
+      "page": 21,
+      "id": "s2e46-0130"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Doggone! At best, we can only keep that thing from landing in the streets!",
+      "page": 21,
+      "id": "s2e46-0131"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "And how long do you reckon before it simply eats San Francisco?",
+      "page": 21,
+      "id": "s2e46-0132"
+    },
+    {
+      "speaker": "BONECRUSHER",
+      "en": "What if we all just split up?",
+      "page": 21,
+      "id": "s2e46-0133"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Then he'd hunt us down one at a time!",
+      "page": 21,
+      "id": "s2e46-0134"
+    },
+    {
+      "speaker": "BONECRUSHER",
+      "en": "Then I say we unite!",
+      "page": 21,
+      "id": "s2e46-0135"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Result: desired. Destruction: now. Vengeance: mine.",
+      "page": 22,
+      "id": "s2e46-0136"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Stop!! Listen to me! You're the only one who can save Earth from that beast! That asteroid is the creature's food! You've got to lure it back up there!",
+      "page": 22,
+      "id": "s2e46-0137"
+    },
+    {
+      "speaker": "SCRAPPER",
+      "en": "Did you hear that?",
+      "page": 22,
+      "id": "s2e46-0138"
+    },
+    {
+      "speaker": "HOOK",
+      "en": "Let's go!",
+      "page": 22,
+      "id": "s2e46-0139"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "They escape.",
+      "page": 22,
+      "id": "s2e46-0140"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "This is more important than revenge.",
+      "page": 22,
+      "id": "s2e46-0141"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Prime: move!",
+      "page": 22,
+      "id": "s2e46-0142"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "You caused that thing to hatch! You're responsible! It's happening again, Omega! It's happening right here on Earth! San Francisco's going to be destroyed!",
+      "page": 22,
+      "id": "s2e46-0143"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Are you going to let it all happen again? For something as useless as revenge?",
+      "page": 23,
+      "id": "s2e46-0144"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Course of action: altered",
+      "page": 23,
+      "id": "s2e46-0145"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "So the asteroid is the creature's food... Hook How long would it take you to convert this generator to a long-range blaster?",
+      "page": 23,
+      "id": "s2e46-0146"
+    },
+    {
+      "speaker": "HOOK",
+      "en": "Only a few minutes",
+      "page": 23,
+      "id": "s2e46-0147"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Then do it! I'll blow that asteroid out of the sky -- and sit back while the beast throws this planet into utter chaos!",
+      "page": 23,
+      "id": "s2e46-0148"
+    },
+    {
+      "speaker": "BEACHCOMBER",
+      "en": "Relax, man! Remember -- we're all one with the Universe!",
+      "page": 23,
+      "id": "s2e46-0149"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "We're about to become one with the pavement! Duck!!",
+      "page": 24,
+      "id": "s2e46-0150"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "This is perfect...! I'll destroy the monster's food --and the mighty Omega Supreme!",
+      "page": 24,
+      "id": "s2e46-0151"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Megaton, I had a hunch you'd try something like this!",
+      "page": 24,
+      "id": "s2e46-0152"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Destroy him!!",
+      "page": 24,
+      "id": "s2e46-0153"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I've got a better idea: Save your skins!",
+      "page": 24,
+      "id": "s2e46-0154"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We're all thankful to you, Omega. You saved the city.",
+      "page": 24,
+      "id": "s2e46-0155"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Duty: ignored. Duty: fulfilled.",
+      "page": 24,
+      "id": "s2e46-0156"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "You're as good as they come.",
+      "page": 24,
+      "id": "s2e46-0157"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Compliment: appreciated.",
+      "page": 24,
+      "id": "s2e46-0158"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I know that what the Constructicons did back on Cybertron changed you took away your feelings. But perhaps someday you'll see that there are more important things in life than revenge",
+      "page": 25,
+      "id": "s2e46-0159"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Possibility: growing.",
+      "page": 25,
+      "id": "s2e46-0160"
+    }
+  ]
+}

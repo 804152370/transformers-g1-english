@@ -1,0 +1,1280 @@
+{
+  "id": "s2e57",
+  "number": 57,
+  "season": 2,
+  "title": "The Key to Vector Sigma, part 2 (Fury of the Aerialbots)",
+  "lines": 209,
+  "pages": 32,
+  "file": "data/episodes/s2e57.json",
+  "source": "57 The Key to Vector Sigma, part 2 (Fury of the Aerialbots) - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "57 The Key to Vector Sigma, part 2 (Fury of the Aerialbots) - Dialogue script.pdf",
+      "bytes": 1463036,
+      "sha256": "32f606b77e933fa09b3f20f64db3d78defc9dd2e7c3edc0f46875fc95c6ef577",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "We've have to try! If Megatron's going to fight us on the roads we'll fight him in the skies! Now to take them to Vector Sigma for Cybernetic personalities.",
+      "page": 1,
+      "id": "s2e57-0001"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "How? Megatron stole the key to Vector Sigma!",
+      "page": 1,
+      "id": "s2e57-0002"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "He stole a key. Not the key.",
+      "page": 1,
+      "id": "s2e57-0003"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "You mean we gotta fight our way back outta here... then back inta here... then...!",
+      "page": 1,
+      "id": "s2e57-0004"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Oh, I think I have a key on me...",
+      "page": 1,
+      "id": "s2e57-0005"
+    },
+    {
+      "speaker": "GENERAL",
+      "en": "Here they come!",
+      "page": 1,
+      "id": "s2e57-0006"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "The fuel is ours!",
+      "page": 1,
+      "id": "s2e57-0007"
+    },
+    {
+      "speaker": "GENERAL",
+      "en": "Fire!!",
+      "page": 2,
+      "id": "s2e57-0008"
+    },
+    {
+      "speaker": "SOLDIER",
+      "en": "Nothing's stoppin' ‘em!",
+      "page": 2,
+      "id": "s2e57-0009"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Allright. Now where's this duplicate key of yours?",
+      "page": 2,
+      "id": "s2e57-0010"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Right here...",
+      "page": 2,
+      "id": "s2e57-0011"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "What are you doing?!",
+      "page": 2,
+      "id": "s2e57-0012"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "I am a first-generation product of Vector Sigma. We share the same computation matrix. My power-supply can merge with it, reactivating it.",
+      "page": 3,
+      "id": "s2e57-0013"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "And how do you unmerge from it? Alpha! NO!",
+      "page": 3,
+      "id": "s2e57-0014"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Have you forgotten that-you are my creation, Prime? You need these planes. You may not get off this planet alive without them! And what of the safety of the people of Earth? Now let me do what must be done.",
+      "page": 3,
+      "id": "s2e57-0015"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Wh-what happened to him?",
+      "page": 3,
+      "id": "s2e57-0016"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "He-has merged... with Vector Sigma.",
+      "page": 3,
+      "id": "s2e57-0017"
+    },
+    {
+      "speaker": "VECTOR SIGMA",
+      "en": "I am Vector Sigma. Before Cybertron was... Iwas. Who reactivates me?",
+      "page": 4,
+      "id": "s2e57-0018"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I, Optimus Prime, leader of the Autobots!",
+      "page": 4,
+      "id": "s2e57-0019"
+    },
+    {
+      "speaker": "VECTOR SIGMA",
+      "en": "Why are you here?",
+      "page": 4,
+      "id": "s2e57-0020"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "To give life to these machines.",
+      "page": 4,
+      "id": "s2e57-0021"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "He gave himself up... just so we could have some jets? That's nuts!",
+      "page": 4,
+      "id": "s2e57-0022"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "No. One Autobot gave his life so that six could be born He made a choice... the kind of choice I hope they'll be able to make, when the time's right. Vector Sigma! Give these machines personality worthy of him who created me! Let them think for themselves, to grow in knowledge and wisdom! And let them always value freedom and life wherever they find it!",
+      "page": 4,
+      "id": "s2e57-0023"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Repairs: completed. Lift-off: possible, Personal survival: highly improbable",
+      "page": 5,
+      "id": "s2e57-0024"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Welcome to the Autobot team! Optimus Prime. And we welcome you: Aerialbots!",
+      "page": 5,
+      "id": "s2e57-0025"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "What's happenin', dudes?",
+      "page": 5,
+      "id": "s2e57-0026"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Uh, hi... I used to be a courier ship. But, uh, now... I think Silverbolt?",
+      "page": 5,
+      "id": "s2e57-0027"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "And I'm Air Raid!",
+      "page": 5,
+      "id": "s2e57-0028"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "Jeez...! What is this place? Who are you guys...?",
+      "page": 5,
+      "id": "s2e57-0029"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Who are you?",
+      "page": 5,
+      "id": "s2e57-0030"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "Oh! Right! I'm Fireflight!",
+      "page": 6,
+      "id": "s2e57-0031"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "I'm Skydive. Could someone perhaps tell us something about the nature of this place?",
+      "page": 6,
+      "id": "s2e57-0032"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I'll fi11 you in on all the details when we return to Earth.",
+      "page": 6,
+      "id": "s2e57-0033"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "I was wonderin' when you'd get around to me! I'm Slingshot! Used to be a speed-shuttle! Now I'm the fastest, smartest, hottest you ever- saw!",
+      "page": 6,
+      "id": "s2e57-0034"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Our team now has six new members!",
+      "page": 6,
+      "id": "s2e57-0035"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Six? You'd better check your calculator, Prime! There's only five robots there!",
+      "page": 6,
+      "id": "s2e57-0036"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "I made no error, Ratchet. Now let's get back to Earth!",
+      "page": 6,
+      "id": "s2e57-0037"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "Optimus Prime...!",
+      "page": 7,
+      "id": "s2e57-0038"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Alpha Trion...!",
+      "page": 7,
+      "id": "s2e57-0039"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "I am now one with Vector Sigma... and I have learned something... The Key to Vector Sigma... which Megatron took back to Earth... may doom the entire planet!",
+      "page": 7,
+      "id": "s2e57-0040"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "But how, Alpha Trion?",
+      "page": 7,
+      "id": "s2e57-0041"
+    },
+    {
+      "speaker": "ALPHA TRION",
+      "en": "On Earth its energy may have a radically different effect. More, I cannot say.",
+      "page": 7,
+      "id": "s2e57-0042"
+    },
+    {
+      "speaker": "HOIST",
+      "en": "Well, that's just great!",
+      "page": 7,
+      "id": "s2e57-0043"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "First we got them crummy Decepti-cars to deal with... an' now this!",
+      "page": 7,
+      "id": "s2e57-0044"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "So what are we waiting for?!",
+      "page": 7,
+      "id": "s2e57-0045"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Now to get this superfuel formula back to headquarters... and start mas-producing it!",
+      "page": 8,
+      "id": "s2e57-0046"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "Shockwave calling Megatron.. The Autobots have created a group of jets!",
+      "page": 8,
+      "id": "s2e57-0047"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "They dare!! I'll wipe them out of the skies!!",
+      "page": 8,
+      "id": "s2e57-0048"
+    },
+    {
+      "speaker": "SHOCKWAVE",
+      "en": "But there is more... good news.. The key to Vector Sigma... contains some great power... power enough to destroy the planet Earth!",
+      "page": 8,
+      "id": "s2e57-0049"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Then we will need a secret place to examine it further...",
+      "page": 8,
+      "id": "s2e57-0050"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Now all we gotta do is hope that Shockwave didn't get the better of Omega Supreme!",
+      "page": 8,
+      "id": "s2e57-0051"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "We better hope for more than that! We better hope for a miracle!",
+      "page": 9,
+      "id": "s2e57-0052"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "Somebody say somethin' about a miracle?",
+      "page": 9,
+      "id": "s2e57-0053"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Climb on!",
+      "page": 9,
+      "id": "s2e57-0054"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "Hmmm... Trajectory, seventy-two degrees... velocity, twelve kilo-therms... The result should prove. satisfactory.",
+      "page": 9,
+      "id": "s2e57-0055"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Ow!! Leggo! Arrgh! I... said... let... go!!",
+      "page": 9,
+      "id": "s2e57-0056"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "Hang on, guys! If you can!",
+      "page": 9,
+      "id": "s2e57-0057"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Rocket-mode, Omega Supreme... fast! And that, Aerialbots, is why the Transformers left Cybertron for a new world, a world the Decepticons have sworn to plunder... but which we have Sworn to protect. Our new home... The planet Earth! Aerialbots... welcome home!",
+      "page": 10,
+      "id": "s2e57-0058"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Optimus Prime. Evacuation: necessary!",
+      "page": 10,
+      "id": "s2e57-0059"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Omega Supreme! What's the m.",
+      "page": 10,
+      "id": "s2e57-0060"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Explosion: imminent.",
+      "page": 10,
+      "id": "s2e57-0061"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Do as he says!",
+      "page": 10,
+      "id": "s2e57-0062"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Destruction: inevitable!",
+      "page": 10,
+      "id": "s2e57-0063"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "How bad is it?",
+      "page": 11,
+      "id": "s2e57-0064"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "It couldn't be any worse. At least we saved his brain-unit. All that's keeping him alive now is that cybernetic life-support machine.",
+      "page": 11,
+      "id": "s2e57-0065"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "How long can it maintain his brain-functions?",
+      "page": 11,
+      "id": "s2e57-0066"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "Not long enough to put his body back together, I'm afraid.",
+      "page": 11,
+      "id": "s2e57-0067"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Give it all you've got!",
+      "page": 11,
+      "id": "s2e57-0068"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "We will, Prime.",
+      "page": 11,
+      "id": "s2e57-0069"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Come on. We also have work to do",
+      "page": 11,
+      "id": "s2e57-0070"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Looks like the Decepti-creeps beat us here.",
+      "page": 11,
+      "id": "s2e57-0071"
+    },
+    {
+      "speaker": "SOLDIER",
+      "en": "Look... the Autobots!",
+      "page": 12,
+      "id": "s2e57-0072"
+    },
+    {
+      "speaker": "GENERAL",
+      "en": "Get them!",
+      "page": 12,
+      "id": "s2e57-0073"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "What the!",
+      "page": 12,
+      "id": "s2e57-0074"
+    },
+    {
+      "speaker": "WHEELJACK",
+      "en": "They must think we stole the superfuel!",
+      "page": 12,
+      "id": "s2e57-0075"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Come on! We'll teach ‘em not to mess with us!",
+      "page": 12,
+      "id": "s2e57-0076"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Hold it! They're.-on our side!",
+      "page": 12,
+      "id": "s2e57-0077"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Oh, yeah!?",
+      "page": 12,
+      "id": "s2e57-0078"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Yeah! They're just confused, that's all!",
+      "page": 12,
+      "id": "s2e57-0079"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Autobots!",
+      "page": 12,
+      "id": "s2e57-0080"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "Where?!",
+      "page": 12,
+      "id": "s2e57-0081"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "The superfuel compound!",
+      "page": 12,
+      "id": "s2e57-0082"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "Perfect...!",
+      "page": 12,
+      "id": "s2e57-0083"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "General! Please... hold your fire! The government gave us a sample of the superfuel! Why would we want to steal it?",
+      "page": 12,
+      "id": "s2e57-0084"
+    },
+    {
+      "speaker": "GENERAL",
+      "en": "I don't know... but those cars of yours made mincemeat out of this place a few hours ago... so stay back!!",
+      "page": 13,
+      "id": "s2e57-0085"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Roger! We're staying back!",
+      "page": 13,
+      "id": "s2e57-0086"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "And we're sworn to protect these bird-brains?",
+      "page": 13,
+      "id": "s2e57-0087"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Uh-oh! We got trouble! Incoming Decepticons... and fast!",
+      "page": 13,
+      "id": "s2e57-0088"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Starscream and the jets...",
+      "page": 13,
+      "id": "s2e57-0089"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Wrong-o! They're comin' at us on the ground... at three hundred miles an hour!!",
+      "page": 13,
+      "id": "s2e57-0090"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Clear out!!",
+      "page": 13,
+      "id": "s2e57-0091"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Why, you...!! Auggghh!i! Where'd you learn to drive!?",
+      "page": 14,
+      "id": "s2e57-0092"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Eat asphalt, chump!!",
+      "page": 14,
+      "id": "s2e57-0093"
+    },
+    {
+      "speaker": "GENERAL",
+      "en": "What the devil...!",
+      "page": 14,
+      "id": "s2e57-0094"
+    },
+    {
+      "speaker": "SOLDIER",
+      "en": "So it wasn't the Autobots who attacked us...!",
+      "page": 14,
+      "id": "s2e57-0095"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Somebody oughta revoke those dudes' drivers' licenses!",
+      "page": 14,
+      "id": "s2e57-0096"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Those guys are outta their cotton-pickin' heads!!",
+      "page": 14,
+      "id": "s2e57-0097"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Jump!",
+      "page": 14,
+      "id": "s2e57-0098"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "Come on... let's annihilate these clowns!",
+      "page": 14,
+      "id": "s2e57-0099"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Yeah... since those Autobots obviously can't handle them! So ya wanna play chicken, huh?",
+      "page": 15,
+      "id": "s2e57-0100"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "Why... you... runt!!",
+      "page": 15,
+      "id": "s2e57-0101"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Argh! Silverbolt! Help me...!",
+      "page": 15,
+      "id": "s2e57-0102"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "I'm coming! I can't-do it!!",
+      "page": 15,
+      "id": "s2e57-0103"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "Hang on, Slingshot!",
+      "page": 15,
+      "id": "s2e57-0104"
+    },
+    {
+      "speaker": "RUMBLE",
+      "en": "The gear's all ready to go!",
+      "page": 15,
+      "id": "s2e57-0105"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "The Stunticons? I gave no order to attack! Stunticons! Return to base: at once!",
+      "page": 16,
+      "id": "s2e57-0106"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "What's your problem?!",
+      "page": 16,
+      "id": "s2e57-0107"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "I don't know! I panicked!",
+      "page": 16,
+      "id": "s2e57-0108"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "He's afraid of heights! Can you believe it! And you call yourself a jet! Hey, how d'ya like that?! We beat ‘em!",
+      "page": 16,
+      "id": "s2e57-0109"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "You didn't beat nothin'! Megatron called ‘em back, that's all!",
+      "page": 16,
+      "id": "s2e57-0110"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Ah, you're just burned 'cause they were more than you could handle!",
+      "page": 16,
+      "id": "s2e57-0111"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Why, you little punk!",
+      "page": 16,
+      "id": "s2e57-0112"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "That's enough, you two! We've got to get back and see how Omega Supreme's doing!",
+      "page": 17,
+      "id": "s2e57-0113"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "We're doing everything possible. But we can't reconnect his brain until his body's put back together... and that's one big body!",
+      "page": 17,
+      "id": "s2e57-0114"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Hey guys, come on... let's look this place over.",
+      "page": 17,
+      "id": "s2e57-0115"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Silverbolt! What happened to you out there?",
+      "page": 17,
+      "id": "s2e57-0116"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "I... I don't know. I just couldn't take being that high in the air!",
+      "page": 17,
+      "id": "s2e57-0117"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Any ideas as to why?",
+      "page": 17,
+      "id": "s2e57-0118"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Well, back on Cybertron I was just a low-level cargo transport. I've never been more than a few feet off the ground!",
+      "page": 18,
+      "id": "s2e57-0119"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Silverbolt, I've got an idea. I'm making you commander of the Aerialbots! It'll give you something else to worry about instead of your fear of heights. Now go on... join the others Can that machine keep his brain alive long enough for you to finish?",
+      "page": 18,
+      "id": "s2e57-0120"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "I don't know, Prime. I just don't know...",
+      "page": 18,
+      "id": "s2e57-0121"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Spectragraphic readings indicate nothing out of the ordinary",
+      "page": 18,
+      "id": "s2e57-0122"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "It's just an oversophisticated power circuit! Still, we must find out why its power is altered on Earth! We must run more tests!",
+      "page": 19,
+      "id": "s2e57-0123"
+    },
+    {
+      "speaker": "MAN",
+      "en": "Honey! I'm home!",
+      "page": 19,
+      "id": "s2e57-0124"
+    },
+    {
+      "speaker": "GIRL",
+      "en": "Ah... she's not here, Dad.",
+      "page": 19,
+      "id": "s2e57-0125"
+    },
+    {
+      "speaker": "MAN",
+      "en": "What do you mean, \"not here\"? It's time for dinner!",
+      "page": 19,
+      "id": "s2e57-0126"
+    },
+    {
+      "speaker": "GIRL",
+      "en": "Well... Y'see... She had ta' go buy new furniture! Dad, don't!",
+      "page": 19,
+      "id": "s2e57-0127"
+    },
+    {
+      "speaker": "PAINT MAN",
+      "en": "Hi folks, I'm Wally Sneet. I'11 paint any car for just sixty nine-ninety-five. That's right you heard right just sixty nine-ninety-five!!",
+      "page": 19,
+      "id": "s2e57-0128"
+    },
+    {
+      "speaker": "MAN",
+      "en": "I'll kill ya! I'll kill ya!!",
+      "page": 19,
+      "id": "s2e57-0129"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "turn it off! I-can't stand it!",
+      "page": 19,
+      "id": "s2e57-0130"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "I have come to the conclusion that planet is populated by morons",
+      "page": 20,
+      "id": "s2e57-0131"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Yeah, and we're supposed to be protecting these people?! I don't believe it!",
+      "page": 20,
+      "id": "s2e57-0132"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Slingshot, don't jump to conclusions about the human beings. We don't know enough about them!",
+      "page": 20,
+      "id": "s2e57-0133"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Ah, whadda you know, Mister Scared-of-Heights? They shoot at us, they have primitive technology, they're ignorant... What else is there to know?!",
+      "page": 20,
+      "id": "s2e57-0134"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "His brain-center's beginning to lose power!",
+      "page": 20,
+      "id": "s2e57-0135"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "He's got a zillion separate brain functions! That machine can't maintain ‘em ali!",
+      "page": 20,
+      "id": "s2e57-0136"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "Let's just hope it can hold out until we're finished here!",
+      "page": 20,
+      "id": "s2e57-0137"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Humans are a waste of time, and these guys aren't much better! Most of ‘em can't even fly! And as for that big one, all it took was a one-way trip from Cybertron to make him fall apart!",
+      "page": 21,
+      "id": "s2e57-0138"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Shut yer trap now or I'll reprogram some humility into you: with my fist!!",
+      "page": 21,
+      "id": "s2e57-0139"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "You wouldn't dare! After all, you need us! But we don't need you! C'mon guys. We can get along better without these jokers!",
+      "page": 21,
+      "id": "s2e57-0140"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Slingshot! What are you saying! I'll do something, Prime! I'll get them back! I promise!",
+      "page": 21,
+      "id": "s2e57-0141"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Prime, are you just gonna let 'em cop out like that?!",
+      "page": 22,
+      "id": "s2e57-0142"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "They have the ability to think for themselves. The things we value have to be learned... they can't be programmed.",
+      "page": 22,
+      "id": "s2e57-0143"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "And what if they don't learn?",
+      "page": 22,
+      "id": "s2e57-0144"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Hurry! Clumsy fool...!! What in the...?! On. this world the Key to Vector Sigma de-energizes matter... turns it into metal! Why, I have the power to transform Earth into another Cybertron! We begin... now!",
+      "page": 22,
+      "id": "s2e57-0145"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "With the power of the key to Vector Sigma, this wretched planet will be transformed into the new Cybertron!",
+      "page": 23,
+      "id": "s2e57-0146"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Detecting unusual energy readings ++-possible Decepticon activity.",
+      "page": 23,
+      "id": "s2e57-0147"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Give me a visual! Good grief...! So that's the power of the key to Vector Sigma!",
+      "page": 23,
+      "id": "s2e57-0148"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "He could turn this whole Planet into a metal wasteland...!",
+      "page": 23,
+      "id": "s2e57-0149"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Like Cybertron!",
+      "page": 23,
+      "id": "s2e57-0150"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Teletraan... what's his location?",
+      "page": 23,
+      "id": "s2e57-0151"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Megatron is within twenty miles west of Seattle/Tacoma.",
+      "page": 23,
+      "id": "s2e57-0152"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "He'll turn it into Steel City... and all the people with it!",
+      "page": 23,
+      "id": "s2e57-0153"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "And he's got those Stunticons to help him!",
+      "page": 23,
+      "id": "s2e57-0154"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Our best hope would be Omega Supreme, but he's down... maybe dying!",
+      "page": 24,
+      "id": "s2e57-0155"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "And you let the Aerialbots take a powder!",
+      "page": 24,
+      "id": "s2e57-0156"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Yeah! This is what I call a suicide mission, Optimus!",
+      "page": 24,
+      "id": "s2e57-0157"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Maybe, Blaster. But we're not gonna just stand by! Autobots... roll out!!",
+      "page": 24,
+      "id": "s2e57-0158"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Slingshot! Optimus Prime gave us life! We've got a responsibility to him!",
+      "page": 24,
+      "id": "s2e57-0159"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Big talk for a guy who gets the sweats if he's more'n two feet off the ground! There must be some way to blow this crummy rock and get back to Cybertron!",
+      "page": 25,
+      "id": "s2e57-0160"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Look, you guys! Optimus Prime p°aced me in charge of this team!",
+      "page": 25,
+      "id": "s2e57-0161"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Yeah, well Prime's as stupid as those humans! None of the Autobots can hold a candle to us!",
+      "page": 25,
+      "id": "s2e57-0162"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Okay, if we're so much better, why don't we run things here?",
+      "page": 25,
+      "id": "s2e57-0163"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "What're you saying?",
+      "page": 25,
+      "id": "s2e57-0164"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "I'm saying, let's go-back to the volcano and take over!",
+      "page": 25,
+      "id": "s2e57-0165"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Silverbolt... You're finally beginning to use your head!",
+      "page": 26,
+      "id": "s2e57-0166"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "All right... hold it, Megatron!",
+      "page": 26,
+      "id": "s2e57-0167"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Prime! I've been waiting for this! Stunticons... attack!",
+      "page": 26,
+      "id": "s2e57-0168"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "You! got you this time!",
+      "page": 26,
+      "id": "s2e57-0169"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Well? It's. your world... Of course, you'll have to fight the Decepticons for it! Like it or not you're all Autobots! And all the Decepticons care about is turning you into scrapmetal!",
+      "page": 26,
+      "id": "s2e57-0170"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Think so, huh? Then follow me!",
+      "page": 27,
+      "id": "s2e57-0171"
+    },
+    {
+      "speaker": "RATCHET",
+      "en": "My power's gettin' low, buddy. I gotta recharge,",
+      "page": 27,
+      "id": "s2e57-0172"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "Go on. I'll finish this up.",
+      "page": 27,
+      "id": "s2e57-0173"
+    },
+    {
+      "speaker": "SKYDIVE",
+      "en": "The robot ran out of power...",
+      "page": 27,
+      "id": "s2e57-0174"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "«-.-but the human's still working! Where does he get his energy?",
+      "page": 27,
+      "id": "s2e57-0175"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "From his well-spring. of concern for an Autobot,",
+      "page": 27,
+      "id": "s2e57-0176"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "So? That doesn't prove...",
+      "page": 27,
+      "id": "s2e57-0177"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Sparkplug... what really caused Omega Supreme to explode?",
+      "page": 27,
+      "id": "s2e57-0178"
+    },
+    {
+      "speaker": "SPARKPLUG",
+      "en": "He caught a cyberbomb in the chest but to save your skins, he forced himself to hold together! And now it may cost him his life!",
+      "page": 28,
+      "id": "s2e57-0179"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Are you getting the point yet!? We owe the Autobots our- lives!",
+      "page": 28,
+      "id": "s2e57-0180"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Come on! We got Stunticons to pound!",
+      "page": 28,
+      "id": "s2e57-0181"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "This is slaughter!",
+      "page": 28,
+      "id": "s2e57-0182"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "And it's only a matter of minutes before Megatron reaches Seattle...! I've got to stop him somehow!",
+      "page": 28,
+      "id": "s2e57-0183"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "Now, Optimus Prime, we!1l see who's king of the road!",
+      "page": 28,
+      "id": "s2e57-0184"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Prime! Climb on! Guys... take ‘em!",
+      "page": 29,
+      "id": "s2e57-0185"
+    },
+    {
+      "speaker": "MOTORMASTER",
+      "en": "You're finished, Prime!!",
+      "page": 29,
+      "id": "s2e57-0186"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "No way, Motorbrain!!",
+      "page": 29,
+      "id": "s2e57-0187"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Optimus Prime! My cars have a secret... which will rip your puny planes right out of the sky! Stunticons... unite! Behold... Menasor!!",
+      "page": 29,
+      "id": "s2e57-0188"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "Jumpin' jetstreams...!",
+      "page": 29,
+      "id": "s2e57-0189"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Aerialbots! Show 'em what you've got!",
+      "page": 29,
+      "id": "s2e57-0190"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "No!! It can't be!!",
+      "page": 29,
+      "id": "s2e57-0191"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Surprise, Megatron! Meet Superion!",
+      "page": 29,
+      "id": "s2e57-0192"
+    },
+    {
+      "speaker": "MENASOR",
+      "en": "Menasor... crush! Destroy!",
+      "page": 30,
+      "id": "s2e57-0193"
+    },
+    {
+      "speaker": "SUPERION",
+      "en": "Talk is.. cheap!!",
+      "page": 30,
+      "id": "s2e57-0194"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "Superion! Look out!",
+      "page": 30,
+      "id": "s2e57-0195"
+    },
+    {
+      "speaker": "SUPERION",
+      "en": "Omega!",
+      "page": 30,
+      "id": "s2e57-0196"
+    },
+    {
+      "speaker": "OMEGA SUPREME",
+      "en": "Repairs: complete. Omega: Supreme!",
+      "page": 30,
+      "id": "s2e57-0197"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "Stunticons---disengage... and retreat!",
+      "page": 30,
+      "id": "s2e57-0198"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Megatron! He still has the Key to Vector Sigma!!",
+      "page": 30,
+      "id": "s2e57-0199"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "That accursed supersonic jet's follow’ ~ me!",
+      "page": 30,
+      "id": "s2e57-0200"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Got to keep going! Go to destroy the key!! Gotta do it!! Can't get a bead on it. Only one way! Oh!!! Steady...! Steady!!! So long, cruel world!",
+      "page": 30,
+      "id": "s2e57-0201"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Slingshot!!",
+      "page": 31,
+      "id": "s2e57-0202"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Nice shootin' kid! Let's go home!",
+      "page": 31,
+      "id": "s2e57-0203"
+    },
+    {
+      "speaker": "OPTIMUS PRIME",
+      "en": "You've all proved yourself worthy Autobots!",
+      "page": 31,
+      "id": "s2e57-0204"
+    },
+    {
+      "speaker": "IRONHIDE",
+      "en": "Sorry I was so rough on you guys before.",
+      "page": 31,
+      "id": "s2e57-0205"
+    },
+    {
+      "speaker": "SLINGSHOT",
+      "en": "Hey, I was wrong about you, too, Ironhide... and I'm sorry.",
+      "page": 31,
+      "id": "s2e57-0206"
+    },
+    {
+      "speaker": "FIREFLIGHT",
+      "en": "C'mon guys! Let's get back to headquarters!",
+      "page": 31,
+      "id": "s2e57-0207"
+    },
+    {
+      "speaker": "AIR RAID",
+      "en": "Silverbolt! You comin'?",
+      "page": 32,
+      "id": "s2e57-0208"
+    },
+    {
+      "speaker": "SILVERBOLT",
+      "en": "Er... if it's all the same to you. I'd rather walk.",
+      "page": 32,
+      "id": "s2e57-0209"
+    }
+  ]
+}

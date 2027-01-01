@@ -1,0 +1,1034 @@
+{
+  "id": "s2e52",
+  "number": 52,
+  "season": 2,
+  "title": "Auto-Bop (Autobot)",
+  "lines": 168,
+  "pages": 18,
+  "file": "data/episodes/s2e52.json",
+  "source": "52 Auto-Bop (Autobot) - Dialogue script.pdf",
+  "sources": [
+    {
+      "filename": "52 Auto-Bop (Autobot) - Dialogue script.pdf",
+      "bytes": 1125166,
+      "sha256": "d32d33dc15532a90df6b888a8c2fd027a646096b120ed49a65ca5e5c3d887fe8",
+      "role": "dialogue"
+    }
+  ],
+  "extraction": "Rendered-page English OCR, grouped by speaker",
+  "contentReview": {
+    "status": "script-reference",
+    "audioVerified": false,
+    "translation": "Machine-assisted draft with targeted corrections; full bilingual review pending"
+  },
+  "dialogue": [
+    {
+      "speaker": "POPLOCK",
+      "en": "See, Man? Everybody wants to get into Dancitron!",
+      "page": 1,
+      "id": "s2e52-0001"
+    },
+    {
+      "speaker": "ROCKSTEADY",
+      "en": "That place's got the best music, the best dance floor-- os",
+      "page": 1,
+      "id": "s2e52-0002"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Who needs it?! Just a bunch of yo-yos all tryin' to out-attitude each other! We got our own music! So let's get to work!",
+      "page": 1,
+      "id": "s2e52-0003"
+    },
+    {
+      "speaker": "FURG",
+      "en": "This is Dancitron's corner. Take a hike!",
+      "page": 1,
+      "id": "s2e52-0004"
+    },
+    {
+      "speaker": "ROCKSTEADY",
+      "en": "I'm gonna break your head for that--!",
+      "page": 1,
+      "id": "s2e52-0005"
+    },
+    {
+      "speaker": "FURG",
+      "en": "The management wants your out!,",
+      "page": 1,
+      "id": "s2e52-0006"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "Since when does an overdressed turkey like you work for Dancitron--?! Unusual hiring policy this club's got!",
+      "page": 1,
+      "id": "s2e52-0007"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Time to pull a Michael Jackson",
+      "page": 2,
+      "id": "s2e52-0008"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "What...?",
+      "page": 2,
+      "id": "s2e52-0009"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Let's beat it!",
+      "page": 2,
+      "id": "s2e52-0010"
+    },
+    {
+      "speaker": "FURG",
+      "en": "Let's get ‘em! Come on! After them!",
+      "page": 2,
+      "id": "s2e52-0011"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "I wish this was the Blaster! He'd show those turkeys!",
+      "page": 2,
+      "id": "s2e52-0012"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "Cool it with that jive, man! You know the Autobots like I know Prince! We can't outrun ‘em",
+      "page": 2,
+      "id": "s2e52-0013"
+    },
+    {
+      "speaker": "POPLOCK,ROCKSTEADY",
+      "en": "Whoaah! Oh no!",
+      "page": 2,
+      "id": "s2e52-0014"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "We're in it now...!",
+      "page": 2,
+      "id": "s2e52-0015"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Take ‘em, Blaster!",
+      "page": 2,
+      "id": "s2e52-0016"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "You are seriously outta your league, brother!",
+      "page": 2,
+      "id": "s2e52-0017"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "What the duce...? Not your basic gang uniform!",
+      "page": 2,
+      "id": "s2e52-0018"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Blaster! Your electro-scrambler!",
+      "page": 3,
+      "id": "s2e52-0019"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Right on! You boys are about to get shut down!",
+      "page": 3,
+      "id": "s2e52-0020"
+    },
+    {
+      "speaker": "FURG",
+      "en": "They got us! Butt out!",
+      "page": 3,
+      "id": "s2e52-0021"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Yo, man, this ain't even necessary! I things in control!",
+      "page": 3,
+      "id": "s2e52-0022"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "If it weren't for me, you'd be fricasseed punk right now!",
+      "page": 3,
+      "id": "s2e52-0023"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "I coulda handled 'em! Why'd you hafta come on like some metal cowboy--!",
+      "page": 3,
+      "id": "s2e52-0024"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Please keep quiet!",
+      "page": 3,
+      "id": "s2e52-0025"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "I oughtta french-fry your circuits--! Poplock, Rocksteady, this here's my-friend, Tracks! And that's Blaster.",
+      "page": 3,
+      "id": "s2e52-0026"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Looks like you got yourselves ina jam somehow",
+      "page": 3,
+      "id": "s2e52-0027"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "Hey, we were just breakin' in front of Dancitron-~ and these “Road Warrior\" rejects tried to bounce us out,",
+      "page": 4,
+      "id": "s2e52-0028"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "That gang came from inside the club?",
+      "page": 4,
+      "id": "s2e52-0029"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "No!",
+      "page": 4,
+      "id": "s2e52-0030"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Then who told 'em to bounce you?",
+      "page": 4,
+      "id": "s2e52-0031"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "And why?",
+      "page": 4,
+      "id": "s2e52-0032"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "We don't know!",
+      "page": 4,
+      "id": "s2e52-0033"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "And did you notice that there was a businessman in that crew? Listen, we were sent here to monitor Decepticon activity.",
+      "page": 4,
+      "id": "s2e52-0034"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "And I say it was something to do with all this weirdness!",
+      "page": 4,
+      "id": "s2e52-0035"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "And that nightclub seems to be the source. I say we check it out.",
+      "page": 4,
+      "id": "s2e52-0036"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Look, if we ever stick our noses near that joint, we'll get ‘em broken!",
+      "page": 5,
+      "id": "s2e52-0037"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "besides, if you ain't decked out in the latest fashion they won't even let you inside!",
+      "page": 5,
+      "id": "s2e52-0038"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "How \"bout it, m'man? If anyone's dressed to excess-- it's us! This is the life!",
+      "page": 5,
+      "id": "s2e52-0039"
+    },
+    {
+      "speaker": "STYLISH MAN",
+      "en": "I gotta get me one of those suits!",
+      "page": 5,
+      "id": "s2e52-0040"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Mellow kind of place...",
+      "page": 5,
+      "id": "s2e52-0041"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "My kinda place! Phew! Sizzlin' sound system! Hey! What's happenin'!",
+      "page": 5,
+      "id": "s2e52-0042"
+    },
+    {
+      "speaker": "SLINKY WOMAN",
+      "en": "Wanna dance?",
+      "page": 5,
+      "id": "s2e52-0043"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Blaster--",
+      "page": 5,
+      "id": "s2e52-0044"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Hey, ease off, man.",
+      "page": 5,
+      "id": "s2e52-0045"
+    },
+    {
+      "speaker": "MADONNA GIRL",
+      "en": "How ‘bout it, shiny one?",
+      "page": 5,
+      "id": "s2e52-0046"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "No thanks!",
+      "page": 6,
+      "id": "s2e52-0047"
+    },
+    {
+      "speaker": "STYLISH MAN",
+      "en": "Hey, where'd you get those threads? SoHo?",
+      "page": 6,
+      "id": "s2e52-0048"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Cybertron!",
+      "page": 6,
+      "id": "s2e52-0049"
+    },
+    {
+      "speaker": "STYLISH MAN",
+      "en": "Hey! Hey, what's the address?!",
+      "page": 6,
+      "id": "s2e52-0050"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Jeez, what a madhouse! More out-of-place people...:!",
+      "page": 6,
+      "id": "s2e52-0051"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "In spite of all my surveillance -two Autobots just waltz into the joint!",
+      "page": 6,
+      "id": "s2e52-0052"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "They must be terminated.",
+      "page": 6,
+      "id": "s2e52-0053"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Too risky in here. And I've those kids to deal with first...",
+      "page": 6,
+      "id": "s2e52-0054"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "He coulda been lying...",
+      "page": 6,
+      "id": "s2e52-0055"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Let's just hope Tracks and Blaster found something out Yo, is it me or is this bucket puttin' on speed?",
+      "page": 6,
+      "id": "s2e52-0056"
+    },
+    {
+      "speaker": "ROCKSTEADY",
+      "en": "This is a local! It shoulda stopped there!",
+      "page": 7,
+      "id": "s2e52-0057"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "This train is outta control!!",
+      "page": 7,
+      "id": "s2e52-0058"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "The express should be this fast!",
+      "page": 7,
+      "id": "s2e52-0059"
+    },
+    {
+      "speaker": "ROCKSTEADY",
+      "en": "Express, nuts! this train's outta control!!!!",
+      "page": 7,
+      "id": "s2e52-0060"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "I didn't spy anything unusual.",
+      "page": 7,
+      "id": "s2e52-0061"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "A disco dolly dancing with a garbageman? A guy off the cover of GQ dancing with a housewife? You don't call that unusual?",
+      "page": 7,
+      "id": "s2e52-0062"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Hey, they like to let in weirdos. Gives the place atmosphere.",
+      "page": 7,
+      "id": "s2e52-0063"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Am I dreaming or was that subway going about 100 miles an hour too fast?!",
+      "page": 7,
+      "id": "s2e52-0064"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "You're not dreaming!",
+      "page": 7,
+      "id": "s2e52-0065"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Get in!",
+      "page": 8,
+      "id": "s2e52-0066"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Aha! The engine.",
+      "page": 8,
+      "id": "s2e52-0067"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Phew! What happened?!",
+      "page": 8,
+      "id": "s2e52-0068"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "YOU three!",
+      "page": 8,
+      "id": "s2e52-0069"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Where's the motomat?",
+      "page": 8,
+      "id": "s2e52-0070"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Front car!",
+      "page": 8,
+      "id": "s2e52-0071"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Sabotaged! This has something to do with that club! I'd stake my circuits on it! See if Teletraan-I can give us any clues.",
+      "page": 8,
+      "id": "s2e52-0072"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "I'mon it!",
+      "page": 8,
+      "id": "s2e52-0073"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "And take these tow with you. Raoul, you and I are gonna check that club out again-- thoroughly this time!",
+      "page": 8,
+      "id": "s2e52-0074"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "Yo, how come he gets to go out clubbing with the sly car?!",
+      "page": 8,
+      "id": "s2e52-0075"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Cool it and get in! Hey! What's that...?",
+      "page": 9,
+      "id": "s2e52-0076"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "So? Ain't you ever seen a building being built before?",
+      "page": 9,
+      "id": "s2e52-0077"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Raoul-- it's one in the morning! Nobody works that late!",
+      "page": 9,
+      "id": "s2e52-0078"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Let's check it out!",
+      "page": 9,
+      "id": "s2e52-0079"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "This is getting stranger by the second! Everywhere I go I see people who don't fit!",
+      "page": 9,
+      "id": "s2e52-0080"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "I saw them two high-style dudes waiting to get into Dancitron.",
+      "page": 9,
+      "id": "s2e52-0081"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Come on-- we're gonna get to the bottom of this if I have to take that club apart brick by brick!",
+      "page": 9,
+      "id": "s2e52-0082"
+    },
+    {
+      "speaker": "FOREMAN",
+      "en": "Stop them!!",
+      "page": 9,
+      "id": "s2e52-0083"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "This is a stone drag, man,",
+      "page": 9,
+      "id": "s2e52-0084"
+    },
+    {
+      "speaker": "MAN",
+      "en": "Hey You two! Free passes to Dancitron!",
+      "page": 10,
+      "id": "s2e52-0085"
+    },
+    {
+      "speaker": "ROCKSTEADY",
+      "en": "At this time of night?",
+      "page": 10,
+      "id": "s2e52-0086"
+    },
+    {
+      "speaker": "MAN",
+      "en": "It's an all-night party, man.",
+      "page": 10,
+      "id": "s2e52-0087"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "Now we'll show Raoul and those metal meatheads that we can take care of business on our own!",
+      "page": 10,
+      "id": "s2e52-0088"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "That's what I call a rivitting experience!",
+      "page": 10,
+      "id": "s2e52-0089"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "I don't know why I hang out with you man...! Let's eradicate these dudes!",
+      "page": 10,
+      "id": "s2e52-0090"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "No way! We've got to get to Dancitron!",
+      "page": 10,
+      "id": "s2e52-0091"
+    },
+    {
+      "speaker": "FURG",
+      "en": "I've spotted two of them. Should I put them out of the way?",
+      "page": 10,
+      "id": "s2e52-0092"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "No. I have a use for them...",
+      "page": 10,
+      "id": "s2e52-0093"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "All Ri-i-ight!",
+      "page": 10,
+      "id": "s2e52-0094"
+    },
+    {
+      "speaker": "ROCKSTEADY",
+      "en": "Check out the floor",
+      "page": 11,
+      "id": "s2e52-0095"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "Hey-- remember we're here to find out what's going on!",
+      "page": 11,
+      "id": "s2e52-0096"
+    },
+    {
+      "speaker": "ROCKSTEADY",
+      "en": "Yeah? Well you're lookin' at a dancin' detective!",
+      "page": 11,
+      "id": "s2e52-0097"
+    },
+    {
+      "speaker": "TELETRAAN I",
+      "en": "Sky Spy reports no unusual transmissions. But ultrasound frequencies could be used to create hypnotic control. Suggest you use your sonic detectors to verify.",
+      "page": 11,
+      "id": "s2e52-0098"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "I'm on my way back to the club!",
+      "page": 11,
+      "id": "s2e52-0099"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "That oughtta ditch ‘em! And here we are! You wait here.",
+      "page": 11,
+      "id": "s2e52-0100"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "No way! I'm comin' with you!",
+      "page": 11,
+      "id": "s2e52-0101"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Listen Raoul-- I don't know what it is, but something about that club's dangerous!",
+      "page": 11,
+      "id": "s2e52-0102"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Okay, man",
+      "page": 11,
+      "id": "s2e52-0103"
+    },
+    {
+      "speaker": "DOORMAN",
+      "en": "Hey! You can't--!",
+      "page": 12,
+      "id": "s2e52-0104"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Back off, creep! What are you two doing here?!?",
+      "page": 12,
+      "id": "s2e52-0105"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "We found somethin', man!",
+      "page": 12,
+      "id": "s2e52-0106"
+    },
+    {
+      "speaker": "ROCKSTEADY",
+      "en": "Come on!",
+      "page": 12,
+      "id": "s2e52-0107"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "This way.",
+      "page": 12,
+      "id": "s2e52-0108"
+    },
+    {
+      "speaker": "ROCKSTEADY",
+      "en": "Right -- here!",
+      "page": 12,
+      "id": "s2e52-0109"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "You!",
+      "page": 12,
+      "id": "s2e52-0110"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "There's no escape, Tracks! You'll never get out of this club alive!",
+      "page": 12,
+      "id": "s2e52-0111"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Ready for ultrasound transmission",
+      "page": 12,
+      "id": "s2e52-0112"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Uh oh! Nowhere to run!",
+      "page": 12,
+      "id": "s2e52-0113"
+    },
+    {
+      "speaker": "MEGATRON",
+      "en": "You have good new, I trust.",
+      "page": 13,
+      "id": "s2e52-0114"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "Not only is the construction proceeding on schedule but I have the Autobot Tracks prisoner. He will soon be no more,",
+      "page": 13,
+      "id": "s2e52-0115"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Where's Tracks?!",
+      "page": 13,
+      "id": "s2e52-0116"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "He went in, but he ain't come out!",
+      "page": 13,
+      "id": "s2e52-0117"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Wait here!",
+      "page": 13,
+      "id": "s2e52-0118"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Yo, man! That dude's my friend!",
+      "page": 13,
+      "id": "s2e52-0119"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Lissen, young blood! Something in the club's hypnotizen' people!",
+      "page": 13,
+      "id": "s2e52-0120"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Phoo on this jive! My main machine's in trouble!",
+      "page": 13,
+      "id": "s2e52-0121"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "The ultrasound's coming from--that way!",
+      "page": 13,
+      "id": "s2e52-0122"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Yo! You dudes seen Tracks?",
+      "page": 14,
+      "id": "s2e52-0123"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "Yeah! This way!",
+      "page": 14,
+      "id": "s2e52-0124"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "How'd you dudes... get in here...anyway.",
+      "page": 14,
+      "id": "s2e52-0125"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Lissen, young blood! Something in this club's hypnotizin' people!",
+      "page": 14,
+      "id": "s2e52-0126"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Tracks...!",
+      "page": 14,
+      "id": "s2e52-0127"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Raoul...the music shaking me apart...!",
+      "page": 14,
+      "id": "s2e52-0128"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "I'm comin', man!",
+      "page": 14,
+      "id": "s2e52-0129"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "You are expected!",
+      "page": 14,
+      "id": "s2e52-0130"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Soundwave! You're the one who's been putting out the ultrasound!",
+      "page": 14,
+      "id": "s2e52-0131"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "Correct! My accomplice is behind you!",
+      "page": 14,
+      "id": "s2e52-0132"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "No, man!!",
+      "page": 14,
+      "id": "s2e52-0133"
+    },
+    {
+      "speaker": "ROCKSTEADY",
+      "en": "Hey, man -- what happend?!",
+      "page": 14,
+      "id": "s2e52-0134"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Water -- it breaks the hypnotic spell Stuff those in your ears, and save Tracks!",
+      "page": 15,
+      "id": "s2e52-0135"
+    },
+    {
+      "speaker": "STARSCREAM",
+      "en": "What--!!",
+      "page": 15,
+      "id": "s2e52-0136"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "All right!!",
+      "page": 15,
+      "id": "s2e52-0137"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "That's a relief! Get in!",
+      "page": 15,
+      "id": "s2e52-0138"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "I been waitin' a long time for this, you poor excuse for a sound-system!",
+      "page": 15,
+      "id": "s2e52-0139"
+    },
+    {
+      "speaker": "SOUNDWAVE",
+      "en": "All talk -- no shock!",
+      "page": 15,
+      "id": "s2e52-0140"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "You're losin' him,.man!",
+      "page": 15,
+      "id": "s2e52-0141"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "I know!",
+      "page": 15,
+      "id": "s2e52-0142"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "So how come we're headin! up?",
+      "page": 15,
+      "id": "s2e52-0143"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Cloud-seeding!",
+      "page": 15,
+      "id": "s2e52-0144"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "Yo, the dude's gone crazy!",
+      "page": 15,
+      "id": "s2e52-0145"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Ya, like a fox!",
+      "page": 15,
+      "id": "s2e52-0146"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "I need some extra punch. And here's the punch I need! I'd say your nightclub just went out of style!",
+      "page": 16,
+      "id": "s2e52-0147"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "See?! I knew he was here! He's bigger'n me... --but is he more agile?",
+      "page": 16,
+      "id": "s2e52-0148"
+    },
+    {
+      "speaker": "ROCKSTEADY",
+      "en": "Y-e-o--w!",
+      "page": 16,
+      "id": "s2e52-0149"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "Hey, man! I ain't in the mood for no joyride!",
+      "page": 16,
+      "id": "s2e52-0150"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Blaster Ready to do some demolition?",
+      "page": 16,
+      "id": "s2e52-0151"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "I been demolishin' all night And I got the right tools for the job!",
+      "page": 16,
+      "id": "s2e52-0152"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Running off again, huh? You only come around when you need my help!",
+      "page": 16,
+      "id": "s2e52-0153"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Seriously, Raoul -- you guys saved my life. If there's ever anything we can do.",
+      "page": 16,
+      "id": "s2e52-0154"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "As a matter of fact...",
+      "page": 17,
+      "id": "s2e52-0155"
+    },
+    {
+      "speaker": "ROCKSTEADY",
+      "en": "--Yeah!",
+      "page": 17,
+      "id": "s2e52-0156"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Uh-oh...",
+      "page": 17,
+      "id": "s2e52-0157"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "I mean, here we are, riskin' our tails to help you dudes fight against the forces of evil...",
+      "page": 17,
+      "id": "s2e52-0158"
+    },
+    {
+      "speaker": "POPLOCK",
+      "en": "And now we ain't got no means of livelihood!",
+      "page": 17,
+      "id": "s2e52-0159"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "What do you mean?",
+      "page": 17,
+      "id": "s2e52-0160"
+    },
+    {
+      "speaker": "ROCKSTEADY",
+      "en": "I mean our blaster, man! We lost it in all this craziness!",
+      "page": 17,
+      "id": "s2e52-0161"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "Oh, no... Oh, no",
+      "page": 17,
+      "id": "s2e52-0162"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Oh, yes!",
+      "page": 17,
+      "id": "s2e52-0163"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "Yo, check it on out -- the Bop Crew is back in business!,",
+      "page": 17,
+      "id": "s2e52-0164"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Cheer up, Blaster! At this rate they'll have earned enough to buy a new blaster in, oh, just two or three days!",
+      "page": 18,
+      "id": "s2e52-0165"
+    },
+    {
+      "speaker": "BLASTER",
+      "en": "I don't know'f I ‘can hold out that long!",
+      "page": 18,
+      "id": "s2e52-0166"
+    },
+    {
+      "speaker": "TRACKS",
+      "en": "Hey, relax. Some people got the juice, and some don't!",
+      "page": 18,
+      "id": "s2e52-0167"
+    },
+    {
+      "speaker": "RAOUL",
+      "en": "An' we got the juice!",
+      "page": 18,
+      "id": "s2e52-0168"
+    }
+  ]
+}
