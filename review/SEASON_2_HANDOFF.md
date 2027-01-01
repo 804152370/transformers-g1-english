@@ -12,4 +12,4 @@
 
 执行 `npm run dev` 启动本地预览，执行 `npm run check` 复查。逐集记录为 `review/episodes-51-65.json`，检查日志为 `work/final-check.log`。
 
-当前仅保存本地版本，未部署正式服务器，也未确认同步到GitHub。OCR、模型、缓存位于 work，不属于公开网站文件。
+本版本已保存到 GitHub 分支 episodes-41-65-draft，云端检查和打包通过。正式服务器尚未更新。OCR、模型、缓存位于 work，不属于公开网站文件。
